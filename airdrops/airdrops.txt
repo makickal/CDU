@@ -1,84 +1,120 @@
 AIRDROP CRAWL
 RUN_DATE: 2026-12-15
-AS_OF: 2026-12-15 05:30 ET (EST)
-WINDOW: last 24h, from 2026-12-14 05:30 ET to 2026-12-15 05:30 ET
-PROJECT_COUNT: 3
+AS_OF: 2026-12-15 09:52 ET (EST)
+WINDOW: last 24h, from 2026-12-14 09:52 ET to 2026-12-15 09:52 ET
+PROJECT_COUNT: 5
 
 === PROJECTS ===
 
 --- PROJECT ---
-NAME: Lighter
-TICKER: LIT
-CHAIN: Robinhood Chain
-CATEGORY: perps
-OFFICIAL_X: @Lighter_xyz
-OFFICIAL_SITE: https://lighter.xyz
-STAGE: points program
-TOKEN_STATUS: confirmed by project | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+NAME: GenLayer
+TICKER: GEN
+CHAIN: GenLayer Chain, Base
+CATEGORY: infra
+OFFICIAL_X: @GenLayer
+OFFICIAL_SITE: https://genlayer.com
+STAGE: claim live
+TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/GenLayer/status/2132807954478817672
 STEPS: (one line each, as stated by the source)
-  - Trade on Lighter RH using volume, positions, fees, non-USDG collateral to earn live and weekly points | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
-  - Use Robinhood Wallet mobile for up to 2x boost | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
-  - Hedge positions on Lighter Core for up to 2.5x weekly boost | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
-  - Use stock tokens as collateral for up to 1.5x weekly boost | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
-COST: not stated | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+  - Check allocation and claim at official portal | SOURCE: https://x.com/GenLayer/status/2132826162023760146 | official
+  - Stake GEN to collect Staking Points | SOURCE: https://x.com/GenLayer/status/2132807961269461392 | official
+COST: not stated | SOURCE: https://x.com/GenLayer/status/2132807954478817672
 DEADLINES: (one line each)
-  - not stated | weekly points drop every Friday | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
-SNAPSHOT_NEWS: none | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
-TGE_NEWS: none | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+  - 2026-12-15 | claim opens, 20% unlocked | official | SOURCE: https://x.com/GenLayer/status/2132826162023760146
+SNAPSHOT_NEWS: Season 1 snapshot taken earlier, registration closed | SOURCE: https://portal.genlayer.foundation/airdrop
+TGE_NEWS: GEN is live today | SOURCE: https://x.com/GenLayer/status/2132807954478817672
 ELIGIBILITY_RULES: (one line each)
-  - Lighter determines eligibility in sole discretion; standard-to-standard activity not rewarded | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
-  - Restricted regions include US, UK, China, Canada and others | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+  - Registered wallets from Season 1 | official | SOURCE: https://portal.genlayer.foundation/airdrop
+  - Qualifying Discord role or 150+ GenLayer Points plus contribution or Discord XP | official | SOURCE: https://portal.genlayer.foundation/airdrop
 SYBIL_RULES: (one line each)
-  - Sybil activity (multiple accounts), wash trading, spoofing not eligible; points may be adjusted or removed | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
-GEO_EXCLUSIONS: Belarus, Canada, China, Cuba, Iran, Myanmar, North Korea, Russia, Singapore, South Sudan, Sudan, Switzerland, Syria, Ukraine, UAE, UK, US, Venezuela | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
-SOCIAL_QUESTS: none mentioned | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
-DOCS_CONFIRMATION: confirmed | Points program active with live and weekly points, multiplicative boosts for RH wallet, hedge, collateral | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+  - not stated | official | SOURCE: https://x.com/GenLayer
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/GenLayer
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/GenLayer
+DOCS_CONFIRMATION: confirmed | Claim live with 20% unlock today, 80% linear over 4 months; early claim forfeits locked portion; tokens on GenLayer chain, bridgeable to Base | SOURCE: https://x.com/GenLayer/status/2132826162023760146
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/dimix111/status/2132541771032752393
-  HANDLE: @dimix111
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-14 13:22 ET
-  LIKES: 24 | REPOSTS: 0 | REPLIES: 5 | VIEWS: 1109
-  QUOTE: "the boosts are stacked multiplicatively" so i did the math: full hedge 2.5x, max collateral 1.5x, 100% robinhood wallet mobile volume 2x, referred 1.1x = 8.25x
+  POST_URL: https://x.com/GenLayer/status/2132807954478817672
+  HANDLE: @GenLayer
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-15 07:00 ET
+  LIKES: 413 | REPOSTS: 83 | REPLIES: 81 | VIEWS: 59841
+  QUOTE: "Introducing GEN. The token behind the court of the internet."
   NOTES: none
-FIRST_SEEN_TODAY: no
+  POST_URL: https://x.com/GenLayer/status/2132826162023760146
+  HANDLE: @GenLayer
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-15 08:12 ET
+  LIKES: n/a | REPOSTS: n/a | REPLIES: n/a | VIEWS: n/a
+  QUOTE: "The GEN airdrop is live. Check your allocation and claim"
+  NOTES: none
+FIRST_SEEN_TODAY: yes
 --- END PROJECT ---
 
 --- PROJECT ---
-NAME: Metric
+NAME: Variational
 TICKER: not stated
-CHAIN: Ethereum, BNB Chain, Robinhood Chain
-CATEGORY: DeFi
-OFFICIAL_X: @metricxyz
-OFFICIAL_SITE: https://metric.xyz
+CHAIN: not stated
+CATEGORY: perps
+OFFICIAL_X: @variational_io
+OFFICIAL_SITE: not found
 STAGE: points program
-TOKEN_STATUS: not stated | SOURCE: https://docs.metric.xyz/use-metric/points
+TOKEN_STATUS: not stated | SOURCE: https://x.com/variational_io/status/2132701364736393468
 STEPS: (one line each, as stated by the source)
-  - Trade in Metric app and through Metric pools | SOURCE: https://docs.metric.xyz/use-metric/points | official
-  - Provide liquidity | SOURCE: https://docs.metric.xyz/use-metric/points | official
-  - Curate pools | SOURCE: https://docs.metric.xyz/use-metric/points | official
-  - Refer users | SOURCE: https://docs.metric.xyz/use-metric/points | official
-COST: not stated | SOURCE: https://docs.metric.xyz/use-metric/points
+  - Hold points to qualify for Omni API whitelist | SOURCE: https://x.com/variational_io/status/2132701364736393468 | official
+COST: not stated | SOURCE: https://x.com/variational_io/status/2132701364736393468
 DEADLINES: (one line each)
-  - weekly period ending Wednesday 12:00 UTC | distribution on Thursdays | official | SOURCE: https://docs.metric.xyz/use-metric/points
-SNAPSHOT_NEWS: none | SOURCE: https://docs.metric.xyz/use-metric/points
-TGE_NEWS: none | SOURCE: https://docs.metric.xyz/use-metric/points
+  - not stated | API rollout started for top 100 points holders | official | SOURCE: https://x.com/variational_io/status/2132701364736393468
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/variational_io
+TGE_NEWS: API rollout in final weeks before TGE mentioned in prior context | SOURCE: https://x.com/Byel_0x/status/2132851225288687628
 ELIGIBILITY_RULES: (one line each)
-  - Organic activity rewarded; criteria updated on recurring basis | official | SOURCE: https://docs.metric.xyz/use-metric/points
+  - Top 100 addresses by points held whitelisted for API | official | SOURCE: https://x.com/variational_io/status/2132701364736393468
 SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://docs.metric.xyz/use-metric/points
-GEO_EXCLUSIONS: not stated | SOURCE: https://docs.metric.xyz/use-metric/points
-SOCIAL_QUESTS: none mentioned | SOURCE: https://docs.metric.xyz/use-metric/points
-DOCS_CONFIRMATION: confirmed | 1,000,000 points distributed weekly since Oct 15 2026; accrue automatically, no claiming | SOURCE: https://docs.metric.xyz/use-metric/points
+  - not stated | official | SOURCE: https://x.com/variational_io
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/variational_io
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/variational_io
+DOCS_CONFIRMATION: unconfirmed | Official post confirms API rollout for top points holders | SOURCE: https://x.com/variational_io/status/2132701364736393468
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/wegocrypto88/status/2132781644738130096
-  HANDLE: @wegocrypto88
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-15 05:15 ET
-  LIKES: 1 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 3
-  QUOTE: "farming @metricxyz with stables for a safe strategy and risk assets for more points"
+  POST_URL: https://x.com/variational_io/status/2132701364736393468
+  HANDLE: @variational_io
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-14 23:56 ET
+  LIKES: 867 | REPOSTS: 104 | REPLIES: 105 | VIEWS: 67133
+  QUOTE: "Today, we're starting the Omni API rollout on mainnet. The top 100 addresses by points held have had their addresses whitelisted."
   NOTES: none
 FIRST_SEEN_TODAY: yes
+--- END PROJECT ---
+
+--- PROJECT ---
+NAME: Ondo Perps
+TICKER: not stated
+CHAIN: not stated
+CATEGORY: perps
+OFFICIAL_X: @OndoPerps
+OFFICIAL_SITE: https://app.ondoperps.xyz
+STAGE: claim live
+TOKEN_STATUS: not stated | SOURCE: https://x.com/OndoPerps
+STEPS: (one line each, as stated by the source)
+  - Claim Season 1 rewards through official Ondo Foundation portal | SOURCE: https://x.com/OndoPerps/status/2132539869452984384 | official
+COST: not stated | SOURCE: https://x.com/OndoPerps
+DEADLINES: (one line each)
+  - 2026-12-28 08:30 ET | claim closes | official | SOURCE: https://x.com/OndoPerps/status/2132539869452984384
+SNAPSHOT_NEWS: Snapshot taken Nov 30 | SOURCE: https://x.com/0x_Aaadult/status/2132697426867999120
+TGE_NEWS: none | SOURCE: https://x.com/OndoPerps
+ELIGIBILITY_RULES: (one line each)
+  - Points holders from Season 1; rewards revealed during claim | official | SOURCE: https://ondo.foundation/points/campaigns
+SYBIL_RULES: (one line each)
+  - not stated | official | SOURCE: https://x.com/OndoPerps
+GEO_EXCLUSIONS: US, Canada and Panama excluded | SOURCE: https://x.com/0x_Aaadult/status/2132697426867999120
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/OndoPerps
+DOCS_CONFIRMATION: confirmed | Claims open until Dec 28 13:30 UTC, payout Jan 7 2027; only official portal | SOURCE: https://x.com/OndoPerps/status/2132539869452984384
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/OndoPerps/status/2132539869452984384
+  HANDLE: @OndoPerps
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-14 13:15 ET
+  LIKES: 86 | REPOSTS: 7 | REPLIES: 12 | VIEWS: 4777
+  QUOTE: "Two weeks left to claim Season 1 rewards. Claim now through the official Ondo Foundation portal"
+  NOTES: none
+FIRST_SEEN_TODAY: no
 --- END PROJECT ---
 
 --- PROJECT ---
@@ -95,49 +131,77 @@ STEPS: (one line each, as stated by the source)
 COST: not stated | SOURCE: https://x.com/base
 DEADLINES: (one line each)
   - none | SOURCE: https://x.com/base
-SNAPSHOT_NEWS: unofficial calculators and speculation about multiple snapshots | SOURCE: https://x.com/nirobxpro/status/2132380233936601098
+SNAPSHOT_NEWS: unofficial calculators and speculation | SOURCE: https://x.com/glowallet/status/2132808212831506818
 TGE_NEWS: none | SOURCE: https://x.com/base
 ELIGIBILITY_RULES: (one line each)
   - not stated | unofficial | SOURCE: https://x.com/base
 SYBIL_RULES: (one line each)
-  - Base Verify mentioned in speculation as anti-sybil | unofficial | SOURCE: https://x.com/nirobxpro/status/2132380233936601098
+  - not stated | unofficial | SOURCE: https://x.com/base
 GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/base
 SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/base
-DOCS_CONFIRMATION: unconfirmed | Official bio states "Base is beginning to explore a network token." No airdrop or points confirmed in recent posts. | SOURCE: https://x.com/base
+DOCS_CONFIRMATION: unconfirmed | No official airdrop confirmation in recent posts | SOURCE: https://x.com/base
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/base/status/2132769499593974131
-  HANDLE: @base
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-15 04:27 ET
-  LIKES: 121 | REPOSTS: 16 | REPLIES: 35 | VIEWS: 14059
-  QUOTE: "Agents go where execution is best Base gives them speed, the best pricing and the simplest interface"
-  NOTES: none
-  POST_URL: https://x.com/nirobxpro/status/2132380233936601098
-  HANDLE: @nirobxpro
+  POST_URL: https://x.com/knveth/status/2132812021121040674
+  HANDLE: @knveth
   OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-14 02:40 ET
-  LIKES: 50 | REPOSTS: 4 | REPLIES: 2 | VIEWS: 2770
-  QUOTE: "One thing about potential $BASE airdrop: Multiple snapshots!"
+  POSTED_ET: 2026-12-15 07:16 ET
+  LIKES: 44 | REPOSTS: 0 | REPLIES: 2 | VIEWS: 2235
+  QUOTE: "So ummmm Jesse about that base airdrop"
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
 
+--- PROJECT ---
+NAME: MONA
+TICKER: MONA
+CHAIN: Solana
+CATEGORY: other
+OFFICIAL_X: @Monasolanatoken
+OFFICIAL_SITE: https://monacat.io
+STAGE: points program
+TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/Monasolanatoken/status/2132773911918153987
+STEPS: (one line each, as stated by the source)
+  - Follow, like, repost, complete Season 2 tasks, connect wallet | SOURCE: https://x.com/Monasolanatoken/status/2132773911918153987 | official
+COST: not stated | SOURCE: https://x.com/Monasolanatoken
+DEADLINES: (one line each)
+  - not stated | Season 2 live | official | SOURCE: https://x.com/Monasolanatoken/status/2132773911918153987
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/Monasolanatoken
+TGE_NEWS: none | SOURCE: https://x.com/Monasolanatoken
+ELIGIBILITY_RULES: (one line each)
+  - Complete tasks and connect wallet at official portal | official | SOURCE: https://monacat.io/phase2
+SYBIL_RULES: (one line each)
+  - not stated | official | SOURCE: https://x.com/Monasolanatoken
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/Monasolanatoken
+SOCIAL_QUESTS: Twitter tasks mentioned | SOURCE: https://x.com/Monasolanatoken/status/2132773911918153987
+DOCS_CONFIRMATION: unconfirmed | Official X post announces Season 2 airdrop live | SOURCE: https://x.com/Monasolanatoken/status/2132773911918153987
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/Monasolanatoken/status/2132773911918153987
+  HANDLE: @Monasolanatoken
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-15 04:45 ET
+  LIKES: 10 | REPOSTS: 6 | REPLIES: 3 | VIEWS: 2090
+  QUOTE: "$MONA AIRDROP SEASON 2 IS LIVE!"
+  NOTES: none
+FIRST_SEEN_TODAY: yes
+--- END PROJECT ---
+
 === DEADLINES NEXT 30 DAYS ===
-2026-12-19 | Lighter | weekly points drop | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
-2026-12-18 | Metric | weekly distribution | official | SOURCE: https://docs.metric.xyz/use-metric/points
+2026-12-15 | GenLayer | claim opens, 20% unlocked | official | SOURCE: https://x.com/GenLayer/status/2132826162023760146
+2026-12-28 08:30 ET | Ondo Perps | claim closes | official | SOURCE: https://x.com/OndoPerps/status/2132539869452984384
 
 === CLAIMS LIVE ===
-none
+GenLayer | closes: not stated | OFFICIAL_CLAIM_URL: https://airdrop.genlayer.com
+Ondo Perps | closes: 2026-12-28 08:30 ET | OFFICIAL_CLAIM_URL: https://ondo.foundation/points/campaigns
 
 === SUSPECTED SCAMS AND IMPERSONATORS ===
-Unofficial Base airdrop calculators and allocation checkers | various vercel.app and github.io domains | unofficial claim or estimate links, not from @base | SOURCE: https://x.com/xshit21/status/2132767278450245969
+Unofficial Base airdrop calculators | various domains including base-airdrop-calculator.vercel.app | unofficial estimate links not from @base | SOURCE: https://x.com/glowallet/status/2132808212831506818
 
 === CRAWL LOG ===
 ACCOUNTS_CHECKED: @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet
-KEYWORD_SEARCHES_RUN: airdrop, points program, TGE, claim live, snapshot, Hyperliquid points, Base airdrop, Solana airdrop, Robinhood Chain airdrop
+KEYWORD_SEARCHES_RUN: airdrop, points program, TGE, claim live, snapshot, Hyperliquid points, Base airdrop, Solana airdrop, GenLayer airdrop, Variational points, Ondo Perps claim
 CHAIN_SEARCHES_RUN: Solana airdrop, Base airdrop, Robinhood Chain airdrop, Hyperliquid points, perp DEX points
-DOCS_CHECKED: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points, https://docs.metric.xyz/use-metric/points
-ERRORS: none
-WRITTEN: 2026-12-15 05:30 ET
+DOCS_CHECKED: https://portal.genlayer.foundation/airdrop, https://ondo.foundation/points/campaigns, https://airdrop.genlayer.com
+ERRORS: AirdropDet returned no recent posts; some keyword searches returned high noise
+WRITTEN: 2026-12-15 09:52 ET
 
 END OF CRAWL
