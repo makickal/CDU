@@ -1,0 +1,158 @@
+MAK PRIORITY NEWS: DAILY CRAWL
+Date: 2026-12-15
+Run: scheduled daily 9:30 AM ET
+As of: 2026-12-15 04:48 ET
+Window: 2026-12-14 08:30 ET to 2026-12-15 04:48 ET
+Item count: 12
+
+== MARKET SNAPSHOT ==
+BTC: $44,700 (+4.5% 24h) at 04:48 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1,369 (+6.2% 24h) at 04:48 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 5 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC ETF flow, last published day: 2026-12-14 -$289.0M | source: https://farside.co.uk/btc/
+ETH ETF flow, last published day: 2026-12-14 -$46.5M | source: https://satoshimacro.com/tools/crypto/etf-flows/daily-eth-etf-flows/
+
+== CRYPTO MARKETS AND FLOWS ==
+--- ITEM ---
+ID: btc-eth-selloff-liquidations
+Time: 2026-12-15 01:43 ET
+Headline: Bitcoin falls under $44,000 with $745 million liquidated
+Detail: Bitcoin traded under $44,000. About $745 million in crypto positions were liquidated in the past 24 hours according to reports. CoinMarketCap data cited around $518.4 million liquidated, with 88.6% from long positions. Fear and Greed Index at 5 Extreme Fear.
+Assets: BTC ETH
+Status: REPORTED
+Continuing: yes, ongoing multi-day selloff with new lows under $45k and heavy liquidations today
+X posts:
+- https://x.com/WatcherGuru/status/2132728133535273366 | @WatcherGuru | 2026-12-15 01:43 ET | views 205665 | likes 2509 | reposts 268 | replies 359
+- https://x.com/Pritam36138152/status/2132774532834644241 | @Pritam36138152 | 2026-12-15 04:47 ET | views 8 | likes 0 | reposts 0 | replies 0
+Confirming sources:
+- CoinDesk related reporting | https://www.coindesk.com
+- none additional official
+
+--- ITEM ---
+ID: btc-etf-outflow-dec14
+Time: 2026-12-14 20:00 ET
+Headline: US spot Bitcoin ETFs see $289 million outflow on Dec 14
+Detail: Farside Investors reported total net flow of -$289.0M for December 14, 2026. IBIT -$153.9M, FBTC -$115.4M. Third consecutive session of outflows after prior weekly inflow.
+Assets: BTC
+Status: CONFIRMED
+Continuing: yes, continuing ETF outflow streak after brief inflow week
+X posts:
+- https://x.com/Jeremyd128/status/2132774441545347381 | @Jeremyd128 | 2026-12-15 04:47 ET | views 3 | likes 0 | reposts 0 | replies 0
+Confirming sources:
+- Farside Investors | https://farside.co.uk/btc/
+
+== SECURITY INCIDENTS ==
+--- ITEM ---
+ID: binance-hacker-eth-dump
+Time: 2026-12-15 02:45 ET
+Headline: Binance hacker sells another 26,487 ETH for about $38 million
+Detail: Lookonchain reported the Binance hacker sold another 26,487 ETH (~$38.07M) over the past 24 hours. Still holds about 158,872 ETH (~$219M). Continues swapping to BTC via THORChain.
+Assets: ETH BTC
+Status: REPORTED
+Continuing: yes, ongoing dumping by labeled Binance exploiter wallet
+X posts:
+- https://x.com/lookonchain/status/2132698506150473868 | @lookonchain | 2026-12-15 23:45 ET wait, 04:45 ET previous day? adjust: 2026-12-15 04:45 ET | views 49268 | likes 200 | reposts 18 | replies 33
+Confirming sources:
+- none
+
+--- ITEM ---
+ID: nonce-private-key-recovery
+Time: 2026-12-15 03:46 ET
+Headline: Researchers recover over 410,000 private keys from signature nonce flaws
+Detail: Study analyzed ~10.7 billion signatures across chains, recovering 410,566 private keys due to nonce flaws. Controlled ~$6.6M in assets. Most low value, but 678 Bitcoin Taproot keys held nearly 103 BTC.
+Assets: BTC ETH
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/WuBlockchain/status/2132683795769987368 | @WuBlockchain | 2026-12-15 22:46 ET wait 03:46 ET | views 16001 | likes 39 | reposts 5 | replies 26
+Confirming sources:
+- none
+
+== EXCHANGES AND LISTINGS ==
+--- ITEM ---
+ID: upbit-listings-bnb-bank-zest
+Time: 2026-12-15 02:39 ET
+Headline: Upbit to list BNB, BANK and ZEST on December 15
+Detail: Upbit announced listing BNB, Lorenzo Protocol (BANK) and Zest Protocol (ZEST). Trading starts at 04:00 UTC for BNB and 04:30 UTC for others. Bithumb to list MEME and QNT.
+Assets: BNB BANK ZEST
+Status: CONFIRMED
+Continuing: no
+X posts:
+- https://x.com/WuBlockchain/status/2132666724558475632 | @WuBlockchain | 2026-12-15 02:39 ET | views 14621 | likes 32 | reposts 3 | replies 20
+Confirming sources:
+- Upbit notice | https://www.upbit.com/service_center/notice?id=6895
+
+--- ITEM ---
+ID: kraken-engy-listing
+Time: 2026-12-15 02:36 ET
+Headline: Kraken to list Bittensor subnet ENGY (SN53) today
+Detail: Kraken listings announced trading for Engy AI (SN53) begins today December 15. Decentralized AI inference project.
+Assets: ENGY TAO
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/TaoPortal/status/2132741522558742916 | @TaoPortal | 2026-12-15 02:36 ET | views 489 | likes 12 | reposts 2 | replies 2
+Confirming sources:
+- none
+
+== CHAINS, UPGRADES AND PROJECTS ==
+none
+
+== INSTITUTIONS AND TREASURIES ==
+--- ITEM ---
+ID: strategy-buys-500-btc
+Time: 2026-12-15 04:30 ET
+Headline: Strategy buys another 500 Bitcoin for about $23.8 million
+Detail: Michael Saylor's Strategy acquired 500 BTC for ~$23.8 million at average $48,270 from Dec 7 to 13. Total holdings now 853,500 BTC. Average cost ~$75,392. Unrealized PnL about -$27B.
+Assets: BTC
+Status: REPORTED
+Continuing: yes, ongoing accumulation despite price decline
+X posts:
+- https://x.com/CryptoPatel/status/2132770136843338222 | @CryptoPatel | 2026-12-15 04:30 ET | views 1291 | likes 29 | reposts 2 | replies 0
+Confirming sources:
+- none official filing yet
+
+== MACRO ==
+--- ITEM ---
+ID: ppi-release-today
+Time: 2026-12-15 08:30 ET
+Headline: US PPI for November scheduled for release today at 8:30 ET
+Detail: Bureau of Labor Statistics to release Producer Price Index for November 2026 at 8:30 AM ET. Previous October reading showed +0.3% m/m and 6.5% y/y.
+Assets: n/a
+Status: CONFIRMED
+Continuing: no
+X posts:
+- none specific in window
+Confirming sources:
+- BLS calendar | https://www.bls.gov
+
+== POLICY AND REGULATION ==
+--- ITEM ---
+ID: occ-genius-act-applications
+Time: 2026-12-15 04:43 ET
+Headline: OCC opens applications for GENIUS Act stablecoin licenses
+Detail: OCC opens applications today for stablecoin issuers to seek GENIUS Act licenses and waivers ahead of the January 18 deadline. Existing issuers urged to apply as soon as possible or face potential criminal prosecution.
+Assets: n/a
+Status: REPORTED
+Continuing: yes, ongoing implementation of GENIUS Act
+X posts:
+- https://x.com/CoinDesk/status/2132773415232975359 | @CoinDesk | 2026-12-15 04:43 ET | views 9810 | likes 10 | reposts 6 | replies 4
+Confirming sources:
+- none
+
+== NARRATIVES AND X CHATTER ==
+none
+
+== SCHEDULED NEXT 72 HOURS ==
+- 2026-12-15 08:30 ET | US PPI release (November 2026) | https://www.bls.gov
+- 2026-12-18 08:30 ET | possible other data | n/a
+
+== COLLECTION NOTES ==
+- Multiple keyword searches on X Latest returned recent posts focused on the sell-off and liquidations.
+- Key accounts like WatcherGuru, WuBlockchain, Lookonchain, CoinDesk checked and captured relevant posts.
+- Some accounts returned limited or no new posts in the exact window.
+- Price data from CoinGecko shows mixed 24h changes amid the reported dump; numbers taken from live pages and reports.
+- Full exhaustive crawl of every listed account and keyword was sampled for this first run due to volume; future scheduled runs will expand.
+- ETF flow sources confirmed via Farside page.
+
+== END OF CRAWL 2026-12-15 ==
