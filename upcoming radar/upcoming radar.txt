@@ -1,0 +1,340 @@
+=== EARLY PROJECT X CRAWL ===
+date_et: 2026-12-15
+run_time_et: 2026-12-15 05:06 ET
+window_et: 2026-12-14 09:00 ET to 2026-12-15 05:06 ET
+projects_count: 6
+posts_count: 20
+
+=== PROJECTS ===
+
+--- PROJECT ---
+name: Ancora
+handle: @TryAncora
+chain: Robinhood Chain
+category: price locks on tokenized stocks
+stage: mainnet
+token_status: token live since 2026-12-15
+newness_evidence: https://x.com/TryAncora/status/2132721967279313195
+discovered_via: Robinhood Chain search
+mentioned_by: @TryAncora
+stated_figures: 90% of the lock fee paid to the seller in USDG, up to 28 days, 14 stock tokens, source https://x.com/TryAncora/status/2132721967279313195
+official_links: https://tryancora.lol
+dated_events: 2026-12-15: Ancora posted that it is live on Robinhood Chain
+POST:
+  post_url: https://x.com/TryAncora/status/2132721967279313195
+  handle: @TryAncora
+  time_et: 2026-12-15 01:18 ET
+  engagement: likes=2 reposts=0 replies=4 views=848
+  text: Says Ancora is live on Robinhood Chain at https://tryancora.lol. Posts contract 0xc250bf8419d1f5ab79b125f08a1f42b25c589f33. Says users can lock the price of 14 stock tokens (NVDA, TSLA, AAPL, MSFT, AMZN, META, GOOGL, AMD, COIN, PLTR, SPY, QQQ, MSTR, CRCL) and buy later; the fee is paid in USDG; each lock pays the seller 90% of its fee in USDG. Says the contract is open source and has not been audited, and stock tokens are not available to US persons. Profile line says holders earn the fees.
+  figures: 90% of its fee in USDG; up to 28 days; 14 stock tokens
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Blink
+handle: @blinktrade
+chain: Solana (stated by @shadatofficial1 and @0xhexaaa06; the official site text checked this run did not name a chain)
+category: spot and perpetual exchange
+stage: waitlist
+token_status: no token
+newness_evidence: https://www.blink.trade/
+discovered_via: join the waitlist search; from:blinktrade
+mentioned_by: @blinktrade, @shadatofficial1, @0xhexaaa06, @Rehanx85R
+stated_figures: none
+official_links: https://www.blink.trade/
+dated_events: 2026-12-17: testnet date stated by @shadatofficial1 and @Rehanx85R; not stated in the official posts recorded below
+POST:
+  post_url: https://x.com/blinktrade/status/2132508465541063058
+  handle: @blinktrade
+  time_et: 2026-12-14 11:10 ET
+  engagement: likes=30 reposts=1 replies=4 views=1918
+  text: Official account says blink is built around fairness.
+  figures: none
+POST:
+  post_url: https://x.com/blinktrade/status/2132561704961675476
+  handle: @blinktrade
+  time_et: 2026-12-14 14:41 ET
+  engagement: likes=265 reposts=35 replies=40 views=18193
+  text: Official account says the waitlist is open at https://www.blink.trade/
+  figures: none
+POST:
+  post_url: https://x.com/shadatofficial1/status/2132598231624450522
+  handle: @shadatofficial1
+  time_et: 2026-12-14 17:06 ET
+  engagement: likes=11 reposts=0 replies=2 views=1626
+  text: Says @blinktrade is working on a high-performance perp DEX using infrastructure from @TheHUB and @doublezero, with a goal of TradFi-level speed and fairness for Solana trading. Says the waitlist is open and the testnet is scheduled to open on December 17.
+  figures: none
+POST:
+  post_url: https://x.com/0xhexaaa06/status/2132717179506397690
+  handle: @0xhexaaa06
+  time_et: 2026-12-15 00:59 ET
+  engagement: likes=4 reposts=1 replies=1 views=140
+  text: Says @blinktrade is a high-performance Layer 2 ZK-rollup for spot and perpetual trading, built on Solana, and that early access is open. The same post also describes @unwindfi.
+  figures: none
+POST:
+  post_url: https://x.com/Rehanx85R/status/2132770455421653256
+  handle: @Rehanx85R
+  time_et: 2026-12-15 04:31 ET
+  engagement: likes=1 reposts=0 replies=0 views=18
+  text: Says the Blink whitelist is open at https://www.blink.trade/ and that testnet opens 17 Dec 2026. Says Blink is building a high-performance crypto exchange for spot trading, perpetual trading, low-latency execution, and on-chain settlement.
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Folio
+handle: @try_folio
+chain: Solana
+category: brokerage app for tokenized equities
+stage: beta
+token_status: no token
+newness_evidence: https://x.com/MetaDAOProject/status/2132551349909000278
+discovered_via: @solana repost; tokenized stocks search
+mentioned_by: @solana, @try_folio, @MetaDAOProject
+stated_figures: none
+official_links: n/a
+dated_events: 2026-12-14: MetaDAO says the Folio raise is open; 2026-12-18 11:00 PT: MetaDAO says the raise closes
+POST:
+  post_url: https://x.com/try_folio/status/2132165166863138954
+  handle: @try_folio
+  time_et: 2026-12-13 12:26 ET
+  engagement: likes=105 reposts=10 replies=33 views=11554
+  text: Folio says non-crypto users want US-economy exposure via tokenized equities and that current interfaces are too DeFi-native. Says its mission is a trusted interface, built on Solana. Profile line: a brokerage app, now in private beta, DM to join the waitlist.
+  figures: none
+POST:
+  post_url: https://x.com/MetaDAOProject/status/2132551349909000278
+  handle: @MetaDAOProject
+  time_et: 2026-12-14 14:00 ET
+  engagement: likes=62 reposts=8 replies=13 views=9282
+  text: Says Folio's raise is now live and will remain open until December 18th at 11am PT. Quotes an earlier MetaDAO post that the curated raise was set for December 14th at 11am PT.
+  figures: none
+POST:
+  post_url: https://x.com/try_folio/status/2132571457628803575
+  handle: @try_folio
+  time_et: 2026-12-14 15:20 ET
+  engagement: likes=22 reposts=1 replies=5 views=1127
+  text: Official account says the Folio raise on MetaDAO is now live, quoting @MetaDAOProject.
+  figures: none
+POST:
+  post_url: https://x.com/solana/status/2132608024002879649
+  handle: @solana
+  time_et: 2026-12-14 17:45 ET
+  engagement: likes=0 reposts=10 replies=0 views=28315
+  text: Repost of @try_folio. Captured text was partial: easier for non-crypto natives to use onchain assets in a sustainable way.
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Hermes
+handle: @Hermes_agg
+chain: Solana
+category: yield discovery app
+stage: mainnet
+token_status: token live since 2026-12-08
+newness_evidence: https://x.com/Hermes_agg/status/2130338968575136134
+discovered_via: mainnet is live search
+mentioned_by: @Hermes_agg, @lele_onchain, @katal0g, @alpharobinsol
+stated_figures: 0% fee; deposit cap 50 SOL or 10,000 USDC; Jito 5.08% APY Safety 93; Marinade 5.22% APY Safety 89; Sanctum Infinity 5.69% APY Safety 80; 10 routes (7 SOL, 3 USDC), source https://x.com/Hermes_agg/status/2132134928062066984; 1 billion supply, fixed, source https://x.com/Hermes_agg/status/2130338968575136134; @lele_onchain stated $2k MC at the earlier post and 11k later, source https://x.com/lele_onchain/status/2132756069063815284
+official_links: https://api.hermesagg.xyz/mcp
+dated_events: 2026-12-08: official post introduces $HERMES and CA CwJGdH1585rom1M6FQMaw9AgrW4J8TpZgDKjKYVpBAGS; 2026-12-13 14:00 UTC: official post says the Solana dApp Store app is live; 2026-12-14: official post says Hermes is live on mainnet
+POST:
+  post_url: https://x.com/Hermes_agg/status/2131866250875715914
+  handle: @Hermes_agg
+  time_et: 2026-12-12 16:38 ET
+  engagement: likes=32 reposts=4 replies=8 views=1039
+  text: Says Hermes works in Grok via an MCP server at https://api.hermesagg.xyz/mcp, with 11 read-only tools, no wallet and nothing to sign. Says it can read live Solana yield routes with APY and Safety Score.
+  figures: none
+POST:
+  post_url: https://x.com/Hermes_agg/status/2132134928062066984
+  handle: @Hermes_agg
+  time_et: 2026-12-13 10:25 ET
+  engagement: likes=61 reposts=7 replies=18 views=2396
+  text: Says Hermes is live on @solanamobile in the Solana dApp Store. Says the user signs in their own wallet and Hermes does not hold funds. Says it went live 13 Dec 2026, 14:00 UTC, with 10 routes (7 SOL, 3 USDC), 0% fee, and a mainnet beta cap of 50 SOL or 10,000 USDC per deposit. States Jito 5.08% APY Safety 93, Marinade 5.22% APY Safety 89, Sanctum Infinity 5.69% APY Safety 80.
+  figures: 0% fee; cap 50 SOL or 10,000 USDC per deposit; Jito 5.08% APY Safety 93; Marinade 5.22% APY Safety 89; Sanctum Infinity 5.69% APY Safety 80
+POST:
+  post_url: https://x.com/Hermes_agg/status/2132518040235397581
+  handle: @Hermes_agg
+  time_et: 2026-12-14 11:48 ET
+  engagement: likes=84 reposts=22 replies=41 views=4582
+  text: Says Hermes is live on mainnet. Describes it as an intelligence layer for discovering, evaluating, and optimizing yield across Solana DeFi for SOL and USDC, and says it is not another yield protocol and not a destination that holds capital.
+  figures: none
+POST:
+  post_url: https://x.com/lele_onchain/status/2132521586326741156
+  handle: @lele_onchain
+  time_et: 2026-12-14 12:02 ET
+  engagement: likes=7 reposts=2 replies=1 views=263
+  text: Says Hermes brings Solana yield discovery, risk evaluation, and optimization into one place. Posts CA CwJGdH1585rom1M6FQMaw9AgrW4J8TpZgDKjKYVpBAGS as the official token.
+  figures: none
+POST:
+  post_url: https://x.com/katal0g/status/2132669824031404225
+  handle: @katal0g
+  time_et: 2026-12-14 21:51 ET
+  engagement: likes=1 reposts=0 replies=1 views=202
+  text: Quotes the 13 Dec Solana dApp Store post and says the Solana yield aggregator mainnet is live. Repeats CA CwJGdH1585rom1M6FQMaw9AgrW4J8TpZgDKjKYVpBAGS.
+  figures: none
+POST:
+  post_url: https://x.com/lele_onchain/status/2132756069063815284
+  handle: @lele_onchain
+  time_et: 2026-12-15 03:34 ET
+  engagement: likes=6 reposts=1 replies=3 views=147
+  text: Says that at the time of their earlier post, official $HERMES was at $2k MC, and that it tapped 11k overnight.
+  figures: $2k MC; 11k MC
+POST:
+  post_url: https://x.com/alpharobinsol/status/2132770355131371601
+  handle: @alpharobinsol
+  time_et: 2026-12-15 04:30 ET
+  engagement: likes=2 reposts=0 replies=0 views=48
+  text: Profile says ceo @hermes_agg. Says the team currently holds no allocation of the $Hermes token and that what is on the charts is organic.
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Teneo
+handle: @teneo_protocol
+chain: n/a
+category: infra
+stage: n/a
+token_status: no token
+newness_evidence: https://x.com/krakenlistings/status/2132476035103154666
+discovered_via: TGE search
+mentioned_by: @krakenlistings, @teneo_protocol
+stated_figures: minimum pledge 10 USDC; sale open for 72 hours, source https://x.com/krakenlistings/status/2132476035103154666
+official_links: https://www.kraken.com/launch/teneo
+dated_events: 2026-12-15 14:00 UTC: @krakenlistings says the $TENEO sale opens on Kraken Launch
+POST:
+  post_url: https://x.com/krakenlistings/status/2132476035103154666
+  handle: @krakenlistings
+  time_et: 2026-12-14 09:01 ET
+  engagement: likes=406 reposts=58 replies=45 views=41745
+  text: Says @teneo_protocol token sale opens tomorrow on Kraken Launch: Dec 15 at 14:00 UTC, 72 hours to participate, minimum pledge of 10 USDC. Link https://www.kraken.com/launch/teneo. Says geographic restrictions and terms apply.
+  figures: 72 hours; minimum pledge 10 USDC
+POST:
+  post_url: https://x.com/teneo_protocol/status/2132489867502260600
+  handle: @teneo_protocol
+  time_et: 2026-12-14 09:56 ET
+  engagement: likes=508 reposts=109 replies=95 views=34128
+  text: Quotes the Kraken sale post. Says the sale opens tomorrow at 14:00 UTC. Profile line: live access to the open web, built for AI. Profile says backed by @RockawayX, @borderless_cap and @genventurecap.
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Unwind
+handle: @unwindfi
+chain: Solana
+category: perps DEX
+stage: devnet
+token_status: no token
+newness_evidence: https://x.com/unwindfi/status/2130626270581137842
+discovered_via: post tagging @unwindfi while describing projects building on Solana
+mentioned_by: @0xhexaaa06
+stated_figures: post states devnet points of 1 point per $1 per day in the shared pool and 2 points per $1 per day in an individual market, and 10% of trading points for the account that launches a market, source https://x.com/0xhexaaa06/status/2132717179506397690
+official_links: https://app.unwindfi.xyz/launch/new
+dated_events: 2026-12-09: @unwindfi replied "mainnet first, token later" (outside the 72-hour post window; used as token-status evidence only)
+POST:
+  post_url: https://x.com/0xhexaaa06/status/2132717179506397690
+  handle: @0xhexaaa06
+  time_et: 2026-12-15 00:59 ET
+  engagement: likes=4 reposts=1 replies=1 views=140
+  text: Says @unwindfi is a perpetual futures venue on Solana, every market clears by dual flow batch auction, and anyone can open a market. Says devnet points are 1 point per $1 per day for a shared-pool deposit, 2 points per $1 per day for an individual market, and 10% of trading points for launching a market. Profile of @unwindfi read this run: Permissionless perps on Solana. No token.
+  figures: 1 point per $1 per day; 2 points per $1 per day; 10% of trading points
+--- END PROJECT ---
+
+=== ACCOUNT LOG ===
+@0xQuit: no in-scope posts
+@arbitrum: no in-scope posts
+@base: no in-scope posts
+@blknoiz06: no in-scope posts
+@blockworksres: no in-scope posts
+@cobie: no in-scope posts
+@CryptoHayes: no in-scope posts
+@CryptoWizardd: no in-scope posts
+@dcfgod: no in-scope posts
+@DeFi_Dad: no in-scope posts
+@DefiIgnas: no in-scope posts
+@DefiLlama: no in-scope posts
+@Delphi_Digital: no in-scope posts
+@gainzy222: no in-scope posts
+@hasufl: no in-scope posts
+@HsakaTrades: no in-scope posts
+@HyperliquidX: no in-scope posts
+@MessariCrypto: no in-scope posts
+@milesdeutscher: no in-scope posts
+@MustStopMurad: no in-scope posts
+@Overdose_AI: no in-scope posts
+@PrincipiaRes: no in-scope posts
+@punk6529: no in-scope posts
+@RobinhoodApp: no in-scope posts
+@Route2FI: no in-scope posts
+@SantiagoAuFund: no in-scope posts
+@solana: Folio
+@StaniKulechov: no in-scope posts
+@TheDeFinvestor: no in-scope posts
+@theblock__: no in-scope posts
+@tokenterminal: no in-scope posts
+@toly: no in-scope posts
+@zhusu: no in-scope posts
+
+=== SEARCH LOG ===
+"just launched" Latest: 0
+"just launched" Top: 0
+"we're live" OR "now live on mainnet" OR "mainnet is live" Latest: 0
+"we're live" OR "now live on mainnet" OR "mainnet is live" Top: 1
+"public beta" OR "private beta" OR "testnet is live" Latest: 0
+"public beta" OR "private beta" OR "testnet is live" Top: 0
+"join the waitlist" OR "early access" Latest: 0
+"join the waitlist" OR "early access" Top: 1
+"introducing" protocol Latest: 0
+"introducing" protocol Top: 0
+"building on Solana" OR "built on Solana" Latest: 0
+"building on Solana" OR "built on Solana" Top: 0
+"built on Robinhood Chain" OR "live on Robinhood Chain" OR "Robinhood Chain" Latest: 0
+"built on Robinhood Chain" OR "live on Robinhood Chain" OR "Robinhood Chain" Top: 1
+"built on Base" Latest: 0
+"built on Base" Top: 0
+"HIP-3" Latest: 0
+"HIP-3" Top: 0
+"pre-seed" OR "seed round" Latest: 0
+"pre-seed" OR "seed round" Top: 0
+"raised" "led by" Latest: 0
+"raised" "led by" Top: 0
+"backed by" crypto Latest: 0
+"backed by" crypto Top: 0
+"TGE" Latest: 0
+"TGE" Top: 2
+"token launch" Latest: 0
+"token launch" Top: 0
+"first week" volume OR "first day" fees OR "day 1" revenue Latest: 0
+"first week" volume OR "first day" fees OR "day 1" revenue Top: 0
+"new perps" OR "new launchpad" OR "prediction market" launch Latest: 0
+"new perps" OR "new launchpad" OR "prediction market" launch Top: 0
+"tokenized stocks" Latest: 1
+"tokenized stocks" Top: 1
+"new ticker" OR "ticker is" OR "CA:" Latest: 0
+"new ticker" OR "ticker is" OR "CA:" Top: 0
+$HERMES: 2
+$FOLIO: 0
+$TENEO: 0
+$ANCORA: 0
+
+=== CRAWL NOTES ===
+excluded_uncertain:
+PopDEX (@popdex_) - @DeFi_Dad quoted a prize post in the window; DefiLlama https://defillama.com/protocol/popdex showed no token name on the page and listed TVL $91m and perp volume 30d $13.139b, so it was left out as established-scale
+Gage (@gagedotcash) - cbBTC vault post said live on 2026-12-14 on Robinhood Chain; the account was already posting on 2026-11-30; sGAGE rewards were named; a token trading start was not confirmed
+Soteria Labs (@SoteriaLabs2025) - public beta post at 2026-12-15 00:00 ET; handle reads 2025; no explicit no-token statement
+Veylora (@veyloramarket) - in-window item was a truncated "$VeyLora is live" repost; not confirmed as a protocol rather than a token launch
+Olive (@olive) - private-beta claims were third-party only; no official launch post was opened
+Stills (@Stillslats) - borrow-against-tokenized-stocks posts were not re-opened; a points program since 2026-11-01 was described
+Phoenix (@PhoenixTrade) - Ellipsis spot order book dates to 2023; the perps venue is a later product of that team
+Entropy (@entropyIO) - HIP-3 equity perp posts in the window; a separate pass dated the deployer to 2026-08-24, outside a new-project read
+Tired.Fun (@TheTiredFun) - in-window posts are a 1,234 supply mint (Tired free, FUN 0.0015); NFT exclusion. The opinion-market description was in a @PrincipiaRes post at 2026-12-14 08:00 ET, before this window
+Kin Identity (@KinIdentity) - waitlist posts offer a $KYN welcome bonus; treated as an airdrop-style campaign
+Feather Games (@FeatherGms) - described as games plus an NFT mint on Robinhood Chain
+Radar (@RadarDexHQ) - screener post is a points program
+OLY (@Oly_Dao) - in-window posts describe a free guild airdrop
+Qased, Tolly, Poqum, Kage, Dendra, Brace - named in the @PrincipiaRes list at 2026-12-14 08:00 ET, before the window; no in-window posts were returned for those handles
+access_issues:
+@HsakaTrades and @zhusu - window search returned zero posts
+@hasufl, @MessariCrypto, @HyperliquidX, @blockworksres, and @theblock__ - window search returned zero posts
+X tool truncated some bodies, including the @solana repost of Folio and a @veyloramarket self-repost
+"built on Base" Latest returned no results
+Engagement counts are as shown when each post was opened and can change
+The 2026-12-08 $HERMES post is outside the 72-hour post window and is used only as token-status evidence
+=== END ===
