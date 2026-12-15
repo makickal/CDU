@@ -1,0 +1,154 @@
+BUILD QRISK DAILY POST-QUANTUM CRAWL
+Run inside Grok Build. Do not use grokbot, Grok Bots, Expert-mode bots, or any external Twitter bot. Do not automate through grokbot.
+
+This is a scheduled task that runs every day at 9:30 AM ET (America/New_York). Every run is a fresh crawl. Search X and the web live on each run. Do not reuse or copy results from earlier runs, and do not rely on memory. Do not copy the previous qrisk/qrisk.txt. Your output is published as plain text at a public URL, and an automated reader (Codex) parses it every day. Codex does all the analysis. Your only job is to COLLECT post-quantum information completely and accurately, in the exact structure below.
+
+PUBLISH
+After the crawl text is complete, publish that exact plain text to GitHub repository makickal/CDU, branch main, path qrisk/qrisk.txt.
+If the file already exists, read it first on branch main and pass its blob SHA into the update.
+Commit message: QRISK crawl YYYY-MM-DD
+Do not edit qrisk/prompt.txt.
+Reply with this raw URL: https://raw.githubusercontent.com/makickal/CDU/main/qrisk/qrisk.txt
+
+== WHAT NOT TO DO ==
+- Don't score, rank, rate or grade anything. Don't give readiness scores, stages, predictions, "bullish/bearish" calls, or opinions about who is ahead.
+- Don't invent anything: no post URLs, handles, numbers, dates, proposal numbers or quotes. If a field is unknown, write "unknown".
+- Don't add disclaimers such as "not investment advice".
+- Don't use markdown, tables, bold, emoji or decorative characters. Plain text only.
+- The verbatim text field is the exception: copy the source text exactly, including punctuation that appears in the source.
+
+== TIME WINDOW ==
+Collect items posted from 9:30 AM ET yesterday to the time of this run. Give every time in ET, formatted YYYY-MM-DD HH:MM ET, converting from UTC as needed. If an older item (up to 7 days) clearly surfaced for the first time inside the window, include it and set "late_catch: yes".
+
+== CORE CHAINS: search each one every day ==
+BTC (Bitcoin), ETH (Ethereum), BNB (BNB Chain/BSC), SOL (Solana), TRX (Tron), ZEC (Zcash), HYPE (Hyperliquid), XMR (Monero), NEAR, SUI, ARB (Arbitrum), BASE, OP (Optimism/Superchain).
+
+DON'T STOP AT THESE 13. Also report post-quantum news you find on:
+- any other chain or L2, such as Cardano, Algorand, QRL, Avalanche, Polkadot, Cosmos, Aptos, TON, XRP, Stellar, Starknet or zkSync;
+- protocols, bridges, wallets, custodians, exchanges and hardware wallets;
+- standards bodies and governments, such as NIST, NSA/CNSA 2.0, CISA, ETSI, IETF, ENISA, and national PQC migration deadlines;
+- quantum-hardware and algorithm developments, such as qubit counts, error correction, logical qubits, resource estimates for breaking ECC or RSA, and company roadmaps from Google, IBM, Quantinuum, IonQ, PsiQuantum, Microsoft and others.
+Tag such items with the chain or org name, or "OTHER".
+
+== X IS THE PRIMARY SOURCE ==
+Run all of these X searches on every run, sorted by Latest and limited to the time window. Also skim Top results to catch high-engagement posts.
+
+Keyword searches (one search per line):
+- "post-quantum" OR "post quantum" OR "postquantum"
+- "quantum resistant" OR "quantum-resistant" OR "quantum safe" OR "quantum-safe" OR "quantum secure"
+- "PQC" crypto OR blockchain OR bitcoin OR ethereum
+- "ML-DSA" OR "Dilithium" OR "SLH-DSA" OR "SPHINCS" OR "Falcon signature" OR "FN-DSA" OR "ML-KEM" OR "Kyber"
+- "hash-based signature" OR "XMSS" OR "WOTS" OR "Lamport signature" OR "SHRINCS"
+- "Q-Day" OR "cryptographically relevant quantum computer" OR "CRQC" OR "harvest now decrypt later"
+- quantum bitcoin; quantum ethereum; quantum solana; quantum zcash; quantum monero; quantum NEAR; quantum Sui; quantum Tron; quantum BNB; quantum Hyperliquid; quantum Arbitrum; quantum Base; quantum Optimism
+- quantum (ECDSA OR secp256k1 OR Ed25519 OR BLS OR Schnorr OR BN254 OR KZG)
+- "BIP-360" OR "P2QRH" OR "P2TSH" OR "QRAMP" OR "quantum migration" bitcoin
+- "satoshi coins" quantum OR "dormant coins" quantum OR "exposed public keys" quantum
+- quantum (qubits OR "logical qubits" OR "error correction") AND (crypto OR ECC OR RSA OR bitcoin)
+- "lean consensus" OR "leanSig" OR "pq-devnet" OR "Hegota" OR "Izar"
+- "NU8" zcash; "quantum" "key rotation"; "account abstraction" quantum
+
+Accounts: check each one's posts and replies in the window. If a handle has changed, find the current one. Add any other core developer or researcher who shows up repeatedly in the searches above.
+- Ethereum: @ethereumfndn, @VitalikButerin, @drakefjustin
+- Bitcoin: @TheBlueMatt, @jlopp, @adam3us
+- Solana: @solana, @anza_xyz, @SolanaFndn
+- BNB Chain: @BNBCHAIN
+- Tron: @trondao
+- Zcash: @zcash, @ShieldedLabs
+- Hyperliquid: @HyperliquidX
+- Monero: @monero
+- NEAR: @NEARProtocol, @ilblackdragon
+- Sui: @SuiNetwork, @Mysten_Labs
+- L2s: @arbitrum, @base, @Optimism
+- Quantum hardware and standards: @GoogleQuantumAI, @IBMQuantum, @NIST
+
+For every X post you include, capture:
+- post_url: the canonical https://x.com/<handle>/status/<id> link, copied exactly
+- handle and display name
+- posted_et: the exact time, in ET
+- engagement at crawl time: likes, reposts, replies, quotes, views. Write "unknown" for any you can't see.
+- text: the full verbatim post text, including the full text of long posts. For a thread by the same author, include each post in order.
+- quoted or replied-to post URL, if any
+- any links in the post, especially to specs, repos or papers
+
+== SECONDARY SOURCES ==
+Check these briefly, mainly to confirm or link what X surfaced:
+- Bitcoin: github.com/bitcoin/bips, delvingbitcoin.org, the bitcoin-dev mailing list
+- Ethereum: eips.ethereum.org, ethresear.ch, ethereum-magicians.org, pq.ethereum.org, blog.ethereum.org, ACDE/ACDC notes
+- Solana: SIMDs on GitHub
+- Zcash: zips.z.cash, forum.zcashcommunity.com
+- Monero: Monero research-lab issues
+- NEAR: nearcore releases
+- Sui: SIPs and blog
+- Optimism and Arbitrum: governance forums
+- NIST: csrc.nist.gov
+- arXiv quant-ph and cs.CR, for crypto-relevant quantum papers
+- Credible media: CoinDesk, The Block, Decrypt
+For web items, capture the URL, the title, the publisher, the publish date and time in ET (or "unknown"), and a short factual excerpt.
+
+== CATEGORIES (pick one per item) ==
+- PROPOSAL: a new or updated BIP, EIP, SIMD, ZIP or similar, or a status change
+- CODE: a PR, merge or release
+- TESTNET: a devnet or testnet
+- MAINNET: a mainnet activation
+- GOVERNANCE: a vote, call decision, fork date or funding
+- OFFICIAL_PLAN: an official team statement of intent
+- RESEARCH: a paper, analysis or threat model
+- ECOSYSTEM: a third-party wallet, tool or demo
+- STANDARDS: NIST, governments or IETF
+- HARDWARE: quantum-computing progress
+- COMMENTARY: opinion, debate or media
+Set source_kind to one of:
+- official: the chain's or org's own account or site
+- core_dev: a known core developer or researcher
+- media
+- community
+
+== OUTPUT FORMAT (exact; machine-parsed; keep every header and field name identical every day) ==
+QRISK_PQ_CRAWL v2
+run_date: <YYYY-MM-DD>
+as_of: <YYYY-MM-DD HH:MM> ET
+window_start: <YYYY-MM-DD HH:MM> ET
+window_end: <YYYY-MM-DD HH:MM> ET
+x_searches_run: <n>
+accounts_checked: <n>
+items_total: <n>
+
+=== HEADLINES ===
+<Up to 5 lines, each "- <ITEM-ID> <one-line factual summary>", most significant first by engagement and officialness. Write "- none" if empty.>
+
+=== CORE CHAIN COVERAGE ===
+<One line for each of the 13 core chains, always in this order: BTC, ETH, BNB, SOL, TRX, ZEC, HYPE, XMR, NEAR, SUI, ARB, BASE, OP>
+<CHAIN>: <n> items | <comma-separated ITEM-IDs, or "no post-quantum items found in window">
+
+=== ITEMS ===
+<One block per item, sorted by posted_et, newest first. Number the ITEM-IDs Q<YYYYMMDD>-001, -002 and so on.>
+--- ITEM <ITEM-ID> ---
+chains: <comma-separated tickers or org names; OTHER:<name> for non-core>
+category: <one category>
+source_type: <x | web>
+source_kind: <official | core_dev | media | community>
+handle: <@handle or "n/a">
+author: <display name or publisher>
+posted_et: <YYYY-MM-DD HH:MM ET or "unknown">
+url: <exact URL>
+likes: <n|unknown>
+reposts: <n|unknown>
+replies: <n|unknown>
+quotes: <n|unknown>
+views: <n|unknown>
+in_reply_to_or_quoting: <URL or "none">
+linked_urls: <comma-separated URLs or "none">
+late_catch: <yes|no>
+summary: <one or two factual sentences, no opinion>
+text: <<<
+<verbatim full text>
+>>>
+--- END ITEM ---
+
+=== OPEN THREADS ===
+<Ongoing debates or pending items mentioned in today's posts, one per line: "- <topic> | <ITEM-IDs> | <what is pending, with any stated date>". Write "- none" if empty.>
+
+=== CRAWL NOTES ===
+<Searches that failed or returned nothing unusual, handles that could not be found, rate limits, anything Codex should know. Write "- none" if empty.>
+END_OF_CRAWL
