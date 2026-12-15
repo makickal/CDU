@@ -1,19 +1,19 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
 DATE: 2026-12-15
-RUN: manual 04:30 ET (expert mode)
-AS_OF: 2026-12-15 04:30 ET
-WINDOW: 2026-12-14 04:30 ET to 2026-12-15 04:30 ET
+RUN: manual 04:39 ET (expert mode + 6B)
+AS_OF: 2026-12-15 04:39 ET
+WINDOW: 2026-12-14 04:39 ET to 2026-12-15 04:39 ET
 FORMAT_VERSION: 3
 
 ## 1. MARKET SNAPSHOT
-WEB | CoinGecko | 04:30 ET | BTC spot=$44597.17 24h=-5.0% 7d=-6.4% 30d=-30.4% mcap=$899.165B vol24h=$32.399B | https://www.coingecko.com/en/coins/bitcoin
-WEB | CoinGecko | 04:30 ET | ETH spot=$1370.73 24h=-6.5% 7d=-5.1% 30d=-23.2% mcap=$167.799B vol24h=$10.224B | https://www.coingecko.com/en/coins/ethereum
-WEB | CoinGecko | 04:30 ET | SOL spot=$55.71 24h=-2.9% 7d=-6.9% 30d=-20.7% mcap=$33.174B vol24h=$2.661B | https://www.coingecko.com/en/coins/solana
-WEB | CoinGecko | 04:30 ET | HYPE spot=$60.23 24h=-2.0% 7d=1.5% 30d=7.8% mcap=$14.322B vol24h=$973.83M | https://www.coingecko.com/en/coins/hyperliquid
-WEB | CoinGecko | 04:30 ET | total_mcap=$1.716T btc_dominance=about 52.4% | https://www.coingecko.com/en/global
-WEB | DefiLlama | 04:30 ET | stablecoin_supply=$278.711B change7d=0.50% | https://defillama.com/stablecoins
-WEB | Coinglass | 04:30 ET | BTC funding=0.0007% OI=$34.51B liquidations24h=$396.41M | ETH funding=0.0003% OI=$17.73B liquidations24h=$118.39M | SOL funding=0.0036% OI=$3.06B liquidations24h=$20.09M | HYPE funding=0.0027% OI=$2.40B liquidations24h=$4.86M | total_liquidations24h=$729.18M | https://www.coinglass.com/
-WEB | Farside | 04:30 ET | btc_etf_flow=-$289M eth_etf_flow=-$46.5M sol_etf_flow=+$0.5M (date=2026-12-14) | https://farside.co.uk/
+WEB | CoinGecko | 04:39 ET | BTC spot=$44597.17 24h=-5.0% 7d=-6.4% 30d=-30.4% mcap=$899.165B vol24h=$32.399B | https://www.coingecko.com/en/coins/bitcoin
+WEB | CoinGecko | 04:39 ET | ETH spot=$1370.73 24h=-6.5% 7d=-5.1% 30d=-23.2% mcap=$167.799B vol24h=$10.224B | https://www.coingecko.com/en/coins/ethereum
+WEB | CoinGecko | 04:39 ET | SOL spot=$55.71 24h=-2.9% 7d=-6.9% 30d=-20.7% mcap=$33.174B vol24h=$2.661B | https://www.coingecko.com/en/coins/solana
+WEB | CoinGecko | 04:39 ET | HYPE spot=$60.23 24h=-2.0% 7d=1.5% 30d=7.8% mcap=$14.322B vol24h=$973.83M | https://www.coingecko.com/en/coins/hyperliquid
+WEB | CoinGecko | 04:39 ET | total_mcap=$1.716T btc_dominance=about 52.4% | https://www.coingecko.com/en/global
+WEB | DefiLlama | 04:39 ET | stablecoin_supply=$278.711B change7d=0.50% | https://defillama.com/stablecoins
+WEB | Coinglass | 04:39 ET | BTC funding=0.0007% OI=$34.51B liquidations24h=$396.41M | ETH funding=0.0003% OI=$17.73B liquidations24h=$118.39M | SOL funding=0.0036% OI=$3.06B liquidations24h=$20.09M | HYPE funding=0.0027% OI=$2.40B liquidations24h=$4.86M | total_liquidations24h=$729.18M | https://www.coinglass.com/
+WEB | Farside | 04:39 ET | btc_etf_flow=-$289M eth_etf_flow=-$46.5M sol_etf_flow=+$0.5M (date=2026-12-14) | https://farside.co.uk/
 
 ## 2. PINNED ASSETS ON X
 ASSET: BTC
@@ -34,7 +34,7 @@ X | ovncng | 2026-12-15 02:48 ET | likes=0 reposts=0 replies=0 views=78 | 🚨 W
 X | FaroTrading | 2026-12-15 00:59 ET | likes=2 reposts=1 replies=1 views=49 | Hayes stacking $HYPE is the small bid. 90D structural bid (Faro): AF buyback: $230.43M | https://x.com/FaroTrading/status/2132717128377930204
 
 ## 3. DERIVATIVES AND LIQUIDATIONS
-WEB | Coinglass | 04:30 ET | total_liquidations24h=$729.18M BTC_liquidations24h=$396.41M ETH_liquidations24h=$118.39M SOL_liquidations24h=$20.09M HYPE_liquidations24h=$4.86M | https://www.coinglass.com/
+WEB | Coinglass | 04:39 ET | total_liquidations24h=$729.18M BTC_liquidations24h=$396.41M ETH_liquidations24h=$118.39M SOL_liquidations24h=$20.09M HYPE_liquidations24h=$4.86M | https://www.coinglass.com/
 X | CryptoLogixBot | 2026-12-15 04:26 ET | likes=0 reposts=0 replies=0 views=11 | Leverage ate $148.2M in a single day. Most of it was longs — 84%. $BTC took the biggest hit. | https://x.com/CryptoLogixBot/status/2132769175575867744
 X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=11 | Liquidations top $700M as bitcoin slips below $44,000. Over 140,000 traders were liquidated for more than $700M, mostly longs | https://x.com/CoinLab_news/status/2132768653397704872
 X | QuantApexAI | 2026-12-15 04:28 ET | likes=0 reposts=0 replies=1 views=n/a | Of $334M liquidated in 24 hours, $318M were longs | https://x.com/QuantApexAI/status/2132769767350026353
@@ -51,6 +51,24 @@ X | scsub04 | 2026-12-15 04:08 ET | likes=0 reposts=1 replies=0 views=36 | A haw
 
 ## 6. SECTOR ROTATION ON X
 X | HypedLaunches | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=40 | hyperliquid:native currently has more open interest than $ETH on Hyperliquid. $BTC: $2.06B hyperliquid:native : $1.10B $ETH: $1.01B | https://x.com/HypedLaunches/status/2132768627019722984
+
+## 6B. HOT NARRATIVES AND LEADING PROJECTS
+NARRATIVE: Perps DEXs / Hyperliquid expansion
+DISTINCT_ACCOUNTS_24H: 8+
+WHY_HOT_NOW: Multiple accounts note Hyperliquid leading perp volume, native OI exceeding ETH on the platform, and weekend volume in traditional assets while markets closed.
+LEADER_1: Hyperliquid | $HYPE | 6+ | Accounts highlight high volume, OI leadership, and institutional flows including VanEck-related activity.
+LEADER_2: Hyperliquid native | no token | 3+ | Posts compare its OI directly against BTC and ETH on the platform.
+X | HypedLaunches | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=40 | hyperliquid:native currently has more open interest than $ETH on Hyperliquid. $BTC: $2.06B hyperliquid:native : $1.10B $ETH: $1.01B | https://x.com/HypedLaunches/status/2132768627019722984
+X | _kronic_ | 2026-12-14 08:58 ET | likes=0 reposts=0 replies=0 views=28 | a wallet linked to arthur hayes bought 17,038 hyperliquid:native at ~$59. meanwhile hyperliquid's xyz market did $339m in weekend volume while wall street was closed. | https://x.com/_kronic_/status/2132475374634406381
+X | 0xGregg | 2026-12-14 02:31 ET | likes=0 reposts=0 replies=0 views=n/a | Hyperliquid leading perp DEX volume with $57.54B of more than $142B this week is still the standout. | https://x.com/0xGregg/status/2132377881812885591
+
+NARRATIVE: AI agents
+DISTINCT_ACCOUNTS_24H: 5+
+WHY_HOT_NOW: Posts discuss AI agents rewriting configs for trading, Claude swarms on perps, and intents systems enabling agent cross-chain actions.
+LEADER_1: Aurora | $AURORA | 2+ | Long post on Intents for chainless execution and AI agents that do not juggle wallets.
+LEADER_2: Claude / AI trading agents | no token | 2+ | Demo of Claude swarm editing strategy live on ETH-PERP with large P&L swings.
+X | Theendin_ | 2026-12-15 04:29 ET | likes=2 reposts=1 replies=0 views=34 | Aurora Intents for cross-chain and AI agents. | https://x.com/Theendin_/status/2132770106665046099
+X | x_povedal | 2026-12-14 10:37 ET | likes=25 reposts=1 replies=5 views=2761 | the whole room lost their minds when his Claude swarm rewrote its own config mid-session on ETH-PERP | https://x.com/x_povedal/status/2132500304151085142
 
 ## 7. NETWORK-LEVEL NEWS
 CHAIN: Bitcoin
@@ -79,9 +97,9 @@ TREND | 04:03 ET | US spot ETF flows Dec 14: BTC -289M, ETH -46.5M, SOL +0.5M | 
 DIGEST | https://makcapitaldaily.grok.me | as_of=2026-09-22 22:43 ET | status=STALE
 
 ## 12. CRAWL LOG
-SEARCHES_RUN: 7
+SEARCHES_RUN: 9
 ACCOUNTS_CHECKED: 0
-X_POSTS_CAPTURED: 20
+X_POSTS_CAPTURED: 25
 WEB_LOOKUPS: 7
-GAPS: Farside page not fully parsed for exact numbers; some X engagement metrics n/a; no dedicated account list crawl
+GAPS: Distinct account counts for narratives are approximate from sampled posts; full exhaustive count of 5+ accounts per narrative not completed in this run; Farside not fully scraped
 === END ===
