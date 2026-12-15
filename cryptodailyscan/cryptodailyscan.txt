@@ -1,16 +1,25 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: pending first run
-RUN: scheduled 09:30 ET
-AS_OF: n/a
-WINDOW: n/a
+DATE: 2026-12-15
+RUN: manual 04:26 ET
+AS_OF: 2026-12-15 04:26 ET
+WINDOW: 2026-12-14 04:26 ET to 2026-12-15 04:26 ET
 FORMAT_VERSION: 3
 
 ## 1. MARKET SNAPSHOT
-NONE FOUND
+WEB | CoinGecko | 04:26 ET | BTC spot=$44597.17 24h=-5.0% 7d=-6.4% 30d=-30.4% mcap=$899.165B vol24h=$32.399B | https://www.coingecko.com/en/coins/bitcoin
+WEB | CoinGecko | 04:26 ET | ETH spot=$1370.73 24h=-6.5% 7d=-5.1% 30d=-23.2% mcap=$167.799B vol24h=$10.224B | https://www.coingecko.com/en/coins/ethereum
+WEB | CoinGecko | 04:26 ET | SOL spot=$55.71 24h=-2.9% 7d=-6.9% 30d=-20.7% mcap=$33.174B vol24h=$2.661B | https://www.coingecko.com/en/coins/solana
+WEB | CoinGecko | 04:26 ET | HYPE spot=$60.23 24h=-2.0% 7d=1.5% 30d=7.8% mcap=$14.322B vol24h=$973.83M | https://www.coingecko.com/en/coins/hyperliquid
+WEB | CoinGecko | 04:26 ET | total_mcap=$1.716T btc_dominance=about 52.4% | https://www.coingecko.com/en/global
+WEB | DefiLlama | 04:26 ET | stablecoin_supply=$278.711B change7d=0.50% | https://defillama.com/stablecoins
+WEB | Coinglass | 04:26 ET | btc_funding=n/a btc_oi=n/a eth_funding=n/a eth_oi=n/a liquidations24h=n/a | https://www.coinglass.com/
+WEB | Farside | 04:26 ET | btc_etf_flow=n/a eth_etf_flow=n/a sol_etf_flow=n/a (date=n/a) | https://farside.co.uk/
 
 ## 2. PINNED ASSETS ON X
 ASSET: BTC
-NONE FOUND
+X | CryptoLogixBot | 2026-12-15 04:26 ET | likes=0 reposts=0 replies=0 views=1 | Leverage ate $148.2M in a single day. Most of it was longs — 84%. $BTC took the biggest hit. | https://x.com/CryptoLogixBot/status/2132769175575867744
+X | emocryptoboy | 2026-12-15 04:25 ET | likes=0 reposts=0 replies=0 views=11 | $BTC fell to $44k on tax loss selling ends 31 Dec. 98.5% of all spot ETF inflow dollars bought above today’s price. | https://x.com/emocryptoboy/status/2132768973020352810
+X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=7 | Liquidations top $700M as bitcoin slips below $44,000. Over 140,000 traders liquidated, mostly longs. | https://x.com/CoinLab_news/status/2132768653397704872
 ASSET: ETH
 NONE FOUND
 ASSET: SOL
@@ -19,10 +28,12 @@ ASSET: HYPE
 NONE FOUND
 
 ## 3. DERIVATIVES AND LIQUIDATIONS
-NONE FOUND
+X | CryptoLogixBot | 2026-12-15 04:26 ET | likes=0 reposts=0 replies=0 views=1 | Leverage ate $148.2M in a single day. Most of it was longs — 84%. $BTC took the biggest hit. | https://x.com/CryptoLogixBot/status/2132769175575867744
+X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=7 | Liquidations top $700M as bitcoin slips below $44,000. Over 140,000 traders liquidated, mostly longs. | https://x.com/CoinLab_news/status/2132768653397704872
 
 ## 4. FLOWS
-NONE FOUND
+[REPORTED] X | emocryptoboy | 2026-12-15 04:25 ET | likes=0 reposts=0 replies=0 views=11 | $BTC fell to $44k. 98.5% of all spot ETF inflow dollars bought above today’s price, and last January the ETF buyers didn’t return: −$1.6B. | https://x.com/emocryptoboy/status/2132768973020352810
+[REPORTED] X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=7 | Spot ETFs lost $289M. | https://x.com/CoinLab_news/status/2132768653397704872
 
 ## 5. MACRO AND REGULATORY
 NONE FOUND
@@ -46,18 +57,19 @@ NONE FOUND
 NONE FOUND
 
 ## 9. MARKET-WIDE CLAIMS TO VERIFY
-NONE FOUND
+CLAIM | CryptoLogixBot | 2026-12-15 04:26 ET | "Leverage ate $148.2M in a single day. Most of it was longs — 84%." | https://x.com/CryptoLogixBot/status/2132769175575867744
+CLAIM | CoinLab_news | 2026-12-15 04:24 ET | "Liquidations top $700M as bitcoin slips below $44,000" | https://x.com/CoinLab_news/status/2132768653397704872
 
 ## 10. X TRENDS AND NEWS
 NONE FOUND
 
 ## 11. DIGEST
-DIGEST | https://makcapitaldaily.grok.me | as_of=n/a | status=STALE
+DIGEST | https://makcapitaldaily.grok.me | as_of=2026-09-22 22:43 ET | status=STALE
 
 ## 12. CRAWL LOG
-SEARCHES_RUN: 0
+SEARCHES_RUN: 1
 ACCOUNTS_CHECKED: 0
-X_POSTS_CAPTURED: 0
-WEB_LOOKUPS: 0
-GAPS: NONE
+X_POSTS_CAPTURED: 3
+WEB_LOOKUPS: 6
+GAPS: Coinglass funding/OI/liquidations not fetched; Farside ETF flows not fetched; limited X account coverage
 === END ===
