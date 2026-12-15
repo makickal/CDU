@@ -1,0 +1,40 @@
+# MAK Capital Daily
+As-of: 2026-12-14 08:11 ET
+
+## 1) Market narrative heat
+Extreme Fear dominates (Fear & Greed Index at 6). BTC trading near $46,800–$47,500 after multi-week drawdowns, with spot ETF net outflows reported in the prior week and mixed daily flows. Quantum computing risk to Bitcoin/Ethereum keys is the dominant narrative: Ledger confirmed a Taproot exposure flaw in an older app version; large quantum-vulnerable BTC balances are being moved; Ethereum Foundation elevated post-quantum/post-AI security to top priority. Fed 25bp hike to 4.00–4.25% with more hikes penciled for 2027, sticky yields, and dollar strength cited as macro headwinds. Ansem (@blknoiz06) frames a $38K–$44K BTC trading range amid quantum sell-off talk and an Anthropic short. Confidence: High on fear/quantum framing (multiple corroborating posts and news); Med on exact flow/price levels (cross-checked but not live-tick).
+
+## 2) Meme trenches
+- @Theblackbullxxx / @Viking4Eth: BROK Verse (Solana, CA F3DFCtPUeuJjbh75eomwy6Hh8MD3zzszWy859WagFZVu) pushed as ~$10K mcap “2.0” after prior BROK run to ~$2M. Multiple posts claim prior shills (ZOGE, Punch, CLAWDE) worked. Why it matters: classic low-cap Solana trench rotation in a dead market. Confidence: Low. Single-shill/raid risk: High — coordinated multi-post volume from one account, no independent high-signal confirmation.
+- Robinhood Chain: PONS leading 24h volume (~$7–8M reported across aggregators); cat memes (MOW, CASHCAT) and newer launches (BIRD, CMEOW) showing volume. Base volume remains low relative to Solana/RH Chain. Why it matters: RH Chain continues to capture retail meme flow post-July 2026 public launch. Confidence: Med on volume leadership (consistent across PANews/Uprally/DexTrading); Low on sustainability.
+- Solana volume still active on BROK, Punch, BEAT, WEIGHTS (extreme % swings reported). No high-signal watchlist confirmation of any single ticker. Flag: pure attention plays; raid risk elevated on any sub-$50K mcap.
+
+No other high-signal meme items from primary watchlist in last 48h.
+
+## 3) Early project radar
+- Etchy (@cfm_sol thread and related): Bitcoin Runes launchpad + Solana trading layer reporting cumulative volume >$90M, thousands of 1:1 backed Runes, multi-BTC holder payouts, buybacks/burns, and new holder-reward / mining / Pumpfun indexing features. Why it matters: real fee generation and BTC distribution in a Bitcoin-native + Solana hybrid. Confidence: Med (detailed on-chain style claims in long threads; not independently re-verified in this pass).
+- Rialto (@rialto_xyz mentions): spot DEX on Robinhood Chain for stock tokens + crypto; seed round co-led by Robinhood, reported volume and users. Why it matters: direct RWA/stock-token infrastructure on RH Chain. Confidence: Low–Med (early list mentions; token warrants noted but no token live).
+- FrogsRH: NFT + Bitcoin mining royalty model on Robinhood Chain with live airdrop dApp claimed. Why it matters: pre-mint productive-asset narrative. Confidence: Low (single alpha post).
+
+## 4) Airdrops and points
+- Quip Network: points for swaps (base QP per swap + volume pool) while positioning ERC-4337 smart accounts as post-quantum protection. Why it matters: ties into the dominant quantum narrative. Confidence: Med (multiple posts referencing the program).
+- Jumper ($JUMP) airdrop criticism: extreme concentration (tiny % of users qualifying, large level multipliers). Why it matters: typical points-to-token disappointment signal. Confidence: Med on the complaint volume.
+
+No high-signal, non-spam airdrop/points farms from primary airdrop watchlist in the window. @AirdropDet remains rumor-only.
+
+## 5) Watchlist
+- @blknoiz06: Market Bubble ep.27 covering quantum sell-off, Anthropic short, Zcash/HYPE/SOL setups, $38K–$44K BTC range. https://x.com/blknoiz06/status/2132440361360605447 Confidence: High (direct post).
+- @MustStopMurad: “Slow and steady is always the fastest way.” https://x.com/MustStopMurad/status/2132438236484018553 Confidence: High on the statement; Low on actionable signal.
+- @DefiIgnas: Prefers select CEXs (Binance, Kraken, Coinbase, maybe Bybit) over hardware/hot wallets given recent hacks and documentation friction. Confidence: Med.
+- @SalsaTekila: Notes David Chaum quantum-backup key proposal for BTC. Confidence: Med.
+- Most other primary meme/early accounts (a1lon9, Cupseyy, SolJakey, cobie, Hsaka, etc.) quiet or non-crypto in the last 48h.
+
+## 6) Rising vs fading
+Rising: Quantum/security narrative (EF priority, Ledger, Chaum proposal, Ansem commentary); Robinhood Chain meme + stock-token volume; Bitcoin Runes infrastructure (Etchy).  
+Fading: Broad meme-season conviction; sustained ETF inflows; pure Solana attention plays outside the highest-volume names.  
+Confidence: Med overall.
+
+## 7) Where this can be wrong
+Fear & Greed at 6 can reverse quickly on any macro or ETF flow surprise. Quantum timeline remains speculative; actual cryptographic breaks are not confirmed. Low-cap meme volume and “shill history” claims are unverified and frequently reverse. Early RH Chain and Runes projects can lose traction or face security/bridge issues. Aggregator volumes can be wash or incentivized. No investment advice — all items are chatter summaries only.
+
+DIGEST_OK | as_of=2026-12-14 08:11 ET | meme=2 | radar=3 | airdrop=2
