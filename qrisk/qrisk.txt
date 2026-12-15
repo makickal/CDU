@@ -1,0 +1,1346 @@
+QRISK_PQ_CRAWL v2
+run_date: 2026-12-15
+as_of: 2026-12-15 05:30 ET
+window_start: 2026-12-14 09:30 ET
+window_end: 2026-12-15 05:30 ET
+x_searches_run: 23
+accounts_checked: 27
+items_total: 41
+
+=== HEADLINES ===
+- Q20261215-029 Solana official post: post-quantum asset security targeted for Solana mainnet by 2027-03-31; Agave prototype cluster reported at 18k TPS with post-quantum signatures.
+- Q20261215-011 BNB Chain Developers: Devnet-3 is live and existing accounts can opt into post-quantum signing without an address change.
+- Q20261215-024 CoinDesk: Ethereum Hegota Devnet-0 reported live, testing leanSPHINCS transactions, ECDSA migration, and post-quantum validator key registration.
+- Q20261215-027 Zcash Foundation forum: NU8 mainnet activation set at block 3685000, expected about 03:22 UTC on 2026-12-17.
+- Q20261215-008 CZ quotes the Devnet-3 post and writes "PQC devnet-3 is live."
+
+=== CORE CHAIN COVERAGE ===
+BTC: 17 items | Q20261215-004, Q20261215-005, Q20261215-007, Q20261215-009, Q20261215-010, Q20261215-012, Q20261215-013, Q20261215-014, Q20261215-016, Q20261215-019, Q20261215-020, Q20261215-022, Q20261215-023, Q20261215-030, Q20261215-031, Q20261215-034, Q20261215-036
+ETH: 9 items | Q20261215-001, Q20261215-002, Q20261215-004, Q20261215-005, Q20261215-013, Q20261215-024, Q20261215-026, Q20261215-038, Q20261215-041
+BNB: 4 items | Q20261215-006, Q20261215-008, Q20261215-011, Q20261215-023
+SOL: 8 items | Q20261215-004, Q20261215-005, Q20261215-013, Q20261215-015, Q20261215-025, Q20261215-028, Q20261215-029, Q20261215-035
+TRX: 0 items | no post-quantum items found in window
+ZEC: 5 items | Q20261215-004, Q20261215-005, Q20261215-018, Q20261215-021, Q20261215-027
+HYPE: 0 items | no post-quantum items found in window
+XMR: 2 items | Q20261215-018, Q20261215-021
+NEAR: 5 items | Q20261215-004, Q20261215-018, Q20261215-021, Q20261215-039, Q20261215-040
+SUI: 2 items | Q20261215-004, Q20261215-017
+ARB: 0 items | no post-quantum items found in window
+BASE: 1 items | Q20261215-003
+OP: 0 items | no post-quantum items found in window
+
+=== ITEMS ===
+--- ITEM Q20261215-001 ---
+chains: ETH
+category: COMMENTARY
+source_type: x
+source_kind: community
+handle: @ether_world
+author: EtherWorld
+posted_et: 2026-12-15 05:21 ET
+url: https://x.com/ether_world/status/2132783181615235347
+likes: 0
+reposts: 0
+replies: 0
+quotes: 0
+views: 11
+in_reply_to_or_quoting: https://x.com/EIPsInsight/status/2132524047753957587
+linked_urls: none
+late_catch: no
+summary: EtherWorld comments on the EIPsInsight All Core Devs Testing #107 recap, naming Hegota Devnet-0 participation and open questions on frame hashing, post-quantum key registration, and Devnet-1.
+text: <<<
+Hegotá Devnet-0 reaching 100% participation is an encouraging interoperability milestone, but participation alone does not establish production readiness.
+
+The next questions concern frame transaction hashing, post-quantum key registration, signature verification costs & client performance under realistic network conditions.
+
+These decisions will matter as Ethereum moves toward Devnet-1 & prepares the next phase of protocol testing.
+
+#Ethereum #Hegota #AllCoreDevs #ProtocolDevelopment
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-002 ---
+chains: ETH
+category: COMMENTARY
+source_type: x
+source_kind: community
+handle: @EuEthInstitute
+author: European Ethereum Institute
+posted_et: 2026-12-15 05:09 ET
+url: https://x.com/EuEthInstitute/status/2132780066601828750
+likes: 2
+reposts: 1
+replies: 0
+quotes: 0
+views: 68
+in_reply_to_or_quoting: https://x.com/ethereuminsti/status/2132392654575153346
+linked_urls: none
+late_catch: no
+summary: European Ethereum Institute says a one-hour livestream hosted by Ethereum Institutional is set for 2026-12-16 at 15:00 CET, with speakers from Consensys, ethereumfndn, ethlabs_org, and Sharplink, on Hegota and post-quantum security. The quoted Ethereum Institutional post, timestamped before this window, says the session is Wednesday December 16 at 9:00 a.m. ET.
+text: <<<
+Ethereum's move to post-quantum security — cryptography designed to withstand future quantum computers — could start reaching users as early as the first quarter of 2027. So what should institutions be doing now?
+
+Tomorrow at 15:00 CET, our friends at @ethereuminsti are hosting a one-hour live webinar on this question. 
+
+Speakers from @Consensys, @ethereumfndn, @ethlabs_org and @Sharplink will cover what is confirmed, what is coming in Hegotá, the planned network upgrade that would introduce this change for users, and how institutions, custodians and asset owners should prepare.
+
+Register here:
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-003 ---
+chains: BASE, OTHER:Myrad
+category: ECOSYSTEM
+source_type: x
+source_kind: community
+handle: @myrad_hq
+author: MYRAD
+posted_et: 2026-12-15 05:05 ET
+url: https://x.com/myrad_hq/status/2132779045641142764
+likes: 3
+reposts: 0
+replies: 1
+quotes: 1
+views: 99
+in_reply_to_or_quoting: none
+linked_urls: https://www.myradhq.xyz/
+late_catch: no
+summary: Myrad says connections to its site and Terminal now use hybrid X25519MLKEM768, and that onchain verification is planned to move to post-quantum signatures once Base supports them in early 2027.
+text: <<<
+Myrad is now post-quantum resistant.
+
+Every connection to https://www.myradhq.xyz/ & Terminal now uses X25519MLKEM768, a hybrid of classical X25519 and NIST's ML-KEM (FIPS 203). Our backend nodes use it too.
+
+That protects traffic against "harvest now, decrypt later" attacks, where data is captured today and decrypted once quantum computers can break classical crypto.
+
+Our storage and database providers already run post-quantum TLS on their side.
+
+Next up is onchain verification, which moves to post-quantum signatures once @base supports them in early 2027
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-004 ---
+chains: BTC, ETH, SOL, ZEC, NEAR, SUI, OTHER:Algorand, OTHER:Stellar, OTHER:Starknet, OTHER:Aptos, OTHER:Bittensor, OTHER:Quantus, OTHER:QRLedger, OTHER:Nervos, OTHER:Nexus
+category: RESEARCH
+source_type: x
+source_kind: community
+handle: @tradeguru
+author: Tradeguru
+posted_et: 2026-12-15 05:00 ET
+url: https://x.com/tradeguru/status/2132777705930108943
+likes: 24
+reposts: 6
+replies: 7
+quotes: 1
+views: 626
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: A community thread describes NIST signature families and names chains the author associates with each scheme, including Sui and NEAR with ML-DSA-65, Algorand with Falcon, Ethereum leanSig, Bitcoin SHRINCS, and Zcash Bonsai ZIP 274 as a draft dated 7 December 2026.
+text: <<<
+Post-quantum signatures are not one thing.
+
+There's a whole family of them.
+
+1/ ML-DSA: a lattice-based signature, formerly called CRYSTALS-Dilithium. NIST finalised it in August 2024, and it is NIST's main pick for everyday signatures.
+
+How it works: the secret key is a set of short hidden values inside a huge lattice grid. A valid signature proves you know those values, and finding them without the key is a problem no known computer, quantum or classical, can solve efficiently. It keeps no state, so you can sign as many times as you like with the same key.
+
+It protects against quantum attacks on today's elliptic curve signatures. The trade-off is size, since ML-DSA signatures are many times bigger than ECDSA ones.
+
+Chains using it: @SuiNetwork (ML-DSA-65) @NEARProtocol (ML-DSA-65) @opentensor (ML-DSA-65) @StellarOrg (ML-DSA-44, 65 and 87) @QuantusNetwork (ML-DSA-87) @Blazecoin__ (ML-DSA-44) @soqucoin (ML-DSA-44) @QRLedger (ML-DSA-87)
+
+2/ Falcon / FN-DSA: another lattice-based signature, built on NTRU lattices. NIST selected it in 2022 as FN-DSA.
+
+How it works: it uses lattice maths, but designed so keys and signatures come out much smaller than ML-DSA. The cost is that signing uses tricky high-precision maths, which is harder to protect against leaks.
+
+It protects against the same quantum attacks as ML-DSA, while keeping each signature small, which matters because every byte gets stored on the chain forever.
+
+Chains using it: @Algorand (Falcon-1024) @tidecoin (Falcon-512) @opentensor (Falcon-512 & Falcon-1024) @Starknet (Falcon-512)
+
+3/ SLH-DSA: a stateless hash-based signature, formerly called SPHINCS+. NIST finalised it in August 2024.
+
+How it works: its security rests only on hash functions like SHA-2 or SHAKE. It builds a big tree of one-time hash keys and picks a spot in the tree for each signature, so there is no state to track and no key that gets used up in a way the signer must remember.
+
+It protects against quantum attacks, with the most conservative assumption of all, because it only needs the hash function to stay strong. The trade-off is big signatures and slow signing.
+
+Chains using it: @NervosNetwork (SLH-DSA) @arc (SLH-DSA) @Starknet (SLH-DSA-128) @Aptos (SLH-DSA)
+
+4/ Stateful hash-based (XMSS, LMS, WOTS+): the oldest post-quantum signatures, built from hash functions. NIST approved XMSS and LMS in SP 800-208 in 2020.
+
+How it works: each key can safely sign only once, or a limited number of times. Many of these one-time keys are grouped under one public key using a tree of hashes. Because every signature uses up a key, the wallet has to keep track of which keys it already used. That record is the "state", and that is where the name comes from.
+
+It protects against quantum attacks, using only hash functions. It also protects against its own weakness, because if a one-time key is ever reused, the security breaks. That is why restoring an old backup or signing from two devices with the same key is dangerous.
+
+Chains using it: @QRLedger (XMSS) @mochimocrypto (WOTS+)
+@ethereum (leanSig, a hash-based design) Bitcoin (SHRINCS)
+
+5/ Custom schemes: designs made by a project itself, not picked from the NIST list.
+
+How it works: each one takes a different route.
+
+- @PQabelian (Abelian) uses its own lattice-based signatures and linkable ring signatures, which hide the sender among a group of possible signers. It is live since April 2022
+
+- Bitcoin SHRINCS ("Shrunken SPHINCS") is a draft that pairs a compact stateful hash-based path with a stateless SLH-DSA backup path, so signatures stay small while the backup covers a lost state. Still a draft
+
+- @Zcash Bonsai (ZIP 274) is a hash-based signature derived from SPHINCS+/SLH-DSA with its own settings, for transparent addresses. Draft from 7 December 2026
+
+- @NexusLabs uses signature chains, where each key is used once and the next key's hash is committed in advance, so the public key stays hidden until it is spent. It is a key setup rather than a new signature maths, and its post-quantum option is Falcon
+
+They protect against quantum attacks, often while adding something extra like privacy or smaller signatures. The trade-off is that custom designs have had less public review than the NIST standards.
+
+6/ NIST Round 3 candidates: NIST's second signature competition, looking for more options beyond the three it already picked. Round 3 started in May 2026 with UOV, MAYO, QR-UOV, SNOVA, FAEST, MQOM, SDitH and SQIsign still in the race.
+
+How it works: they use different maths. Multivariate schemes (UOV, MAYO, QR-UOV, SNOVA) rely on solving systems of equations with many variables. FAEST, MQOM and SDitH turn a proof of knowing a secret into a signature. SQIsign uses maps between elliptic curves and has very small signatures, but it is slow.
+
+It protects against the same quantum attacks, and they give the industry a backup if lattice schemes ever run into trouble.
+
+Chains using them: none live.
+
+7/ Others
+
+- @cellframenet: its wallet lets you pick your signature type, and Cellframe lists Falcon, CRYSTALS-Dilithium and SPHINCS+ as the recommended and supported options. It also said it would drop support for older schemes like BLISS, Picnic and Tesla in Node version 6.0
+
+- @StellarOrg and FN-DSA: Alchemy's quantum tracker lists FN-DSA for Stellar, but Stellar's own docs and CAP-87 only describe ML-DSA, so I wouldn't count Stellar as a Falcon chain
+
+- @solana Winternitz Vault: a quantum-resistant vault for SOL built by Blueshift, a Solana developer education team, using Winternitz one-time signatures. It works without any change to Solana itself. Solana's own quantum readiness post points to it as ecosystem work, while Solana's core client teams are researching Falcon
+
+- @qubitcoinx: a Bitcoin Core fork whose "quantum" part is its mining. Its Quantum Proof of Work adds a quantum circuit puzzle that miners simulate, but that is about mining, not about signatures
+
+- @QuaiNetwork: its post-quantum signature proposals are prototypes that are not active on mainnet yet
+
+8/ Broken schemes
+
+- Rainbow (multivariate): a researcher recovered its private key in about a weekend on a laptop in 2022. NIST did not select it
+
+- GeMSS (multivariate): attacks in 2021 cut its security so much that bigger parameters couldn't fix it, and NIST dropped it
+
+- LUOV (multivariate): practical attacks, including one that forged a signature in a few hours
+
+- BLISS (lattice): broken through side channels, meaning leaks from how it was implemented, not because the maths itself was broken.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-005 ---
+chains: ETH, SOL, ZEC, BTC, OTHER:Artema
+category: COMMENTARY
+source_type: x
+source_kind: community
+handle: @Hercules_Defi
+author: Hercules | DeFi
+posted_et: 2026-12-15 04:37 ET
+url: https://x.com/Hercules_Defi/status/2132771899382095911
+likes: 40
+reposts: 1
+replies: 7
+quotes: 0
+views: 769
+in_reply_to_or_quoting: https://x.com/solidintel_x/status/2132477142675910776
+linked_urls: none
+late_catch: no
+summary: Community roundup states that Ethereum Hegota devnet-0 is testing leanSPHINCS, that Anza showed about 18000 TPS on a post-quantum Agave prototype, that Zcash NU8 is on public testnet with mainnet activation scheduled December 17, and that Artema Labs announced a signature scheme called Winter Solstice with a stated size of 198 bytes. The quoted Solid Intel post is timestamped 2026-12-14 09:05 ET, before this window.
+text: <<<
+the push for post-quantum security is accelerating across the space.
+
+chains are already testing new ways to protect their infrastructure.
+
+there are some recent announcements on progresses being made.
+
+@ethereum's Hegota devnet-0 went live yesterday.
+
+ethereum is testing transactions using leanSPHINCS, a quantum-resistant signature scheme.
+
+developers are also testing how existing accounts can migrate away from ECDSA
+
+and alongside post-quantum key registration for validators and block builders.
+
+ethereum is targeting Q1 2027 for the Hegota mainnet upgrade.
+
+although the final activation date is yet to be confirmed.
+
+@solana has also been working on its security infra also.
+
+Anza developed a prototype Agave cluster using post-quantum signatures across transactions.
+
+the cluster demonstrated throughput of about 18,000 transactions per second.
+
+Squads has also developed a Falcon-512 signing implementation for Solana, while ML-DSA support is being tested on devnet.
+
+the broader roadmap targets post-quantum asset security in 2027.
+
+@Zcash is preparing its NU8 network upgrade.
+
+the upgrade introduces post-quantum transparent addresses.
+
+it's designed to remove reliance on vulnerable elliptic-curve transaction signatures.
+
+NU8 has been deployed on Zcash's public testnet, with mainnet activation scheduled Dec 17.
+
+this would be an important step towards introducing quantum-resistant transaction infrastructure.
+
+Artema Labs announced a new quantum-resistant signature scheme for Bitcoin yesterday.
+
+it is called Winter Solstice.
+
+the scheme is designed to protect Bitcoin transactions against the attacks.
+
+its signature size is reportedly just 198 bytes, addressing one of the challenges associated with post-quantum cryptography.
+
+Artema also announced that the scheme would be royalty-free for the Bitcoin ecosystem.
+
+the resistance is gradually moving from research into practical infra development.
+
+ethereum is testing account migration and validator security, solana is going faster post-quantum verification, and Zcash a network upgrade.
+
+Artema is exploring stronger signatures with minimal transaction overhead.
+
+the challenge is upgrading existing wallets, validators and infra before the threats become practical.
+
+looking like we are making good advancements.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-006 ---
+chains: BNB
+category: COMMENTARY
+source_type: x
+source_kind: community
+handle: @AshCrypto
+author: Ash Crypto
+posted_et: 2026-12-15 04:17 ET
+url: https://x.com/AshCrypto/status/2132767049017667661
+likes: 454
+reposts: 44
+replies: 53
+quotes: 5
+views: 40761
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: High-engagement post states that BNB Chain launched Devnet-3 to test quantum-safe transactions using existing wallet addresses.
+text: <<<
+BREAKING: BNB Chain has launched Devnet-3 to test quantum-safe transactions using existing wallet addresses.
+
+$BNB is getting quantum-ready.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-007 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @adam3us
+author: Adam Back
+posted_et: 2026-12-15 03:53 ET
+url: https://x.com/adam3us/status/2132760901635711074
+likes: 7
+reposts: 0
+replies: 1
+quotes: 0
+views: 368
+in_reply_to_or_quoting: https://x.com/Talej/status/2132740705865093452
+linked_urls: none
+late_catch: no
+summary: Adam Back replies that no consensus or wallet proposal like this has a confiscation feature. The root post of the thread was not retrieved in this crawl.
+text: <<<
+No consensus, nor wallet proposal like this, has a confiscation feature.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-008 ---
+chains: BNB
+category: TESTNET
+source_type: x
+source_kind: community
+handle: @cz_binance
+author: CZ
+posted_et: 2026-12-15 03:48 ET
+url: https://x.com/cz_binance/status/2132759684977438829
+likes: 694
+reposts: 55
+replies: 116
+quotes: 28
+views: 165575
+in_reply_to_or_quoting: https://x.com/BNBChainDevs/status/2132753338357981648
+linked_urls: none
+late_catch: no
+summary: CZ quotes the BNB Chain Developers Devnet-3 announcement and writes that PQC devnet-3 is live.
+text: <<<
+PQC devnet-3 is live.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-009 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @adam3us
+author: Adam Back
+posted_et: 2026-12-15 03:30 ET
+url: https://x.com/adam3us/status/2132755226851529208
+likes: 12
+reposts: 1
+replies: 3
+quotes: 0
+views: 1961
+in_reply_to_or_quoting: https://x.com/erikdesmedt/status/2132736122912710898
+linked_urls: none
+late_catch: no
+summary: Adam Back asks whether "store a hash to disable ECC" means a leaf with SHRINCS, replying to Erik De Smedt on stateful wallets, OP_SHRINCS, and hashcover.
+text: <<<
+what do you mean "store a hash to disable ECC"? you mean a leaf with shrincs in it?
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-010 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @adam3us
+author: Adam Back
+posted_et: 2026-12-15 03:25 ET
+url: https://x.com/adam3us/status/2132753946435608838
+likes: 9
+reposts: 0
+replies: 3
+quotes: 0
+views: 991
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Adam Back says avoiding address reuse is a long-standing Bitcoin practice and that an earlier term of his is being reused with a new meaning. Parent post was not retrieved. Conversation id 2132749539803103509.
+text: <<<
+i guess someone borrowed that earlier term i was using to mean something new. avoid not reusing addresses is an independent good idea, bitcoin has long advocated.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-011 ---
+chains: BNB
+category: TESTNET
+source_type: x
+source_kind: official
+handle: @BNBChainDevs
+author: BNB Chain Developers
+posted_et: 2026-12-15 03:23 ET
+url: https://x.com/BNBChainDevs/status/2132753338357981648
+likes: 62
+reposts: 9
+replies: 33
+quotes: 4
+views: 50445
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: BNB Chain Developers say Devnet-3 is live on BNB Chain's New L1 and that users can opt into post-quantum signing while keeping the address they already use. The same post lists TEE transaction bundles, shielded ERC-20 test transfers, trade-order visibility limits, bridge governance, and lighter full nodes.
+text: <<<
+NEW: Devnet-3 is live on BNB Chain’s New L1.
+
+Getting ready for a post-quantum world? You can now opt into post-quantum signing and keep the address you already use.
+
+Here’s what else is new on Devnet-3:
+
+→ Bundle related transactions through the Trusted Execution Environment (TEE) Gateway
+→ Send shielded transfers with supported ERC-20 test tokens
+→ Limit trade order visibility before publication and get signed early status updates
+→ Expand bridge governance and update reserved lane settings
+→ Improve transaction handling and expand failure testing
+→ Run lighter full nodes with optional historical indexing
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-012 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @adam3us
+author: Adam Back
+posted_et: 2026-12-15 03:12 ET
+url: https://x.com/adam3us/status/2132750730054299746
+likes: 5
+reposts: 0
+replies: 1
+quotes: 0
+views: 437
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Adam Back recommends P-521 (521r1) without special curve structure and asks why 511 was used versus 512, mentioning @reardencode. Parent post was not retrieved. Conversation id 2132689170627784985.
+text: <<<
+better use 521r1. recommend no special case, simplified or extra structure like edwards, koblitz. also 448 isn't much used. (or a 512r1.) btw @reardencode why 511 on bk vs 512?
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-013 ---
+chains: SOL, ETH, BTC, OTHER:Stacks
+category: RESEARCH
+source_type: x
+source_kind: community
+handle: @Capy_Research
+author: Capy Research
+posted_et: 2026-12-15 02:16 ET
+url: https://x.com/Capy_Research/status/2132736630259904696
+likes: 29
+reposts: 0
+replies: 18
+quotes: 0
+views: 2383
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Capy Research restates Solana's December 14 18000 TPS prototype figure, Ethereum Hegota and Izar timing as stated by the author, Bitcoin BIP 360 and BIP 361 as drafts, and a Stacks roadmap with dates in 2027.
+text: <<<
+Solana just hit 18,000 TPS with post-quantum signatures.
+
+How far along are Bitcoin, Ethereum and Stacks?
+
+A sufficiently powerful quantum computer could derive a private key from an exposed public key, allowing someone else to authorize transactions.
+
+Replacing those signatures across an entire blockchain is a much bigger challenge. Wallets, validators, exchanges and existing assets all need a migration path.
+
+Here's where four networks stand heading into 2027.
+
+1. Solana (@solana)
+
+On December 14, Solana reported that Anza's Agave prototype was sustaining 18,000 TPS with every signature using post-quantum cryptography.
+
+- Squads already has a working Falcon-512 signing implementation on mainnet.
+- A proposal would double the v1 transaction size limit from 4,096 to 8,192 bytes to accommodate larger signatures.
+- The target is March 31, 2027 for mainnet asset security, followed by a consensus upgrade by year-end.
+
+The 18,000 TPS result comes from a prototype cluster. Mainnet performance still needs to be demonstrated.
+
+2. Ethereum (@ethereum)
+
+Ethereum is working on both account security and validator signatures.
+
+- Hegotá targets Q1 2027 for optional post-quantum accounts and Frame transactions.
+- Izar targets the first half of 2027 for consensus changes.
+- Smart accounts could give users access to stronger signatures earlier.
+
+One complication is that some DeFi contracts may continue accepting legacy signatures even after a wallet upgrades its keys.
+
+3. Bitcoin
+
+Bitcoin faces a particularly difficult question. What happens to coins whose owners never migrate?
+
+- BIP 360 proposes a new output type that reduces long-term public key exposure.
+- BIP 361 proposes a phased retirement of vulnerable signature schemes.
+
+Both remain drafts. Bitcoin has yet to agree on a migration deadline or how to handle unmigrated coins.
+
+4. Stacks (@Stacks)
+
+Stacks has already demonstrated a mainnet sBTC transfer requiring a post-quantum signature.
+
+Its roadmap targets:
+
+- Q1 2027: Reduced public key exposure for new Bitcoin staking bonds.
+- April 2027: Post-quantum block authorization and an optional asset vault.
+- H2 2027: Native post-quantum transaction signing.
+
+There's an additional dependency here. The BTC backing sBTC still relies on Bitcoin's own security.
+
+So will users need to move their assets?
+
+That depends on the network and wallet architecture. Some users may need a new account, while others could upgrade how their existing accounts authorize transactions.
+
+The metric I'll be watching in 2027 is how much existing capital actually moves under post-quantum protection.
+
+A network can support stronger signatures while billions of dollars remain accessible through older keys.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-014 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: community
+handle: @erikdesmedt
+author: Erik De Smedt
+posted_et: 2026-12-15 02:14 ET
+url: https://x.com/erikdesmedt/status/2132736122912710898
+likes: 3
+reposts: 0
+replies: 2
+quotes: 0
+views: 2016
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Erik De Smedt says he sees a trend toward stateful wallets, naming OP_SHRINCS state for a quick path and hashcover storing a hash to disable ECC.
+text: <<<
+I see a trend toward stateful wallets.
+- OP_SHRINCS needs state for the quick path
+- hashcover shows you can store a hash to disable ECC
+
+It comes with a bit of challenges but stateful wallets is a challenge we can fix
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-015 ---
+chains: SOL
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @solana
+author: Solana
+posted_et: 2026-12-14 23:15 ET
+url: https://x.com/solana/status/2132690896843931861
+likes: 352
+reposts: 53
+replies: 57
+quotes: 2
+views: 44575
+in_reply_to_or_quoting: https://x.com/SimkinStepan/status/2132535269802811651
+linked_urls: none
+late_catch: no
+summary: Solana's official account quotes the Squads post about a mainnet multisig approval using ML-DSA-44 and Falcon-512 signers.
+text: <<<
+On Solana mainnet with two types of post-quantum signers.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-016 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @jamesob
+author: James O'Beirne
+posted_et: 2026-12-14 22:48 ET
+url: https://x.com/jamesob/status/2132684105909469577
+likes: 60
+reposts: 11
+replies: 10
+quotes: 3
+views: 5400
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: James O'Beirne says an opt-in tripwire already exists via SHA-256, and that a wallet-chosen sentinel could respond without waiting for a UTXO to be soft-forked out.
+text: <<<
+WE ALREADY HAVE OPT-IN TRIPWIRE
+(it's called SHA-256)
+
+The advantage of this scheme is that your wallet gets to choose the sentinel, which would make theoretical response time lower than a UTXO that has to be soft-forked out.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-017 ---
+chains: SUI
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @SuiNetwork
+author: Sui
+posted_et: 2026-12-14 18:58 ET
+url: https://x.com/SuiNetwork/status/2132626189923877270
+likes: 250
+reposts: 27
+replies: 9
+quotes: 3
+views: 20744
+in_reply_to_or_quoting: https://x.com/MSBIntel/status/2132535590801584561
+linked_urls: none
+late_catch: no
+summary: Sui's official account says current signatures are safe from quantum computers for now, that public keys that could later break are already onchain, and points to a discussion with co-founder Eman Abio and Mysten Labs cryptographer Aniket Kate on Sui's post-quantum path.
+text: <<<
+Today's signatures are safe from quantum computers for now, but the public keys that will eventually break are already sitting onchain.
+
+That's why Sui moved early. @EmanAbio and @Mysten_Labs cryptographer @aniketpkate discuss Sui's path to post-quantum security.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-018 ---
+chains: NEAR, ZEC, XMR, OTHER:Aztec
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @NEARProtocol
+author: NEAR Protocol
+posted_et: 2026-12-14 18:43 ET
+url: https://x.com/NEARProtocol/status/2132622470028882195
+likes: 336
+reposts: 52
+replies: 11
+quotes: 2
+views: 110528
+in_reply_to_or_quoting: https://x.com/Unchained_pod/status/2132574941988208881
+linked_urls: none
+late_catch: no
+summary: NEAR Protocol says co-founder Illia Polosukhin joined Laura Shin with Aztec and @secparam to discuss accelerated post-quantum plans. The quoted Unchained post names Zcash, Aztec, NEAR, and Monero.
+text: <<<
+ICYMI: NEAR Co-Founder @ilblackdragon joined @laurashin on @Unchained_pod with @zac_aztec and @secparam to discuss accelerated post-quantum plans.
+
+Catch the full conversation:
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-019 ---
+chains: BTC, OTHER:Chainlink
+category: COMMENTARY
+source_type: x
+source_kind: media
+handle: @CoinDesk
+author: CoinDesk
+posted_et: 2026-12-14 16:45 ET
+url: https://x.com/CoinDesk/status/2132592718521991431
+likes: 122
+reposts: 29
+replies: 26
+quotes: 8
+views: 32793
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: CoinDesk posts a Public Keys video chapter list that includes institutions preparing for quantum, Chainlink's Sergey Nazarov on a 2027 post-quantum plan, and a January 9 TLS 1.3 deadline mentioned in the chapters.
+text: <<<
+Is Bitcoin's quantum selloff oversold?
+
+On CoinDesk's Public Keys at the @NYSE, @CoinRoutes CEO @ianweisberger weighs in. And, @chainlink's @SergeyNazarov makes the case that digital assets can upgrade faster than TradFi, and @awscloud's Nilesh Dusane on what you authorize before an AI agent pays. Watch with @JillMalandrino.
+
+Chapters / Timecodes
+00:00 Welcome to Public Keys
+00:52 The Fed, Rate Hikes and Pressure on Bitcoin
+01:09 How Institutions Are Preparing for Quantum
+01:51 When an AI Agent Gets Permission to Pay
+02:48 Chainlink's Sergey Nazarov on the 2027 Post-Quantum Plan
+05:33 Why Blockchain Teams Upgrade Faster Than TradFi
+06:51 What Happens If Banks and Payment Rails Go Down
+12:48 CoinRoutes' Ian Weisberger on Mandatory Quantum-Resistant Connections
+14:27 The January 9 TLS 1.3 Deadline
+15:56 What Bitcoin Holders Actually Need to Worry About
+17:24 Do Quantum-Safe Connections Slow Trading Down?
+19:06 What Clients Must Change Before the Deadline
+20:38 Two Buckets: Quantum Risk and AI Risk
+23:54 AWS's Nilesh Dusane on Agentic Payments
+25:24 Inside AWS AgentCore
+26:04 What You Authorize When an Agent Buys for You
+28:37 Corporate Payments and the Next Agentic Frontier
+29:17 What Agentic Commerce Means for Discovery and Ads
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-020 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @TheBlueMatt
+author: Matt Corallo
+posted_et: 2026-12-14 15:39 ET
+url: https://x.com/TheBlueMatt/status/2132576300892381401
+likes: 2
+reposts: 0
+replies: 0
+quotes: 0
+views: 244
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Matt Corallo replies in a curve-choice thread that off-the-shelf P-521 implementations are not limited to HSM custodians, and that P-384 and P-521 are fine-enough even if the prime form is special structure. Conversation id 2132542045436956897. Parent URL was not retrieved.
+text: <<<
+> Only the few custodians using off the shelf HSMs signing ECDSA will be able to use the off the shelf P521 implementations.
+
+Also quite a few software wallets using things like RustCrypto, WebCrypto, and Bouncy Castle!
+
+> P521 being a Mersenne prime is itself special structure although not known exploitable like bk511 and secp256k1 with their J=0 GLV Endomorphism.
+
+True, though I'm quite a bit more skeptical that the prime being of a specific form is a worse structure than things that are known to be usable for an attack :). I think we're on the same page there.
+
+I do want to highlight my point about P384 being "blessed" (by the decisions Google made). That doesn't mean other curves are inherently broken (browsers have a very limited set of supported curves on the client side), but it does mean that P384/P521 are fine-enough.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-021 ---
+chains: ZEC, NEAR, XMR, OTHER:Aztec
+category: COMMENTARY
+source_type: x
+source_kind: media
+handle: @Unchained_pod
+author: Unchained
+posted_et: 2026-12-14 15:34 ET
+url: https://x.com/Unchained_pod/status/2132574941988208881
+likes: 47
+reposts: 12
+replies: 2
+quotes: 5
+views: 28935
+in_reply_to_or_quoting: none
+linked_urls: https://x.com/i/broadcasts/2EmXvrbmMLXOLP
+late_catch: no
+summary: Unchained says Zcash, Aztec, NEAR, and Monero sped up post-quantum plans in a single week and lists a Monday 3:20 pm ET live show with those guests. Engagement figures are from the snapshot embedded when NEAR quoted the post, not a separate refetch.
+text: <<<
+Zcash, Aztec, NEAR and Monero all sped up their post-quantum plans in a single week. How close is any privacy chain to being 'post-AI' secure? Live Monday at 3:20 pm ET with @zac_aztec , @secparam , @ilblackdragon and @laurashin .
+
+https://x.com/i/broadcasts/2EmXvrbmMLXOLP
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-022 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @TheBlueMatt
+author: Matt Corallo
+posted_et: 2026-12-14 15:24 ET
+url: https://x.com/TheBlueMatt/status/2132572359131533412
+likes: 35
+reposts: 0
+replies: 5
+quotes: 0
+views: 2117
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Matt Corallo argues against extra elliptic-curve structure versus P-384 for long-term Bitcoin keys, cites nonce-length risk if P-521 is called P-512, and points to existing WebCrypto, Bouncy Castle, RustCrypto, and OpenSSL support. Conversation id 2132542045436956897. Parent URL was not retrieved.
+text: <<<
+> The number of people who are calling P-521 P-512 tells me definitively that if we use this curve, we _will_ have a nonce bias loss of funds due to people stuffing a 512-bit value into a secret nonce instead of 521-bit.
+
+Not gonna disagree that its a concern (PuTTY did it!), but we can absolutely include it in the BIP explicitly (which puts it in every clanker's context window...).
+
+> Can we please use Decaf448, bk511, or Calle or roasbeef's 512k1 curves? Please.
+
+I'm *very* skeptical of anything with additional or even different structure from the "blessed" option of P-384. If any attack exists, we know there's additional structure in elliptic curves that can be used to attack...If we're gonna do something for very long-term keys like in Bitcoin, IMO we should lean very heavily towards "less additional structure" cause extra structure may be very bad for further attacks.
+
+Its also very nice to have existing hardware and software support - plenty of wallets, including hardware, are gonna move super fast here so having existing support (WebCrypto, Bouncy Castle, RustCrypto, even OpenSSL) is a big win IMO.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-023 ---
+chains: BTC, BNB
+category: ECOSYSTEM
+source_type: x
+source_kind: community
+handle: @quipnetwork
+author: Quip Network
+posted_et: 2026-12-14 13:29 ET
+url: https://x.com/quipnetwork/status/2132543420732473708
+likes: 119
+reposts: 66
+replies: 69
+quotes: 7
+views: 4833
+in_reply_to_or_quoting: https://x.com/binance/status/2132478723194863674
+linked_urls: https://www.binance.com/en/square/audio?id=49842378335313
+late_catch: no
+summary: Quip Network says its CEO will join a Binance quantum-readiness discussion at 9:00 AM ET with Ki Young Ju, @cryptoquick, and @conduition_io. The quoted Binance post, timestamped 2026-12-14 09:12 ET, before this window, says the 2nd Quantum Readiness AMA is Dec 15 at 14:00 UTC on Binance Square and X.
+text: <<<
+The roadmap to post-quantum readiness, live on @binance tomorrow 🎙️
+
+Come join our CEO @cadillion, alongside @ki_young_ju, @cryptoquick, and @conduition_io, at 9:00AM ET on Binance Square and X. Might catch some alpha.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-024 ---
+chains: ETH
+category: TESTNET
+source_type: x
+source_kind: media
+handle: @CoinDesk
+author: CoinDesk
+posted_et: 2026-12-14 13:15 ET
+url: https://x.com/CoinDesk/status/2132539870790725873
+likes: 176
+reposts: 29
+replies: 30
+quotes: 5
+views: 29079
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: CoinDesk reports Ethereum Hegota Devnet-0 is live as a public test network for post-quantum readiness on execution and consensus, testing leanSPHINCS transactions, ECDSA migration, and post-quantum validator key registration, and that Glamsterdam mainnet remains on track for January 26.
+text: <<<
+NEW: Ethereum’s Hegotá Devnet-0 goes live, the first public test network dedicated to post-quantum readiness across both execution and consensus layers.
+
+It’s testing leanSPHINCS transactions, ECDSA migration and post-quantum validator key registration.
+
+Glamsterdam mainnet still on track for January 26.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-025 ---
+chains: SOL
+category: CODE
+source_type: x
+source_kind: community
+handle: @SimkinStepan
+author: stepan
+posted_et: 2026-12-14 12:56 ET
+url: https://x.com/SimkinStepan/status/2132535269802811651
+likes: 407
+reposts: 83
+replies: 52
+quotes: 35
+views: 57411
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Stepan, identified in the bio as CEO of Squads (@multisig), says a 2-of-3 Squads multisig approval on Solana mainnet completed with ML-DSA-44 and Falcon-512 post-quantum signers.
+text: <<<
+we just completed the first successful test of a Squads @multisig transaction approval on Solana mainnet with two types of post-quantum signers:
+
+2-of-3 approved by ML-DSA-44 and Falcon-512
+
+Solana is going post-quantum sooner than you think
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-026 ---
+chains: ETH
+category: GOVERNANCE
+source_type: x
+source_kind: community
+handle: @EIPsInsight
+author: EIPsInsight
+posted_et: 2026-12-14 12:12 ET
+url: https://x.com/EIPsInsight/status/2132524047753957587
+likes: 6
+reposts: 2
+replies: 0
+quotes: 2
+views: 179
+in_reply_to_or_quoting: https://x.com/poojaranjan19/status/2132488893127651413
+linked_urls: https://t.co/WXSDqRJ4dZ, https://t.co/3w5FTnbkr3
+late_catch: no
+summary: EIPsInsight recap of All Core Devs Testing #107 says Hegota DevNet-0 launched with 100 percent participation, post-quantum signature security moved from 144 to 160 bits, leanSPHINCS signatures are about 6.7 KB and leanXMSS about 2.2 KB, DevNet-1 is aimed for Friday, and Glamsterdam Hoodi is scheduled December 15 with mainnet still January 26, 2027. Recap links were captured as t.co short URLs.
+text: <<<
+All Core Devs Testing #107 recap is live on @EIPsInsight.
+
+→ Hegotá DevNet-0 launched with 100% participation, bringing the first joint EL + CL testing environment online
+→ PQ signature security raised from 144 to 160 bits, with leanSPHINCS signatures now ~6.7 KB and leanXMSS ~2.2 KB
+
+CL updates
+→ PQ registration contract approach remains open, with the choice between extending EIP-8483 or using EIP-8148 deferred
+→ Three approaches to Frame transaction hashing remain under discussion: RLP, SSZ with SHA-256, or SSZ with Keccak and 40-byte hashes
+
+→ DevNet-1 is targeting the mainnet-final spec, with launch aimed for Friday
+→ EIP-8151 benchmarking takes priority, with a potential ECRecover gas adjustment from 3,000 to 2,800 under review
+
+Glamsterdam’s Hoodi upgrade is scheduled for December 15, with mainnet remaining on track for January 26, 2027.
+
+Full recap, decisions, transcript and recording:
+https://t.co/WXSDqRJ4dZ
+CL : https://t.co/3w5FTnbkr3
+
+#Ethereum #PostQuantum
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-027 ---
+chains: ZEC
+category: GOVERNANCE
+source_type: web
+source_kind: official
+handle: n/a
+author: Zcash Foundation
+posted_et: 2026-12-14 12:10 ET
+url: https://forum.zcashcommunity.com/t/zf-engineering-update-december-1-14-2026/60153
+likes: unknown
+reposts: unknown
+replies: unknown
+quotes: unknown
+views: unknown
+in_reply_to_or_quoting: none
+linked_urls: https://zips.z.cash/zip-0280, https://zfnd.org/nu8-update/, https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1
+late_catch: no
+summary: Zcash Foundation engineering update says NU8, the first set of post-quantum protections, activates on mainnet at block 3685000, expected about 03:22 UTC on 2026-12-17. It says NU8 is already active on public testnet via Zebra 8.0.0-rc.1, adds post-quantum transparent addresses and version 7 transactions, and that the mainnet Zebra release was not yet shared in the post. Forum clock label was "December 14, 2026, 5:10pm" with no timezone; 12:10 ET is the search index conversion.
+text: <<<
+NU8, the network upgrade that brings the first set of post-quantum protections for Zcash, will activate on Mainnet at block 3,685,000, as specified in ZIP 280. We expect that block at about 03:22 UTC on December 17, 2026. Every Mainnet node and miner needs to upgrade to the Zebra release that supports NU8 before then, and we will share it as soon as it is out. Wallets and other software that build transactions need to upgrade too.
+
+Most of our work in these two weeks went into NU8, and our NU8 update explains what it brings. NU8 is already active on public Testnet, where Zebra 8.0.0-rc.1 runs it. Along the way, Zebra 7.2.0 on December 1 brought the mining improvements from our last update to a stable release, and Zebra 7.3.0 followed on December 7.
+
+NU8 adds post-quantum transparent addresses, a new kind of address whose signatures don’t depend on elliptic curve cryptography, so they are designed to resist future quantum computers. They come with a new version 7 transaction format, built so later upgrades can add new shielded pools, including a post-quantum one.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-028 ---
+chains: SOL
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @solana
+author: Solana
+posted_et: 2026-12-14 11:47 ET
+url: https://x.com/solana/status/2132517858492223664
+likes: 47
+reposts: 0
+replies: 1
+quotes: 1
+views: 7073
+in_reply_to_or_quoting: https://x.com/solana/status/2132517855291646292
+linked_urls: https://solana.com/news/post-quantum-update-december-14
+late_catch: no
+summary: Solana reply in the same thread links the December 14 post-quantum update on solana.com.
+text: <<<
+Solana Post-Quantum Update: https://solana.com/news/post-quantum-update-december-14
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-029 ---
+chains: SOL
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @solana
+author: Solana
+posted_et: 2026-12-14 11:47 ET
+url: https://x.com/solana/status/2132517855291646292
+likes: 1545
+reposts: 314
+replies: 174
+quotes: 75
+views: 118430
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Solana's official account says the network is on track for post-quantum asset security on mainnet by March 31, 2027, cites 18k TPS on a fully post-quantum Agave prototype cluster, mainnet post-quantum signing with Squads, post-quantum DeFi on devnet, and Blueshift STARKraft on devnet.
+text: <<<
+Solana Post-Quantum Update: December 14
+
+Solana is unmatched in two kinds of speed: how fast the network runs and how fast Solana developers ship. Both put us on track for post-quantum asset security on Solana mainnet by March 31, 2027.
+
+> 18k TPS sustained on a fully post-quantum Agave prototype cluster
+> Post-quantum signing tested on mainnet with @multisig
+> Post-quantum DeFi working on devnet
+> STARKraft: a STARK verifier enabling post-quantum ZK proof of wallet ownership live on devnet from @blueshift
+
+Full update below.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-030 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @TheBlueMatt
+author: Matt Corallo
+posted_et: 2026-12-14 11:15 ET
+url: https://x.com/TheBlueMatt/status/2132509910873301289
+likes: 3
+reposts: 0
+replies: 1
+quotes: 0
+views: 126
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Matt Corallo says not signing day-to-day with SHRINCS does not mean a SHRINCS backup path is not a post-quantum solution, and calls that the point of a tripwire. Conversation id 2132346412385874282. Parent URL was not retrieved.
+text: <<<
+No, again, just because people don't actively sign day-to-day with SHRINCS *does not mean* that having it as a backup path isn't a PQ solution - this is the entire point of tripwire!
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-031 ---
+chains: BTC, OTHER:Espresso, OTHER:Celo
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @EspressoSys
+author: Espresso
+posted_et: 2026-12-14 11:15 ET
+url: https://x.com/EspressoSys/status/2132509836567011597
+likes: 52
+reposts: 5
+replies: 1
+quotes: 0
+views: 2972
+in_reply_to_or_quoting: https://x.com/Celo/status/2132109546227474768
+linked_urls: https://www.youtube.com/watch?v=VwwSt2hk1TQ
+late_catch: no
+summary: Espresso says it introduced PQSB for quantum-safe bitcoin spends this month and announced a planned upgrade to hash-based cryptography in Q1. It also says Ben Fisch was joining a Celo discussion. The quoted Celo post is from 2026-12-13, before this window.
+text: <<<
+PQAI security is moving fast. This month, we introduced PQSB for quantum-safe bitcoin spends & announced Espresso's planned upgrade to hash-based cryptography in Q1.
+
+In 45 mins, @benafisch joins @Celo, an L2 integrating Espresso for subsecond finality, to talk PQAI security.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-032 ---
+chains: OTHER:UIDAI, OTHER:India, OTHER:NIST
+category: STANDARDS
+source_type: x
+source_kind: community
+handle: @RMantri
+author: Rajeev Mantri
+posted_et: 2026-12-14 11:05 ET
+url: https://x.com/RMantri/status/2132507270093340904
+likes: 132
+reposts: 34
+replies: 5
+quotes: 4
+views: 5063
+in_reply_to_or_quoting: https://x.com/RMantri/status/1953305602253562246
+linked_urls: https://backend.uidai.gov.in/get/files/media/document/2026-12/Circular-no-12-of-2026-subjected-circular-for-ASAs-for-PQC.pdf
+late_catch: no
+summary: Rajeev Mantri says UIDAI told Aadhaar authentication service agencies to switch to quantum-safe encryption by 15 January 2027, citing a 9 December circular that requires ML-KEM, and references an RBI Q-SAFE window of 2027 to 2029. Other URLs in the post were truncated to t.co in the crawl and are not expanded here.
+text: <<<
+>@UIDAI has told the Authentication Service Agencies (ASAs) that carry Aadhaar authentication traffic to switch to quantum-safe encryption by 15 January 2027 https://backend.uidai.gov.in/get/files/media/document/2026-12/Circular-no-12-of-2026-subjected-circular-for-ASAs-for-PQC.pdf
+
+The circular of 9 December requires ASAs to secure every connection between banks, telecom companies and other users of Aadhaar, the agencies themselves and UIDAI with ML-KEM, the new global standard for exchanging encryption keys, designed to resist attack by quantum computers. They must also add a second layer of encryption to the private networks that carry this traffic.
+
+This follows the RBI's Q-SAFE committee report, which asks India's financial sector to become quantum-safe between 2027 and 2029 https://t.co/DzpBGdfATp
+
+Moving to post-quantum cryptography (PQC) is no longer a plan for 2030. It is underway now.
+
+Navam portfolio company SecureMachines builds the security hardware at the heart of this shift: the Prastaara hardware security module (HSM), is the tamper-proof root of trust device. It creates and guards the primary digital keys behind identity checks, payments and digital signatures across critical digital infrastructure https://t.co/XDeZepBdC0
+
+Prastaara runs all three PQC standards published by @NIST, including ML-KEM, on its own hardware, independently validated under NIST certificate A8741 https://t.co/YBHefYdStj
+
+The cryptography is designed and owned by the company in India, not licensed from abroad. Its random-number source, Augha, which makes keys unpredictable, has passed evaluation at an accredited laboratory and awaits certification.
+
+Next: FIPS 140-3 Level 3 certification of Prastaara, the standard that banks and governments buy against, targeted for mid-2027.
+
+Upgrading connections is the first step. The keys behind them still sit in HSMs built for older encryption, which the RBI committee notes may need to be upgraded or replaced. Who will build that layer for the public and private services that now run on India's digital public infrastructure?
+
+Building this technology in India creates lasting enterprise value and protects systems that more than a billion Indians use every day. At @navamcapital, we are proud to back ventures like SecureMachines that build mission-critical products for India's sovereign capacity in cybersecurity, now a recognized domain of warfare.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-033 ---
+chains: OTHER:Cardano, OTHER:Algorand
+category: COMMENTARY
+source_type: x
+source_kind: community
+handle: @angrycryptoshow
+author: Angry Crypto Show
+posted_et: 2026-12-14 11:03 ET
+url: https://x.com/angrycryptoshow/status/2132506698497634509
+likes: 31
+reposts: 5
+replies: 1
+quotes: 0
+views: 1951
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Clip account quotes Charles Hoskinson saying NIST has been standardizing post-quantum algorithms for over 10 years and that one of Algorand's implementations, Falcon, is a standard.
+text: <<<
+JUST IN: Charles Hoskinson on post-quantum, says "these are not new algorithms, NIST has been standardizing them for over 10 years. We were involved in the standards process, as was Algorand. In fact, one of Algorand's implementations is a standard, Falcon."
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-034 ---
+chains: BTC
+category: RESEARCH
+source_type: x
+source_kind: community
+handle: @quipnetwork
+author: Quip Network
+posted_et: 2026-12-14 10:57 ET
+url: https://x.com/quipnetwork/status/2132505312565539161
+likes: 165
+reposts: 96
+replies: 109
+quotes: 18
+views: 10127
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Quip Network says CTO Robert Carback presented research on hash-based signatures in real hardware wallets at the Post-Quantum Cryptography for Blockchains Workshop in Baltimore. Engagement is from the snapshot embedded in a later quote.
+text: <<<
+Our CTO @rcarback presented research on hash-based signatures in real hardware wallets at the Post-Quantum Cryptography for Blockchains Workshop in Baltimore this weekend ↓
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-035 ---
+chains: SOL
+category: OFFICIAL_PLAN
+source_type: web
+source_kind: official
+handle: n/a
+author: Solana Foundation
+posted_et: 2026-12-14 10:25 ET
+url: https://solana.com/news/post-quantum-update-december-14
+likes: unknown
+reposts: unknown
+replies: unknown
+quotes: unknown
+views: unknown
+in_reply_to_or_quoting: none
+linked_urls: https://github.com/solana-foundation/solana-improvement-documents/pull/759, https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0742-increase-txv1-size-limit.md, https://github.com/solana-foundation/solana-improvement-documents/pull/714, https://github.com/blueshift-gg/vector
+late_catch: no
+summary: Solana Foundation December 14 post says post-quantum asset security on mainnet is targeted for March 31, 2027, and a Quantumglow consensus upgrade for network liveness by the end of 2027. It reports an Anza Agave prototype at 18k TPS, Squads Falcon-512 on mainnet with ML-DSA on devnet, and names SIMD-0759, SIMD-0742, and SIMD-0714. The page shows the date without a clock; 10:25 ET is the search index time.
+text: <<<
+On December 3, we shared our plan to bring post-quantum asset security to Solana mainnet by March 31, 2027. Since then, Solana developers have been hard at work accelerating Solana’s post-quantum readiness. Additionally, the entire ecosystem banded together to create a Post-Quantum Working Group committed to ensuring Solana asset security on mainnet by the end of Q1 2027.
+
+Anza is running a post-quantum prototype cluster on Agave with every signature using post-quantum cryptography and the cluster sustaining 18k TPS.
+
+Squads now has a working Falcon-512 signing implementation on Solana mainnet, and they will soon add support for other post-quantum signatures, like ML-DSA which is currently in devnet.
+
+Blueshift’s Vector supports multiple post-quantum signatures, including ML-DSA-44, Falcon-512, Winternitz, and XMSS. This gives developers open-source tools to build and test with.
+
+Blueshift launched STARKraft: a STARK verifier enabling post-quantum zero-knowledge proof of wallet ownership. Now live on Solana Devnet.
+
+Post-quantum signing is already powering swaps, transfers, and app upgrades on Solana Devnet.
+
+Post-quantum transaction signing and fee payment. SIMD-0759, proposed by Blueshift and Anza, will let users authorize transactions and pay fees with post-quantum signatures. This addresses a remaining dependency: even wallets using stronger signatures currently rely on an Ed25519 account to pay transaction fees.
+
+Solana developers are targeting March 31, 2027, for post-quantum asset security and the end of 2027 for the Quantumglow consensus upgrade that will ensure network liveness with PQC.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-036 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @TheBlueMatt
+author: Matt Corallo
+posted_et: 2026-12-14 10:15 ET
+url: https://x.com/TheBlueMatt/status/2132494681640718448
+likes: 2
+reposts: 0
+replies: 2
+quotes: 0
+views: 119
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Matt Corallo says adopting a SHRINCS backup path without signing with it regularly addresses the post-quantum issue. Conversation id 2132346412385874282. Parent URL was not retrieved.
+text: <<<
+No, I believe that adopting the SHRINCS backup path (without signing with it regularly) addresses the pq issue "properly"!
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-037 ---
+chains: OTHER:Circle, OTHER:USDC, OTHER:EURC, OTHER:Arc
+category: OFFICIAL_PLAN
+source_type: web
+source_kind: media
+handle: n/a
+author: BTC Wires
+posted_et: 2026-12-14 10:02 ET
+url: https://btcwires.com/crypto-news/circle-march-31-2027-usdc-eurc-post-quantum-keys-roadmap-explained/
+likes: unknown
+reposts: unknown
+replies: unknown
+quotes: unknown
+views: unknown
+in_reply_to_or_quoting: none
+linked_urls: https://www.circle.com/blog/circles-post-quantum-readiness-targets
+late_catch: no
+summary: BTC Wires reports that Circle is targeting March 31, 2027 to harden administration, minting, and custody keys for USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC, and USYC, and that Circle planned an open post-quantum key registry the week of December 14. The Circle blog URL indexed with a 2026-12-07 publish time, which is outside this window, so the in-window item is this article.
+text: <<<
+Circle announced on Monday that it is targeting March 31, 2027 to upgrade its most sensitive cryptographic infrastructure—specifically high-value minting, custody, and administrative keys across USDC, EURC, and core institutional rails—to post-quantum cryptography, while opening an on-chain PQ Key Registry later this week.
+
+The March 31, 2027 deadline hardens core administration, minting, and custody keys rather than an immediate network-wide user wallet migration, spanning USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC, and USYC, per Circle's official December 14 blog post.
+
+Circle is releasing a public Post-Quantum Key Registry allowing any existing wallet, custodian, exchange, or app to sign a single on-chain transaction pre-recording quantum-resistant ownership proofs before classical signatures face break risk.
+
+Everyday USDC and EURC holders do not need to migrate wallets or swap tokens today.
+
+Arc Mainnet already verifies NIST-standardized SLH-DSA-SHA2-128s signatures via a dedicated precompile, plans ML-DSA-65 support, and is evaluating EIP-8141 frame transactions and EIP-8151 post-quantum ecrecover upgrades.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-038 ---
+chains: ETH
+category: GOVERNANCE
+source_type: x
+source_kind: core_dev
+handle: @poojaranjan19
+author: Pooja Ranjan
+posted_et: 2026-12-14 09:52 ET
+url: https://x.com/poojaranjan19/status/2132488893127651413
+likes: 25
+reposts: 7
+replies: 3
+quotes: 2
+views: 1257
+in_reply_to_or_quoting: none
+linked_urls: https://t.co/WZjNNW7rub, https://t.co/XVuPxGxqzQ, https://t.co/2od2jz4D0y, https://t.co/YJLFAe1r64, https://t.co/pNezo5jIfN
+late_catch: no
+summary: Pooja Ranjan posts ACDT #107 takeaways: Hoodi fork December 15 at 19:12 UTC, Glamsterdam mainnet target January 26 at 19:12:24 UTC, Hegota devnet 0 launched, PQAI security target 144 to 160 bits, leanSPHINCS about 6.7 KB and leanXMSS about 2.2 KB, and a PQAI community call the next day at 14:00 UTC. Links captured as t.co.
+text: <<<
+key takeaways from today's ACDT #107:
+
+- Hoodi fork: tomorrow, Dec 15, 19:12 UTC.
+
+- Glamsterdam mainnet target remains Jan 26 at 19:12:24 UTC (epoch 143,616, slot 4,595,712).
+
+- Hegotá devnet 0 launched: 100% participation, frames & fuzzers running.
+https://t.co/WZjNNW7rub
+- Hegotá devnet 1 to target the intended mainnet spec.
+- Hegota gas changes and benchmarks
+https://t.co/XVuPxGxqzQ
+
+- PQAI security target: 144 → 160 bits.
+
+- leanSPHINCS: ~6.7 KB signatures; leanXMSS: ~2.2 KB. Independent repos for both signature schemes.
+https://t.co/2od2jz4D0y
+https://t.co/YJLFAe1r64
+- frame message hash & PQ registration decisions pending.
+
+- Benchmark PR for EIP-8151 for review: https://t.co/pNezo5jIfN .
+
+- wallet & app developers: join tomorrow's PQAI community call at 14:00 UTC.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-039 ---
+chains: NEAR
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @NEARProtocol
+author: NEAR Protocol
+posted_et: 2026-12-14 09:52 ET
+url: https://x.com/NEARProtocol/status/2132488847292612624
+likes: 54
+reposts: 4
+replies: 1
+quotes: 0
+views: 25576
+in_reply_to_or_quoting: https://x.com/NEARProtocol/status/2131072527023661546
+linked_urls: none
+late_catch: no
+summary: NEAR Protocol reply points to a livestream on crypto's quantum threat with Mert, a Zcash developer, and NEAR CEO Illia. The quoted post is from 2026-12-10, before this window.
+text: <<<
+Watch the full livestream on crypto’s quantum threat with @mert, @zkDragon, and @ilblackdragon:
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-040 ---
+chains: NEAR
+category: COMMENTARY
+source_type: x
+source_kind: official
+handle: @NEARProtocol
+author: NEAR Protocol
+posted_et: 2026-12-14 09:52 ET
+url: https://x.com/NEARProtocol/status/2132488845002231841
+likes: 372
+reposts: 54
+replies: 17
+quotes: 0
+views: 78312
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: NEAR Protocol says livestream guests think it is unlikely that quantum computing could quietly hack a privacy coin.
+text: <<<
+Could quantum computing quietly hack a privacy coin? Our livestream guests think it’s unlikely.
+>>>
+--- END ITEM ---
+--- ITEM Q20261215-041 ---
+chains: ETH
+category: RESEARCH
+source_type: web
+source_kind: official
+handle: n/a
+author: pq.ethereum.org
+posted_et: unknown
+url: https://pq.ethereum.org/updates/
+likes: unknown
+reposts: unknown
+replies: unknown
+quotes: unknown
+views: unknown
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: The Ethereum post-quantum updates page lists December 14, 2026 entries stating that the first joint Hegota devnet launched, that the key registration draft adds validator fields, and that leanSPHINCS and leanXMSS repositories published revisions with 40-byte public keys. No clock time was shown, so posted_et is unknown. The page also lists ACDE #251 on 17 December 2026.
+text: <<<
+14 Dec 2026. The first joint Hegotá devnet launches. All Core Devs Testing (ACDT) confirms the launch of hegota-devnet-0. The network tests Frame transactions, account migration and post-quantum key registration across the execution and consensus layers. Teams target 18 December for a follow-up devnet, subject to specifications and client releases.
+
+14 Dec 2026. The key registration draft adds validator fields. The new EIP-8483 draft allows validators with 0x01 or 0x02 withdrawal credentials to register. It also adds a consolidation target and a custom sweep threshold for a later fork to use. The joint Hegotá devnet runs the earlier contract.
+
+14 Dec 2026. Signature schemes publish larger parameters. The leanSPHINCS and leanXMSS repositories publish revisions with 40-byte public keys.
+
+17 Dec 2026. ACDE #251: final Hegotá scope. All Core Devs Execution (ACDE) call #251, 14:00 UTC, where Hegotá's final scope is due to be decided.
+>>>
+--- END ITEM ---
+
+=== OPEN THREADS ===
+- Ethereum Hegota devnet-0 and devnet-1 | Q20261215-001, Q20261215-005, Q20261215-024, Q20261215-026, Q20261215-038, Q20261215-041 | Devnet-0 reported live. Devnet-1 aimed for Friday 2026-12-18, subject to spec and client releases. PQ registration contract choice and frame transaction hash still described as open. ACDE #251 listed for 2026-12-17 14:00 UTC for final Hegota scope. PQAI community call listed for 2026-12-15 14:00 UTC. Hoodi fork listed for 2026-12-15 19:12 UTC. Glamsterdam mainnet target still stated as 2026-01-26.
+- Ethereum institutional session | Q20261215-002 | Livestream described for 2026-12-16 09:00 ET / 15:00 CET on Hegota and post-quantum readiness.
+- BNB Chain New L1 Devnet-3 | Q20261215-006, Q20261215-008, Q20261215-011 | Devnet-3 stated live with opt-in post-quantum signing on existing addresses. A 2026-12-10 BNB Chain blog, outside this window, said public testnet is planned after Devnet-4.
+- Solana post-quantum asset security and consensus | Q20261215-015, Q20261215-025, Q20261215-028, Q20261215-029, Q20261215-035 | Asset-security target stated as 2027-03-31. Quantumglow consensus upgrade stated for the end of 2027. SIMD-0759, SIMD-0742, and SIMD-0714 linked from the December 14 post. ML-DSA described as on devnet, Falcon-512 described as tested on mainnet via Squads.
+- Zcash NU8 | Q20261215-005, Q20261215-027 | Mainnet activation stated at block 3685000, expected about 03:22 UTC on 2026-12-17. Mainnet Zebra build said not yet shared. Testnet already on Zebra 8.0.0-rc.1. ZIP 280 linked.
+- Bitcoin signature migration | Q20261215-007, Q20261215-009, Q20261215-010, Q20261215-012, Q20261215-013, Q20261215-014, Q20261215-016, Q20261215-020, Q20261215-022, Q20261215-030, Q20261215-036 | In-window posts discuss P-384 versus P-521 and other curves, SHRINCS as a backup or tripwire, OP_SHRINCS state, hashcover, address reuse, and whether proposals confiscate coins. BIP 360 and BIP 361 described as drafts. No activation date stated in the posts included here.
+- Binance quantum readiness AMA | Q20261215-023 | Described as 2026-12-15 14:00 UTC, which is 09:00 ET, on Binance Square and X. This crawl ended before that time.
+- Circle post-quantum keys | Q20261215-037 | March 31, 2027 target reported for sensitive USDC and related keys. PQ Key Registry reported as planned the week of December 14. Not confirmed live in this crawl.
+- India Aadhaar ML-KEM deadline | Q20261215-032 | UIDAI circular described as requiring authentication service agencies to use ML-KEM by 2027-01-15. RBI Q-SAFE window described as 2027 to 2029.
+
+=== CRAWL NOTES ===
+- X keyword search returns at most 10 posts per call. 23 keyword searches were run, plus thread fetches for status ids 2132759684977438829, 2132524047753957587, 2132755226851529208, 2132760901635711074, and 2132543420732473708. Broad Latest queries at the end of the window were filled by low-engagement promotional posts. Extra passes used min_faves, max_id, and account queries. Not every zero-engagement promotional post was transcribed. Repeated quote-posts of the BNB Devnet-3 announcement and the Solana multisig test were not all given their own items after the source post and the highest-engagement echoes were recorded.
+- Prescribed searches were run, some as combined queries rather than one query per line. Chain-specific "quantum <chain>" lines were covered inside the combined Latest, Top-engagement, and account passes, not as 13 fully separate queries.
+- Prescribed accounts with no post-quantum item in this window: @jlopp returned no posts. @drakefjustin, @ethereumfndn, @anza_xyz, @SolanaFndn, @trondao, @zcash, @ShieldedLabs, @HyperliquidX, @monero, @ilblackdragon, @Mysten_Labs, @arbitrum, @base, @Optimism, @GoogleQuantumAI, @IBMQuantum, and @circle returned no matching posts. @VitalikButerin posted in the window about other topics, not post-quantum cryptography. @BNBCHAIN posted about an Upbit listing and a privacy hackathon; the Devnet-3 post was from @BNBChainDevs, which is not the prescribed handle. @NIST posted status 2132586712219975838 at 2026-12-14 16:21 ET about atomic clocks as quantum sensors, not PQC; it was not itemized.
+- Terence Tsao status 2132451055992791395, "Ethereum's Hegota devnet-0 is live", is timestamped 2026-12-14 07:22 ET, before window_start, so it is not an item. In-window CoinDesk and developer notes report the same devnet.
+- A @TheBlueMatt retweet, status 2132567973038850153, of @MartyBent was truncated in search results and was not itemized.
+- No in-window posts from @GoogleQuantumAI or @IBMQuantum on qubit counts or error correction were returned.
+- WOTS searches returned World of Tanks posts. Winter Solstice searches returned calendar posts. Those were not itemized. The Artema Labs "Winter Solstice" claim appears only inside Q20261215-005 and was not confirmed on a separate page in this run.
+- The BNB Chain blog https://www.bnbchain.org/en/blog/new-l1-devnet-3-is-coming-whats-new-and-migration-guidance is dated 2026-12-10 and says Devnet-3 launches 14 December at 02:00 UTC. That page is outside the window. The in-window @BNBChainDevs post says Devnet-3 is live. The blog URLs for docs were in a follow-up that was not fetched as its own item.
+- Zcash forum time and the Solana news clock time are search-index conversions. The pages themselves did not show a timezone or, for Solana, a clock.
+- A zero-engagement post claimed Chainalysis figures for BTC leaving quantum-vulnerable addresses. The underlying Chainalysis report was not retrieved, so that post was not itemized.
+- CoinDesk, The Block, and Decrypt were checked. The Block item found on Solana and quantum was dated 2026-12-08, outside the window. No separate Decrypt article inside the window was retrieved. pq.ethereum.org, the Zcash forum, solana.com, and a Circle secondary article were retrieved. bitcoin-dev, BIP list diffs, ethresear.ch, and arXiv were not separately opened this run.
+- Engagement counts are the figures returned at crawl time and can change.
+END_OF_CRAWL
