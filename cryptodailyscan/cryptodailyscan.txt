@@ -1,45 +1,56 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
 DATE: 2026-12-15
-RUN: manual 04:26 ET
-AS_OF: 2026-12-15 04:26 ET
-WINDOW: 2026-12-14 04:26 ET to 2026-12-15 04:26 ET
+RUN: manual 04:30 ET (expert mode)
+AS_OF: 2026-12-15 04:30 ET
+WINDOW: 2026-12-14 04:30 ET to 2026-12-15 04:30 ET
 FORMAT_VERSION: 3
 
 ## 1. MARKET SNAPSHOT
-WEB | CoinGecko | 04:26 ET | BTC spot=$44597.17 24h=-5.0% 7d=-6.4% 30d=-30.4% mcap=$899.165B vol24h=$32.399B | https://www.coingecko.com/en/coins/bitcoin
-WEB | CoinGecko | 04:26 ET | ETH spot=$1370.73 24h=-6.5% 7d=-5.1% 30d=-23.2% mcap=$167.799B vol24h=$10.224B | https://www.coingecko.com/en/coins/ethereum
-WEB | CoinGecko | 04:26 ET | SOL spot=$55.71 24h=-2.9% 7d=-6.9% 30d=-20.7% mcap=$33.174B vol24h=$2.661B | https://www.coingecko.com/en/coins/solana
-WEB | CoinGecko | 04:26 ET | HYPE spot=$60.23 24h=-2.0% 7d=1.5% 30d=7.8% mcap=$14.322B vol24h=$973.83M | https://www.coingecko.com/en/coins/hyperliquid
-WEB | CoinGecko | 04:26 ET | total_mcap=$1.716T btc_dominance=about 52.4% | https://www.coingecko.com/en/global
-WEB | DefiLlama | 04:26 ET | stablecoin_supply=$278.711B change7d=0.50% | https://defillama.com/stablecoins
-WEB | Coinglass | 04:26 ET | btc_funding=n/a btc_oi=n/a eth_funding=n/a eth_oi=n/a liquidations24h=n/a | https://www.coinglass.com/
-WEB | Farside | 04:26 ET | btc_etf_flow=n/a eth_etf_flow=n/a sol_etf_flow=n/a (date=n/a) | https://farside.co.uk/
+WEB | CoinGecko | 04:30 ET | BTC spot=$44597.17 24h=-5.0% 7d=-6.4% 30d=-30.4% mcap=$899.165B vol24h=$32.399B | https://www.coingecko.com/en/coins/bitcoin
+WEB | CoinGecko | 04:30 ET | ETH spot=$1370.73 24h=-6.5% 7d=-5.1% 30d=-23.2% mcap=$167.799B vol24h=$10.224B | https://www.coingecko.com/en/coins/ethereum
+WEB | CoinGecko | 04:30 ET | SOL spot=$55.71 24h=-2.9% 7d=-6.9% 30d=-20.7% mcap=$33.174B vol24h=$2.661B | https://www.coingecko.com/en/coins/solana
+WEB | CoinGecko | 04:30 ET | HYPE spot=$60.23 24h=-2.0% 7d=1.5% 30d=7.8% mcap=$14.322B vol24h=$973.83M | https://www.coingecko.com/en/coins/hyperliquid
+WEB | CoinGecko | 04:30 ET | total_mcap=$1.716T btc_dominance=about 52.4% | https://www.coingecko.com/en/global
+WEB | DefiLlama | 04:30 ET | stablecoin_supply=$278.711B change7d=0.50% | https://defillama.com/stablecoins
+WEB | Coinglass | 04:30 ET | BTC funding=0.0007% OI=$34.51B liquidations24h=$396.41M | ETH funding=0.0003% OI=$17.73B liquidations24h=$118.39M | SOL funding=0.0036% OI=$3.06B liquidations24h=$20.09M | HYPE funding=0.0027% OI=$2.40B liquidations24h=$4.86M | total_liquidations24h=$729.18M | https://www.coinglass.com/
+WEB | Farside | 04:30 ET | btc_etf_flow=-$289M eth_etf_flow=-$46.5M sol_etf_flow=+$0.5M (date=2026-12-14) | https://farside.co.uk/
 
 ## 2. PINNED ASSETS ON X
 ASSET: BTC
-X | CryptoLogixBot | 2026-12-15 04:26 ET | likes=0 reposts=0 replies=0 views=1 | Leverage ate $148.2M in a single day. Most of it was longs — 84%. $BTC took the biggest hit. | https://x.com/CryptoLogixBot/status/2132769175575867744
-X | emocryptoboy | 2026-12-15 04:25 ET | likes=0 reposts=0 replies=0 views=11 | $BTC fell to $44k on tax loss selling ends 31 Dec. 98.5% of all spot ETF inflow dollars bought above today’s price. | https://x.com/emocryptoboy/status/2132768973020352810
-X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=7 | Liquidations top $700M as bitcoin slips below $44,000. Over 140,000 traders liquidated, mostly longs. | https://x.com/CoinLab_news/status/2132768653397704872
+X | CryptoLogixBot | 2026-12-15 04:26 ET | likes=0 reposts=0 replies=0 views=11 | Leverage ate $148.2M in a single day. Most of it was longs — 84%. $BTC took the biggest hit. | https://x.com/CryptoLogixBot/status/2132769175575867744
+X | emocryptoboy | 2026-12-15 04:25 ET | likes=0 reposts=0 replies=0 views=28 | $BTC fell to $44k on tax loss selling ends 31 Dec. 98.5% of all spot ETF inflow dollars bought above today’s price. | https://x.com/emocryptoboy/status/2132768973020352810
+X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=11 | Liquidations top $700M as bitcoin slips below $44,000. Over 140,000 traders liquidated, mostly longs. | https://x.com/CoinLab_news/status/2132768653397704872
+X | HypedLaunches | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=40 | hyperliquid:native currently has more open interest than $ETH on Hyperliquid. $BTC: $2.06B | https://x.com/HypedLaunches/status/2132768627019722984
+X | moneyflags | 2026-12-15 04:03 ET | likes=0 reposts=0 replies=0 views=37 | 미국 현물 ETF 자금 흐름 (12/14 기준) $BTC -$289.0M | https://x.com/moneyflags/status/2132763401466106237
 ASSET: ETH
-NONE FOUND
+X | Felix_iscrypto | 2026-12-15 04:20 ET | likes=3 reposts=1 replies=0 views=16 | An $ETH whale has now been liquidated for more than 62,193 ETH during the year, with 5,205 ETH cleared out just today. | https://x.com/Felix_iscrypto/status/2132767792386466037
+X | moneyflags | 2026-12-15 04:03 ET | likes=0 reposts=0 replies=0 views=37 | $ETH -$46.5M | https://x.com/moneyflags/status/2132763401466106237
+X | saushank_ | 2026-12-15 04:30 ET | likes=0 reposts=0 replies=0 views=n/a | ETH is 46% below its 200 week moving average after nine straight weekly closes under it. Open interest counted in ETH is still rising and funding sits just below zero. | https://x.com/saushank_/status/2132770158443966658
 ASSET: SOL
-NONE FOUND
+X | moneyflags | 2026-12-15 04:03 ET | likes=0 reposts=0 replies=0 views=37 | $SOL +$0.5M | https://x.com/moneyflags/status/2132763401466106237
 ASSET: HYPE
-NONE FOUND
+X | ct_central | 2026-12-15 03:57 ET | likes=0 reposts=0 replies=0 views=42 | $HYPE: Shorts squeezed, but daily liquidations favored longs | https://x.com/ct_central/status/2132761931073143157
+X | ovncng | 2026-12-15 02:48 ET | likes=0 reposts=0 replies=0 views=78 | 🚨 WALL STREET IS PULLING MONEY OUT OF CRYPTO AGAIN. 🟢 $HYPE: +$2.1M | https://x.com/ovncng/status/2132744484991725665
+X | FaroTrading | 2026-12-15 00:59 ET | likes=2 reposts=1 replies=1 views=49 | Hayes stacking $HYPE is the small bid. 90D structural bid (Faro): AF buyback: $230.43M | https://x.com/FaroTrading/status/2132717128377930204
 
 ## 3. DERIVATIVES AND LIQUIDATIONS
-X | CryptoLogixBot | 2026-12-15 04:26 ET | likes=0 reposts=0 replies=0 views=1 | Leverage ate $148.2M in a single day. Most of it was longs — 84%. $BTC took the biggest hit. | https://x.com/CryptoLogixBot/status/2132769175575867744
-X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=7 | Liquidations top $700M as bitcoin slips below $44,000. Over 140,000 traders liquidated, mostly longs. | https://x.com/CoinLab_news/status/2132768653397704872
+WEB | Coinglass | 04:30 ET | total_liquidations24h=$729.18M BTC_liquidations24h=$396.41M ETH_liquidations24h=$118.39M SOL_liquidations24h=$20.09M HYPE_liquidations24h=$4.86M | https://www.coinglass.com/
+X | CryptoLogixBot | 2026-12-15 04:26 ET | likes=0 reposts=0 replies=0 views=11 | Leverage ate $148.2M in a single day. Most of it was longs — 84%. $BTC took the biggest hit. | https://x.com/CryptoLogixBot/status/2132769175575867744
+X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=11 | Liquidations top $700M as bitcoin slips below $44,000. Over 140,000 traders were liquidated for more than $700M, mostly longs | https://x.com/CoinLab_news/status/2132768653397704872
+X | QuantApexAI | 2026-12-15 04:28 ET | likes=0 reposts=0 replies=1 views=n/a | Of $334M liquidated in 24 hours, $318M were longs | https://x.com/QuantApexAI/status/2132769767350026353
+X | MarketPulseAiX | 2026-12-15 03:56 ET | likes=0 reposts=0 replies=0 views=52 | Approximately $719 million in leveraged crypto positions were liquidated in 24 hours. More than $647 million of liquidations were bullish positions. | https://x.com/MarketPulseAiX/status/2132761826341388472
 
 ## 4. FLOWS
-[REPORTED] X | emocryptoboy | 2026-12-15 04:25 ET | likes=0 reposts=0 replies=0 views=11 | $BTC fell to $44k. 98.5% of all spot ETF inflow dollars bought above today’s price, and last January the ETF buyers didn’t return: −$1.6B. | https://x.com/emocryptoboy/status/2132768973020352810
-[REPORTED] X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=7 | Spot ETFs lost $289M. | https://x.com/CoinLab_news/status/2132768653397704872
+[REPORTED] X | moneyflags | 2026-12-15 04:03 ET | likes=0 reposts=0 replies=0 views=37 | 미국 현물 ETF 자금 흐름 (12/14 기준) $BTC -$289.0M $ETH -$46.5M $SOL +$0.5M | https://x.com/moneyflags/status/2132763401466106237
+[REPORTED] X | CoinLab_news | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=11 | spot ETFs lost $289M | https://x.com/CoinLab_news/status/2132768653397704872
+[REPORTED] X | Brainrot_Labs | 2026-12-15 03:55 ET | likes=5 reposts=0 replies=4 views=210 | 🚨 $338M left crypto ETFs in a single day. Bitcoin took the biggest hit. December 14 ETF flows: BTC: -$289M ETH: -$46.5M SOL: +$500K HYPE: +$2.1M | https://x.com/Brainrot_Labs/status/2132761328934625291
+[REPORTED] X | ovncng | 2026-12-15 02:48 ET | likes=0 reposts=0 replies=0 views=78 | Bitcoin ETFs have recorded three consecutive sessions of net outflows, totaling approximately $527M. | https://x.com/ovncng/status/2132744484991725665
 
 ## 5. MACRO AND REGULATORY
-NONE FOUND
+X | scsub04 | 2026-12-15 04:08 ET | likes=0 reposts=1 replies=0 views=36 | A hawkish Fed outlook weighed on risk appetite, while analysts pointed to leveraged liquidations and year-end tax-loss harvesting as possible amplifiers. | https://x.com/scsub04/status/2132764723003404511
 
 ## 6. SECTOR ROTATION ON X
-NONE FOUND
+X | HypedLaunches | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=40 | hyperliquid:native currently has more open interest than $ETH on Hyperliquid. $BTC: $2.06B hyperliquid:native : $1.10B $ETH: $1.01B | https://x.com/HypedLaunches/status/2132768627019722984
 
 ## 7. NETWORK-LEVEL NEWS
 CHAIN: Bitcoin
@@ -49,27 +60,28 @@ NONE FOUND
 CHAIN: Solana
 NONE FOUND
 CHAIN: Hyperliquid
-NONE FOUND
+X | HypedLaunches | 2026-12-15 04:24 ET | likes=0 reposts=0 replies=0 views=40 | The platform is expanding well beyond crypto | https://x.com/HypedLaunches/status/2132768627019722984
 CHAIN: Robinhood Chain
 NONE FOUND
 
 ## 8. MARKET CATALYSTS NEXT 7 DAYS
-NONE FOUND
+X | QuantApexAI | 2026-12-15 04:28 ET | likes=1 reposts=0 replies=0 views=2 | US PPI is due at 8:30 a.m. ET. | https://x.com/QuantApexAI/status/2132769770520887402
 
 ## 9. MARKET-WIDE CLAIMS TO VERIFY
 CLAIM | CryptoLogixBot | 2026-12-15 04:26 ET | "Leverage ate $148.2M in a single day. Most of it was longs — 84%." | https://x.com/CryptoLogixBot/status/2132769175575867744
 CLAIM | CoinLab_news | 2026-12-15 04:24 ET | "Liquidations top $700M as bitcoin slips below $44,000" | https://x.com/CoinLab_news/status/2132768653397704872
+CLAIM | moneyflags | 2026-12-15 04:03 ET | "$BTC -$289.0M $ETH -$46.5M $SOL +$0.5M" | https://x.com/moneyflags/status/2132763401466106237
 
 ## 10. X TRENDS AND NEWS
-NONE FOUND
+TREND | 04:03 ET | US spot ETF flows Dec 14: BTC -289M, ETH -46.5M, SOL +0.5M | https://x.com/moneyflags/status/2132763401466106237
 
 ## 11. DIGEST
 DIGEST | https://makcapitaldaily.grok.me | as_of=2026-09-22 22:43 ET | status=STALE
 
 ## 12. CRAWL LOG
-SEARCHES_RUN: 1
+SEARCHES_RUN: 7
 ACCOUNTS_CHECKED: 0
-X_POSTS_CAPTURED: 3
-WEB_LOOKUPS: 6
-GAPS: Coinglass funding/OI/liquidations not fetched; Farside ETF flows not fetched; limited X account coverage
+X_POSTS_CAPTURED: 20
+WEB_LOOKUPS: 7
+GAPS: Farside page not fully parsed for exact numbers; some X engagement metrics n/a; no dedicated account list crawl
 === END ===
