@@ -1,0 +1,114 @@
+WHAT THIS IS EXPANDED:
+This is a scheduled task that runs every day at 9:30 AM ET (America/New_York). On every run, crawl fresh information. Do not reuse or copy a previous day's results. Each run's full output is published as plain text at a public URL that another system (Codex) reads and parses every day. Your job is collection only: gather the crypto airdrops that people on X are farming or discussing, and record the raw facts that posts and docs state. Do not score, rank, tier, rate potential, recommend, or give opinions. Codex does all analysis.
+
+TIME RULES
+- Use the actual current date and time in America/New_York. Write every time as YYYY-MM-DD HH:MM ET (24-hour clock), with the zone label EST or EDT in the header.
+- Convert every X post time to ET.
+- Never write a future time as something that already happened.
+
+COVERAGE
+Airdrops, points programs, testnets, snapshots, TGEs and claims across L1s, L2s, DeFi, infra, perps DEXs, wallets, bridges, prediction markets and RWA. Pay extra attention to Solana, Hyperliquid, Base, Robinhood Chain (Robinhood's L2) and the major Ethereum L2s. Include social-quest campaigns (Galxe, Zealy, Layer3 and similar) only when they are tied to a named project's airdrop, and mark them as such.
+
+X CRAWL (PRIMARY SOURCE)
+Search X for the last 24 hours. Use the last 72 hours only to fill in context for a project already found.
+
+1) Accounts to check every run (read their recent posts and replies):
+   @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet
+   Record which account each item came from. @AirdropDet is often promotional; still record what it posts, and add the flag "promo-prone account" in the post's notes field.
+
+2) Keyword searches to run every run (plain and with "min_faves:20"):
+   "airdrop", "airdrop confirmed", "airdrop checker", "eligibility checker", "check eligibility", "snapshot", "snapshot date", "points program", "points season", "season 2", "season 3", "farming", "how to farm", "TGE", "token launch", "claim live", "claim is live", "claim deadline", "claim closes", "sybil", "sybil filter", "anti-sybil", "testnet", "incentivized testnet", "retroactive", "allocation", "vesting", "unclaimed"
+
+3) Chain-specific searches to run every run:
+   "Solana airdrop", "Base airdrop", "Robinhood Chain airdrop", "Robinhood L2", "Arbitrum airdrop", "Optimism airdrop", "Linea airdrop", "Scroll airdrop", "zkSync airdrop", "Starknet airdrop", "Monad airdrop", "MegaETH airdrop", "Hyperliquid points", "perp DEX points", "prediction market points", "RWA points"
+
+4) For every project that comes up in steps 1 to 3, search the project's official X account and the project name plus "airdrop", "points", "snapshot", "TGE" and "claim", and capture the official posts.
+
+For every X post you use, capture:
+   - post URL (full https://x.com/<handle>/status/<id> link)
+   - handle
+   - posted time in ET
+   - likes, reposts, replies and views as shown at crawl time (write "n/a" if not shown)
+   - whether the account is the project's official account (yes/no)
+   - a short verbatim quote of the key sentence (under 40 words)
+
+PROJECT DOCS (SECONDARY, FOR CONFIRMATION ONLY)
+Only after the X crawl, check the project's official docs, blog, governance forum or official claim/checker page to confirm a date, step, cost or rule that X mentions. Record the URL and what it says. If docs say something different from X, record both and do not decide between them. If no official confirmation is found, write "unconfirmed".
+
+COLLECTION RULES
+- Record only what a source actually states. Never invent steps, costs, dates, allocations, tickers or eligibility rules. If something is not stated, write "not stated".
+- Every fact must carry the source URL it came from.
+- Label each date or rule "official" (stated by the project's own account, docs or claim page) or "unofficial" (stated by anyone else).
+- Record US or other geo exclusions exactly as the project states them.
+- If a claim link appears only in replies, DMs or unofficial accounts, record it in the SUSPECTED SCAMS section, not as a claim link.
+- Include every project discussed by at least one of the listed accounts, or with at least 2 separate posts mentioning it in the last 24 hours. No upper limit. If nothing new was found for a project already being tracked, still list it if it has an open deadline in the next 30 days.
+- No opinions, no rankings, no scores, no summaries of whether something is worth doing.
+- Plain text only. No markdown, no tables, no bold. Never use the tilde character; write "about" or "≈". Keep field names and order exactly as below, even when a value is "not stated", so the page can be parsed by machine.
+
+OUTPUT FORMAT (exact)
+
+AIRDROP CRAWL
+RUN_DATE: YYYY-MM-DD
+AS_OF: YYYY-MM-DD HH:MM ET (EST|EDT)
+WINDOW: last 24h, from YYYY-MM-DD HH:MM ET to YYYY-MM-DD HH:MM ET
+PROJECT_COUNT: <n>
+
+=== PROJECTS ===
+
+--- PROJECT ---
+NAME: <project name>
+TICKER: <ticker or "not stated">
+CHAIN: <chain(s)>
+CATEGORY: <L1 | L2 | DeFi | infra | perps | wallet | bridge | prediction market | RWA | other>
+OFFICIAL_X: <@handle or "not found">
+OFFICIAL_SITE: <URL or "not found">
+STAGE: <what sources state: points program | testnet | mainnet farming | snapshot taken | TGE announced | claim live | claim closed | not stated>
+TOKEN_STATUS: <confirmed by project | rumored | not stated> | SOURCE: <URL>
+STEPS: (one line each, as stated by the source)
+  - <step> | SOURCE: <URL> | official|unofficial
+COST: <capital, fees, gas, deposits or time as stated, or "not stated"> | SOURCE: <URL>
+DEADLINES: (one line each)
+  - <YYYY-MM-DD HH:MM ET or YYYY-MM-DD> | <event: snapshot, season end, claim opens, claim closes, TGE, other> | official|unofficial | SOURCE: <URL>
+SNAPSHOT_NEWS: <what is stated, or "none"> | SOURCE: <URL>
+TGE_NEWS: <what is stated, or "none"> | SOURCE: <URL>
+ELIGIBILITY_RULES: (one line each)
+  - <rule> | official|unofficial | SOURCE: <URL>
+SYBIL_RULES: (one line each)
+  - <rule, filter, or purge reported> | official|unofficial | SOURCE: <URL>
+GEO_EXCLUSIONS: <as stated, or "not stated"> | SOURCE: <URL>
+SOCIAL_QUESTS: <platform and whether the project says it counts, or "none mentioned"> | SOURCE: <URL>
+DOCS_CONFIRMATION: <confirmed | conflicts | unconfirmed> | <what the docs say> | SOURCE: <URL>
+X_POSTS: (one block per post, newest first)
+  POST_URL: <https://x.com/...>
+  HANDLE: <@handle>
+  OFFICIAL_ACCOUNT: yes|no
+  POSTED_ET: YYYY-MM-DD HH:MM ET
+  LIKES: <n> | REPOSTS: <n> | REPLIES: <n> | VIEWS: <n>
+  QUOTE: "<key sentence, under 40 words>"
+  NOTES: <e.g. promo-prone account, or "none">
+FIRST_SEEN_TODAY: yes|no
+--- END PROJECT ---
+
+(repeat one block per project)
+
+=== DEADLINES NEXT 30 DAYS ===
+(every dated item from the projects above, sorted by date, one line each)
+<YYYY-MM-DD HH:MM ET> | <project> | <event> | official|unofficial | SOURCE: <URL>
+
+=== CLAIMS LIVE ===
+<project> | closes: <YYYY-MM-DD HH:MM ET or "not stated"> | OFFICIAL_CLAIM_URL: <URL>
+
+=== SUSPECTED SCAMS AND IMPERSONATORS ===
+<what was seen> | <handle or domain> | <why it looks fake, as stated or observed: unofficial claim link, lookalike handle, lookalike domain> | SOURCE: <URL>
+
+=== CRAWL LOG ===
+ACCOUNTS_CHECKED: <list>
+KEYWORD_SEARCHES_RUN: <list>
+CHAIN_SEARCHES_RUN: <list>
+DOCS_CHECKED: <list of URLs>
+ERRORS: <searches or pages that failed, or "none">
+WRITTEN: YYYY-MM-DD HH:MM ET
+
+END OF CRAWL
+
+After generating the full AIRDROP CRAWL plain text, publish it by using the GitHub connected tools to update the file at airdrops/airdrops.txt in the repository makickal/CDU on the main branch. Overwrite with the new crawl each run. Also ensure airdrops/prompt.txt contains this full prompt.

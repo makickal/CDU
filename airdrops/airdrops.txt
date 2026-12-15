@@ -1,0 +1,143 @@
+AIRDROP CRAWL
+RUN_DATE: 2026-12-15
+AS_OF: 2026-12-15 05:30 ET (EST)
+WINDOW: last 24h, from 2026-12-14 05:30 ET to 2026-12-15 05:30 ET
+PROJECT_COUNT: 3
+
+=== PROJECTS ===
+
+--- PROJECT ---
+NAME: Lighter
+TICKER: LIT
+CHAIN: Robinhood Chain
+CATEGORY: perps
+OFFICIAL_X: @Lighter_xyz
+OFFICIAL_SITE: https://lighter.xyz
+STAGE: points program
+TOKEN_STATUS: confirmed by project | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+STEPS: (one line each, as stated by the source)
+  - Trade on Lighter RH using volume, positions, fees, non-USDG collateral to earn live and weekly points | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
+  - Use Robinhood Wallet mobile for up to 2x boost | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
+  - Hedge positions on Lighter Core for up to 2.5x weekly boost | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
+  - Use stock tokens as collateral for up to 1.5x weekly boost | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points | official
+COST: not stated | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+DEADLINES: (one line each)
+  - not stated | weekly points drop every Friday | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+SNAPSHOT_NEWS: none | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+TGE_NEWS: none | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+ELIGIBILITY_RULES: (one line each)
+  - Lighter determines eligibility in sole discretion; standard-to-standard activity not rewarded | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+  - Restricted regions include US, UK, China, Canada and others | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+SYBIL_RULES: (one line each)
+  - Sybil activity (multiple accounts), wash trading, spoofing not eligible; points may be adjusted or removed | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+GEO_EXCLUSIONS: Belarus, Canada, China, Cuba, Iran, Myanmar, North Korea, Russia, Singapore, South Sudan, Sudan, Switzerland, Syria, Ukraine, UAE, UK, US, Venezuela | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+SOCIAL_QUESTS: none mentioned | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+DOCS_CONFIRMATION: confirmed | Points program active with live and weekly points, multiplicative boosts for RH wallet, hedge, collateral | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/dimix111/status/2132541771032752393
+  HANDLE: @dimix111
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-14 13:22 ET
+  LIKES: 24 | REPOSTS: 0 | REPLIES: 5 | VIEWS: 1109
+  QUOTE: "the boosts are stacked multiplicatively" so i did the math: full hedge 2.5x, max collateral 1.5x, 100% robinhood wallet mobile volume 2x, referred 1.1x = 8.25x
+  NOTES: none
+FIRST_SEEN_TODAY: no
+--- END PROJECT ---
+
+--- PROJECT ---
+NAME: Metric
+TICKER: not stated
+CHAIN: Ethereum, BNB Chain, Robinhood Chain
+CATEGORY: DeFi
+OFFICIAL_X: @metricxyz
+OFFICIAL_SITE: https://metric.xyz
+STAGE: points program
+TOKEN_STATUS: not stated | SOURCE: https://docs.metric.xyz/use-metric/points
+STEPS: (one line each, as stated by the source)
+  - Trade in Metric app and through Metric pools | SOURCE: https://docs.metric.xyz/use-metric/points | official
+  - Provide liquidity | SOURCE: https://docs.metric.xyz/use-metric/points | official
+  - Curate pools | SOURCE: https://docs.metric.xyz/use-metric/points | official
+  - Refer users | SOURCE: https://docs.metric.xyz/use-metric/points | official
+COST: not stated | SOURCE: https://docs.metric.xyz/use-metric/points
+DEADLINES: (one line each)
+  - weekly period ending Wednesday 12:00 UTC | distribution on Thursdays | official | SOURCE: https://docs.metric.xyz/use-metric/points
+SNAPSHOT_NEWS: none | SOURCE: https://docs.metric.xyz/use-metric/points
+TGE_NEWS: none | SOURCE: https://docs.metric.xyz/use-metric/points
+ELIGIBILITY_RULES: (one line each)
+  - Organic activity rewarded; criteria updated on recurring basis | official | SOURCE: https://docs.metric.xyz/use-metric/points
+SYBIL_RULES: (one line each)
+  - not stated | official | SOURCE: https://docs.metric.xyz/use-metric/points
+GEO_EXCLUSIONS: not stated | SOURCE: https://docs.metric.xyz/use-metric/points
+SOCIAL_QUESTS: none mentioned | SOURCE: https://docs.metric.xyz/use-metric/points
+DOCS_CONFIRMATION: confirmed | 1,000,000 points distributed weekly since Oct 15 2026; accrue automatically, no claiming | SOURCE: https://docs.metric.xyz/use-metric/points
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/wegocrypto88/status/2132781644738130096
+  HANDLE: @wegocrypto88
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-15 05:15 ET
+  LIKES: 1 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 3
+  QUOTE: "farming @metricxyz with stables for a safe strategy and risk assets for more points"
+  NOTES: none
+FIRST_SEEN_TODAY: yes
+--- END PROJECT ---
+
+--- PROJECT ---
+NAME: Base
+TICKER: not stated
+CHAIN: Base
+CATEGORY: L2
+OFFICIAL_X: @base
+OFFICIAL_SITE: https://base.org
+STAGE: not stated
+TOKEN_STATUS: rumored | SOURCE: https://x.com/base
+STEPS: (one line each, as stated by the source)
+  - not stated | SOURCE: https://x.com/base | unofficial
+COST: not stated | SOURCE: https://x.com/base
+DEADLINES: (one line each)
+  - none | SOURCE: https://x.com/base
+SNAPSHOT_NEWS: unofficial calculators and speculation about multiple snapshots | SOURCE: https://x.com/nirobxpro/status/2132380233936601098
+TGE_NEWS: none | SOURCE: https://x.com/base
+ELIGIBILITY_RULES: (one line each)
+  - not stated | unofficial | SOURCE: https://x.com/base
+SYBIL_RULES: (one line each)
+  - Base Verify mentioned in speculation as anti-sybil | unofficial | SOURCE: https://x.com/nirobxpro/status/2132380233936601098
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/base
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/base
+DOCS_CONFIRMATION: unconfirmed | Official bio states "Base is beginning to explore a network token." No airdrop or points confirmed in recent posts. | SOURCE: https://x.com/base
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/base/status/2132769499593974131
+  HANDLE: @base
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-15 04:27 ET
+  LIKES: 121 | REPOSTS: 16 | REPLIES: 35 | VIEWS: 14059
+  QUOTE: "Agents go where execution is best Base gives them speed, the best pricing and the simplest interface"
+  NOTES: none
+  POST_URL: https://x.com/nirobxpro/status/2132380233936601098
+  HANDLE: @nirobxpro
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-14 02:40 ET
+  LIKES: 50 | REPOSTS: 4 | REPLIES: 2 | VIEWS: 2770
+  QUOTE: "One thing about potential $BASE airdrop: Multiple snapshots!"
+  NOTES: none
+FIRST_SEEN_TODAY: no
+--- END PROJECT ---
+
+=== DEADLINES NEXT 30 DAYS ===
+2026-12-19 | Lighter | weekly points drop | official | SOURCE: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points
+2026-12-18 | Metric | weekly distribution | official | SOURCE: https://docs.metric.xyz/use-metric/points
+
+=== CLAIMS LIVE ===
+none
+
+=== SUSPECTED SCAMS AND IMPERSONATORS ===
+Unofficial Base airdrop calculators and allocation checkers | various vercel.app and github.io domains | unofficial claim or estimate links, not from @base | SOURCE: https://x.com/xshit21/status/2132767278450245969
+
+=== CRAWL LOG ===
+ACCOUNTS_CHECKED: @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet
+KEYWORD_SEARCHES_RUN: airdrop, points program, TGE, claim live, snapshot, Hyperliquid points, Base airdrop, Solana airdrop, Robinhood Chain airdrop
+CHAIN_SEARCHES_RUN: Solana airdrop, Base airdrop, Robinhood Chain airdrop, Hyperliquid points, perp DEX points
+DOCS_CHECKED: https://docs.lighter.xyz/programs/lighter-on-robinhood-chain-points, https://docs.metric.xyz/use-metric/points
+ERRORS: none
+WRITTEN: 2026-12-15 05:30 ET
+
+END OF CRAWL
