@@ -1,98 +1,71 @@
 MEME TRENCHES X CRAWL
 DATE: 2026-12-15
-RUN_TIME: 2026-12-15 05:35 ET
-WINDOW: 2026-12-14 05:35 ET to 2026-12-15 05:35 ET
-TOKEN_COUNT: 5
-POST_COUNT: 18
+RUN_TIME: 2026-12-15 09:48 ET
+WINDOW: 2026-12-14 09:48 ET to 2026-12-15 09:48 ET
+TOKEN_COUNT: 4
+POST_COUNT: 12
 
 === TOKENS ===
 
 --- TOKEN ---
-TICKER: POOL
-NAME: Pool
+TICKER: HAMX
+NAME: HAMX VIP
 CHAIN: Solana
-CA: HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump
+CA: 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-15 05:21 ET
-DISTINCT_ACCOUNTS: 6
+FIRST_SEEN_IN_WINDOW: 2026-12-15 09:39 ET
+DISTINCT_ACCOUNTS: 2
 WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 5
-HOOK_AS_DESCRIBED: Engine on pump.fun using creator fees to buyback & burn then lock LP on PumpSwap (@fsa2z)
+TOTAL_POSTS_CAPTURED: 4
+HOOK_AS_DESCRIBED: HAMX VIP live on PumpSwap at 10k mcap, second chance after original HAMX to 1M (@Theblackbullxxx)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $19.8K | @fsa2z | https://x.com/fsa2z/status/2132785768074776682
-REPORTED_LIQUIDITY: $7.39K | @AiSolanaKols | https://x.com/AiSolanaKols/status/2132785031450153152
-REPORTED_HOLDERS: 374 | @AiSolanaKols | https://x.com/AiSolanaKols/status/2132785031450153152
-REPORTED_OTHER_STATS: Top10 20.1% Sniper 1.5% Bot 49.9% | @AiSolanaKols | https://x.com/AiSolanaKols/status/2132785031450153152
-DEXSCREENER: https://dexscreener.com/solana/HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump | mcap $20K | liq $8.2K | 24h vol $14K | pair age 2m | checked 05:35 ET
-REPORTED_RED_FLAG_CLAIMS:
-- half the creator fee still goes to the dev, linked GitHub not the project's | @fsa2z | https://x.com/fsa2z/status/2132785768074776682 | 2026-12-15 05:32 ET
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/fsa2z/status/2132785768074776682 | @fsa2z | followers 55 | 2026-12-15 05:32 ET | likes 0 reposts 0 replies 0 quotes 0 views 6 | "POOL is an engine on pump.fun it uses creator fees to buyback & burn before graduation, then continuously adds and permanently locks LP on PumpSwap"
-- https://x.com/AiSolanaKols/status/2132785031450153152 | @AiSolanaKols | followers n/a | 2026-12-15 05:29 ET | likes 1 reposts 0 replies 0 quotes 0 views 53 | "WALLET FLOW CHECK | $POOL CA: HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump Pump Fun Migrated Liq: $7.39K | Holders: 374"
-- https://x.com/MemeLaunchups/status/2132786274197241987 | @MemeLaunchups | followers n/a | 2026-12-15 05:34 ET | likes 2 reposts 0 replies 0 quotes 0 views 66 | "BIG MOVE ON $Pool $3.0K MC ENTRY → $17K MC EXIT 5.6X RUN"
-- https://x.com/Kim_chi056/status/2132786263312765170 | @Kim_chi056 | followers n/a | 2026-12-15 05:34 ET | likes 0 reposts 0 replies 0 quotes 0 views 11 | "2x gain on $POOL HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump"
-- https://x.com/Dex_creator1/status/2132785941597364234 | @Dex_creator1 | followers n/a | 2026-12-15 05:32 ET | likes 0 reposts 0 replies 0 quotes 0 views 11 | "9.5x up from my calls on $Pool"
-
---- TOKEN ---
-TICKER: SWAG
-NAME: Swag Coin
-CHAIN: Solana
-CA: FJ58WAjVPcBKTFirhniwCB9cWNfS1qxQAnDdKjppump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-15 05:28 ET
-DISTINCT_ACCOUNTS: 4
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: Pump Fun Migrated Solana meme with scanner alerts (@SolanaMemesScan)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
-REPORTED_LIQUIDITY: $12.1K | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2132784786242691462
-REPORTED_HOLDERS: 323 | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2132784786242691462
-REPORTED_OTHER_STATS: Sniper 0.5% Bot 80.4% Top10 11.8% | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2132784786242691462
-DEXSCREENER: https://dexscreener.com/solana/FJ58WAjVPcBKTFirhniwCB9cWNfS1qxQAnDdKjppump | mcap $81K | liq $17K | 24h vol $448K | pair age 10m | checked 05:35 ET
+REPORTED_MCAP: $10K | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2132847908500156850
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: Live on PumpSwap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2132847908500156850
+DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/SolanaMemesScan/status/2132784786242691462 | @SolanaMemesScan | followers 4740 | 2026-12-15 05:28 ET | likes 0 reposts 0 replies 1 quotes 0 views 135 | "WALLET FLOW CHECK | $SWAG CA: FJ58WAjVPcBKTFirhniwCB9cWNfS1qxQAnDdKjppump Pump Fun Migrated Liq: $12.1K | Holders: 323"
-- https://x.com/Moonkey_gem/status/2132786754780295470 | @Moonkey_gem | followers n/a | 2026-12-15 05:36 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "4.6x from my call $SWAG CA; FJ58WAjVPcBKTFirhniwCB9cWNfS1qxQAnDdKjppump"
-- https://x.com/Dex_trader0/status/2132786731640627346 | @Dex_trader0 | followers n/a | 2026-12-15 05:35 ET | likes 0 reposts 0 replies 0 quotes 0 views 19 | "2.3x up from my calls on $SWAG"
+- https://x.com/Theblackbullxxx/status/2132847908500156850 | @Theblackbullxxx | followers n/a | 2026-12-15 09:39 ET | likes 20 reposts 20 replies 19 quotes 12 views 173 | "HAMX VIP ($HAMX) on Solana — LIVE NOW! CA: 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 Original HAMX hit $1M MCAP—now HAMX VIP is live at just $10K MCAP"
+- https://x.com/Theblackbullxxx/status/2132850237211623738 | @Theblackbullxxx | followers n/a | 2026-12-15 09:48 ET | likes 3 reposts 3 replies 3 quotes 0 views n/a | "I told you to buy $CARDS at 90k mcap ( it did 15x ) Now buy this Ca 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 HAMX VIP Only 10k marketcap"
+- https://x.com/Theblackbullxxx/status/2132850173122630003 | @Theblackbullxxx | followers n/a | 2026-12-15 09:48 ET | likes 7 reposts 5 replies 6 quotes 0 views n/a | "I told you to buy $Ban at 1m mcap ( it did 23x ) Now buy this Ca 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 HAMX VIP"
+- https://x.com/Theblackbullxxx/status/2132849804451422556 | @Theblackbullxxx | followers n/a | 2026-12-15 09:46 ET | likes 12 reposts 12 replies 12 quotes 0 views 54 | "I told you to buy $TROLL at 2m mcap ( it did 23x ) Now buy this Ca 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 HAMX VIP"
 
 --- TOKEN ---
-TICKER: HAMX
-NAME: HAMX CHAIN
+TICKER: LUCI
+NAME: not mentioned
 CHAIN: Solana
-CA: t1oS4aCmH8Kw3kW6LZEhcnWwD1vzJkgJBkoig4v4PxM
+CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-15 05:21 ET
-DISTINCT_ACCOUNTS: 3
+FIRST_SEEN_IN_WINDOW: 2026-12-15 08:38 ET
+DISTINCT_ACCOUNTS: 2
 WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 4
-HOOK_AS_DESCRIBED: first live animal memecoin going to space with satellite video streaming on Pump.fun (@speedyswimmerr)
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: Called at 15.4k, now 10.2x (@itsmeflow18)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: 10k marketcap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2132785346672808344
+REPORTED_MCAP: 15.4k entry | @itsmeflow18 | https://x.com/itsmeflow18/status/2132757204591858055
 REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: Live on PumpSwap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2132785346672808344
-DEXSCREENER: https://dexscreener.com/solana/t1oS4aCmH8Kw3kW6LZEhcnWwD1vzJkgJBkoig4v4PxM | mcap $10K | liq $20K | 24h vol $18 | pair age 1h | checked 05:35 ET
+REPORTED_OTHER_STATS: 10.2x from call | @itsmeflow18 | https://x.com/itsmeflow18/status/2132846853351981437
+DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
-- why is this $HamX token still sitting at a 230K market cap? Do you actually believe they sent a hamster into space? | @DataC58218 | https://x.com/DataC58218/status/2132786565524893737 | 2026-12-15 05:35 ET
+- none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/Theblackbullxxx/status/2132785346672808344 | @Theblackbullxxx | followers 184592 | 2026-12-15 05:30 ET | likes 12 reposts 11 replies 11 quotes 0 views 222 | "I told you to buy $SPX at 125k mcap ( it did 30x ) Now buy this Ca t1oS4aCmH8Kw3kW6LZEhcnWwD1vzJkgJBkoig4v4PxM HAMX CHAIN Only 10k marketcap"
-- https://x.com/speedyswimmerr/status/2132783995024797903 | @speedyswimmerr | followers n/a | 2026-12-15 05:25 ET | likes 6 reposts 6 replies 5 quotes 0 views 141 | "Most memecoins search for a narrative AFTER launch! $HAMX coin already has one ... NARRATIVE: Hamx - The first live animal memecoin going to space"
-- https://x.com/DataC58218/status/2132786565524893737 | @DataC58218 | followers n/a | 2026-12-15 05:35 ET | likes 0 reposts 0 replies 0 quotes 1 views 343 | "why is this $HamX token still sitting at a 230K market cap? Do you actually believe they sent a hamster into space?"
-- https://x.com/Theblackbullxxx/status/2132786304438128969 | @Theblackbullxxx | followers 184592 | 2026-12-15 05:34 ET | likes 9 reposts 9 replies 10 quotes 0 views 28 | "I told you to buy $CHUMP at 45k mcap ( it did 88x ) Now buy this Ca t1oS4aCmH8Kw3kW6LZEhcnWwD1vzJkgJBkoig4v4PxM HAMX CHAIN"
+- https://x.com/itsmeflow18/status/2132846853351981437 | @itsmeflow18 | followers n/a | 2026-12-15 09:34 ET | likes 0 reposts 0 replies 0 quotes 0 views 126 | "10.2x from my $LUCI call. Called early. Momentum went CRAZY. CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump"
+- https://x.com/itsmeflow18/status/2132757204591858055 | @itsmeflow18 | followers n/a | 2026-12-15 08:38 ET | likes 1 reposts 0 replies 0 quotes 1 views 363 | "15.4k to $LUCI CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump Keeping an eye on this one."
+- https://x.com/SolanaKols/status/2132849611547070601 | @SolanaKols | followers n/a | 2026-12-15 09:45 ET | likes 0 reposts 0 replies 0 quotes 0 views 2 | "@notdecu closed $LUCI Historical PnL: +238.27 USD (+118.26%) CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump"
 
 --- TOKEN ---
 TICKER: SPX
 NAME: SPX6900
 CHAIN: Solana
-CA: J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr
+CA: not found
 CATEGORY: mid-cap
-FIRST_SEEN_IN_WINDOW: 2026-12-14 15:17 ET
-DISTINCT_ACCOUNTS: 3
+FIRST_SEEN_IN_WINDOW: 2026-12-14 15:12 ET
+DISTINCT_ACCOUNTS: 2
 WATCHLIST_ACCOUNTS: @MustStopMurad
 TOTAL_POSTS_CAPTURED: 3
 HOOK_AS_DESCRIBED: biggest Crypto Movement of all time, SPX6900 thesis (@MustStopMurad)
@@ -106,54 +79,54 @@ REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/MustStopMurad/status/2132569519730160007 | @MustStopMurad | followers 722034 | 2026-12-14 15:12 ET | likes 719 reposts 148 replies 74 quotes 7 views 42610 | "By the time Normies, Haters, Cynics and Skeptics realize SPX6900 is “the play of the century”, its market capitalization will already be at >$250 Billion"
-- https://x.com/MustStopMurad/status/2132528202903949812 | @MustStopMurad | followers 722034 | 2026-12-14 12:28 ET | likes 1352 reposts 208 replies 155 quotes 19 views 50938 | "The Longer the Sideways, the Bigger the Parabola."
-- https://x.com/MustStopMurad/status/2132498001536958754 | @MustStopMurad | followers 722034 | 2026-12-14 10:28 ET | likes 757 reposts 152 replies 73 quotes 8 views 41742 | "They are beginning to understand look into SPX6900... it will become the biggest Movement in the History of Crypto."
+- https://x.com/MustStopMurad/status/2132569519730160007 | @MustStopMurad | followers 722034 | 2026-12-14 15:12 ET | likes 780 reposts 160 replies 78 quotes 7 views 46296 | "By the time Normies, Haters, Cynics and Skeptics realize SPX6900 is “the play of the century”, its market capitalization will already be at >$250 Billion"
+- https://x.com/MustStopMurad/status/2132528202903949812 | @MustStopMurad | followers 722034 | 2026-12-14 12:28 ET | likes 1430 reposts 219 replies 158 quotes 20 views 53860 | "The Longer the Sideways, the Bigger the Parabola."
+- https://x.com/MustStopMurad/status/2132498001536958754 | @MustStopMurad | followers 722034 | 2026-12-14 10:28 ET | likes 779 reposts 156 replies 74 quotes 8 views 43249 | "They are beginning to understand look into SPX6900... it will become the biggest Movement in the History of Crypto."
 
 --- TOKEN ---
-TICKER: MIAO
-NAME: CATS COIN
-CHAIN: Base
-CA: 0x9cad4C14277A5f8757a50766dab93810B8a7ac60
-CATEGORY: mid-cap
-FIRST_SEEN_IN_WINDOW: 2026-12-15 02:43 ET
+TICKER: Dogimus
+NAME: Dogimus
+CHAIN: Solana
+CA: Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-15 09:39 ET
 DISTINCT_ACCOUNTS: 1
 WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: OG Based Cat, 3 years old memecoin on Base reviving (@CatsCoinbase)
+HOOK_AS_DESCRIBED: NEW 100x CANDIDATE on Solana, Solme score 89/100 (@solme_bot)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: 36K+ | @CatsCoinbase | https://x.com/CatsCoinbase/status/2132743251774033951
-REPORTED_OTHER_STATS: over 2 years on Base | @CatsCoinbase | https://x.com/CatsCoinbase/status/2132743251774033951
+REPORTED_MCAP: 32.8K | @solme_bot | https://x.com/solme_bot/status/2132848139300114467
+REPORTED_LIQUIDITY: 11.0K | @solme_bot | https://x.com/solme_bot/status/2132848139300114467
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: Solme score: 89/100 | @solme_bot | https://x.com/solme_bot/status/2132848139300114467
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/CatsCoinbase/status/2132743251774033951 | @CatsCoinbase | followers n/a | 2026-12-15 02:43 ET | likes 3 reposts 0 replies 0 quotes 1 views 122 | "base memecoin reviving base season loading.. buy the 3 years old memecoin base:0x9cad4c14277a5f8757a50766dab93810b8a7ac60 at 2k today"
+- https://x.com/solme_bot/status/2132848139300114467 | @solme_bot | followers n/a | 2026-12-15 09:39 ET | likes 0 reposts 0 replies 0 quotes 0 views 29 | "NEW 100x CANDIDATE on #Solana Dogimus Solme score: 89/100 Market cap: 32.8K Liquidity: 11.0K CA: Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD"
 
 === WATCHLIST ACCOUNT ACTIVITY ===
-- @blknoiz06 | posts_in_window 5 | tokens_mentioned none
-- @MustStopMurad | posts_in_window 5 | tokens_mentioned SPX (J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr)
-- @a1lon9 | posts_in_window 5 | tokens_mentioned none
+- @blknoiz06 | posts_in_window 10 | tokens_mentioned none
+- @MustStopMurad | posts_in_window 10 | tokens_mentioned SPX (not found)
+- @a1lon9 | posts_in_window 10 | tokens_mentioned none
 - @Cupseyy | posts_in_window 0 | tokens_mentioned none
 - @SolJakey | posts_in_window 0 | tokens_mentioned none
-- @SalsaTekila | posts_in_window 8 | tokens_mentioned none
+- @SalsaTekila | posts_in_window 10 | tokens_mentioned none
 - @loomdart | posts_in_window 1 | tokens_mentioned none
-- @frankdegods | posts_in_window 1 | tokens_mentioned none
-- @notthreadguy | posts_in_window 6 | tokens_mentioned none
-- @orangie | posts_in_window 2 | tokens_mentioned none
-- @banditxbt | posts_in_window 1 | tokens_mentioned none
-- @0xSisyphus | posts_in_window 0 | tokens_mentioned none
-- @DegenerateNews | posts_in_window 4 | tokens_mentioned none
-- @CryptoGodJohn | posts_in_window 0 | tokens_mentioned none
+- @frankdegods | posts_in_window 6 | tokens_mentioned none
+- @notthreadguy | posts_in_window 10 | tokens_mentioned none
+- @orangie | posts_in_window 10 | tokens_mentioned none
+- @banditxbt | posts_in_window 10 | tokens_mentioned none
+- @0xSisyphus | posts_in_window 5 | tokens_mentioned none
+- @DegenerateNews | posts_in_window 5 | tokens_mentioned none
+- @CryptoGodJohn | posts_in_window 5 | tokens_mentioned none
 
 === TRENDING / NEWS ITEMS ===
 - none in window
 
 === CRAWL LOG ===
-SEARCHES_RUN: from:blknoiz06 since:2026-12-14, from:MustStopMurad since:2026-12-14, from:a1lon9 since:2026-12-14, from:Cupseyy since:2026-12-14, "pump.fun" OR "pump fun" (meme OR memecoin OR CA OR launch) since:2026-12-14, from:SolJakey OR from:SalsaTekila OR from:loomdart OR from:frankdegods since:2026-12-14, $SPX OR $SPX6900 since:2026-12-14, "robinhood chain" OR "robinhood l2" OR "robinhood meme" since:2026-12-14, HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump, t1oS4aCmH8Kw3kW6LZEhcnWwD1vzJkgJBkoig4v4PxM OR $HAMX, from:notthreadguy OR from:orangie OR from:banditxbt OR from:0xSisyphus since:2026-12-14, "base meme" OR "base memecoin" OR "uniswap base" OR aerodrome since:2026-12-14, FJ58WAjVPcBKTFirhniwCB9cWNfS1qxQAnDdKjppump OR $SWAG, (pump.fun OR "just launched" OR bonded OR migrated) (solana OR base) since:2026-12-14, $SPX6900 OR "SPX6900" since:2026-12-14, "SPX6900" CA OR "contract" OR address since:2026-12-14, from:DegenerateNews OR from:CryptoGodJohn since:2026-12-14, honeypot OR "dev sold" OR "LP pulled" OR rug (meme OR memecoin) since:2026-12-14, 4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump OR $SPCX OR SPCX6900, "base memecoin" OR "on base" (meme OR memecoin) CA: since:2026-12-14
+SEARCHES_RUN: from:blknoiz06 since:2026-12-14, from:MustStopMurad since:2026-12-14, from:a1lon9 since:2026-12-14, from:Cupseyy since:2026-12-14, from:SolJakey since:2026-12-14, from:SalsaTekila since:2026-12-14, from:loomdart since:2026-12-14, from:frankdegods since:2026-12-14, from:notthreadguy since:2026-12-14, from:orangie since:2026-12-14, from:banditxbt since:2026-12-14, from:0xSisyphus since:2026-12-14, from:DegenerateNews since:2026-12-14, from:CryptoGodJohn since:2026-12-14, "pump.fun" OR pumpfun since:2026-12-14, "solana meme" OR "sol meme" OR "base meme" since:2026-12-14, "new meme" OR memecoin OR "meme coin" since:2026-12-14, "CA:" OR "contract address" since:2026-12-14, "just launched" OR "stealth launch" OR bonded OR migrated since:2026-12-14, honeypot OR "rug" OR "scam token" OR "fake CA" since:2026-12-14, $SPX OR SPX6900 since:2026-12-14, "robinhood" meme OR "robinhood chain" OR "robinhood l2" since:2026-12-14, dexscreener OR raydium OR aerodrome since:2026-12-14, $POOL OR POOL since:2026-12-14, "100x" OR "1000x" meme OR solana since:2026-12-14, 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5, r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump, "SPX6900" since:2026-12-14, base memecoin OR "base meme" since:2026-12-14
 ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @Cupseyy, @SolJakey, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @orangie, @banditxbt, @0xSisyphus, @DegenerateNews, @CryptoGodJohn
-FAILED_OR_EMPTY: from:Cupseyy returned empty, from:SolJakey returned empty, from:0xSisyphus returned empty, from:CryptoGodJohn returned empty, many keyword searches returned off-topic or low-relevance results
+FAILED_OR_EMPTY: from:Cupseyy returned empty, from:SolJakey returned empty, many keyword searches returned off-topic or low-relevance results, SPX CA not found in window
 END_OF_REPORT
