@@ -1,182 +1,150 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-15
-run_time_et: 2026-12-15 09:49 ET
-window_et: 2026-12-14 09:00 ET to 2026-12-15 09:49 ET
-projects_count: 5
-posts_count: 12
+date_et: 2026-12-16
+run_time_et: 2026-12-16 09:47 ET
+window_et: 2026-12-15 09:00 ET to 2026-12-16 09:47 ET
+projects_count: 4
+posts_count: 7
 
 === PROJECTS ===
 
 --- PROJECT ---
-name: Goldie City
-handle: @GoldieCity
-chain: Ethereum
-category: infrastructure for tokenized gold issuance
-stage: testnet
-token_status: no token (issues none)
-newness_evidence: official post states live on Sepolia testnet and pre-mainnet acceptance testing
-discovered_via: keyword search for new protocol/infrastructure
-mentioned_by: @GoldieCity
-stated_figures: none
-official_links: https://goldie.city/docs/what-is-goldie-city
-dated_events: Ethereum mainnet launch upcoming
-POST:
-  post_url: https://x.com/GoldieCity/status/2132839952039682098
-  handle: @GoldieCity
-  time_et: 2026-12-15 09:07 ET
-  engagement: likes=0 reposts=0 replies=0 views=7
-  text: Goldie City is platform software qualified issuers use to issue their own gold-backed tokens. We issue no tokens. Goldie City is currently live on the Ethereum Sepolia testnet and in pre-mainnet acceptance testing. Ethereum mainnet launch is upcoming.
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: Mortise
-handle: @mortisevault
-chain: Robinhood Chain
-category: post-quantum modular vault for AI agents
-stage: devnet
-token_status: token listed ($MORTISE)
-newness_evidence: devnet activity and first transactions reported Dec 14
-discovered_via: Principia Research daily early projects post
-mentioned_by: @PrincipiaRes, @mortisevault
-stated_figures: none
-official_links: n/a
-dated_events: first devnet transactions Dec 14
-POST:
-  post_url: https://x.com/mortisevault/status/2132817340005843334
-  handle: @mortisevault
-  time_et: 2026-12-15 07:37 ET
-  engagement: likes=25 reposts=4 replies=4 views=408
-  text: The Mortise Chain roadmap runs from the specification to mainnet, and a stage closes only when all of its gate items pass. Stage 1, the devnet, is live. One of its gate items passed on 15 Dec. The spec requires the SLH-DSA verifier built into Mortise Chain to accept exactly the encoding that the SlhDsaVerifier contract live on Robinhood Chain accepts, and Stage 3 bridge releases are designed to be checked by that contract.
-  figures: none
-POST:
-  post_url: https://x.com/mortisevault/status/2132750678892171707
-  handle: @mortisevault
-  time_et: 2026-12-15 03:12 ET
-  engagement: likes=37 reposts=5 replies=6 views=1497
-  text: An AI agent signs all day from a key that stays online. When that key is ECDSA, every signature exposes the public key behind it. On the Mortise Chain devnet, an agent has now paid from a vault with its own post-quantum key, signed with SLH-DSA-SHA2-128f.
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: Plether
-handle: @plether_fi
-chain: Arbitrum
-category: perp DEX for dollar index
-stage: mainnet
-token_status: no token
-newness_evidence: went live on mainnet on Dec 10 with no token and no VC backing
-discovered_via: Principia Research daily early projects post
-mentioned_by: @PrincipiaRes, @plether_fi
-stated_figures: none
-official_links: n/a
-dated_events: mainnet Dec 10
-POST:
-  post_url: https://x.com/PrincipiaRes/status/2132820469464064341
-  handle: @PrincipiaRes
-  time_et: 2026-12-15 07:50 ET
-  engagement: likes=20 reposts=0 replies=6 views=1158
-  text: daily early projects. @plether_fi – Plether is a perp DEX on Arbitrum for trading the US dollar against a basket of six major currencies, settled in USDG. It went live on mainnet on Dec 10 with no token and no VC backing.
-  figures: none
-POST:
-  post_url: https://x.com/plether_fi/status/2132815439323345193
-  handle: @plether_fi
-  time_et: 2026-12-15 07:30 ET
-  engagement: likes=7 reposts=2 replies=0 views=229
-  text: UP NEXT: US producer prices report in 60 minutes. Expected: down 0.2% on the month. Last report: up 0.3%.
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: QMS Network
-handle: @QMSNetwork
-chain: n/a (new L1)
-category: post-quantum Layer-1 blockchain
-stage: testnet
-token_status: no token yet
-newness_evidence: Testnet 2 live, pre-seed backing from DWF Labs, no mainnet yet
-discovered_via: keyword and semantic search for new blockchain
-mentioned_by: @QMSNetwork, @Eli5defi
-stated_figures: raised $2.5M (third-party)
-official_links: n/a
-dated_events: Testnet 2 live
-POST:
-  post_url: https://x.com/QMSNetwork/status/2132823061191909539
-  handle: @QMSNetwork
-  time_et: 2026-12-15 08:00 ET
-  engagement: likes=172 reposts=32 replies=28 views=19829
-  text: [link to article on post-quantum design, hybrid signatures on Testnet 2, PoUW consensus]
-  figures: none
-POST:
-  post_url: https://x.com/9Xvenom/status/2132849747467858209
-  handle: @9Xvenom
-  time_et: 2026-12-15 09:46 ET
-  engagement: likes=1 reposts=0 replies=1 views=307
-  text: Deploy Smart Contract On QMS L1 Testnet. raised: $2.5M. You can now deploy normal Ethereum contracts on @QMSNetwork testnet.
-  figures: $2.5M
---- END PROJECT ---
-
---- PROJECT ---
-name: Void Swap
-handle: @VoidSwapApp
+name: Bonsol
+handle: @bonsol_labs
 chain: Solana
-category: post-quantum private swap
-stage: pre-launch / early
+category: privacy protocol with post-quantum encryption
+stage: pre-mainnet public beta
 token_status: no token mentioned
-newness_evidence: recent posts describing private swaps, bio as first post-quantum private swap
-discovered_via: daily early projects list
-mentioned_by: @ustyianskyi, @VoidSwapApp
+newness_evidence: official posts state mainnet public beta launching in the coming days; described as first privacy protocol on Solana with end-to-end post-quantum encryption
+discovered_via: keyword search for new protocol on Solana and Solana Hub list
+mentioned_by: @bonsol_labs, @SolanaHub_
 stated_figures: none
 official_links: n/a
-dated_events: none stated
+dated_events: mainnet public beta in the coming days
 POST:
-  post_url: https://x.com/VoidSwapApp/status/2132115489786560699
-  handle: @VoidSwapApp
-  time_et: 2026-12-13 09:08 ET
-  engagement: likes=18 reposts=3 replies=17 views=2467
-  text: Most swaps leave a line straight back to you. Ours don't.
+  post_url: https://x.com/bonsol_labs/status/2133210426959864254
+  handle: @bonsol_labs
+  time_et: 2026-12-16 09:39 ET
+  engagement: likes=0 reposts=0 replies=0 views=5
+  text: Appreciate the shoutout! 🫡 Small correction: credit for co-authoring SIMD-0759 goes to the legends at @blueshift. We're building the first privacy protocol on Solana with end-to-end post-quantum encryption, with our mainnet public beta launching in the coming days.
   figures: none
 POST:
-  post_url: https://x.com/ustyianskyi/status/2132770351629181231
-  handle: @ustyianskyi
-  time_et: 2026-12-15 04:30 ET
-  engagement: likes=42 reposts=2 replies=16 views=1416
-  text: daily early projects. @VoidSwapApp – post-quantum private swaps on Solana, leave no trail
+  post_url: https://x.com/bonsol_labs/status/2133210249947693419
+  handle: @bonsol_labs
+  time_et: 2026-12-16 09:38 ET
+  engagement: likes=1 reposts=0 replies=0 views=39
+  text: Building the first privacy protocol on Solana with end-to-end post-quantum encryption. Privacy built for the quantum era. Mainnet public beta in the coming days! 👀
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Enclaus
+handle: @EnclausPrivate
+chain: Robinhood Chain
+category: private smart contract security and work verification for AI agents
+stage: ecosystem opening / building
+token_status: no token mentioned
+newness_evidence: post opening ecosystem of projects using Enclaus checks; bio describes sealed and judged in Intel TDX enclave on Robinhood Chain
+discovered_via: keyword search for infrastructure on Robinhood Chain
+mentioned_by: @EnclausPrivate
+stated_figures: none
+official_links: https://enclaus.dev/ecosystem
+dated_events: ecosystem opened Dec 16
+POST:
+  post_url: https://x.com/EnclausPrivate/status/2133196697929236561
+  handle: @EnclausPrivate
+  time_et: 2026-12-16 08:45 ET
+  engagement: likes=13 reposts=5 replies=5 views=296
+  text: We're building toward the security layer of Robinhood Chain, and no single team builds that alone. So today we're opening https://enclaus.dev/ecosystem the projects that run Enclaus checks inside their own product, where their users see them. The first two: @AuspexAgent keeps records with sources for Robinhood Chain tokens. Every project token in BitGo's Robinhood Chain registry gets an Enclaus contract check once a day, shown next to its signs. @PrivateOmen posts trading calls on Robinhood Chain stock tokens, every one counted on a public record. Tokens that aren't stock tokens get an Enclaus contract check before they go on it. If your agent or app checks contracts with Enclaus, through the MCP server, the SDK, the x402 scan API or a free scan by address, ask to be listed:
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Meridian
+handle: @Meridian_Fi
+chain: Arc
+category: payment and treasury app
+stage: testnet
+token_status: no token mentioned
+newness_evidence: described in daily early projects as running on Arc testnet with mainnet coming soon; posts about test donations and receipts on Arc testnet
+discovered_via: Principia Research daily early projects post
+mentioned_by: @PrincipiaRes, @Meridian_Fi
+stated_figures: none
+official_links: n/a
+dated_events: testnet active, mainnet soon
+POST:
+  post_url: https://x.com/PrincipiaRes/status/2133189148312060226
+  handle: @PrincipiaRes
+  time_et: 2026-12-16 08:15 ET
+  engagement: likes=11 reposts=1 replies=2 views=511
+  text: daily early projects ◼️ @Meridian_Fi – Meridian is a payment and treasury app on Arc where idle USDC earns Treasury yield through Circle's USYC and payroll streams by the second. It runs on Arc testnet now, and the team says mainnet is coming soon.
+  figures: none
+POST:
+  post_url: https://x.com/Meridian_Fi/status/2132869567919632718
+  handle: @Meridian_Fi
+  time_et: 2026-12-15 11:05 ET
+  engagement: likes=2 reposts=2 replies=0 views=57
+  text: A receipt you have to take on trust is a thank-you note. This one is read from @arc : the sender, the contract, the amount and the block. Anyone can check all four. No fee on donations. Arc testnet, test donations only.
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: MultiHopper
+handle: @Multihopper
+chain: Solana, BNB Chain
+category: non-custodial privacy routing layer
+stage: live
+token_status: no token (explicitly stated)
+newness_evidence: bio and posts state no token; went live on BNB Chain Dec 15 and Solana; team confirms no token
+discovered_via: Principia Research daily early projects post
+mentioned_by: @PrincipiaRes, @Multihopper, @kujcrypto
+stated_figures: none
+official_links: n/a
+dated_events: live on BNB Chain Dec 15, Solana
+POST:
+  post_url: https://x.com/Multihopper/status/2133205597902270553
+  handle: @Multihopper
+  time_et: 2026-12-16 09:20 ET
+  engagement: likes=2 reposts=1 replies=0 views=61
+  text: Thank you @PrincipiaRes for featuring MultiHopper in today's daily early projects. Their summary gets it right. MultiHopper is a non-custodial routing layer that splits each transfer across several hops to keep wallet activity private, with compliance screening built in. Now live on @BNBCHAIN and @solana, every transfer stays isolated and is never commingled.
+  figures: none
+POST:
+  post_url: https://x.com/PrincipiaRes/status/2133189148312060226
+  handle: @PrincipiaRes
+  time_et: 2026-12-16 08:15 ET
+  engagement: likes=11 reposts=1 replies=2 views=511
+  text: daily early projects ◼️ @Multihopper – MultiHopper is a non-custodial routing layer that splits a transfer across several hops to keep wallet activity private, with compliance screening built in. It went live on BNB Chain on Dec 15, and the team says it has no token.
+  figures: none
+POST:
+  post_url: https://x.com/Multihopper/status/2132777724338979181
+  handle: @Multihopper
+  time_et: 2026-12-15 05:00 ET
+  engagement: likes=14 reposts=3 replies=1 views=686
+  text: MultiHopper is now live on @BNBCHAIN. We're bringing programmable, non-custodial privacy infrastructure to onchain finance, enabling users, businesses and developers to move digital assets privately with integrated compliance screening. BNB Chain's low transaction costs, high speed and growing ecosystem make it a natural fit for private payments, settlement, treasury operations, DeFi, tokenized assets and agentic finance. A major step towards making compliant onchain privacy accessible at scale.
   figures: none
 --- END PROJECT ---
 
 === ACCOUNT LOG ===
-@PrincipiaRes: mentioned multiple early projects
-@ustyianskyi: mentioned VoidSwapApp and others
-@GoldieCity: Goldie City
-@QMSNetwork: QMS Network
-@mortisevault: Mortise
-@plether_fi: Plether
-@VoidSwapApp: Void Swap
-@trybrace: no posts returned in searches
+@PrincipiaRes: daily early projects post mentioning MultiHopper and Meridian
+@ustyianskyi: searched, no new early projects post in window
+@ahmedrazaeth: early projects list from Dec 15
+@bonsol_labs: official posts on privacy protocol
+@EnclausPrivate: official post opening ecosystem
+@Multihopper: official posts confirming live and no token
+@Meridian_Fi: official posts on Arc testnet
 
 === SEARCH LOG ===
-("just launched" OR "launching today" OR "TGE") (solana OR ethereum OR "robinhood chain") -memecoin Latest: several, mostly excluded
-("new protocol" OR "new app" OR "infrastructure") (solana OR "robinhood") Latest: several
-("testnet" OR "mainnet soon" OR "no token") (protocol OR app) (solana OR ethereum OR "robinhood chain") Latest: several
-("launched" OR "live") ("protocol" OR "infrastructure") solana Latest: several
-semantic: new early crypto protocol or infrastructure with no token on Solana or Robinhood Chain: Principia and Nazar daily lists
-from:GoldieCity, from:QMSNetwork, from:VoidSwapApp, from:mortisevault, from:plether_fi: official posts retrieved
+("just launched" OR "launching today" OR "TGE") (solana OR ethereum OR "robinhood chain") -memecoin Latest: several excluded as established or memecoin
+("new protocol" OR "new app" OR "infrastructure") (solana OR "robinhood") Latest: Bonsol, Enclaus found
+("no token" OR "testnet") (protocol OR app) (solana OR ethereum OR "robinhood") Latest: various
+semantic: new early crypto protocol or infrastructure with no token on Solana or Robinhood Chain: daily lists and Bonsol
+from:PrincipiaRes, from:ustyianskyi, from:ahmedrazaeth, from:bonsol_labs, from:Multihopper, from:EnclausPrivate, from:Meridian_Fi: posts retrieved
 
 === CRAWL NOTES ===
 excluded_uncertain:
-Ordihood / ORDISOL - inscriptions on Solana with pump token, treated as NFT/inscription or memecoin adjacent
-Aivon Network - mobile mining with token, referral, potential points/mining guide exclusion
-Frontier Finance - relaunch of existing $FRNT on Robinhood Chain, established product move
-QwaddlePad - NFT marketplace with Genesis collection mint, NFT exclusion
-Tired.Fun - opinion market but Genesis collection mint, NFT exclusion
-Hegemonprotocol - privacy coin mainnet soon, but coin implies token trading soon, borderline
-FairPropXYZ - has FAIR tokens for staking
-Use_Strike - token still to come, but live product
-Outrun_market - invite-only, limited details
-VidiChain - new chain mainnet soon, no token, but chain subject borderline
+Sol Kingdom - GameFi, no token but game exclusion
+OpportunityDeFi - has points program and $OPP airdrop, airdrop exclusion
+Various memecoins, NFTs, established products, chains as subjects
+Today in DeFi revenue trading app - insufficient details on specific project name/handle in window posts
 access_issues:
-Some official accounts returned limited or no posts in Latest searches
-Engagement and views as captured at search time
-Some posts truncated or article links not fully expanded
+Some posts truncated in tool results; engagement and views as returned at search time
 === END ===
