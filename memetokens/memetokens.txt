@@ -1,76 +1,97 @@
 MEME TRENCHES X CRAWL
-DATE: 2026-12-15
-RUN_TIME: 2026-12-15 09:48 ET
-WINDOW: 2026-12-14 09:48 ET to 2026-12-15 09:48 ET
-TOKEN_COUNT: 4
-POST_COUNT: 12
+DATE: 2026-12-16
+RUN_TIME: 2026-12-16 09:46 ET
+WINDOW: 2026-12-15 09:46 ET to 2026-12-16 09:46 ET
+TOKEN_COUNT: 5
+POST_COUNT: 10
 
 === TOKENS ===
 
 --- TOKEN ---
+TICKER: DMR
+NAME: DeadManRolln
+CHAIN: Solana
+CA: 63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-16 09:46 ET
+DISTINCT_ACCOUNTS: 2
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: First Neuralink powered coin. Zach has ALS and is Neuralink's 22nd implant patient. He made a pump.fun account with no hands and launched a coin with his brain then livestreamed it. Day one about 8500 traders about $6.4M volume mcap around $1M (@quatrozerodub)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: around $1M | @quatrozerodub | https://x.com/quatrozerodub/status/2133212048935055425
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: about 8500 traders about $6.4M volume | @quatrozerodub | https://x.com/quatrozerodub/status/2133212048935055425
+DEXSCREENER: https://dexscreener.com/solana/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump | mcap about $1.0M | liq about $77K | 24h vol about $5.3M | pair age 16h | checked 09:46 ET
+REPORTED_RED_FLAG_CLAIMS:
+- 1 day old volume about 6x the mcap that's flippers not holders neuralink-themed coins have been scams before (SLINK hit $80M then -95%) make sure the contract is the one his own account posted at $1M one wallet can move it 50% | @quatrozerodub | https://x.com/quatrozerodub/status/2133212048935055425 | 2026-12-16 09:46 ET
+SAME_NAME_COPIES_SEEN: CFXC6sHMhm438LN2XtaGwNrZ2UEW7SSrEp4PJkm4awa7
+POSTS:
+- https://x.com/quatrozerodub/status/2133212048935055425 | @quatrozerodub | followers n/a | 2026-12-16 09:46 ET | likes 0 reposts 0 replies 0 quotes 0 views 1 | "$DMR is the most interesting coin on solana right now and it's not close. zach has ALS and is neuralink's 22nd implant patient. yesterday he made a https://pump.fun account with no hands and launched a coin with his brain. then livestreamed it for hours. day one: ~8,500 traders, the most of any memecoin, ~$6.4M volume. mcap around $1M."
+- https://x.com/whalewatchalert/status/2133212244393529743 | @whalewatchalert | followers n/a | 2026-12-16 09:46 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "New Pair: KOL RookieXBT just bought $3.97K of $DMR at $812.58K MC"
+
+--- TOKEN ---
 TICKER: HAMX
-NAME: HAMX VIP
+NAME: HAMX
 CHAIN: Solana
-CA: 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-15 09:39 ET
+CA: Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump
+CATEGORY: new mid-cap
+FIRST_SEEN_IN_WINDOW: 2026-12-16 09:36 ET
 DISTINCT_ACCOUNTS: 2
 WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 4
-HOOK_AS_DESCRIBED: HAMX VIP live on PumpSwap at 10k mcap, second chance after original HAMX to 1M (@Theblackbullxxx)
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: Small creature. Big missions. The future is beyond Earth. High-Altitude Live Streaming. Cupsey smashed 2510 SOL about $141K on it shortly after launch (@Baofu37)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $10K | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2132847908500156850
-REPORTED_LIQUIDITY: not mentioned
+REPORTED_MCAP: not mentioned
+REPORTED_LIQUIDITY: pool only 251 SOL at launch | @Baofu37 | https://x.com/Baofu37/status/2133198090236490123
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: Live on PumpSwap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2132847908500156850
-DEXSCREENER: not checked
+REPORTED_OTHER_STATS: Cupsey bought 2510 SOL about $141K pool was 251 SOL he took 92% of tokens price to 13x then bots sold | @Baofu37 | https://x.com/Baofu37/status/2133198090236490123
+DEXSCREENER: https://dexscreener.com/solana/Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump | mcap $51K | liq $17K | 24h vol $559K | pair age 1d 11h | checked 09:46 ET
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/Theblackbullxxx/status/2132847908500156850 | @Theblackbullxxx | followers n/a | 2026-12-15 09:39 ET | likes 20 reposts 20 replies 19 quotes 12 views 173 | "HAMX VIP ($HAMX) on Solana — LIVE NOW! CA: 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 Original HAMX hit $1M MCAP—now HAMX VIP is live at just $10K MCAP"
-- https://x.com/Theblackbullxxx/status/2132850237211623738 | @Theblackbullxxx | followers n/a | 2026-12-15 09:48 ET | likes 3 reposts 3 replies 3 quotes 0 views n/a | "I told you to buy $CARDS at 90k mcap ( it did 15x ) Now buy this Ca 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 HAMX VIP Only 10k marketcap"
-- https://x.com/Theblackbullxxx/status/2132850173122630003 | @Theblackbullxxx | followers n/a | 2026-12-15 09:48 ET | likes 7 reposts 5 replies 6 quotes 0 views n/a | "I told you to buy $Ban at 1m mcap ( it did 23x ) Now buy this Ca 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 HAMX VIP"
-- https://x.com/Theblackbullxxx/status/2132849804451422556 | @Theblackbullxxx | followers n/a | 2026-12-15 09:46 ET | likes 12 reposts 12 replies 12 quotes 0 views 54 | "I told you to buy $TROLL at 2m mcap ( it did 23x ) Now buy this Ca 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5 HAMX VIP"
+- https://x.com/Baofu37/status/2133198090236490123 | @Baofu37 | followers n/a | 2026-12-16 08:50 ET | likes 0 reposts 0 replies 0 quotes 0 views 46 | "Last night Cupsey on $HAMX smashed 2,510 SOL about $141,000. Same block a bot with $345 swapped nearly $28,000. He lost $121,410 in 76 seconds."
+- https://x.com/Gravonal_Lens/status/2133209758333370678 | @Gravonal_Lens | followers n/a | 2026-12-16 09:36 ET | likes 0 reposts 0 replies 0 quotes 0 views 4 | "cast a vote and get tokens $HAMX CA: Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump"
 
 --- TOKEN ---
-TICKER: LUCI
+TICKER: TITS
+NAME: Temporally Informed Tissue Sim
+CHAIN: Solana
+CA: BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-16 09:45 ET
+DISTINCT_ACCOUNTS: 2
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: Temporally Informed Tissue Simulation. Real-time neural physics model to predict how soft tissue deforms, rebounds, and settles. Called early then 6.22x (@Alpha_Grinder_)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: not mentioned
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: 6.22X from call | @Alpha_Grinder_ | https://x.com/Alpha_Grinder_/status/2133212126030549176
+DEXSCREENER: https://dexscreener.com/solana/BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump | mcap $47K | liq $13K | 24h vol $128K | pair age 18m | checked 09:46 ET
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/Alpha_Grinder_/status/2133212126030549176 | @Alpha_Grinder_ | followers n/a | 2026-12-16 09:46 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "6.22X from my $TITS call. Called early. Momentum went CRAZY. CA: BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump"
+- https://x.com/itsmeflow18/status/2133211343540854862 | @itsmeflow18 | followers n/a | 2026-12-16 09:43 ET | likes 1 reposts 0 replies 0 quotes 0 views 91 | "6.22X from my $TITS call. Called early. Momentum went CRAZY. CA: BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump"
+
+--- TOKEN ---
+TICKER: NANA
 NAME: not mentioned
-CHAIN: Solana
-CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump
+CHAIN: Robinhood
+CA: 0xc4a5be0Df0Fd20127aA554cCCb3999F19f1F66d8
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-15 08:38 ET
-DISTINCT_ACCOUNTS: 2
+FIRST_SEEN_IN_WINDOW: 2026-12-16 08:57 ET
+DISTINCT_ACCOUNTS: 1
 WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: Called at 15.4k, now 10.2x (@itsmeflow18)
+TOTAL_POSTS_CAPTURED: 1
+HOOK_AS_DESCRIBED: New cat-themed memecoin bringing internet meme culture to Robinhood Chain. Built around the iconic Banana Cat character. Community creativity and meme culture (@fanrobinhood)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: 15.4k entry | @itsmeflow18 | https://x.com/itsmeflow18/status/2132757204591858055
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: 10.2x from call | @itsmeflow18 | https://x.com/itsmeflow18/status/2132846853351981437
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/itsmeflow18/status/2132846853351981437 | @itsmeflow18 | followers n/a | 2026-12-15 09:34 ET | likes 0 reposts 0 replies 0 quotes 0 views 126 | "10.2x from my $LUCI call. Called early. Momentum went CRAZY. CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump"
-- https://x.com/itsmeflow18/status/2132757204591858055 | @itsmeflow18 | followers n/a | 2026-12-15 08:38 ET | likes 1 reposts 0 replies 0 quotes 1 views 363 | "15.4k to $LUCI CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump Keeping an eye on this one."
-- https://x.com/SolanaKols/status/2132849611547070601 | @SolanaKols | followers n/a | 2026-12-15 09:45 ET | likes 0 reposts 0 replies 0 quotes 0 views 2 | "@notdecu closed $LUCI Historical PnL: +238.27 USD (+118.26%) CA: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump"
-
---- TOKEN ---
-TICKER: SPX
-NAME: SPX6900
-CHAIN: Solana
-CA: not found
-CATEGORY: mid-cap
-FIRST_SEEN_IN_WINDOW: 2026-12-14 15:12 ET
-DISTINCT_ACCOUNTS: 2
-WATCHLIST_ACCOUNTS: @MustStopMurad
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: biggest Crypto Movement of all time, SPX6900 thesis (@MustStopMurad)
-RWA_TIE_AS_DESCRIBED: S&P 500 / stock market meme
-REPORTED_MCAP: >$250 Billion future | @MustStopMurad | https://x.com/MustStopMurad/status/2132569519730160007
+REPORTED_MCAP: not mentioned
 REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
 REPORTED_OTHER_STATS: not mentioned
@@ -79,54 +100,52 @@ REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/MustStopMurad/status/2132569519730160007 | @MustStopMurad | followers 722034 | 2026-12-14 15:12 ET | likes 780 reposts 160 replies 78 quotes 7 views 46296 | "By the time Normies, Haters, Cynics and Skeptics realize SPX6900 is “the play of the century”, its market capitalization will already be at >$250 Billion"
-- https://x.com/MustStopMurad/status/2132528202903949812 | @MustStopMurad | followers 722034 | 2026-12-14 12:28 ET | likes 1430 reposts 219 replies 158 quotes 20 views 53860 | "The Longer the Sideways, the Bigger the Parabola."
-- https://x.com/MustStopMurad/status/2132498001536958754 | @MustStopMurad | followers 722034 | 2026-12-14 10:28 ET | likes 779 reposts 156 replies 74 quotes 8 views 43249 | "They are beginning to understand look into SPX6900... it will become the biggest Movement in the History of Crypto."
+- https://x.com/fanrobinhood/status/2133199889148305524 | @fanrobinhood | followers n/a | 2026-12-16 08:57 ET | likes 97 reposts 6 replies 4 quotes 0 views 21081 | "Just came across $NANA ( RH ) A new cat-themed memecoin bringing internet meme culture to Robinhood Chain. Built around the iconic Banana Cat character, $NANA is all about community, creativity, and meme culture. 0xc4a5be0Df0Fd20127aA554cCCb3999F19f1F66d8"
 
 --- TOKEN ---
-TICKER: Dogimus
-NAME: Dogimus
-CHAIN: Solana
-CA: Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD
+TICKER: GH0ST
+NAME: not mentioned
+CHAIN: Robinhood
+CA: not found
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-15 09:39 ET
+FIRST_SEEN_IN_WINDOW: 2026-12-16 09:45 ET
 DISTINCT_ACCOUNTS: 1
 WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: NEW 100x CANDIDATE on Solana, Solme score 89/100 (@solme_bot)
+HOOK_AS_DESCRIBED: On radar up 46% in 4h on Robinhood Chain $55K to $81K market cap (@TheHoodRadar)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: 32.8K | @solme_bot | https://x.com/solme_bot/status/2132848139300114467
-REPORTED_LIQUIDITY: 11.0K | @solme_bot | https://x.com/solme_bot/status/2132848139300114467
+REPORTED_MCAP: $55K to $81K | @TheHoodRadar | https://x.com/TheHoodRadar/status/2133211894492070201
+REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: Solme score: 89/100 | @solme_bot | https://x.com/solme_bot/status/2132848139300114467
+REPORTED_OTHER_STATS: up 46% in 4h | @TheHoodRadar | https://x.com/TheHoodRadar/status/2133211894492070201
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/solme_bot/status/2132848139300114467 | @solme_bot | followers n/a | 2026-12-15 09:39 ET | likes 0 reposts 0 replies 0 quotes 0 views 29 | "NEW 100x CANDIDATE on #Solana Dogimus Solme score: 89/100 Market cap: 32.8K Liquidity: 11.0K CA: Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD"
+- https://x.com/TheHoodRadar/status/2133211894492070201 | @TheHoodRadar | followers n/a | 2026-12-16 09:45 ET | likes 0 reposts 0 replies 0 quotes 0 views 9 | "ON RADAR: $GH0ST is up 46% in 4h on Robinhood Chain, $55K → $81K market cap."
 
 === WATCHLIST ACCOUNT ACTIVITY ===
-- @blknoiz06 | posts_in_window 10 | tokens_mentioned none
-- @MustStopMurad | posts_in_window 10 | tokens_mentioned SPX (not found)
-- @a1lon9 | posts_in_window 10 | tokens_mentioned none
+- @blknoiz06 | posts_in_window 3 | tokens_mentioned none
+- @MustStopMurad | posts_in_window 3 | tokens_mentioned none
+- @a1lon9 | posts_in_window 1 | tokens_mentioned none
 - @Cupseyy | posts_in_window 0 | tokens_mentioned none
 - @SolJakey | posts_in_window 0 | tokens_mentioned none
-- @SalsaTekila | posts_in_window 10 | tokens_mentioned none
-- @loomdart | posts_in_window 1 | tokens_mentioned none
-- @frankdegods | posts_in_window 6 | tokens_mentioned none
-- @notthreadguy | posts_in_window 10 | tokens_mentioned none
-- @orangie | posts_in_window 10 | tokens_mentioned none
-- @banditxbt | posts_in_window 10 | tokens_mentioned none
-- @0xSisyphus | posts_in_window 5 | tokens_mentioned none
-- @DegenerateNews | posts_in_window 5 | tokens_mentioned none
-- @CryptoGodJohn | posts_in_window 5 | tokens_mentioned none
+- @SalsaTekila | posts_in_window 2 | tokens_mentioned none
+- @loomdart | posts_in_window 0 | tokens_mentioned none
+- @frankdegods | posts_in_window 0 | tokens_mentioned none
+- @notthreadguy | posts_in_window 1 | tokens_mentioned none
+- @orangie | posts_in_window 0 | tokens_mentioned none
+- @banditxbt | posts_in_window 1 | tokens_mentioned none
+- @0xSisyphus | posts_in_window 1 | tokens_mentioned none
+- @DegenerateNews | posts_in_window 1 | tokens_mentioned none
+- @CryptoGodJohn | posts_in_window 2 | tokens_mentioned none
 
 === TRENDING / NEWS ITEMS ===
 - none in window
 
 === CRAWL LOG ===
-SEARCHES_RUN: from:blknoiz06 since:2026-12-14, from:MustStopMurad since:2026-12-14, from:a1lon9 since:2026-12-14, from:Cupseyy since:2026-12-14, from:SolJakey since:2026-12-14, from:SalsaTekila since:2026-12-14, from:loomdart since:2026-12-14, from:frankdegods since:2026-12-14, from:notthreadguy since:2026-12-14, from:orangie since:2026-12-14, from:banditxbt since:2026-12-14, from:0xSisyphus since:2026-12-14, from:DegenerateNews since:2026-12-14, from:CryptoGodJohn since:2026-12-14, "pump.fun" OR pumpfun since:2026-12-14, "solana meme" OR "sol meme" OR "base meme" since:2026-12-14, "new meme" OR memecoin OR "meme coin" since:2026-12-14, "CA:" OR "contract address" since:2026-12-14, "just launched" OR "stealth launch" OR bonded OR migrated since:2026-12-14, honeypot OR "rug" OR "scam token" OR "fake CA" since:2026-12-14, $SPX OR SPX6900 since:2026-12-14, "robinhood" meme OR "robinhood chain" OR "robinhood l2" since:2026-12-14, dexscreener OR raydium OR aerodrome since:2026-12-14, $POOL OR POOL since:2026-12-14, "100x" OR "1000x" meme OR solana since:2026-12-14, 7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5, r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump, "SPX6900" since:2026-12-14, base memecoin OR "base meme" since:2026-12-14
-ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @Cupseyy, @SolJakey, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @orangie, @banditxbt, @0xSisyphus, @DegenerateNews, @CryptoGodJohn
-FAILED_OR_EMPTY: from:Cupseyy returned empty, from:SolJakey returned empty, many keyword searches returned off-topic or low-relevance results, SPX CA not found in window
+SEARCHES_RUN: from:blknoiz06 since:2026-12-15, from:MustStopMurad since:2026-12-15, from:a1lon9 OR from:Cupseyy OR from:SolJakey OR from:SalsaTekila since:2026-12-15, from:loomdart OR from:frankdegods OR from:notthreadguy OR from:orangie OR from:banditxbt OR from:0xSisyphus since:2026-12-15, from:DegenerateNews OR from:CryptoGodJohn since:2026-12-15, "pump.fun" OR "new meme" OR "solana meme" OR "base meme" since:2026-12-15, "CA:" OR "contract address" OR "just launched" OR "stealth launch" OR "bonded" OR "migrated" since:2026-12-15, "solana meme" OR "base meme" OR "robinhood meme" OR "RWA meme" since:2026-12-15, "honeypot" OR "rug" OR "scam token" OR "fake CA" OR "copycat" since:2026-12-15, pump.fun since:2026-12-15, $POOL OR $SWAG OR $HAMX OR $MIAO since:2026-12-15, "new meme" OR "meme coin" OR "memecoin" since:2026-12-15, $HAMX OR Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump since:2026-12-15, $TITS OR BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump since:2026-12-15, $DMR OR 7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH since:2026-12-15, from:Cupseyy since:2026-12-15, $POOL OR $SWAG OR $SPX6900 OR $MIAO since:2026-12-15, "base meme" OR "robinhood chain" OR "robinhood meme" OR "RWA meme" since:2026-12-15, $DMR CA OR "DeadManRolln" OR "Dead Man Rolln" since:2026-12-15, from:TheHoodRadar since:2026-12-15, 63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump OR $DMR since:2026-12-15, $GH0ST OR "Robinhood Chain" meme since:2026-12-15, $GH0ST CA OR "GH0ST" "Robinhood" since:2026-12-15
+ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @Cupseyy, @SolJakey, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @orangie, @banditxbt, @0xSisyphus, @DegenerateNews, @CryptoGodJohn, @TheHoodRadar
+FAILED_OR_EMPTY: from:Cupseyy returned empty, from:SolJakey returned empty, from:loomdart returned empty, from:frankdegods returned empty, from:orangie returned empty, many keyword searches returned off-topic results, $GH0ST CA not found
 END_OF_REPORT
