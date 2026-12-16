@@ -1,268 +1,220 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-15
-as_of: 2026-12-15 09:50 ET
-window_start: 2026-12-14 09:30 ET
-window_end: 2026-12-15 09:50 ET
-x_searches_run: 18
-accounts_checked: 22
-items_total: 8
+run_date: 2026-12-16
+as_of: 2026-12-16 09:49 ET
+window_start: 2026-12-15 09:30 ET
+window_end: 2026-12-16 09:49 ET
+x_searches_run: 14
+accounts_checked: 18
+items_total: 7
 
 === HEADLINES ===
-- Q20261215-001 Zcash Foundation: Zebra 8.0.0 activates NU8 on mainnet at block 3685000 around 03:22 UTC on 2026-12-17, bringing post-quantum transparent payments; node operators must upgrade.
-- Q20261215-004 Solana: Official post-quantum update targets asset security on mainnet by 2027-03-31; Agave prototype sustained 18k TPS with post-quantum signatures; Falcon-512 signing tested on mainnet with Squads.
-- Q20261215-003 BNB Chain Developers: Devnet-3 live on New L1 with opt-in post-quantum signing that keeps existing addresses.
-- Q20261215-002 Matt Corallo: Discusses relative confidence in P521 versus secp256k1 for Bitcoin migration, noting likely 2027 attack on 256-bit ECDLP and preference for tripwire options.
-- Q20261215-005 Sui: Post-quantum signatures live on mainnet since Dec 9; Suiscan marks transactions with Post-Quantum badge including 10-of-10 multisig.
+- Q20261216-001 BNB Chain: Announces and promotes X Space on quantum computing implications for onchain privacy and post-quantum readiness, scheduled for Dec 16 3 PM UTC.
+- Q20261216-002 NEAR Protocol: Co-founder and official account emphasize top priority for securing intents and chain signatures in the post-quantum migration era.
+- Q20261216-003 Ethereum Foundation: Mentions post-quantum variation as top of mind for future directions on credentials and ZKSNARKs.
+- Q20261216-004 Matt Corallo: Engages in discussion on urgency of moving off secp256k1 due to reported classical attacks, distinguishing from quantum concerns.
+- Q20261216-005 Shielded Labs: Notes Zcash teams tackling the post-quantum transition.
 
 === CORE CHAIN COVERAGE ===
-BTC: 2 items | Q20261215-002, Q20261215-006
-ETH: 1 items | Q20261215-007
-BNB: 1 items | Q20261215-003
-SOL: 1 items | Q20261215-004
+BTC: 2 items | Q20261216-004, Q20261216-006
+ETH: 1 items | Q20261216-003
+BNB: 1 items | Q20261216-001
+SOL: 0 items | no post-quantum items found in window
 TRX: 0 items | no post-quantum items found in window
-ZEC: 1 items | Q20261215-001
+ZEC: 1 items | Q20261216-005
 HYPE: 0 items | no post-quantum items found in window
 XMR: 0 items | no post-quantum items found in window
-NEAR: 1 items | Q20261215-008
-SUI: 1 items | Q20261215-005
+NEAR: 1 items | Q20261216-002
+SUI: 0 items | no post-quantum items found in window
 ARB: 0 items | no post-quantum items found in window
 BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261215-001 ---
-chains: ZEC
-category: MAINNET
-source_type: x
-source_kind: official
-handle: @ZcashFoundation
-author: Zcash Foundation
-posted_et: 2026-12-15 09:09 ET
-url: https://x.com/ZcashFoundation/status/2132840429477380452
-likes: 24
-reposts: 9
-replies: 2
-quotes: 1
-views: 1899
-in_reply_to_or_quoting: none
-linked_urls: https://t.co/eMUsMNqZun, https://t.co/CP7DZfjfGN
-late_catch: no
-summary: Zcash Foundation announces Zebra 8.0.0 is live and activates NU8 on Zcash Mainnet at block 3,685,000 around 03:22 UTC on 17 Dec 2026, introducing V7 transactions and post-quantum transparent payments. All mainnet Zebra nodes must upgrade before that block.
-text: <<<
-1/4 Zebra 8.0.0 is live! 🦓 
-
-It activates NU8 on Zcash Mainnet at block 3,685,000, around 03:22 UTC on Thu 17 Dec, bringing V7 transactions and post-quantum transparent payments.
-
-⚠️ Every Mainnet Zebra node needs 8.0.0 before that block. 
-
-Read more 👉️  https://t.co/eMUsMNqZun and 
-https://t.co/CP7DZfjfGN
-
-Here's what you need to know 🧵
->>>
---- END ITEM ---
---- ITEM Q20261215-002 ---
-chains: BTC
+--- ITEM Q20261216-001 ---
+chains: BNB
 category: COMMENTARY
 source_type: x
-source_kind: core_dev
-handle: @TheBlueMatt
-author: Matt Corallo
-posted_et: 2026-12-15 08:57 ET
-url: https://x.com/TheBlueMatt/status/2132837424736739556
-likes: 1
-reposts: 0
-replies: 3
-quotes: 0
-views: 78
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Matt Corallo discusses differences between secp256k1 and P521, stating there is very likely some kind of attack against 256-bit ECDLP that will become public in 2027, with no such attack against P521, and prefers a mandatory tripwire on P521 while noting relative confidence.
-text: <<<
-I think there’s a huge difference between 256k1 and P521. We know there is very very likely some kind of attack against 256-bit ECDLP which will become public in 2027. There is no such attack against P521. It’s likely the attack against 256k1 won’t be “that bad”, but also very possible it will be.
-
-Assuming P521 isn’t all that much crazier than assuming 256k1 a few weeks ago (which turned out to be wrong, but at least we’re back to “no known pre-quantum attack” with P521).
-
-I agree with you that id prefer a mandatory tripwire on P521 because we just don’t know (but have a lot more confidence in P521), but I can see a strong argument for splitting the difference here based on relative confidence. There’s also the question of tripwire “working” just as well if a large % of wallets/coins “opt-in” to it, leaving optionality for those with hot wallets they don’t care about.
->>>
---- END ITEM ---
---- ITEM Q20261215-003 ---
-chains: BNB
-category: TESTNET
-source_type: x
 source_kind: official
-handle: @BNBChainDevs
-author: BNB Chain Developers
-posted_et: 2026-12-15 03:23 ET
-url: https://x.com/BNBChainDevs/status/2132753338357981648
-likes: 103
-reposts: 16
-replies: 39
-quotes: 13
-views: 89303
-in_reply_to_or_quoting: none
+handle: @BNBCHAIN
+author: BNB Chain
+posted_et: 2026-12-16 09:00 ET
+url: https://x.com/BNBCHAIN/status/2133200575164567989
+likes: 40
+reposts: 3
+replies: 21
+quotes: 0
+views: 15463
+in_reply_to_or_quoting: https://x.com/BNBCHAIN/status/2132898635142607128
 linked_urls: none
 late_catch: no
-summary: BNB Chain Developers announce Devnet-3 is live on the New L1, allowing existing accounts to opt into post-quantum signing without changing addresses, along with other features like transaction bundles and shielded transfers.
+summary: BNB Chain promotes an upcoming X Space in one hour on post-quantum readiness among privacy solution builders, following an earlier announcement for Dec 16 3 PM UTC featuring speakers from Nym, Anoma, NEAR, and Noir Wallet.
 text: <<<
-NEW: Devnet-3 is live on BNB Chain’s New L1.
-
-Getting ready for a post-quantum world? You can now opt into post-quantum signing and keep the address you already use.
-
-Here’s what else is new on Devnet-3:
-
-→ Bundle related transactions through the Trusted Execution Environment (TEE) Gateway
-→ Send shielded transfers with supported ERC-20 test tokens
-→ Limit trade order visibility before publication and get signed early status updates
-→ Expand bridge governance and update reserved lane settings
-→ Improve transaction handling and expand failure testing
-→ Run lighter full nodes with optional historical indexing
+Join our X Space in an hour to discuss post-quantum readiness amongst some privacy solution builders 👇
 >>>
 --- END ITEM ---
---- ITEM Q20261215-004 ---
-chains: SOL
+--- ITEM Q20261216-002 ---
+chains: NEAR
 category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
-handle: @solana
-author: Solana
-posted_et: 2026-12-14 11:47 ET
-url: https://x.com/solana/status/2132517855291646292
-likes: 1667
-reposts: 347
-replies: 185
-quotes: 81
-views: 130115
-in_reply_to_or_quoting: none
-linked_urls: https://solana.com/news/post-quantum-update-december-14
+handle: @ilblackdragon
+author: Illia (root.near)
+posted_et: 2026-12-15 16:22 ET
+url: https://x.com/ilblackdragon/status/2132949409784635679
+likes: 242
+reposts: 30
+replies: 28
+quotes: 0
+views: 16175
+in_reply_to_or_quoting: https://x.com/laurashin/status/2132586695623348564
+linked_urls: none
 late_catch: no
-summary: Solana posts official Post-Quantum Update for December 14, targeting post-quantum asset security on mainnet by March 31, 2027. Reports 18k TPS on fully post-quantum Agave prototype cluster, post-quantum signing tested on mainnet with Squads, post-quantum DeFi on devnet, and STARKraft STARK verifier on devnet.
+summary: NEAR co-founder states that keeping NEAR intents and Chain Signatures secure and performant across all chains is a top priority in the post-quantum migration era, calling for open communication on roadmaps and cryptography choices.
 text: <<<
-Solana Post-Quantum Update: December 14
-
-Solana is unmatched in two kinds of speed: how fast the network runs and how fast Solana developers ship. Both put us on track for post-quantum asset security on Solana mainnet by March 31, 2027.
-
-> 18k TPS sustained on a fully post-quantum Agave prototype cluster
-> Post-quantum signing tested on mainnet with @multisig
-> Post-quantum DeFi working on devnet
-> STARKraft: a STARK verifier enabling post-quantum ZK proof of wallet ownership live on devnet from @blueshift
-
-Full update below.
+Keeping @near_intents and Chain Signatures secure & performant across all chains is a top priority for @NEARProtocol in the post-quantum migration era. Open communication between protocols on their roadmaps and cryptography choices will be essential to prevent re-fragmentation of Web3!
 >>>
 --- END ITEM ---
---- ITEM Q20261215-005 ---
-chains: SUI
-category: MAINNET
+--- ITEM Q20261216-003 ---
+chains: ETH
+category: RESEARCH
 source_type: x
 source_kind: official
-handle: @SuiNetwork
-author: Sui
-posted_et: 2026-12-14 09:02 ET
-url: https://x.com/SuiNetwork/status/2132476201470177701
-likes: 831
-reposts: 126
-replies: 36
-quotes: 18
-views: 48659
+handle: @ethereumfndn
+author: Ethereum Foundation
+posted_et: 2026-12-15 16:34 ET
+url: https://x.com/ethereumfndn/status/2132952482188013585
+likes: 14
+reposts: 0
+replies: 2
+quotes: 0
+views: 926
 in_reply_to_or_quoting: none
-linked_urls: https://suiscan.xyz/mainnet/news/1772
-late_catch: yes
-summary: Sui announces post-quantum signatures went live on Sui Mainnet on Dec 9. Suiscan marks every transaction with a Post-Quantum badge; first ones include a 10-of-10 multisig signed by 10 post-quantum keys.
+linked_urls: none
+late_catch: no
+summary: Ethereum Foundation post on future directions notes a post-quantum variation is top of mind, planning to extend client-side proving team work to select a PQ signature scheme for credentials and a PQ signature-friendly ZKSNARK.
 text: <<<
-Post-quantum signatures went live on Sui Mainnet on Dec 9. See for yourself 👀
+Future directions:
 
-Suiscan (by @modoapps) now marks every transaction with a Post-Quantum badge. The first ones include a 10-of-10 multisig, signed by 10 post-quantum keys ↓
+A post-quantum variation is top of mind; we plan on extending the work the client-side proving team benchmarked earlier this year to select a PQ signature scheme for credentials and a PQ signature-friendly ZKSNARK.
 
-https://suiscan.xyz/mainnet/news/1772
+Other possible directions are set out in the paper as well.
 >>>
 --- END ITEM ---
---- ITEM Q20261215-006 ---
+--- ITEM Q20261216-004 ---
 chains: BTC
 category: COMMENTARY
 source_type: x
 source_kind: core_dev
 handle: @TheBlueMatt
 author: Matt Corallo
-posted_et: 2026-12-14 15:15 ET
-url: https://x.com/TheBlueMatt/status/2132494681640718448
-likes: 2
-reposts: 0
-replies: 2
-quotes: 0
-views: 123
+posted_et: 2026-12-15 13:04 ET
+url: https://x.com/TheBlueMatt/status/2132899621290832120
+likes: 48
+reposts: 1
+replies: 3
+quotes: 1
+views: 9198
+in_reply_to_or_quoting: https://x.com/darosior/status/2131796184519917977
+linked_urls: none
+late_catch: no
+summary: Matt Corallo responds in a thread discussing the reported classical attack on elliptic curves including secp256k1, clarifying it is not about quantum computers, urging reading of related delving posts, and noting that developer focus allows faster movement without risking system stability.
+text: <<<
+I honestly can't tell what your point here is - On a podcast I noted that we should probably try to move quickly, you responded "Literally the last thing we want is to move fast." I noted that, in terms of total effort going into a soft fork, with many devs working full-time on it we get a similar total amount of effort as many other soft forks that took much longer. I also asked you specifically what you thought the alternative approach should be.
+
+You then responded with a QT trying to dunk on me and are now blaming me for asking you to answer my question? Do you actually want to engage openly here or are you just interested in screaming?
+
+Your longer post seems to entirely dismiss the ample reporting and confirmation that the NSA/OpenAI/Anthropic disclosures have nothing to do with any kind of quantum computer (despite initial speculation that it did). I'd strongly encourage you to read posts like @real_or_random's delving post explaining the very real risk to 256k1 below.
+
+I also want to restate what I responded with to your original post - no one is suggesting moving so fast that we take material risks to the stability of the Bitcoin system. Developer focus, however, does allow for much faster movement than previous forks, during which developers were very much not focused.
+>>>
+--- END ITEM ---
+--- ITEM Q20261216-005 ---
+chains: ZEC
+category: COMMENTARY
+source_type: x
+source_kind: official
+handle: @ShieldedLabs
+author: Shielded Labs
+posted_et: 2026-12-15 16:50 ET
+url: https://x.com/ShieldedLabs/status/2132956603145998439
+likes: 109
+reposts: 23
+replies: 7
+quotes: 3
+views: 2647
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Matt Corallo states that adopting the SHRINCS backup path without regularly signing with it addresses the post-quantum issue properly.
+summary: Shielded Labs posts that the pace of change feels overwhelming but Zcash teams are tackling the post-quantum transition and charting the path forward, allowing users to rest easy as experts work to protect Zcash.
 text: <<<
-No, I believe that adopting the SHRINCS backup path (without signing with it regularly) addresses the pq issue "properly"!
+The pace of change can feel overwhelming right now. It might feel like you have to learn cryptography to keep up. 
+
+The teams working on Zcash are tackling the post-quantum transition and charting the path forward. 
+
+Thanks to their hard work and dedication, you can rest easy knowing some of the best experts in the field are working nonstop to protect Zcash.
 >>>
 --- END ITEM ---
---- ITEM Q20261215-007 ---
-chains: ETH
-category: RESEARCH
+--- ITEM Q20261216-006 ---
+chains: BTC, OTHER:TON
+category: ECOSYSTEM
 source_type: x
-source_kind: core_dev
-handle: @SiriusTheMaster
-author: Sirius
-posted_et: 2026-12-15 09:41 ET
-url: https://x.com/SiriusTheMaster/status/2132848418892435918
+source_kind: community
+handle: @ton_potato
+author: potato
+posted_et: 2026-12-16 09:47 ET
+url: https://x.com/ton_potato/status/2133212484798726492
 likes: 1
 reposts: 0
 replies: 0
 quotes: 0
-views: 49
-in_reply_to_or_quoting: none
+views: 2
+in_reply_to_or_quoting: https://x.com/ton_potato/status/2132810905763103071
 linked_urls: none
 late_catch: no
-summary: Ethereum developer measures SLH-DSA-SHA2-128s as an EIP-8141 contract verifier at 767k to 894k gas per verify on local hegota-geth; notes leanSPHINCS via protocol verifier is 21,200 by spec and native verification plus aggregation is the path.
+summary: Community post reports finding 110 TON wallets with post-quantum backup keys recorded on-chain, up from 34 the previous day, noting Gram Wallet and My Wallet support registration and a PQ Key badge on Tonscan.
 text: <<<
-Measured today for the PQAI call: SLH-DSA-SHA2-128s as an EIP-8141 contract verifier costs 767k to 894k gas per verify.
+i found 110 TON wallets with post-quantum backup keys up from 34 yesterday 👀
 
-0 of 32 signatures fit a 100k or 300k cap. On a local hegota-geth txpool, all 76 cases were rejected at 100k and 300k, accepted at 2M.
+Gram Wallet and My Wallet now support registration and you can check your wallet directly on Tonscan
 
-leanSPHINCS via the protocol verifier is 21,200 by spec. Native verification plus aggregation (8288) is the path.
-
-revm and geth agree to the gas unit. 140-row FIPS 205 corpus, glaux verifier pinned at 38548a5.
-
-Data and cases on request. DM
+look for the purple “PQ Key created” badge at the top and “New PQ Key” in your transaction history
 >>>
 --- END ITEM ---
---- ITEM Q20261215-008 ---
-chains: NEAR
-category: COMMENTARY
+--- ITEM Q20261216-007 ---
+chains: OTHER:BCH
+category: ECOSYSTEM
 source_type: x
-source_kind: official
-handle: @NEARProtocol
-author: NEAR Protocol
-posted_et: 2026-12-14 18:43 ET
-url: https://x.com/NEARProtocol/status/2132622470028882195
-likes: 371
-reposts: 56
-replies: 12
-quotes: 2
-views: 113149
-in_reply_to_or_quoting: https://x.com/Unchained_pod/status/2132574941988208881
+source_kind: community
+handle: @BitcoinCashOG
+author: Bitcoin Cash (BCH)
+posted_et: 2026-12-16 09:30 ET
+url: https://x.com/BitcoinCashOG/status/2133208027964809425
+likes: 4
+reposts: 1
+replies: 1
+quotes: 0
+views: 88
+in_reply_to_or_quoting: https://x.com/bch_1_official/status/2132914028171399393
 linked_urls: none
 late_catch: no
-summary: NEAR Protocol notes that co-founder ilblackdragon joined Unchained podcast with others to discuss accelerated post-quantum plans for privacy chains.
+summary: Bitcoin Cash community post highlights PQVault adding NIST-standard SLH-DSA post-quantum signatures to mainnet in hybrid with Schnorr, including emergency path, tracked in BCH-1 Project Registry, implemented in Script without hardfork.
 text: <<<
-ICYMI: NEAR Co-Founder @ilblackdragon joined @laurashin on @Unchained_pod with @zac_aztec and @secparam to discuss accelerated post-quantum plans.
+PQVault brings NIST-standard post-quantum signatures (SLH-DSA) to mainnet - hybrid with Schnorr, emergency path included — all inside a standard P2SH32 input, no hardfork, full CashTokens support.
 
-Catch the full conversation:
+BCH-1's now tracking it in the Project Registry.
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- Bitcoin P521 / SHRINCS tripwire migration | Q20261215-002, Q20261215-006 | Ongoing core developer discussion on hybrid migration paths, relative confidence in curves, and tripwire mechanisms; proposals targeted around early 2027.
-- Zcash NU8 mainnet activation | Q20261215-001 | Activation at block 3685000 expected ~03:22 UTC 2026-12-17; node operators must upgrade to Zebra 8.0.0.
-- Solana post-quantum asset security | Q20261215-004 | Target mainnet by 2027-03-31; Quantumglow consensus upgrade targeted end of 2027.
-- Ethereum Hegota / leanSPHINCS | Q20261215-007 | Gas cost measurements and txpool testing on local hegota-geth; opt-in post-quantum accounts targeted Q1 2027.
+- Bitcoin secp256k1 migration urgency | Q20261216-004 | Core developer discussions continue on classical ECC attack reports from AI labs/NSA, distinguishing from quantum threats, with proposals and timelines around early 2027 still pending formal BIPs.
+- BNB Chain post-quantum X Space | Q20261216-001 | Space scheduled for Dec 16 3 PM UTC on quantum implications for privacy builders.
+- Zcash post-quantum transition | Q20261216-005 | Ongoing work toward NU8 and beyond, with mainnet activation expected around Dec 17.
+- NEAR post-quantum priorities | Q20261216-002 | Focus on intents, chain signatures, and cross-chain coordination to avoid fragmentation.
 
 === CRAWL NOTES ===
-- Multiple keyword searches for "post-quantum", PQC, ML-DSA, BIP-360, Hegota, and chain-specific quantum terms returned relevant results within the window; some broader terms returned no results in precise time filters.
-- Official accounts for Solana, Zcash, BNB, Sui, NEAR, and Bitcoin core developers (TheBlueMatt) had posts; no results from VitalikButerin, ethereumfndn, jlopp, or several L2 accounts in the window.
-- Secondary web sources confirmed Solana update and Zcash NU8 timeline.
-- Some posts slightly outside exact 09:30 ET start included as late_catch where relevant.
+- Performed multiple keyword and account-specific X searches covering the required terms and core accounts within the time window; several returned relevant recent posts on BNB, NEAR, ETH, BTC core devs, ZEC, and community ecosystem items on TON and BCH.
+- No new posts found in the window from Solana, Sui, Hyperliquid, Monero, Tron, Arbitrum, Base, Optimism, or quantum hardware accounts on crypto-specific PQ topics.
+- Secondary web sources confirmed ongoing Zcash NU8 timeline but primary items drawn from X as specified.
+- Some broader searches returned low-engagement commentary or off-topic results that were filtered for relevance to post-quantum crypto developments.
+- Engagement metrics and exact texts captured at crawl time; some views/likes may update post-crawl.
 END_OF_CRAWL
