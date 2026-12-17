@@ -1,62 +1,72 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-16
+Date: 2026-12-17
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-16 09:51 ET
-Window: 2026-12-15 08:30 ET to 2026-12-16 09:51 ET
-Item count: 7
+As of: 2026-12-17 09:54 ET
+Window: 2026-12-16 08:30 ET to 2026-12-17 09:54 ET
+Item count: 6
 
 == MARKET SNAPSHOT ==
-BTC: $43463 (-3.5% 24h) at 09:51 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1365 (-1.8% 24h) at 09:51 ET | source: https://www.coingecko.com/en/coins/ethereum
-Fear & Greed: 6 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
-BTC ETF flow, last published day: 2026-12-15 -250.8M | source: https://farside.co.uk/btc/
-ETH ETF flow, last published day: 2026-12-15 +14.0M | source: https://farside.co.uk/eth/
+BTC: $45417 (+4.71% 24h) at 09:50 ET | source: https://nowprice.io/crypto/bitcoin
+ETH: $1444 (+7.84% 24h) at 09:49 ET | source: https://nowprice.io/crypto/ethereum
+Fear & Greed: 8 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC ETF flow, last published day: 2026-12-16 -$281.6M | source: https://farside.co.uk/btc/
+ETH ETF flow, last published day: 2026-12-16 -$12M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-selloff-etf-outflows
-Time: 2026-12-16 00:00 ET
-Headline: Bitcoin continues selloff near $43,500 with more ETF outflows
-Detail: BTC trading near $43,463, down about 3.5% in 24h. Spot Bitcoin ETFs recorded $250.8 million net outflow on December 15, fourth consecutive day of outflows led by IBIT and FBTC. Fear & Greed Index at 6 Extreme Fear. Some on-chain data shows continued ETF BTC outflows.
-Assets: BTC
+ID: btc-rebound-etf-outflows
+Time: 2026-12-17 06:10 ET
+Headline: Bitcoin rebounds to about $45,800 from $42,450 low amid chip rally
+Detail: BTC rebounded about 7.9% from a Wednesday low of $42,450 at 1:18 p.m. ET to a high of $45,800 at 6:10 a.m. ET Thursday. Spot Bitcoin ETFs saw $281.6 million net outflow on December 16, the fifth consecutive outflow day totaling about $1.06 billion in the streak, led by FBTC and IBIT. ETH ETFs reversed to $12 million net outflow on December 16 after $14 million inflow prior day. Fear & Greed at 8 Extreme Fear.
+Assets: BTC, ETH
 Status: REPORTED
-Continuing: yes, ongoing multi-day selloff and ETF outflow streak continues with fourth day of redemptions
+Continuing: yes, ongoing multi-day selloff and ETF outflow streak continues with fifth day of BTC redemptions and rebound
 X posts:
-- https://x.com/FarsideUK/status/2133064655740211251 | @FarsideUK | 2026-12-16 00:00 ET | views 5333 | likes 35 | reposts 3 | replies 2
+- https://x.com/WatcherGuru/status/2133575053761548298 | @WatcherGuru | 2026-12-17 09:48 ET | views 67581 | likes 400 | reposts 43 | replies 54
 Confirming sources:
+- Bitcoin Magazine | https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from
 - Farside Investors | https://farside.co.uk/btc/
-- CoinGecko | https://www.coingecko.com/en/coins/bitcoin
 
 --- ITEM ---
-ID: large-btc-short-opened
-Time: 2026-12-16 08:16 ET
-Headline: Trader opens $25 million Bitcoin short position
-Detail: Trader 0xcf90, previously profitable on BTC shorts, opened a new short on 572.2 BTC valued at about $25.17 million at entry near $43,770.
+ID: large-btc-move-deribit
+Time: 2026-12-17 09:54 ET
+Headline: On-chain 40,887 BTC moved out of Deribit
+Detail: On-chain data reported 40,887 BTC valued at about $1.86 billion moved out of Deribit to address bc1qyu…wujd.
 Assets: BTC
-Status: REPORTED
+Status: UNVERIFIED
 Continuing: no
 X posts:
-- https://x.com/lookonchain/status/2133189554735812732 | @lookonchain | 2026-12-16 08:16 ET | views 36680 | likes 117 | reposts 9 | replies 33
+- https://x.com/PumpReport/status/2133576555511042250 | @PumpReport | 2026-12-17 09:54 ET | views n/a | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - none
 
 == SECURITY INCIDENTS ==
-none
+--- ITEM ---
+ID: ef-elliptic-curve-attack-warning
+Time: 2026-12-16 13:50 ET
+Headline: Ethereum Foundation researchers find unpublished elliptic curve attack
+Detail: Ethereum Foundation researcher Justin Drake said a team of seven experts found a "much more devastating attack" on elliptic curve cryptography used by Bitcoin and Ethereum that remains unpublished. He urged institutions holding over $1 billion with exposed public keys to move funds relatively soon. Binance reportedly moving into bunker mode. Follows earlier AI-related warnings on secp256k1.
+Assets: BTC, ETH
+Status: REPORTED
+Continuing: yes, continuation of post-quantum and AI cryptanalysis warnings from early December
+X posts:
+- https://x.com/WatcherGuru/status/2133561224680075552 | @WatcherGuru | 2026-12-17 08:53 ET | views 186311 | likes 1293 | reposts 123 | replies 201
+Confirming sources:
+- The Block | https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926
 
 == EXCHANGES AND LISTINGS ==
 --- ITEM ---
-ID: coinbase-tokenized-ishares-etfs
-Time: 2026-12-16 08:00 ET
-Headline: Coinbase launches 11 tokenized BlackRock iShares ETFs on Base
-Detail: Coinbase expanded its tokenized securities on Base with 11 tokens referencing BlackRock iShares ETFs including IBIT. Tokens backed by underlying ETF shares in regulated custody, available to eligible non-US investors for 24/7 trading. Cumulative tokenized stock volume on Base has surpassed $11 billion since August launch.
+ID: kraken-xpos-tokenization
+Time: 2026-12-17 08:50 ET
+Headline: Kraken parent launches private equity tokenization platform xPO
+Detail: Kraken parent Payward launched xPO, an equity tokenization platform for private markets allowing unlisted companies to issue share-backed tokens to crypto investors without going public. First three firms target over $1 billion in January 2027. Tokens initially on Solana, Ethereum, Ink, and X Layer; offer economic exposure without ownership or voting rights.
 Assets: n/a
-Status: CONFIRMED
+Status: REPORTED
 Continuing: no
 X posts:
-- https://x.com/CoinDesk/status/2133200499063017806 | @CoinDesk | 2026-12-16 09:00 ET | views 16815 | likes 119 | reposts 26 | replies 31
+- https://x.com/WuBlockchain/status/2133560412259921930 | @WuBlockchain | 2026-12-17 08:50 ET | views 10022 | likes 36 | reposts 5 | replies 7
 Confirming sources:
-- The Block | https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714
-- Decrypt | https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup
+- none
 
 == CHAINS, UPGRADES AND PROJECTS ==
 none
@@ -66,7 +76,7 @@ none
 ID: strategy-wallet-moves-btc
 Time: 2026-12-16 09:43 ET
 Headline: Strategy wallets move 26,967 Bitcoin worth about $1.18 billion
-Detail: Lookonchain reported Strategy's wallets moved 26,967 BTC valued at approximately $1.18 billion several hours prior. No confirmation of purpose such as sale or internal transfer.
+Detail: Lookonchain reported Strategy's wallets moved 26,967 BTC valued at approximately $1.18 billion. No confirmation of purpose such as sale or internal transfer. Continuing from prior day monitoring.
 Assets: BTC
 Status: REPORTED
 Continuing: yes, ongoing monitoring of Strategy treasury activity following recent purchases
@@ -77,44 +87,45 @@ Confirming sources:
 
 == MACRO ==
 --- ITEM ---
-ID: us-flash-pmi-soft
-Time: 2026-12-16 09:50 ET
-Headline: US December flash composite PMI falls to 51.3
-Detail: S&P Global December flash composite PMI reported at 51.3 versus 53.7 prior, lowest since March. Manufacturing PMI 52.2, services 51.7. Input price inflation accelerated while output prices eased. Points to slower growth with persistent inflation pressures.
+ID: us-jobless-claims-181k
+Time: 2026-12-17 08:30 ET
+Headline: US initial jobless claims fall to 181,000 matching 2026 low
+Detail: Labor Department reported initial jobless claims fell by 14,000 to 181,000 for the week ended December 12, matching the lowest of 2026 and lowest since 1969. Four-week average fell to 187,000. Continuing claims rose to 1.683 million. Economists note possible exaggeration from cyberattacks on unemployment systems in some states.
 Assets: n/a
-Status: REPORTED
+Status: CONFIRMED
 Continuing: no
 X posts:
-- https://x.com/DeItaone/status/2133212808116383888 | @DeItaone | 2026-12-16 09:49 ET | views 25395 | likes 26 | reposts 3 | replies 4
+- https://x.com/Dollarics/status/2133576254854971764 | @Dollarics | 2026-12-17 09:53 ET | views 1 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- none
+- AP News | https://apnews.com/article/unemployment-benefits-layoffs-employees-economy-5580b6db038c91dcd77b3406cb38111a
+- Reuters | https://www.reuters.com/world/us/us-weekly-jobless-claims-lowest-more-than-57-years-2026-12-17/
 
 == POLICY AND REGULATION ==
 none
 
 == NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: extreme-fear-selloff-narrative
-Time: 2026-12-16 09:00 ET
-Headline: Extreme fear persists amid continued BTC decline and outflows
-Detail: Fear & Greed remains at 6 Extreme Fear. Chatter focuses on ETF outflow streak, BTC testing lower levels near $43k-$44k, potential further downside, and macro headwinds from stronger dollar and soft data.
+ID: extreme-fear-rebound-narrative
+Time: 2026-12-17 09:00 ET
+Headline: Extreme fear persists as BTC rebounds against continued ETF outflows
+Detail: Fear & Greed at 8 Extreme Fear. Chatter centers on BTC rebound from $42.5k low to mid-$45k amid chip stock rally and stock futures strength, while ETF outflows continue for fifth day. Questions on whether bounce is short-covering or sustained demand.
 Assets: BTC
 Status: UNVERIFIED
-Continuing: yes, continuing selloff and extreme fear narrative from prior days
+Continuing: yes, continuing extreme fear and outflow narrative with new rebound details
 X posts:
-- https://x.com/moneyplug99/status/2133213005546430862 | @moneyplug99 | 2026-12-16 09:49 ET | views 7 | likes 0 | reposts 0 | replies 0
+- https://x.com/HerbsTake/status/2133574688437625256 | @HerbsTake | 2026-12-17 09:48 ET | views 17 | likes 1 | reposts 0 | replies 0
 Confirming sources:
 - none
 
 == SCHEDULED NEXT 72 HOURS ==
+- 2026-12-17 after close ET | Micron Technology quarterly earnings | https://investors.micron.com
 - 2026-12-18 08:30 ET | ECB rate decision | https://www.ecb.europa.eu
-- 2026-12-19 08:30 ET | Bank of Japan rate decision | https://www.boj.or.jp
 
 == COLLECTION NOTES ==
-- X Latest searches on market moves, ETF flows, hacks, listings, and key accounts (WatcherGuru, CoinDesk, FarsideUK, Lookonchain, DeItaone) returned relevant items on flows, Coinbase tokenization, Strategy moves, and macro PMI.
-- Security incident and many policy searches yielded limited new hard events in the window.
-- Price data from CoinGecko, Fear & Greed from alternative.me, ETF flows from Farside pages and posts.
-- Some ETH price page loads incomplete; used consistent recent secondary sources near $1,365.
+- X Latest searches on market moves, ETF flows, hacks, listings, key accounts (WatcherGuru, WuBlockchain, CoinDesk, FarsideUK) returned items on rebound, outflows, EF cryptography warning, Kraken xPO, and macro claims.
+- Security and policy searches yielded limited new hard events beyond the EF researcher comments.
+- Price data from multiple aggregators near $45.4k BTC and $1.44k ETH; Fear & Greed confirmed at 8 from alternative.me; ETF flows from Farside pages and posts for Dec 16.
+- Some low-engagement posts filtered; focused on higher-view accounts and confirming web sources.
 - No new official agency posts of note in window for GENIUS Act or similar.
 
-== END OF CRAWL 2026-12-16 ==
+== END OF CRAWL 2026-12-17 ==
