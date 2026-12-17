@@ -1,150 +1,118 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-16
-run_time_et: 2026-12-16 09:47 ET
-window_et: 2026-12-15 09:00 ET to 2026-12-16 09:47 ET
-projects_count: 4
-posts_count: 7
+date_et: 2026-12-17
+run_time_et: 2026-12-17 09:50 ET
+window_et: 2026-12-16 09:00 ET to 2026-12-17 09:50 ET
+projects_count: 3
+posts_count: 6
 
 === PROJECTS ===
 
 --- PROJECT ---
-name: Bonsol
-handle: @bonsol_labs
+name: e4
+handle: @e4_xyz
+chain: n/a
+category: infinite leverage DEX for RWA and crypto markets
+stage: pre-launch, testnet access open
+token_status: no token yet, fair-launch in Q1 2027
+newness_evidence: official announcement of infinite leverage platform, fair-launch Q1 '27, built by Lighter founding engineer; testnet access shared in window
+discovered_via: DeFi Investor developments post and official announcement search
+mentioned_by: @e4_xyz, @TheDeFinvestor, @primesolana_, @web3johan
+stated_figures: ~50 markets at launch; infinite leverage uncapped; fair-launch Q1 2027
+official_links: https://e4.xyz
+dated_events: fair-launch Q1 2027; testnet access available
+POST:
+  post_url: https://x.com/e4_xyz/status/2133203157392244887
+  handle: @e4_xyz
+  time_et: 2026-12-16 09:10 ET
+  engagement: likes=649 reposts=67 replies=193 views=286362
+  text: Anthropic at 1,000x. SPY at 20,000x. Gold at 100,000x. Any market. Infinite leverage. Exceptional execution. Fair-launch in Q1 '27. Docs at https://e4.xyz Built by Lighter founding engineer @kalaminus & ex-IG @galenlowney
+  figures: 1,000x Anthropic, 20,000x SPY, 100,000x Gold
+POST:
+  post_url: https://x.com/e4_xyz/status/2133493197171286292
+  handle: @e4_xyz
+  time_et: 2026-12-17 04:23 ET
+  engagement: likes=1 reposts=0 replies=0 views=411
+  text: Join e4 founders for testnet access - https://e4.xyz/docs/e4-founders/
+  figures: none
+POST:
+  post_url: https://x.com/TheDeFinvestor/status/2133571572497604659
+  handle: @TheDeFinvestor
+  time_et: 2026-12-17 09:34 ET
+  engagement: likes=15 reposts=1 replies=1 views=2095
+  text: The latest developments in DeFi 👇 @e4_xyz, an innovative DEX enabling infinite leverage, was introduced. e4 is built by a former Lighter engineer and will launch in Q1 2027
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Inkr
+handle: @inkrsol
 chain: Solana
-category: privacy protocol with post-quantum encryption
-stage: pre-mainnet public beta
-token_status: no token mentioned
-newness_evidence: official posts state mainnet public beta launching in the coming days; described as first privacy protocol on Solana with end-to-end post-quantum encryption
-discovered_via: keyword search for new protocol on Solana and Solana Hub list
-mentioned_by: @bonsol_labs, @SolanaHub_
-stated_figures: none
-official_links: n/a
-dated_events: mainnet public beta in the coming days
-POST:
-  post_url: https://x.com/bonsol_labs/status/2133210426959864254
-  handle: @bonsol_labs
-  time_et: 2026-12-16 09:39 ET
-  engagement: likes=0 reposts=0 replies=0 views=5
-  text: Appreciate the shoutout! 🫡 Small correction: credit for co-authoring SIMD-0759 goes to the legends at @blueshift. We're building the first privacy protocol on Solana with end-to-end post-quantum encryption, with our mainnet public beta launching in the coming days.
-  figures: none
-POST:
-  post_url: https://x.com/bonsol_labs/status/2133210249947693419
-  handle: @bonsol_labs
-  time_et: 2026-12-16 09:38 ET
-  engagement: likes=1 reposts=0 replies=0 views=39
-  text: Building the first privacy protocol on Solana with end-to-end post-quantum encryption. Privacy built for the quantum era. Mainnet public beta in the coming days! 👀
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: Enclaus
-handle: @EnclausPrivate
-chain: Robinhood Chain
-category: private smart contract security and work verification for AI agents
-stage: ecosystem opening / building
-token_status: no token mentioned
-newness_evidence: post opening ecosystem of projects using Enclaus checks; bio describes sealed and judged in Intel TDX enclave on Robinhood Chain
-discovered_via: keyword search for infrastructure on Robinhood Chain
-mentioned_by: @EnclausPrivate
-stated_figures: none
-official_links: https://enclaus.dev/ecosystem
-dated_events: ecosystem opened Dec 16
-POST:
-  post_url: https://x.com/EnclausPrivate/status/2133196697929236561
-  handle: @EnclausPrivate
-  time_et: 2026-12-16 08:45 ET
-  engagement: likes=13 reposts=5 replies=5 views=296
-  text: We're building toward the security layer of Robinhood Chain, and no single team builds that alone. So today we're opening https://enclaus.dev/ecosystem the projects that run Enclaus checks inside their own product, where their users see them. The first two: @AuspexAgent keeps records with sources for Robinhood Chain tokens. Every project token in BitGo's Robinhood Chain registry gets an Enclaus contract check once a day, shown next to its signs. @PrivateOmen posts trading calls on Robinhood Chain stock tokens, every one counted on a public record. Tokens that aren't stock tokens get an Enclaus contract check before they go on it. If your agent or app checks contracts with Enclaus, through the MCP server, the SDK, the x402 scan API or a free scan by address, ask to be listed:
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: Meridian
-handle: @Meridian_Fi
-chain: Arc
-category: payment and treasury app
-stage: testnet
-token_status: no token mentioned
-newness_evidence: described in daily early projects as running on Arc testnet with mainnet coming soon; posts about test donations and receipts on Arc testnet
-discovered_via: Principia Research daily early projects post
-mentioned_by: @PrincipiaRes, @Meridian_Fi
-stated_figures: none
-official_links: n/a
-dated_events: testnet active, mainnet soon
-POST:
-  post_url: https://x.com/PrincipiaRes/status/2133189148312060226
-  handle: @PrincipiaRes
-  time_et: 2026-12-16 08:15 ET
-  engagement: likes=11 reposts=1 replies=2 views=511
-  text: daily early projects ◼️ @Meridian_Fi – Meridian is a payment and treasury app on Arc where idle USDC earns Treasury yield through Circle's USYC and payroll streams by the second. It runs on Arc testnet now, and the team says mainnet is coming soon.
-  figures: none
-POST:
-  post_url: https://x.com/Meridian_Fi/status/2132869567919632718
-  handle: @Meridian_Fi
-  time_et: 2026-12-15 11:05 ET
-  engagement: likes=2 reposts=2 replies=0 views=57
-  text: A receipt you have to take on trust is a thank-you note. This one is read from @arc : the sender, the contract, the amount and the block. Anyone can check all four. No fee on donations. Arc testnet, test donations only.
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: MultiHopper
-handle: @Multihopper
-chain: Solana, BNB Chain
-category: non-custodial privacy routing layer
+category: on-chain inscription studio for text, ASCII art and pictures via memos
 stage: live
-token_status: no token (explicitly stated)
-newness_evidence: bio and posts state no token; went live on BNB Chain Dec 15 and Solana; team confirms no token
-discovered_via: Principia Research daily early projects post
-mentioned_by: @PrincipiaRes, @Multihopper, @kujcrypto
-stated_figures: none
+token_status: no token mentioned
+newness_evidence: posts announcing Inkr is live for writing into Solana transactions, studio open at inkrapp.surge.sh; new account activity in window
+discovered_via: keyword search for new Solana apps and just launched
+mentioned_by: @inkrsol
+stated_figures: live fees at slot 482644055; one tx ~0.03 cents; up to 560 bytes per tx
+official_links: https://inkrapp.surge.sh
+dated_events: live as of Dec 17
+POST:
+  post_url: https://x.com/inkrsol/status/2133570781728977024
+  handle: @inkrsol
+  time_et: 2026-12-17 09:31 ET
+  engagement: likes=0 reposts=0 replies=0 views=41
+  text: Inkr is live: write anything into a Solana transaction. Try it now at https://inkrapp.surge.sh The fastest runner on Solana tonight was not another animal or another face. It was a launchpad that writes text, ASCII art and pictures straight into a coin's own transactions instead of a server.
+  figures: none
+POST:
+  post_url: https://x.com/inkrsol/status/2133574748227448914
+  handle: @inkrsol
+  time_et: 2026-12-17 09:47 ET
+  engagement: likes=1 reposts=0 replies=0 views=10
+  text: Inkr fee math, live at slot 482,644,055 How much does it cost to write something permanent on Solana right now? ... One transaction costs 5,000 lamports, which is 0.000005 SOL. At 56.82 dollars per SOL, that is roughly 0.03 cents.
+  figures: slot 482644055, SOL $56.82, 0.03 cents per tx
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Senda
+handle: @Senda_AI
+chain: Solana
+category: trading app with AI agents, markets and strategies
+stage: beta live
+token_status: no token planned until Q2 2027
+newness_evidence: post stating building for over 1 year 6 months, still in beta live, no token planned until Q2 of 2027
+discovered_via: keyword search for no token planned on Solana
+mentioned_by: @Senda_AI
+stated_figures: building 1 year 6 months
 official_links: n/a
-dated_events: live on BNB Chain Dec 15, Solana
+dated_events: no token until Q2 2027
 POST:
-  post_url: https://x.com/Multihopper/status/2133205597902270553
-  handle: @Multihopper
-  time_et: 2026-12-16 09:20 ET
-  engagement: likes=2 reposts=1 replies=0 views=61
-  text: Thank you @PrincipiaRes for featuring MultiHopper in today's daily early projects. Their summary gets it right. MultiHopper is a non-custodial routing layer that splits each transfer across several hops to keep wallet activity private, with compliance screening built in. Now live on @BNBCHAIN and @solana, every transfer stays isolated and is never commingled.
-  figures: none
-POST:
-  post_url: https://x.com/PrincipiaRes/status/2133189148312060226
-  handle: @PrincipiaRes
-  time_et: 2026-12-16 08:15 ET
-  engagement: likes=11 reposts=1 replies=2 views=511
-  text: daily early projects ◼️ @Multihopper – MultiHopper is a non-custodial routing layer that splits a transfer across several hops to keep wallet activity private, with compliance screening built in. It went live on BNB Chain on Dec 15, and the team says it has no token.
-  figures: none
-POST:
-  post_url: https://x.com/Multihopper/status/2132777724338979181
-  handle: @Multihopper
-  time_et: 2026-12-15 05:00 ET
-  engagement: likes=14 reposts=3 replies=1 views=686
-  text: MultiHopper is now live on @BNBCHAIN. We're bringing programmable, non-custodial privacy infrastructure to onchain finance, enabling users, businesses and developers to move digital assets privately with integrated compliance screening. BNB Chain's low transaction costs, high speed and growing ecosystem make it a natural fit for private payments, settlement, treasury operations, DeFi, tokenized assets and agentic finance. A major step towards making compliant onchain privacy accessible at scale.
+  post_url: https://x.com/Senda_AI/status/2133486625644773453
+  handle: @Senda_AI
+  time_et: 2026-12-17 03:57 ET
+  engagement: likes=0 reposts=0 replies=0 views=12
+  text: We try to ship and stay consistent but notice users seem to go for more meme ai influenced marketing. We are still in beta but live just cleaning up ui and finishing rails. Adding more off ramps Building Senda for over 1 year and 6 months no token planned until Q2 of 2027
   figures: none
 --- END PROJECT ---
 
 === ACCOUNT LOG ===
-@PrincipiaRes: daily early projects post mentioning MultiHopper and Meridian
-@ustyianskyi: searched, no new early projects post in window
-@ahmedrazaeth: early projects list from Dec 15
-@bonsol_labs: official posts on privacy protocol
-@EnclausPrivate: official post opening ecosystem
-@Multihopper: official posts confirming live and no token
-@Meridian_Fi: official posts on Arc testnet
+@e4_xyz: official announcement and testnet posts
+@TheDeFinvestor: DeFi developments mentioning e4 and others
+@inkrsol: official live posts
+@Senda_AI: beta and no-token statement
 
 === SEARCH LOG ===
-("just launched" OR "launching today" OR "TGE") (solana OR ethereum OR "robinhood chain") -memecoin Latest: several excluded as established or memecoin
-("new protocol" OR "new app" OR "infrastructure") (solana OR "robinhood") Latest: Bonsol, Enclaus found
-("no token" OR "testnet") (protocol OR app) (solana OR ethereum OR "robinhood") Latest: various
-semantic: new early crypto protocol or infrastructure with no token on Solana or Robinhood Chain: daily lists and Bonsol
-from:PrincipiaRes, from:ustyianskyi, from:ahmedrazaeth, from:bonsol_labs, from:Multihopper, from:EnclausPrivate, from:Meridian_Fi: posts retrieved
+("just launched" OR "launching" OR "mainnet live" OR "testnet" OR "TGE") (solana OR base OR ethereum) -meme Latest: e4, Inkr found
+("new project" OR "early project" OR building OR infra) (solana OR robinhood) Latest: various
+semantic new crypto protocol or app on Solana or Robinhood Chain no token: e4, Inkr, Senda, Arcus (excluded)
+from:e4_xyz, from:arcus_xyz, cashtag and official follow-through: e4 thread, Senda posts retrieved
+Robinhood Chain specific: mostly memecoins/NFTs excluded
 
 === CRAWL NOTES ===
 excluded_uncertain:
-Sol Kingdom - GameFi, no token but game exclusion
-OpportunityDeFi - has points program and $OPP airdrop, airdrop exclusion
-Various memecoins, NFTs, established products, chains as subjects
-Today in DeFi revenue trading app - insufficient details on specific project name/handle in window posts
+Arcus - live product with points program, TGE Q2 2027, large following and Robinhood partnership; points exclusion applies
+Noah AI - token already launched and trading; recent but token exists
+Various memecoins, NFTs, GameFi, airdrop/points focused, established protocols, chains as subjects
+Today in DeFi revenue trading Solana app - insufficient specific project details in posts
 access_issues:
-Some posts truncated in tool results; engagement and views as returned at search time
+Some engagement numbers approximate from tool returns; no inventing; truncated texts summarized as returned
 === END ===
