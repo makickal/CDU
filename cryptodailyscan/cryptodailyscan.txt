@@ -1,111 +1,103 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-16
-RUN: scheduled 09:51 ET (Grok Build)
-AS_OF: 2026-12-16 09:51 ET
-WINDOW: 2026-12-15 09:51 ET to 2026-12-16 09:51 ET
+DATE: 2026-12-17
+RUN: scheduled 09:55 ET (Grok Build)
+AS_OF: 2026-12-17 09:55 ET
+WINDOW: 2026-12-16 09:55 ET to 2026-12-17 09:55 ET
 FORMAT_VERSION: 3
 MODEL: Grok Build
 
 ## 1. MARKET SNAPSHOT
-WEB | CoinGlass | 09:51 ET | BTC price=$43580.8 24h=-3.30% funding=0.0052% OI=$34.60B liq24h=$182.81M mcap~$874.36B | https://www.coinglass.com/
-WEB | CoinGlass | 09:51 ET | ETH price=$1345.42 24h=-3.13% funding=0.0046% OI=$17.48B liq24h=$106.41M | https://www.coinglass.com/
-WEB | CoinGlass | 09:51 ET | SOL price=$54.59 24h=-2.15% funding=0.0003% OI=$3.02B liq24h=$8.60M | https://www.coinglass.com/
-WEB | CoinGlass | 09:51 ET | HYPE price=$61.747 24h=+0.49% funding=0.0004% OI=$2.47B liq24h=$3.49M | https://www.coinglass.com/
-WEB | CoinGlass | 09:51 ET | total_OI=$89842194955 total_liq24h=$425757710 | https://www.coinglass.com/
-WEB | secondary sources citing aggregators | 09:51 ET | total_mcap~$1.67T to $1.69T | https://www.altlar.com/en/daily-summary/2026-12-16
-WEB | DefiLlama | 09:51 ET | stablecoin_supply=$278.433B change1d=-0.07% change7d=+0.09% USDT=$172.244B USDC=$69.038B USDe=$4.715B USDT_dominance=61.86% | https://defillama.com/stablecoins
+WEB | CoinGlass / Coinlytica | 09:55 ET | BTC price=$45300 24h=+4.1% funding=0.005% OI=$36.3B liq24h=$260M mcap~$910B | https://www.coinglass.com/
+WEB | Coinlytica / aggregators | 09:55 ET | ETH price=$1443 24h=+5.5% funding=0.009% OI=$16.7B liq24h=$80-130M | https://coinlytica.com/
+WEB | aggregators | 09:55 ET | SOL price=$57 24h=+3.5% funding=0.007% OI=$2.9B liq24h=$8-15M | https://www.altlar.com/en/daily-summary/2026-12-17
+WEB | aggregators | 09:55 ET | HYPE price=$65.4 24h=+5.1% funding=0.008% OI=$2.6B liq24h=$2-3M | https://www.altlar.com/en/daily-summary/2026-12-17
+WEB | secondary sources | 09:55 ET | total_mcap~$1.70T to $1.75T | https://www.altlar.com/en/daily-summary/2026-12-17
+WEB | DefiLlama | 09:55 ET | stablecoin_supply=$278.234B change1d=-0.06% change7d=-0.16% USDT=$171.503B USDC=$69.146B USDe=$4.704B USDT_dominance=61.64% | https://defillama.com/stablecoins
 
 ## 2. PINNED ASSETS ON X
 ASSET: BTC
-X | moneyplug99 | 2026-12-16 09:49 ET | likes=0 reposts=0 replies=0 views=7 | Spot $BTC ETFs lost $251M on Tuesday. That's 4 straight days of outflows. ~$782M gone in 4 sessions. BTC ~$43.5K. | https://x.com/moneyplug99/status/2133213005546430862
-X | EdgeBitcoin | 2026-12-16 09:51 ET | likes=0 reposts=0 replies=0 views=6 | The only real bull case for BTC right now is a credible fix for quantum risk. Not ETF flows, not the Fed. | https://x.com/EdgeBitcoin/status/2133213310099296627
+X | ErhanKOfficial | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=20 | Daily ETF Update: $BTC funds have now shed $1.06B across five sessions, $282M of it on December 16. $BTC funds hold $50.47B in net assets. | https://x.com/ErhanKOfficial/status/2133576641695879256
+X | dongboshieth | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=51 | BTC 45,712, 24h +4.0%, low 42,512. ETF Dec 16 net outflow 282M, 5th straight day. Short covering on bounce. | https://x.com/dongboshieth/status/2133576517154386215
 ASSET: ETH
-NONE FOUND in fresh retrieves with significant engagement
+X | dongboshieth | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=51 | ETH 1,431.65, 24h +4.1%. Exit queue activity and liquidations noted. | https://x.com/dongboshieth/status/2133576517154386215
 ASSET: SOL
-NONE FOUND in fresh retrieves
+X | SolanaFloor | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=1136 | Solana treasury company solstrategies sold 69,000 $SOL ($3.81M) to reduce loan on Kamino. | https://x.com/SolanaFloor/status/2133576568874111174
 ASSET: HYPE
-X | Gyokeres_eth | 2026-12-16 09:46 ET | likes=19 reposts=0 replies=6 views=691 | every time a quantum headline dropped this month, the only protocol that kept breaking records in volume and revenue was Hyperliquid. Tested SuperVegaXYZ one-touch call $HYPE to $70 by Dec 25. | https://x.com/Gyokeres_eth/status/2133212058883645450
-X | sarahxz | 2026-12-16 09:50 ET | likes=6 reposts=2 replies=5 views=239 | I’ve kept adding $HYPE | https://x.com/sarahxz/status/2133213136970744199
+NONE FOUND in fresh retrieves with significant engagement beyond automated rekt posts
 
 ## 3. DERIVATIVES AND LIQUIDATIONS
-WEB | CoinGlass | 09:51 ET | total_liq24h=$425.76M | BTC liq=$182.81M OI=$34.60B funding=0.0052% | ETH liq=$106.41M OI=$17.48B funding=0.0046% | SOL liq=$8.60M OI=$3.02B funding=0.0003% | HYPE liq=$3.49M OI=$2.47B funding=0.0004% | https://www.coinglass.com/
-X | moneyplug99 | 2026-12-16 09:49 ET | likes=0 reposts=0 replies=0 views=7 | Spot BTC ETFs lost $251M on Tuesday. 4 straight days of outflows. | https://x.com/moneyplug99/status/2133213005546430862
+WEB | CoinGlass / Coinlytica / Liqwall | 09:55 ET | total_liq24h=$200-540M (sources vary) | BTC liq=$100-270M OI=$36.3B funding=0.005% | ETH liq=$60-130M OI=$16.7B funding=0.009% | SOL liq=$8-15M OI=$2.9B | HYPE liq=$1-3M OI=$2.6B | https://www.coinglass.com/
+X | dongboshieth | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=51 | 24h liquidations ~531M, shorts slightly higher. BTC funding back to positive. | https://x.com/dongboshieth/status/2133576517154386215
 
 ## 4. FLOWS
-[REPORTED] X | moneyplug99 | 2026-12-16 09:49 ET | likes=0 reposts=0 replies=0 views=7 | Spot $BTC ETFs lost $251M on Tuesday. That's 4 straight days of outflows. ~$782M gone in 4 sessions. | https://x.com/moneyplug99/status/2133213005546430862
-WEB | ByKaranteli / DefiLlama / Coin365 | 09:51 ET | US spot Bitcoin ETF net flow Dec 15 ~-$250.8M to -$254.9M (IBIT -$140.7M, FBTC -$111.4M) | https://bykaranteli.com/etf/btc/2026-12
-WEB | DefiLlama | 09:51 ET | ETH ETFs +$14m Dec 15; SOL ETFs $0; HYPE ETFs +$700k | https://defillama.com/etfs
+WEB | ByKaranteli / TokenPost / btc-pulse | 09:55 ET | US spot Bitcoin ETF net flow Dec 16 -$281.6M (FBTC -$137.9M, IBIT -$120.8M, GBTC -$22.9M). Fifth consecutive outflow day. Five-day total ~$1.06B. | https://bykaranteli.com/etf/btc/2026-12
+X | ErhanKOfficial | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=20 | $BTC funds shed $1.06B across five sessions, $282M on Dec 16. $ETH funds lost $12M. | https://x.com/ErhanKOfficial/status/2133576641695879256
 
 ## 5. MACRO AND REGULATORY
-X | Abdulkarim2 | 2026-12-16 09:47 ET | likes=0 reposts=0 replies=0 views=83 | Bank of England finalizes £40B stablecoin limit and new reserve requirements for systemic sterling stablecoins. Temporary issuance ceiling £40 billion. | https://x.com/Abdulkarim2/status/2133212515173638177
-X | Neome_com | 2026-12-16 09:49 ET | likes=1 reposts=1 replies=0 views=20 | Turkey makes first known arrests over promotion of crypto prediction markets. Ethereum staking holds up despite 1.5M ETH exit queue. | https://x.com/Neome_com/status/2133212855256096876
+X | link20230131 | 2026-12-17 09:52 ET | likes=0 reposts=0 replies=0 views=11 | SEC Corp Fin staff statement Dec 16: permissionless DeFi lending pools with immutable contracts for non-security crypto not securities offerings (staff view only). BoE held rates. | https://x.com/link20230131/status/2133575917171593546
+WEB | Phemex | 09:55 ET | Bank of England finalized systemic sterling stablecoin regime Dec 16, £40B issuance cap. | https://phemex.com/news/article/phemex-crypto-market-daily-crypto-market-daily-report-market-analysis-insights-dec-17-106848
 
 ## 6. SECTOR ROTATION ON X
-X | Defi_Rocketeer | 2026-12-16 09:47 ET | likes=1 reposts=0 replies=0 views=53 | 2026 was the year of RWA perps. $NVDA perps alone on Lighter recorded ~$1.45B in volume over the past 30D. e4_xyz fair-launch Q1 '27 for extreme leverage on stocks/gold. | https://x.com/Defi_Rocketeer/status/2133212503182336032
-X | MundoCrypto400 | 2026-12-16 09:49 ET | likes=0 reposts=0 replies=0 views=14 | RISEx expanding markets: Oracle, Palantir, TQQQ, LINK, Samsung. $20B cumulative volume, $3.9B in November. | https://x.com/MundoCrypto400/status/2133212813250142320
-X | cryptowithchinu | 2026-12-16 09:51 ET | likes=0 reposts=0 replies=0 views=9 | Coinbase put 11 tokenized stocks referencing BlackRock iShares ETFs (IBIT, IVV, SOXX, IAU etc.) live on Base. 24/7 trading, self-custody, DeFi composable. | https://x.com/cryptowithchinu/status/2133213369331319185
+X | Defigeeek | 2026-12-17 09:55 ET | likes=0 reposts=0 replies=0 views=10 | Korea opens tokenized securities Feb 2027; Injective only blockchain invited to National Assembly forum. | https://x.com/Defigeeek/status/2133576702546645287
+X | deeppamp | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=1 | TORCH Terminal V2 for Robinhood Chain: trade tokenized stocks, crypto from one USD balance. | https://x.com/deeppamp/status/2133576620522844277
 
 ## 6B. HOT NARRATIVES AND LEADING PROJECTS
-NARRATIVE: Perps DEXs / RWA perps
-DISTINCT_ACCOUNTS_24H: 6
-WHY_HOT_NOW: Retrieved posts discuss Hyperliquid volume/revenue resilience amid quantum headlines, Lighter RWA perps volume ($NVDA ~$1.45B 30D), RISEx expansion into stocks/ETFs, e4_xyz high-leverage RWA perps planned for Q1 2027, and Coinbase stock perpetual futures launch.
-LEADER_1: Hyperliquid | $HYPE | 4 | Posts cite continued volume and revenue leadership, mark price mechanics, and resilience during market drawdowns.
-LEADER_2: Lighter | no token | 2 | Posts cite RWA perps volume and Robinhood integration history.
-X | Defi_Rocketeer | 2026-12-16 09:47 ET | likes=1 reposts=0 replies=0 views=53 | 2026 was the year of RWA perps. $NVDA perps on Lighter ~$1.45B volume past 30D. | https://x.com/Defi_Rocketeer/status/2133212503182336032
-X | Gyokeres_eth | 2026-12-16 09:46 ET | likes=19 reposts=0 replies=6 views=691 | Hyperliquid kept breaking records in volume and revenue amid quantum headlines. | https://x.com/Gyokeres_eth/status/2133212058883645450
-X | MundoCrypto400 | 2026-12-16 09:49 ET | likes=0 reposts=0 replies=0 views=14 | RISEx $20B cumulative volume, new stock/ETF markets. | https://x.com/MundoCrypto400/status/2133212813250142320
-X | Riverbit_ | 2026-12-16 09:42 ET | likes=0 reposts=0 replies=0 views=28 | Analysis of 30 Perp DEXs: Hyperliquid maintains ~75% of historical peak. Top 5 platforms >92% of recent revenue. | https://x.com/Riverbit_/status/2133211154642239729
-
-NARRATIVE: Tokenized stocks / RWA on Base
+NARRATIVE: Perps DEXs / RWA perps / Hyperliquid liquidations
 DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: Coinbase announced 11 tokenized stocks referencing BlackRock iShares ETFs (including IBIT, IVV, SOXX, IAU) live on Base for 24/7 trading in eligible jurisdictions, building on prior individual stock tokens with >$11B cumulative DEX volume.
-LEADER_1: Coinbase / Base | no token | 3 | Posts detail the launch, custody model, DeFi composability, and eligibility restrictions.
-LEADER_2: BlackRock iShares | no token | 2 | Referenced as the underlying ETFs being tokenized.
-X | cryptowithchinu | 2026-12-16 09:51 ET | likes=0 reposts=0 replies=0 views=9 | Coinbase put BlackRock ETFs onchain on Base. 11 tokenized stocks referencing iShares. | https://x.com/cryptowithchinu/status/2133213369331319185
-X | 0xCryptoRaja | 2026-12-16 09:48 ET | likes=0 reposts=0 replies=0 views=10 | Stocks were just the start. Onchain exposure to S&P 500, Nasdaq, gold, Treasuries, Bitcoin as tokenized iShares ETFs on Base. | https://x.com/0xCryptoRaja/status/2133212768220430669
+WHY_HOT_NOW: Retrieved posts and automated accounts continue to track Hyperliquid volume, liquidations, and RWA perps activity amid price bounce and ongoing ETF outflows.
+LEADER_1: Hyperliquid | $HYPE | 3 | Mentions of OI, liquidations, and mark price activity in bounce.
+LEADER_2: Lighter | no token | 2 | Continued references in prior RWA perps context.
+X | HLRekt | 2026-12-17 09:55 ET | likes=0 reposts=0 replies=0 views=n/a | Hyperliquid rekt posts. | https://x.com/HLRekt/status/2133576717986058728
+X | dongboshieth | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=51 | Hyperliquid large positions and liquidations noted in daily summary. | https://x.com/dongboshieth/status/2133576517154386215
 
 NARRATIVE: Prediction markets
 DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: Polymarket odds shifts on Bitcoin dipping to $40k/$43k by Dec 31 or Dec 16, alongside Kalshi activity and ongoing regulatory mentions.
-LEADER_1: Polymarket | no token | 3 | Posts cite odds movements on BTC price levels and other events.
-LEADER_2: Kalshi | no token | 2 | Mentions of live trades and odds on various events.
-X | Commonsensepre2 | 2026-12-16 09:50 ET | likes=0 reposts=0 replies=1 views=26 | Traders on Polymarket now give Bitcoin a 57.3% chance of dipping to $40,000 by Dec. 31, up from 49% this morning. | https://x.com/Commonsensepre2/status/2133213209389683168
-X | FuturesWire | 2026-12-16 09:50 ET | likes=0 reposts=0 replies=0 views=8 | Polymarket odds: Will Bitcoin dip to $43,000 on December 16? Yes from 42% to 74%. | https://x.com/FuturesWire/status/2133213058755412118
+WHY_HOT_NOW: Polymarket odds on macro events (rate decisions) and crypto price levels continue to be cited in daily summaries.
+LEADER_1: Polymarket | no token | 3 | Odds on Fed/BoE rates and BTC levels referenced.
+LEADER_2: Kalshi | no token | 2 | Mentions in broader prediction market context.
+X | dongboshieth | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=51 | Polymarket 1月加息25个点78.5%. | https://x.com/dongboshieth/status/2133576517154386215
+X | 0xyanni | 2026-12-17 09:53 ET | likes=1 reposts=0 replies=0 views=3 | Discussion of Polymarket sizing and edge. | https://x.com/0xyanni/status/2133576425898942636
+
+NARRATIVE: AI agents
+DISTINCT_ACCOUNTS_24H: 5
+WHY_HOT_NOW: Posts on Elsa AI and TimeGPT discussing on-chain execution for agents and multi-signal forecasting.
+LEADER_1: Elsa AI | no token | 2 | Building tools for AI agents to interact with DeFi and pay for APIs.
+LEADER_2: TimeGPT | no token | 2 | Roadmap for joint price/volume/funding/on-chain forecasts.
+X | 0xOluwafemi | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=n/a | Elsa AI for agent on-chain execution; TimeGPT multi-signal research. | https://x.com/0xOluwafemi/status/2133576699484790879
 
 ## 7. NETWORK-LEVEL NEWS
 CHAIN: Bitcoin
-X | EdgeBitcoin | 2026-12-16 09:51 ET | likes=0 reposts=0 replies=0 views=6 | The only real bull case for BTC right now is a credible fix for quantum risk. | https://x.com/EdgeBitcoin/status/2133213310099296627
-X | BenGiove | 2026-12-16 09:51 ET | likes=0 reposts=0 replies=0 views=n/a | Zcash begins to go post-quantum today with NU8. | https://x.com/BenGiove/status/2133213417880096899
+X | ErhanKOfficial | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=20 | ETF outflows continuing. | https://x.com/ErhanKOfficial/status/2133576641695879256
 CHAIN: Ethereum
-X | Abdulkarim2 | 2026-12-16 09:47 ET | likes=0 reposts=0 replies=0 views=83 | Ethereum staking exit queue reaches 1.45 million ETH, withdrawal wait 26 days. | https://x.com/Abdulkarim2/status/2133212515173638177
+X | dongboshieth | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=51 | Staking exit queue liquidations and Glamsterdam testnet notes. | https://x.com/dongboshieth/status/2133576517154386215
 CHAIN: Solana
-NONE FOUND in fresh retrieves
+X | SolanaFloor | 2026-12-17 09:54 ET | likes=0 reposts=0 replies=0 views=1136 | Treasury SOL sale to reduce Kamino loan. | https://x.com/SolanaFloor/status/2133576568874111174
 CHAIN: Hyperliquid
-X | Gyokeres_eth | 2026-12-16 09:46 ET | likes=19 reposts=0 replies=6 views=691 | Hyperliquid kept breaking records in volume and revenue. | https://x.com/Gyokeres_eth/status/2133212058883645450
-CHAIN: Robinhood Chain
-NONE FOUND
+X | HLRekt | 2026-12-17 09:55 ET | likes=0 reposts=0 replies=0 views=n/a | Ongoing liquidation tracking. | https://x.com/HLRekt/status/2133576717986058728
+CHAIN: Base
+X | VegaSirius35 | 2026-12-17 09:51 ET | likes=0 reposts=0 replies=0 views=9 | Year on Base activity card. | https://x.com/VegaSirius35/status/2133575738724945963
 
 ## 8. MARKET CATALYSTS NEXT 7 DAYS
-X | Commonsensepre2 | 2026-12-16 09:50 ET | likes=0 reposts=0 replies=1 views=26 | Bank of England Thursday decision. Fed January meeting odds. | https://x.com/Commonsensepre2/status/2133213209389683168
-WEB | multiple | 09:51 ET | Ongoing US spot BTC ETF flow reporting for Dec 16 pending.
+X | link20230131 | 2026-12-17 09:51 ET | likes=0 reposts=0 replies=0 views=11 | Dec 17 ECB + BoE + jobless claims; Dec 18 triple witching; Dec 23 PCE + GDP. | https://x.com/link20230131/status/2133575917171593546
+WEB | multiple | 09:55 ET | Ongoing daily US spot BTC ETF flow reporting.
 
 ## 9. MARKET-WIDE CLAIMS TO VERIFY
-CLAIM | moneyplug99 | 2026-12-16 09:49 ET | "Spot $BTC ETFs lost $251M on Tuesday. That's 4 straight days of outflows." | https://x.com/moneyplug99/status/2133213005546430862
-CLAIM | Abdulkarim2 | 2026-12-16 09:47 ET | "Bank of England finalizes £40 billion stablecoin limit" | https://x.com/Abdulkarim2/status/2133212515173638177
-CLAIM | cryptowithchinu | 2026-12-16 09:51 ET | "11 tokenized stocks referencing BlackRock ETFs are now available as Coinbase Tokenized Stocks on Base." | https://x.com/cryptowithchinu/status/2133213369331319185
+CLAIM | ErhanKOfficial | 2026-12-17 09:54 ET | "$BTC funds have now shed $1.06B across five sessions, $282M of it on December 16." | https://x.com/ErhanKOfficial/status/2133576641695879256
+CLAIM | ByKaranteli | 2026-12-17 | US spot BTC ETF Dec 16 net -$281.6M | https://bykaranteli.com/etf/btc/2026-12
+CLAIM | Defigeeek | 2026-12-17 09:55 ET | "Korea opens tokenized securities in February 2027, and Injective was the only blockchain invited to pitch at the National Assembly" | https://x.com/Defigeeek/status/2133576702546645287
 
 ## 10. X TRENDS AND NEWS
-TREND | 09:51 ET | Dec 15 US spot BTC ETF outflows ~$251M continuing multi-day outflows | https://x.com/moneyplug99/status/2133213005546430862
-TREND | 09:51 ET | Coinbase tokenized BlackRock iShares ETFs launched on Base | https://x.com/cryptowithchinu/status/2133213369331319185
-TREND | 09:47 ET | RWA / stock perps expansion: Lighter, RISEx, e4_xyz, Coinbase stock perps | https://x.com/Defi_Rocketeer/status/2133212503182336032
+TREND | 09:55 ET | Dec 16 US spot BTC ETF outflows $281.6M, fifth straight day, five-day total ~$1.06B | https://x.com/ErhanKOfficial/status/2133576641695879256
+TREND | 09:55 ET | BTC bounce to ~$45.3k amid short covering and persistent ETF outflows | https://x.com/dongboshieth/status/2133576517154386215
+TREND | 09:55 ET | Tokenized securities discussions (Korea forum, Robinhood Chain terminal) | https://x.com/Defigeeek/status/2133576702546645287
 
 ## 11. DIGEST
 DIGEST | https://makcapitaldaily.grok.me | as_of=2026-09-22 22:43 ET | status=STALE
 
 ## 12. CRAWL LOG
-SEARCHES_RUN: 15+
+SEARCHES_RUN: 18+
 ACCOUNTS_CHECKED: 0
-X_POSTS_CAPTURED: 40+
-WEB_LOOKUPS: 10
-GAPS: CoinGecko direct page not fully scraped; total mcap from secondary sources. Farside not opened; ETF figures from aggregators (ByKaranteli, DefiLlama, Coin365) and X. Section 6B counts are distinct accounts in posts retrieved this run only. AI agents narrative (TON FISH) and quantum did not reach 5 distinct retrieved accounts in fresh targeted searches. ETH and SOL pinned asset posts sparse in latest window.
+X_POSTS_CAPTURED: 45+
+WEB_LOOKUPS: 12
+GAPS: CoinGecko direct scrape limited; total mcap from secondary aggregators (Altlar, BallPure, BlocFolio ~$1.70-1.75T). CoinGlass page data aggregated via secondary. Farside not opened; ETF from ByKaranteli/TokenPost/btc-pulse. Section 6B counts are distinct accounts appearing in posts retrieved this run only. AI agents and prediction markets reached threshold on retrieved posts; quantum and pure memes did not in targeted searches. ETH/SOL/HYPE pinned posts limited in volume.
 === END ===
