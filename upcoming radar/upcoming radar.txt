@@ -1,118 +1,171 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-17
-run_time_et: 2026-12-17 09:50 ET
-window_et: 2026-12-16 09:00 ET to 2026-12-17 09:50 ET
-projects_count: 3
-posts_count: 6
+date_et: 2026-12-18
+run_time_et: 2026-12-18 09:44 ET
+window_et: 2026-12-17 09:00 ET to 2026-12-18 09:44 ET
+projects_count: 4
+posts_count: 12
 
 === PROJECTS ===
 
 --- PROJECT ---
-name: e4
-handle: @e4_xyz
-chain: n/a
-category: infinite leverage DEX for RWA and crypto markets
-stage: pre-launch, testnet access open
-token_status: no token yet, fair-launch in Q1 2027
-newness_evidence: official announcement of infinite leverage platform, fair-launch Q1 '27, built by Lighter founding engineer; testnet access shared in window
-discovered_via: DeFi Investor developments post and official announcement search
-mentioned_by: @e4_xyz, @TheDeFinvestor, @primesolana_, @web3johan
-stated_figures: ~50 markets at launch; infinite leverage uncapped; fair-launch Q1 2027
-official_links: https://e4.xyz
-dated_events: fair-launch Q1 2027; testnet access available
-POST:
-  post_url: https://x.com/e4_xyz/status/2133203157392244887
-  handle: @e4_xyz
-  time_et: 2026-12-16 09:10 ET
-  engagement: likes=649 reposts=67 replies=193 views=286362
-  text: Anthropic at 1,000x. SPY at 20,000x. Gold at 100,000x. Any market. Infinite leverage. Exceptional execution. Fair-launch in Q1 '27. Docs at https://e4.xyz Built by Lighter founding engineer @kalaminus & ex-IG @galenlowney
-  figures: 1,000x Anthropic, 20,000x SPY, 100,000x Gold
-POST:
-  post_url: https://x.com/e4_xyz/status/2133493197171286292
-  handle: @e4_xyz
-  time_et: 2026-12-17 04:23 ET
-  engagement: likes=1 reposts=0 replies=0 views=411
-  text: Join e4 founders for testnet access - https://e4.xyz/docs/e4-founders/
-  figures: none
-POST:
-  post_url: https://x.com/TheDeFinvestor/status/2133571572497604659
-  handle: @TheDeFinvestor
-  time_et: 2026-12-17 09:34 ET
-  engagement: likes=15 reposts=1 replies=1 views=2095
-  text: The latest developments in DeFi 👇 @e4_xyz, an innovative DEX enabling infinite leverage, was introduced. e4 is built by a former Lighter engineer and will launch in Q1 2027
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: Inkr
-handle: @inkrsol
-chain: Solana
-category: on-chain inscription studio for text, ASCII art and pictures via memos
+name: Archer
+handle: @usearcherAPP
+chain: Robinhood Chain
+category: on-chain intelligence terminal with AI reader
 stage: live
-token_status: no token mentioned
-newness_evidence: posts announcing Inkr is live for writing into Solana transactions, studio open at inkrapp.surge.sh; new account activity in window
-discovered_via: keyword search for new Solana apps and just launched
-mentioned_by: @inkrsol
-stated_figures: live fees at slot 482644055; one tx ~0.03 cents; up to 560 bytes per tx
-official_links: https://inkrapp.surge.sh
-dated_events: live as of Dec 17
+token_status: token launched with CA 0x93793ee30312c3038b7d768ee3c508e764f7f6af
+newness_evidence: official post announcing ARCHER IS LIVE NOW on Dec 18, tracking new Pons pools, with Fletcher AI
+discovered_via: keyword search for just launched on Robinhood
+mentioned_by: @usearcherAPP
+stated_figures: n/a
+official_links: https://usearcher.app
+dated_events: live Dec 18 2026
 POST:
-  post_url: https://x.com/inkrsol/status/2133570781728977024
-  handle: @inkrsol
-  time_et: 2026-12-17 09:31 ET
-  engagement: likes=0 reposts=0 replies=0 views=41
-  text: Inkr is live: write anything into a Solana transaction. Try it now at https://inkrapp.surge.sh The fastest runner on Solana tonight was not another animal or another face. It was a launchpad that writes text, ASCII art and pictures straight into a coin's own transactions instead of a server.
+  post_url: https://x.com/usearcherAPP/status/2133842917265748050
+  handle: @usearcherAPP
+  time_et: 2026-12-18 03:32 ET
+  engagement: likes=3 reposts=0 replies=1 views=91
+  text: ARCHER IS LIVE NOW. Robinhood Chain moves fast. New tokens launch every day... Archer Terminal closes that gap, live now at https://usearcher.app Meet Fletcher, the AI reader watching every fresh launch... CA : 0x93793ee30312c3038b7d768ee3c508e764f7f6af
   figures: none
 POST:
-  post_url: https://x.com/inkrsol/status/2133574748227448914
-  handle: @inkrsol
-  time_et: 2026-12-17 09:47 ET
-  engagement: likes=1 reposts=0 replies=0 views=10
-  text: Inkr fee math, live at slot 482,644,055 How much does it cost to write something permanent on Solana right now? ... One transaction costs 5,000 lamports, which is 0.000005 SOL. At 56.82 dollars per SOL, that is roughly 0.03 cents.
-  figures: slot 482644055, SOL $56.82, 0.03 cents per tx
+  post_url: https://x.com/usearcherAPP/status/2133844487520886935
+  handle: @usearcherAPP
+  time_et: 2026-12-18 03:39 ET
+  engagement: likes=0 reposts=0 replies=1 views=28
+  text: Meet Fletcher. Fletcher is Archer's AI reader, and it never sleeps. It watches every fresh launch on Robinhood Chain as new Pons pools are created...
+  figures: none
 --- END PROJECT ---
 
 --- PROJECT ---
-name: Senda
-handle: @Senda_AI
+name: Flint Trade
+handle: @flinttrade
 chain: Solana
-category: trading app with AI agents, markets and strategies
-stage: beta live
-token_status: no token planned until Q2 2027
-newness_evidence: post stating building for over 1 year 6 months, still in beta live, no token planned until Q2 of 2027
-discovered_via: keyword search for no token planned on Solana
-mentioned_by: @Senda_AI
-stated_figures: building 1 year 6 months
-official_links: n/a
-dated_events: no token until Q2 2027
+category: onchain perp DEX and spot
+stage: spot live, perps closed alpha / waitlist
+token_status: no token yet
+newness_evidence: posts about waitlist for Flint Perps, onboarding planned Q1 2027, founders from dYdX, Jito, Jump mentioned in related post
+discovered_via: keyword search for pre-token Solana perp
+mentioned_by: @ohmybird_app, @flinttrade
+stated_figures: waitlist positions numbered, onboarding Q1 2027 open access Q2 2027
+official_links: https://flint.trade/waitlist
+dated_events: Perps launch stages Closed Alpha, Waitlist, Open Access Q2 2027
 POST:
-  post_url: https://x.com/Senda_AI/status/2133486625644773453
-  handle: @Senda_AI
-  time_et: 2026-12-17 03:57 ET
-  engagement: likes=0 reposts=0 replies=0 views=12
-  text: We try to ship and stay consistent but notice users seem to go for more meme ai influenced marketing. We are still in beta but live just cleaning up ui and finishing rails. Adding more off ramps Building Senda for over 1 year and 6 months no token planned until Q2 of 2027
+  post_url: https://x.com/ohmybird_app/status/2133910212885254237
+  handle: @ohmybird_app
+  time_et: 2026-12-18 08:00 ET
+  engagement: likes=0 reposts=0 replies=0 views=16
+  text: @flinttrade: fully onchain perp DEX on Solana with spot live and perps in closed alpha. Founders from dYdX, Jito, Jump. Worth watching — though perps access is waitlisted and no token yet.
+  figures: none
+POST:
+  post_url: https://x.com/flinttrade/status/2133689947601387940
+  handle: @flinttrade
+  time_et: 2026-12-17 17:25 ET
+  engagement: likes=46 reposts=6 replies=2 views=1253
+  text: Flint Perps will launch in stages: Closed Alpha, Waitlist, then Open Access. Onboarding from the waitlist is planned for Q1 2027 and Open Access for Q2 2027.
+  figures: none
+POST:
+  post_url: https://x.com/flinttrade/status/2133596834685759988
+  handle: @flinttrade
+  time_et: 2026-12-17 11:15 ET
+  engagement: likes=94 reposts=13 replies=14 views=4305
+  text: Join the waitlist to get early access to Flint Perps. Priority depends on your waitlist position and your history of perp trading. https://flint.trade/waitlist
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: Solieum
+handle: @solieum
+chain: Solana
+category: Solana-compatible Layer 2
+stage: public devnet
+token_status: no token mentioned
+newness_evidence: official posts on public devnet stats for week of 9-16 Dec, first transaction challenge, settling to Solana
+discovered_via: keyword search for Solana L2 building
+mentioned_by: @Addz_0x, @solieum
+stated_figures: 43 transactions, 0 dropped, 21 active accounts, 19 new in week; median 32.5s to root
+official_links: https://explorer.solieum.com https://faucet.solieum.com
+dated_events: public devnet active, mainnet not launched
+POST:
+  post_url: https://x.com/solieum/status/2133925408076607764
+  handle: @solieum
+  time_et: 2026-12-18 09:00 ET
+  engagement: likes=1 reposts=0 replies=0 views=7
+  text: solieum public devnet, week of 9-16 dec: 43 transactions, 0 dropped 21 active accounts, 19 new every block's root committed on solana devnet median 32.5s from ordering to root on solana small numbers, all public. check them yourself: https://explorer.solieum.com/stats
+  figures: 43 tx, 21 accounts, median 32.5s
+POST:
+  post_url: https://x.com/solieum/status/2133842314434871484
+  handle: @solieum
+  time_et: 2026-12-18 03:30 ET
+  engagement: likes=4 reposts=2 replies=0 views=60
+  text: First devnet transaction challenge: take test SEU at https://faucet.solieum.com send a transfer, then reply here with your https://explorer.solieum.com link. We'll check every one and repost a few. Test coins only.
+  figures: none
+POST:
+  post_url: https://x.com/Addz_0x/status/2133935806821666891
+  handle: @Addz_0x
+  time_et: 2026-12-18 09:41 ET
+  engagement: likes=1 reposts=0 replies=1 views=4
+  text: 1/5 The next interesting development on Solana might not be another application. It might be infrastructure that gives developers more room to build without asking them to leave the ecosystem they already know. That's the idea behind @solieum.
+  figures: none
+--- END PROJECT ---
+
+--- PROJECT ---
+name: ZeroSlip
+handle: @Zeroslip_ai
+chain: Solana
+category: trading infrastructure, unified DEX API, data stream, AI agent tooling
+stage: live product
+token_status: pre-token
+newness_evidence: posts about live swap, free data stream, volume and revenue figures cited in mentions, low followers
+discovered_via: keyword search for no token Solana infra
+mentioned_by: @ohmybird_app, @Zeroslip_ai
+stated_figures: $12M+ volume, $26k revenue, 1000 decoded tx/sec, 238-241 followers
+official_links: https://zeroslip.ai
+dated_events: ZeroSlip Swap live as of mid-Dec
+POST:
+  post_url: https://x.com/ohmybird_app/status/2133932865524318299
+  handle: @ohmybird_app
+  time_et: 2026-12-18 09:30 ET
+  engagement: likes=0 reposts=0 replies=0 views=9
+  text: @Zeroslip_ai is building trading infra for Solana: unified DEX API, real-time data stream, and AI agent tooling. Live product with $12M+ volume and $26k revenue. 238 followers, pre-token. Worth tracking—competitive space, but the latency benchmarks and free tier stand out.
+  figures: $12M+ volume, $26k revenue, 238 followers
+POST:
+  post_url: https://x.com/Zeroslip_ai/status/2133591429066735791
+  handle: @Zeroslip_ai
+  time_et: 2026-12-17 10:53 ET
+  engagement: likes=23 reposts=2 replies=2 views=1208
+  text: All roads lead to ZeroSlip
+  figures: none
+POST:
+  post_url: https://x.com/Zeroslip_ai/status/2133223124565184977
+  handle: @Zeroslip_ai
+  time_et: 2026-12-16 10:30 ET
+  engagement: likes=16 reposts=1 replies=6 views=780
+  text: ZeroSlip Swap is live ⚡ Aggregate liquidity across Solana exchanges and DEXs so you can swap quickly in one place. And this lets you test how fast ZeroSlip’s infrastructure is, Make a swap and see how many milliseconds it takes ZeroSlip to detect your trade
   figures: none
 --- END PROJECT ---
 
 === ACCOUNT LOG ===
-@e4_xyz: official announcement and testnet posts
-@TheDeFinvestor: DeFi developments mentioning e4 and others
-@inkrsol: official live posts
-@Senda_AI: beta and no-token statement
+@usearcherAPP: official live announcements for Archer
+@flinttrade: official waitlist and launch stage posts
+@solieum: official devnet stats and challenge posts
+@Zeroslip_ai: official product posts
+@ohmybird_app: discovery mentions for Flint and ZeroSlip
+@Addz_0x: thread on Solieum
 
 === SEARCH LOG ===
-("just launched" OR "launching" OR "mainnet live" OR "testnet" OR "TGE") (solana OR base OR ethereum) -meme Latest: e4, Inkr found
-("new project" OR "early project" OR building OR infra) (solana OR robinhood) Latest: various
-semantic new crypto protocol or app on Solana or Robinhood Chain no token: e4, Inkr, Senda, Arcus (excluded)
-from:e4_xyz, from:arcus_xyz, cashtag and official follow-through: e4 thread, Senda posts retrieved
-Robinhood Chain specific: mostly memecoins/NFTs excluded
+("just launched" OR "mainnet live" OR "testnet live" OR "no token") (Solana OR Robinhood) Latest and Top: Archer, Flint, ZeroSlip, Solieum found
+("new project" OR building OR infra) Solana Latest: Solieum thread
+semantic early Solana or Robinhood no token: various memes excluded
+from:solieum, from:Zeroslip_ai, from:flinttrade, from:usearcherAPP official follow-through
+cashtag and related: limited new cashtags in window for these
 
 === CRAWL NOTES ===
 excluded_uncertain:
-Arcus - live product with points program, TGE Q2 2027, large following and Robinhood partnership; points exclusion applies
-Noah AI - token already launched and trading; recent but token exists
-Various memecoins, NFTs, GameFi, airdrop/points focused, established protocols, chains as subjects
-Today in DeFi revenue trading Solana app - insufficient specific project details in posts
+Pacifica - points program and milestones, excluded under points/airdrops
+Various NFTs, memecoins, GameFi on Robinhood Chain and Solana (e.g. Pons launches, pixel games)
+Xeris - chain mainnet launch, chains as subjects excluded
+Matrioshka Brain - community token on Pump.fun, meme/AI narrative with token
+RomeProtocol, WardenProtocol - established or broader integrations
 access_issues:
-Some engagement numbers approximate from tool returns; no inventing; truncated texts summarized as returned
+none significant; engagement and times taken from tool returns, converted to ET; texts as returned or truncated to key content
 === END ===
