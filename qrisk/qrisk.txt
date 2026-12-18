@@ -1,26 +1,26 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-17
-as_of: 2026-12-17 09:52 ET
-window_start: 2026-12-16 09:30 ET
-window_end: 2026-12-17 09:52 ET
+run_date: 2026-12-18
+as_of: 2026-12-18 09:46 ET
+window_start: 2026-12-17 09:30 ET
+window_end: 2026-12-18 09:46 ET
 x_searches_run: 12
-accounts_checked: 16
-items_total: 8
+accounts_checked: 18
+items_total: 7
 
 === HEADLINES ===
-- Q20261217-004 Zcash Network Upgrade 8 activates on mainnet with Bonsai quantum-resistant transparent addresses, v7 transactions, and Sapling deposit freeze.
-- Q20261217-002 BNB Chain announces Hooke hardfork adding ML-DSA-65 and SLH-DSA-SHA2-128s verification for smart accounts; testnet activation Dec 21 06:30 UTC.
-- Q20261217-005 Anza reports Solana PQ Prototype Cluster handles mainnet activity levels with ML-DSA-44 (21k TPS) and SLH-DSA-128s (11k TPS).
-- Q20261217-003 Vitalik Buterin expresses confidence in rapid Ethereum PQAI transition across CL, EL, and cryptography efforts, calling potential outcome Ethereum 3.0.
-- Q20261217-001 The Defiant reports MoneyGram authorized $1 MGUSD transfer on Stellar mainnet checked by ML-DSA-87 signature via Crossmint wallet.
+- Q20261218-002 Aptos governance vote to enable post-quantum accounts on mainnet is officially live, allowing key rotation without new addresses or asset migration.
+- Q20261218-001 Solana core developers at Anza accelerate post-quantum transaction signing and consensus safety to February 2027, including ML-DSA-44 signatures and PQ finality.
+- Q20261218-003 MultiversX co-founder publishes Post-Quantum AI-Safe Roadmap with internal testing of account cryptographic agility this week and testnet steps into Q1 2027.
+- Q20261218-004 Bitcoin developers publish Waystone proposal on Delving Bitcoin, revising cryptography upgrade to add P2MR outputs supporting P-521 and SHRINCS while dropping Tripwire.
+- Q20261218-005 Zcash NU8 with Bonsai hash-based post-quantum transparent addresses remains live on mainnet; community notes opt-in requirement and wallet support.
 
 === CORE CHAIN COVERAGE ===
-BTC: 0 items | no post-quantum items found in window
-ETH: 1 items | Q20261217-003
-BNB: 1 items | Q20261217-002
-SOL: 1 items | Q20261217-005
+BTC: 1 items | Q20261218-004
+ETH: 1 items | Q20261218-007
+BNB: 0 items | no post-quantum items found in window
+SOL: 1 items | Q20261218-001
 TRX: 0 items | no post-quantum items found in window
-ZEC: 2 items | Q20261217-004, Q20261217-006
+ZEC: 1 items | Q20261218-005
 HYPE: 0 items | no post-quantum items found in window
 XMR: 0 items | no post-quantum items found in window
 NEAR: 0 items | no post-quantum items found in window
@@ -30,231 +30,248 @@ BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261217-001 ---
-chains: OTHER:Stellar, OTHER:Crossmint
-category: ECOSYSTEM
+--- ITEM Q20261218-002 ---
+chains: OTHER:Aptos
+category: GOVERNANCE
 source_type: x
-source_kind: media
-handle: @DefiantNews
-author: The Defiant
-posted_et: 2026-12-17 09:44 ET
-url: https://x.com/DefiantNews/status/2133574143261938109
+source_kind: official
+handle: @sherryxiao
+author: sherry.apt
+posted_et: 2026-12-18 09:46 ET
+url: https://x.com/sherryxiao/status/2133936858551763183
 likes: 0
 reposts: 0
 replies: 0
 quotes: 0
-views: 439
+views: 67
 in_reply_to_or_quoting: none
-linked_urls: none
+linked_urls: https://governance.aptosfoundation.org/proposal/208?votesPage=0
 late_catch: no
-summary: The Defiant reports that MoneyGram authorized a $1 MGUSD transfer on Stellar mainnet using a post-quantum signature, described as the first such transaction by a global payments company on Stellar, with the wallet checking an ML-DSA-87 signature before releasing funds via Crossmint.
+summary: Aptos team member announces that the governance vote to enable post-quantum accounts on Aptos mainnet is officially live. The proposal allows key rotation without creating a new address or migrating assets.
 text: <<<
-THE DEFIANT EXCLUSIVE: MoneyGram tests a post-quantum transaction via Stellar and Crossmint
+The governance vote to enable post-quantum accounts on Aptos mainnet is officially live.
 
-@MoneyGram authorized a $1 MGUSD transfer on @StellarOrg mainnet using a post-quantum signature, in what it and @crossmint call the first post-quantum transaction by a global payments company on Stellar.
+No new address. No asset migration. Just a key rotation.
 
-The wallet checked an ML-DSA-87 signature before releasing the funds.
+Built for what comes next.
 
-Read more here:
+https://governance.aptosfoundation.org/proposal/208?votesPage=0
 >>>
 --- END ITEM ---
---- ITEM Q20261217-002 ---
-chains: BNB
-category: TESTNET
-source_type: x
-source_kind: official
-handle: @BNBCHAIN
-author: BNB Chain
-posted_et: 2026-12-17 07:26 ET
-url: https://x.com/BNBCHAIN/status/2133539288377942489
-likes: 54
-reposts: 7
-replies: 13
-quotes: 2
-views: 18984
-in_reply_to_or_quoting: https://x.com/BNBChainDevs/status/2133539013713641882
-linked_urls: none
-late_catch: no
-summary: BNB Chain announces the Hooke hardfork brings post-quantum signature verification to BNB Smart Chain for smart accounts using ML-DSA-65 and SLH-DSA-SHA2-128s; it is opt-in with no migration required for existing wallets, and testnet activation is scheduled for December 21 at 06:30 UTC.
-text: <<<
-The Hooke hardfork brings post-quantum signature verification to BNB Smart Chain, giving developers new tools to build smart accounts with quantum-resistant authorization. 
-
-Testnet activation is scheduled for December 21 at 06:30 UTC.
-
-More info below 👇
->>>
---- END ITEM ---
---- ITEM Q20261217-003 ---
-chains: ETH
+--- ITEM Q20261218-003 ---
+chains: OTHER:MultiversX
 category: OFFICIAL_PLAN
 source_type: x
-source_kind: core_dev
-handle: @VitalikButerin
-author: vitalik.eth
-posted_et: 2026-12-17 04:48 ET
-url: https://x.com/VitalikButerin/status/2133499513226539240
-likes: 5407
-reposts: 770
-replies: 462
-quotes: 244
-views: 341446
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Vitalik Buterin states appreciation for work on the PQAI transition on Ethereum happening as fast and safe as possible across at least three efforts (CL, EL, cryptography) and entities, expressing extreme confidence that Ethereum will become quantum and AI-safe very soon with functionality increases that could be called Ethereum 3.0.
-text: <<<
-I really appreciate everyone working hard to make the PQAI transition on Ethereum happen as fast and safe as possible. There are at least three separate efforts (CL, EL, cryptography...), across different entities (@ethereumfndn, @ethlabs_org, client teams...), with active discussions both in-person and online happening every single day.
-
-I am extremely confident that Ethereum will not just become quantum and AI-safe very soon, but also that we are greatly accelerating features that will give increases in functionality that we can look back on and actually call "ethereum 3.0" in the same way the Merge was 2.0
-
-eg. I'm feeling super optimistic about Ethereum's privacy on a 6-month timescale now
->>>
---- END ITEM ---
---- ITEM Q20261217-004 ---
-chains: ZEC
-category: MAINNET
-source_type: x
 source_kind: official
-handle: @Zcash
-author: Zcash
-posted_et: 2026-12-16 22:51 ET
-url: https://x.com/Zcash/status/2133409720325042643
-likes: 866
-reposts: 179
-replies: 47
-quotes: 65
-views: 50278
+handle: @beniaminmincu
+author: Beniamin Mincu
+posted_et: 2026-12-18 09:29 ET
+url: https://x.com/beniaminmincu/status/2133932683071762539
+likes: 74
+reposts: 28
+replies: 10
+quotes: 3
+views: 1139
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Zcash announces that Network Upgrade 8 has successfully activated on mainnet, bringing Bonsai quantum-resistant transparent addresses, the extensible v7 transaction format, disabling new Sapling deposits, explicit transaction fees, and voluntary removal of ZEC from circulation via the Network Sustainability Mechanism, described as the start of a fully post-quantum Zcash.
+summary: MultiversX co-founder publishes the Post-Quantum AI-Safe Roadmap. It outlines steps for cryptographic agility starting with internal testing this week, selective testnet in January 2027, pressure-testing libraries in February 2027, and complete testnet transition in Q1 2027.
 text: <<<
-Zcash Network Upgrade 8 has successfully activated on mainnet!
+MultiversX Post-Quantum AI-Safe Roadmap.
 
-It brings Bonsai quantum-resistant transparent addresses, the extensible v7 transaction format, disabling new Sapling deposits, explicit transaction fees & voluntary removal of ZEC from circulation via the Network Sustainability Mechanism.
+Frontier AI is compressing decades of discovery into increasingly shorter time horizons, opening an era of cascading mathematical breakthroughs.
 
-The start of a fully post-quantum Zcash 🛡️
+Our goal is to harness these breakthroughs to fortify what we have built, and prepare it for a fundamentally different technological era.
+
+Hence, the MultiversX Post-Quantum AI-Safe Roadmap.
+
+Two fundamental assumptions underpin this roadmap.
+
+(i) As breakthroughs in mathematics and computing become operationally viable, the security assumptions underpinning today's quantum-vulnerable cryptography will collapse. What is computationally infeasible today may become trivial tomorrow. Accelerating the immediate transition to post-quantum cryptography is therefore a security imperative.
+
+(ii) Post-quantum cryptography, including lattice-based schemes, is still in its early stages of practical maturity, with substantial room for improvement in performance and computational cost. As mathematical breakthroughs accelerate, today's cryptographic choices may rapidly become suboptimal or obsolete. Introducing a cryptographic agility layer that enables the rapid, secure and efficient adoption of superior cryptographic primitives as they emerge is therefore a fundamental architectural imperative.
+
+The MultiversX PQAI roadmap:
+
+Step 1 - Post-quantum agility. Account and wallet cryptography migration. Internal testing, Christmas week. (this & next week)
+
+Step 2 - Post-quantum agility. Selective testnet deployment. January 2027.
+
+Step 3 - Post-quantum cryptography. Pressure-testing three libraries across security, performance and computational cost. Testnet, February 2027.
+
+Step 4 - Post-quantum cryptography. Complete testnet transition to the first selected post-quantum cryptographic library. Q1 2027.
+
+With this architectural shift, we are laying the foundation for a network capable of continuously strengthening itself, harnessing advances at the frontiers of mathematics, cryptography and intelligence.
+
+Forward.
 >>>
 --- END ITEM ---
---- ITEM Q20261217-005 ---
+--- ITEM Q20261218-001 ---
 chains: SOL
-category: TESTNET
+category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @anza_xyz
 author: Anza
-posted_et: 2026-12-16 10:00 ET
-url: https://x.com/anza_xyz/status/2133215587967086714
-likes: 325
-reposts: 65
-replies: 46
-quotes: 38
-views: 82905
+posted_et: 2026-12-17 11:47 ET
+url: https://x.com/anza_xyz/status/2133605137499496705
+likes: 375
+reposts: 78
+replies: 38
+quotes: 24
+views: 53792
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Anza reports successfully running two more post-quantum signature schemes on the Agave PQ Prototype Cluster, with Solana able to handle today's mainnet activity levels using either ML-DSA-44 at 21k TPS or SLH-DSA-128s at 11k TPS, and notes next steps to raise the shred limit.
+summary: Anza announces acceleration of the timeline for post-quantum transaction signing on Solana mainnet from March to February 2027. The plan includes increasing transaction sizes in January and February, PQ signatures starting with ML-DSA-44 in February, and PQ finality and consensus safety under SIMD-0772 in February.
 text: <<<
-We successfully ran two more post-quantum (PQ) signature schemes on the Agave PQ Prototype Cluster.
+We’ve accelerated our timeline for post-quantum transaction signing on mainnet, from March to February 2027 🧵
 
-Solana can handle today’s mainnet activity with either one: 21k TPS with ML-DSA-44 and 11k TPS with SLH-DSA-128s.
-
-Next up, raise the shred limit to handle more PQ signatures 🧵
+Jan: 8kB transactions (SIMD-0742)
+Feb: 12kB transactions
+Feb: PQ signatures, starting with ML-DSA-44
+Feb: PQ finality and consensus safety (SIMD-0772)
 >>>
 --- END ITEM ---
---- ITEM Q20261217-006 ---
+--- ITEM Q20261218-004 ---
+chains: BTC
+category: PROPOSAL
+source_type: web
+source_kind: core_dev
+handle: n/a
+author: Delving Bitcoin / Pieter Wuille
+posted_et: 2026-12-17 17:16 ET
+url: https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789
+likes: unknown
+reposts: unknown
+replies: unknown
+quotes: unknown
+views: unknown
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Bitcoin Core developer Pieter Wuille publishes the Waystone proposal on Delving Bitcoin, revising an earlier cryptography upgrade. It adds a P2MR output type supporting P-521 Schnorr, SHRINCS hash-based signatures, or hybrids, and drops the Tripwire mechanism after community pushback. Standalone secp256k1 is excluded.
+text: <<<
+Thanks to everyone who commented on our earlier proposal thread, and related discussions on the need for upgrading, leaf types, and expected disabling.
+
+### Tripwire
+
+The most important change is the removal of Tripwire and expected disabling. Our initial goal was to aggressively avoid a long-term dependency on secp521r1’s (aka P-521’s) security assumption by building in a disabling through a NUMS-spend tripwire.
+
+### Proposal
+
+Concretely, the resulting proposal is the addition of a P2MR output type (as in BIP-0360), with one leaf type for its script leaves. Its semantics match those of BIP-0342, with the exact same opcodes, including OP_CHECKSIG, OP_CHECKSIGVERIFY and OP_CHECKSIGADD. However, all public keys get a prefix byte (as in the CHECKSIGMUX proposal) that selects the public key type (secp256k1, secp521r1, or SHRINCS), or hybrid combinations thereof. The stack size limits are changed to deal with bigger SHRINCS signatures, but only for certain opcodes.
+
+The supported public key type combinations are:
+
+1) A secp521r1 (aka P-521) Schnorr-based signature scheme with 66 byte pubkeys and 131 byte signatures.
+2) SHRINCS (BIP-0363) signatures with 48 byte pubkeys and stateless signatures of 5777 bytes, or stateful signatures ranging from 548 to 4615 bytes.
+>>>
+--- END ITEM ---
+--- ITEM Q20261218-005 ---
 chains: ZEC
-category: COMMENTARY
+category: MAINNET
 source_type: x
-source_kind: official
-handle: @ShieldedLabs
-author: Shielded Labs
-posted_et: 2026-12-16 14:18 ET
-url: https://x.com/ShieldedLabs/status/2133280722886742475
-likes: 206
-reposts: 36
-replies: 13
-quotes: 6
-views: 8726
+source_kind: community
+handle: @OutilsCryptoFR
+author: Outils crypto libres
+posted_et: 2026-12-18 09:44 ET
+url: https://x.com/OutilsCryptoFR/status/2133936388638716251
+likes: 1
+reposts: 0
+replies: 0
+quotes: 0
+views: 8
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Shielded Labs states that Zcash goes post-quantum today as a massive leap forward in protecting ZEC holders, and that work ensuring Zcash remains at the forefront of technology is never over with continued improvements in speed and security.
+summary: Community post confirms Zcash NU8 is live on mainnet as of December 17 at block 3,685,000, introducing optional post-quantum transparent addresses protected by the Bonsai hash-based signature scheme. Existing addresses require manual migration for protection; shielded pool PQ is targeted for early 2027.
 text: <<<
-Zcash goes post-quantum today, a massive leap forward in protecting ZEC holders.
+🟢 ZCASH NU8 LIVE : ADRESSES TRANSPARENTES POST-QUANTIQUES OPTIONNELLES SUR MAINNET
 
-The work of ensuring Zcash remains at the forefront of technology is never over. We will keep improving in both speed and security.
+Zcash a activé Network Upgrade 8 (NU8) le 17 décembre 2026 au bloc 3 685 000 (~03:33 UTC).
+
+Ce qui est maintenant disponible :
+
+Nouvelles adresses transparentes (style Bitcoin, publiques) protégées par Bonsai, un schéma de signature basé sur des hashes (conçu pour résister aux ordinateurs quantiques).
+
+Format de transaction V7 avec frais explicites.
+
+Fermeture du pool Sapling (ancien shielded) aux nouveaux dépôts — les fonds existants restent dépensables.
+
+⚠️ Point important : c’est opt-in.
+Tes ZEC dans les anciennes adresses transparentes ne sont pas automatiquement protégés. Il faut les déplacer vers les nouvelles adresses Bonsai pour bénéficier de la protection post-quantique.
+
+Next step annoncé : protection post-quantique pour le pool shielded (cible début 2027).
 >>>
 --- END ITEM ---
---- ITEM Q20261217-007 ---
+--- ITEM Q20261218-006 ---
 chains: OTHER:Avalanche
 category: TESTNET
 source_type: x
 source_kind: media
-handle: @DiarioBitcoin
-author: DiarioBitcoin
-posted_et: 2026-12-17 09:43 ET
-url: https://x.com/DiarioBitcoin/status/2133573704948830613
+handle: @WStreetMemes
+author: WallStreetMemes
+posted_et: 2026-12-18 08:28 ET
+url: https://x.com/WStreetMemes/status/2133917339221451077
+likes: 13
+reposts: 2
+replies: 2
+quotes: 0
+views: 237
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Report that Avalanche introduced Quill, a quantum-resistant signature scheme for multisignature wallets that allows adoption of post-quantum protection without migrating assets or replacing wallets.
+text: <<<
+INSIGHT: Avalanche (@avax) has reportedly introduced Quill, a quantum-resistant signature scheme designed to strengthen wallet security across the $AVAX ecosystem.
+
+The technology enables multisignature wallets to adopt post-quantum cryptographic protection without migrating existing assets or replacing their wallets.
+
+The initiative addresses potential security threats posed by future advances in quantum computing.
+
+Quill represents another step in Avalanche’s development of post-quantum blockchain infrastructure.
+>>>
+--- END ITEM ---
+--- ITEM Q20261218-007 ---
+chains: ETH
+category: ECOSYSTEM
+source_type: x
+source_kind: community
+handle: @DeJesusMorrobel
+author: DeJesus
+posted_et: 2026-12-18 09:42 ET
+url: https://x.com/DeJesusMorrobel/status/2133935936773763467
 likes: 0
 reposts: 0
 replies: 0
 quotes: 0
-views: 266
+views: 4
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: DiarioBitcoin reports that Avalanche is testing Quill, a post-quantum defense for multisig that allows adding or replacing signers without moving funds or changing the wallet, currently on testnet using ML-DSA signatures, with EVM deployment depending on an external audit.
+summary: Community report that RedStone launched the first post-quantum-signed oracle feeds on Ethereum’s Sepolia testnet using NIST ML-DSA standard for NAV data of tokenized funds including BlackRock BUIDL. Verification costs are high, so feeds remain on testnet pending native Ethereum support.
 text: <<<
-⚡🔐 Avalanche prueba Quill, una defensa poscuántica para multisig
+RedStone just launched the first post-quantum-signed oracle feeds on Ethereum’s Sepolia testnet, securing NAV data for four major funds, which are tokenized through Securitize—including BlackRock’s BUIDL, Apollo’s ACRED, Hamilton Lane’s SCOPE, and Neuberger’s HINC. 
 
-Permite añadir o reemplazar firmantes sin mover fondos ni cambiar la cartera.
+The update upgrades the Trusted Single Source Oracle architecture built by RedStone and Securitize, using NIST's ML-DSA standard to protect a $14.1B+ tokenized Treasury market and Securitize's $4.8B in onchain assets against future quantum threats. 
 
-Está en testnet y usa firmas ML-DSA.
-
-Su despliegue en redes EVM aún depende de una auditoría externa.
->>>
---- END ITEM ---
---- ITEM Q20261217-008 ---
-chains: OTHER:Cardano
-category: TESTNET
-source_type: x
-source_kind: community
-handle: @blinklabs_io
-author: Blink Labs
-posted_et: 2026-12-16 17:24 ET
-url: https://x.com/blinklabs_io/status/2133327465384923304
-likes: 117
-reposts: 22
-replies: 13
-quotes: 11
-views: 6214
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Blink Labs reports internally achieving a post-quantum Dingo devnet with ML-DSA-44 transaction witnesses, FN-DSA-512 pool keys and opcert, Sum6 with FN-DSA-512 leaves KES, LaV lattice VRF, and SLH-DSA-SHA2-128s committee cold and genesis delegate, while BLS-381 Leios votes remain WIP.
-text: <<<
-Internally we have achieved a post-quantum Dingo devnet
-
-☑️ ML-DSA-44 Tx witnesses
-☑️ FN-DSA-512 (Falcon) pool keys and opcert
-☑️ Sum6 with FN-DSA-512 leaves KES
-☑️ LaV (lattice VRF) for VRF
-☑️ SLH-DSA-SHA2-128s committee cold and genesis delegate
-🚫 BLS-381 Leios votes <-- WIP
+The catch? Verifying these quantum-resistant signatures currently costs ~30x more onchain, keeping the feeds on testnet until a future Ethereum network upgrade adds native support. 
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- Zcash NU8 mainnet activation and further post-quantum shielded work | Q20261217-004, Q20261217-006 | NU8 live with Bonsai for transparent addresses; shielded pools and full PQ transition ongoing, wallet support rolling out.
-- BNB Chain Hooke hardfork | Q20261217-002 | Testnet activation scheduled for December 21 at 06:30 UTC; mainnet timeline unknown.
-- Solana post-quantum prototype and finality plans | Q20261217-005 | PQ signature schemes tested on prototype cluster at mainnet TPS levels; co-founder comments on Q1 2027 quantum-resistant finality mentioned in secondary posts.
-- Ethereum PQAI transition | Q20261217-003 | Multiple efforts underway toward quantum and AI safety, with optimistic timelines for significant functionality gains.
-- Stellar and Crossmint post-quantum transactions | Q20261217-001 | MoneyGram test completed; Stellar stage 1 ML-DSA verification live in contracts, stage 2 for classic accounts targeted Q1 2027.
+- Solana post-quantum acceleration to February 2027 | Q20261218-001 | PQ signatures starting with ML-DSA-44 and consensus safety via SIMD-0772 targeted for February 2027; transaction size increases in January and February.
+- Bitcoin Waystone cryptography proposal | Q20261218-004 | Draft on Delving Bitcoin adding P2MR with P-521 and SHRINCS options, Tripwire removed; no activation date; related BIP-360 and BIP-363 in progress; developers aiming for complete PQ package by end of January 2027.
+- Aptos post-quantum accounts governance | Q20261218-002 | Vote live for enabling SLH-DSA or similar post-quantum signatures via key rotation without address change; voting details on governance site.
+- MultiversX PQAI roadmap | Q20261218-003 | Internal testing of crypto agility this week, selective testnet January 2027, full testnet transition Q1 2027.
+- Zcash NU8 Bonsai and further PQ work | Q20261218-005 | Transparent PQ addresses live and opt-in; shielded pool post-quantum targeted for early 2027; wallet support rolling out.
+- Ethereum Hegota and Frame transactions for PQ accounts | Q20261218-007 | Ongoing discussions and testnet work for quantum-resistant account migration in Hegota targeting Q1 2027; RedStone ML-DSA oracles on Sepolia as interim.
 
 === CRAWL NOTES ===
-- Performed required keyword searches and account checks on X for core chains and related terms within the window; high-engagement official posts captured on ZEC NU8, BNB Hooke, SOL PQ cluster, and ETH from Vitalik.
-- Secondary web sources confirmed Zcash Foundation blog on NU8 activation at block 3,685,000 and BNB Chain blog on Hooke/BEP-736.
-- No new posts in window from Bitcoin core accounts on PQ topics, Tron, Hyperliquid, Monero, Sui, Arbitrum, Base, Optimism, or quantum hardware accounts with crypto-specific updates.
-- Additional community and media items on Avalanche Quill testnet, Cardano PQ devnet, and Stellar/Crossmint included as OTHER.
-- Some searches returned low-relevance or off-topic results that were filtered; engagement captured at crawl time.
+- Performed all required keyword searches on X (post-quantum, quantum-resistant, PQC, ML-DSA/Dilithium/Kyber/SPHINCS, hash-based, Q-Day/CRQC, chain-specific quantum, BIP-360/P2QRH, lean consensus/Hegota, NU8) limited to the window, plus account checks for listed Ethereum, Bitcoin, Solana, Zcash, BNB, and others.
+- Secondary web sources confirmed Waystone on delvingbitcoin.org and Solana acceleration details from official blogs and posts.
+- No new official posts in the window from Bitcoin core accounts specifically announcing Waystone (discussions ongoing), Tron, Hyperliquid, Monero, Sui, Arbitrum, Base, Optimism, or quantum hardware accounts with direct crypto relevance beyond general coverage.
+- High volume of commentary and media on Zcash NU8, Bitcoin Waystone, Solana timeline, and Ethereum Hegota; filtered to primary factual items.
+- Some low-engagement or off-topic results excluded; engagement numbers at crawl time where available.
 END_OF_CRAWL
