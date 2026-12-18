@@ -1,131 +1,209 @@
 MEME TRENCHES X CRAWL
-DATE: 2026-12-17
-RUN_TIME: 2026-12-17 09:49 ET
-WINDOW: 2026-12-16 09:49 ET to 2026-12-17 09:49 ET
-TOKEN_COUNT: 4
-POST_COUNT: 12
+DATE: 2026-12-18
+RUN_TIME: 2026-12-18 09:43 ET
+WINDOW: 2026-12-17 09:43 ET to 2026-12-18 09:43 ET
+TOKEN_COUNT: 7
+POST_COUNT: 22
 
 === TOKENS ===
 
 --- TOKEN ---
-TICKER: SPX6900
-NAME: not mentioned
+TICKER: RTM
+NAME: Return To Memes
 CHAIN: Solana
-CA: FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump
-CATEGORY: mid-cap
-FIRST_SEEN_IN_WINDOW: 2026-12-16 15:35 ET
+CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-18 09:41 ET
 DISTINCT_ACCOUNTS: 4
-WATCHLIST_ACCOUNTS: @MustStopMurad
+WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 4
-HOOK_AS_DESCRIBED: SPX6900 will be bigger than Peak DOGE, Peak SHIB and Peak GME combined. Everything is aligning for the most bullish setup of the century. (@MustStopMurad)
+HOOK_AS_DESCRIBED: Best anti coin ever $RTM Return To Memes. Called at $2K MC moved to $60K MC. (@ChrisTheNode, @itsmeflow18)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
+REPORTED_MCAP: $60.32K | @mlaeqe11 | https://x.com/mlaeqe11/status/2133936188654252286
 REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: not mentioned
+REPORTED_OTHER_STATS: from $2K to $60K MC 30x | @itsmeflow18 | https://x.com/itsmeflow18/status/2133935901302767749
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/MustStopMurad/status/2133301097267703860 | @MustStopMurad | followers 721947 | 2026-12-16 15:39 ET | likes 974 reposts 182 replies 147 quotes 21 views 54168 | "SPX6900 will be bigger than Peak DOGE, Peak SHIB and Peak GME combined."
-- https://x.com/MustStopMurad/status/2133264163233222892 | @MustStopMurad | followers 721947 | 2026-12-16 13:13 ET | likes 753 reposts 144 replies 130 quotes 25 views 39612 | "The key for all of us to win *together* is to Unite into 1 mega-community."
-- https://x.com/MustStopMurad/status/2133224416758698215 | @MustStopMurad | followers 721947 | 2026-12-16 10:35 ET | likes 716 reposts 170 replies 89 quotes 11 views 42516 | "On average, 2026 was a “rough” year for crypto. But there are certain crypto communities for whom 2026 was the fucking time of their life."
-- https://x.com/SPX6900BTC/status/2133482028830015588 | @SPX6900BTC | followers n/a | 2026-12-17 03:38 ET | likes 12 reposts 0 replies 4 quotes 2 views 170 | "Step into the ecosystem, search our CA on https://Pump.fun and join the SPX6900 cult: FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump"
+- https://x.com/itsmeflow18/status/2133935753457750267 | @itsmeflow18 | followers n/a | 2026-12-18 09:41 ET | likes 1 reposts 0 replies 0 quotes 1 views 89 | "$RTM — $2K MC Eyes on this one. CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
+- https://x.com/itsmeflow18/status/2133935901302767749 | @itsmeflow18 | followers n/a | 2026-12-18 09:42 ET | likes 1 reposts 0 replies 0 quotes 0 views 78 | "$2K → $60K MC = 30x My $RTM call. CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
+- https://x.com/ChrisTheNode/status/2133935771157721343 | @ChrisTheNode | followers n/a | 2026-12-18 09:41 ET | likes 0 reposts 0 replies 0 quotes 0 views 13 | "Best anti coin ever $RTM Return To Memes QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
+- https://x.com/mlaeqe11/status/2133936188654252286 | @mlaeqe11 | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views 10 | "MOST VIEWED ACROSS ALL CHAINS — TOP 5 2. $RTM (SOL) Views: 251 | MC: $60.32K CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
 
 --- TOKEN ---
-TICKER: AgenC
-NAME: AgenC Capital
+TICKER: CATFI
+NAME: CatFi 2.0
 CHAIN: Solana
-CA: 3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV
+CA: CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-17 09:26 ET
+FIRST_SEEN_IN_WINDOW: 2026-12-18 09:34 ET
+DISTINCT_ACCOUNTS: 1
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: CatFi 2.0 is LIVE NOW! Only $10K MCAP RIGHT NOW! Original CatFi hit $1M MCAP. (@Theblackbullxxx)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $10K | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2133934014620741765
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: Live on PumpSwap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2133934014620741765
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/Theblackbullxxx/status/2133934014620741765 | @Theblackbullxxx | followers n/a | 2026-12-18 09:34 ET | likes 18 reposts 18 replies 18 quotes 12 views 109 | "CatFi 2.0 ($CATFI) IS LIVE NOW! CA: CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq SOLANA CHAIN | ONLY $10K MCAP RIGHT NOW!"
+- https://x.com/Theblackbullxxx/status/2133936288927465702 | @Theblackbullxxx | followers n/a | 2026-12-18 09:43 ET | likes 1 reposts 1 replies 0 quotes 0 views n/a | "I told you to buy $TripleT at 130k mcap ( it did 70x ) Now buy this Ca CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq CatFi 2.0 Only 10k marketcap"
+- https://x.com/Theblackbullxxx/status/2133935900774314340 | @Theblackbullxxx | followers n/a | 2026-12-18 09:42 ET | likes 6 reposts 6 replies 6 quotes 0 views 35 | "I told you to buy $Claude at 38k mcap ( it did 20x ) Now buy this Ca CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq CatFi 2.0"
+
+--- TOKEN ---
+TICKER: SAKURA
+NAME: Sakura
+CHAIN: Solana
+CA: EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump
+CATEGORY: mid-cap
+FIRST_SEEN_IN_WINDOW: 2026-12-18 09:26 ET
 DISTINCT_ACCOUNTS: 3
 WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: $AgenC back to trending now, devs just launched 2.0 on $Sol , $5K MCAP! For those who faded the OG. (@speedyswimmerr)
+HOOK_AS_DESCRIBED: Sakura, a manga/anime reader for Solana Seeker phones with AI swap+bridge, is the #1 trending token on FOMO today. $1.08M mcap. (@cryptiogaga)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $10,000 | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2133575087865418104
+REPORTED_MCAP: $1.08M | @cryptiogaga | https://x.com/cryptiogaga/status/2133935867395817738
 REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: original AgenC hit $5M MC | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2133575087865418104
+REPORTED_OTHER_STATS: $1.05M volume, 271 posts in 24h, +650% | @cryptiogaga | https://x.com/cryptiogaga/status/2133935867395817738
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/speedyswimmerr/status/2133569419393610206 | @speedyswimmerr | followers 44233 | 2026-12-17 09:26 ET | likes 3 reposts 3 replies 0 quotes 2 views 125 | "GM Crypto Twitter, GM Memecoin Traders! $AgenC back to trending now, devs just launched 2.0 on $Sol , $5K MCAP! Ca; 3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV"
-- https://x.com/Theblackbullxxx/status/2133575337455853941 | @Theblackbullxxx | followers 184670 | 2026-12-17 09:49 ET | likes 2 reposts 2 replies 1 quotes 1 views 5 | "THE PLAY: Token: $AgenC Chain: Solana Status: LIVE on PumpSwap MCAP: $10,000 Ca 3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV"
-- https://x.com/Theblackbullxxx/status/2133575087865418104 | @Theblackbullxxx | followers 184670 | 2026-12-17 09:48 ET | likes 11 reposts 11 replies 12 quotes 12 views 45 | "AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance"
+- https://x.com/cryptiogaga/status/2133935867395817738 | @cryptiogaga | followers n/a | 2026-12-18 09:42 ET | likes 0 reposts 0 replies 1 quotes 0 views 9 | "BIG WINNER: $SAKURA +650% Sakura, a manga/anime reader for Solana Seeker phones with AI swap+bridge, is the #1 trending token on FOMO today. $1.08M mcap"
+- https://x.com/jiuge1130/status/2133932005620646086 | @jiuge1130 | followers n/a | 2026-12-18 09:26 ET | likes 0 reposts 0 replies 1 quotes 0 views 94 | "1、SAKURA（Sakura）所在链：Solana 概念叙事：Solana Seeker 上的 AI 漫画、动画创作应用 Sakura。今天继续走强，24 小时涨了三倍多。目前市值：0.6M附近 CA：EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump"
+- https://x.com/Theblackbullxxx/status/2133935412074955135 | @Theblackbullxxx | followers n/a | 2026-12-18 09:40 ET | likes 9 reposts 9 replies 8 quotes 0 views 30 | "I told you to buy $SAKURA at 55k mcap ( it did 112x ) Now buy this"
 
 --- TOKEN ---
-TICKER: RAUL
+TICKER: GIGI
 NAME: not mentioned
 CHAIN: Solana
-CA: 3Bmp2p64YQrAae6y8XD894tA6JZMLukWRtcz5oeCR8U3
+CA: 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-17 09:49 ET
+FIRST_SEEN_IN_WINDOW: 2026-12-18 08:04 ET
+DISTINCT_ACCOUNTS: 3
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: $GIGI called at $3.2K MC Moved to $50K MC | 13.5X. (@whales_snipe, @solblender99)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $50K | @solblender99 | https://x.com/solblender99/status/2133911906310361202
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: from $3.2K to $50K 15.63x | @solblender99 | https://x.com/solblender99/status/2133911906310361202
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/whales_snipe/status/2133936208476881027 | @whales_snipe | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views 6 | "THE ENTRY MAKES THE DIFFERENCE $GiGi called at $3.2K MC Moved to $50K MC | 13.5X CA: 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump"
+- https://x.com/solblender99/status/2133911906310361202 | @solblender99 | followers n/a | 2026-12-18 08:06 ET | likes 4 reposts 0 replies 0 quotes 0 views 141 | "$GIGI 15.63X $3.2K $50K MC CA> 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump"
+- https://x.com/solblender99/status/2133911199091671082 | @solblender99 | followers n/a | 2026-12-18 08:04 ET | likes 4 reposts 0 replies 0 quotes 1 views 174 | "$GIGI $3.2K MC CA> 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump"
+
+--- TOKEN ---
+TICKER: PNUT
+NAME: not mentioned
+CHAIN: Robinhood
+CA: 0xA25B2aB5E74227445177479216626cCfFc42019A
+CATEGORY: mid-cap, reported dead/collapsed
+FIRST_SEEN_IN_WINDOW: 2026-12-18 07:15 ET
+DISTINCT_ACCOUNTS: 3
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: $PNUT migration might be one of the worst decisions in memecoin history. From $25.6M to $7.7M, delisted from Binance. (@RealAlexBob)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $7.7M | @RealAlexBob | https://x.com/RealAlexBob/status/2133928571840193010
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: 238 by next morning | @cryptiogaga | https://x.com/cryptiogaga/status/2133936113307795561
+REPORTED_OTHER_STATS: -70% since announcement | @RealAlexBob | https://x.com/RealAlexBob/status/2133928571840193010
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- migration to Robinhood Chain same day Binance pulled spot, listing = exit liquidity not rescue | @cryptiogaga | https://x.com/cryptiogaga/status/2133936113307795561 | 2026-12-18 09:43 ET
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/RealAlexBob/status/2133928571840193010 | @RealAlexBob | followers n/a | 2026-12-18 09:13 ET | likes 10 reposts 1 replies 2 quotes 0 views 389 | "$PNUT migration might be one of the worst decisions in memecoin history → $25.6M when migration was announced → $21M on migration day → $7.7M now + got delisted from Binance lol -70%"
+- https://x.com/cryptiogaga/status/2133936113307795561 | @cryptiogaga | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 1 quotes 0 views 3 | "NEW LISTING: $PNUT migrated to Robinhood Chain the same day Binance pulled spot. 238 holders by the next morning. Listing = exit liquidity, not rescue."
+- https://x.com/TheHoodRadar/status/2133838492748702107 | @TheHoodRadar | followers n/a | 2026-12-18 03:15 ET | likes 6 reposts 0 replies 2 quotes 0 views 459 | "ON RADAR: $Pnut just crossed $250K market cap on Robinhood Chain, now at $18.8M with 316 holders."
+
+--- TOKEN ---
+TICKER: CLAWD
+NAME: Clawd
+CHAIN: Robinhood
+CA: 0x3dDeEA73A656cB789d5cD70f292071b14e9D8579
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-18 09:26 ET
+DISTINCT_ACCOUNTS: 3
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: CLAWD (Clawd) from Claude Code terminal crab meme, trading pair Anthropic stock token. Today opened, 24h up over 3x. MC 0.2M. (@jiuge1130)
+RWA_TIE_AS_DESCRIBED: trading pair is Anthropic stock token
+REPORTED_MCAP: 0.2M | @jiuge1130 | https://x.com/jiuge1130/status/2133932005620646086
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: +311% on one heatmap | @useGIWAdex | https://x.com/useGIWAdex/status/2133905303208927610
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/jiuge1130/status/2133932005620646086 | @jiuge1130 | followers n/a | 2026-12-18 09:26 ET | likes 0 reposts 0 replies 1 quotes 0 views 94 | "4、CLAWD（Clawd）所在链：Robinhood Chain 概念叙事：从 Claude Code 终端里跑出来的螃蟹 meme，交易对是 Anthropic 的股票代币。今天凌晨开盘，24 小时涨了三倍多。目前市值：0.2M附近 CA：0x3dDeEA73A656cB789d5cD70f292071b14e9D8579"
+- https://x.com/MemesRobinhood/status/2133927078231986610 | @MemesRobinhood | followers n/a | 2026-12-18 09:07 ET | likes 5 reposts 2 replies 1 quotes 0 views 308 | "Hot Memecoins on Robinhood last 24H $CLAWD @ClawdCrab"
+- https://x.com/Theblackbullxxx/status/2133933895275913462 | @Theblackbullxxx | followers n/a | 2026-12-18 09:34 ET | likes 6 reposts 6 replies 4 quotes 0 views 198 | "I told you to buy $CLAWD at 50k mcap ( it did 17x )"
+
+--- TOKEN ---
+TICKER: CHUMP
+NAME: Chump Coin
+CHAIN: Robinhood
+CA: 0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-18 09:43 ET
 DISTINCT_ACCOUNTS: 2
 WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 2
-HOOK_AS_DESCRIBED: Entered $RAUL at a $9.3K MC, positioning early ahead of wider market exposure. (@dyt5050)
+HOOK_AS_DESCRIBED: Detected PAID DEXScreener: $CHUMP Chump Coin CHAIN: UNISWAP ROBINHOOD MC: $1,682,831. (@solana_scout)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $9.3K | @dyt5050 | https://x.com/dyt5050/status/2133575297379467519
-REPORTED_LIQUIDITY: $26.39K | @solinsidecalls | https://x.com/solinsidecalls/status/2133572314956702075
+REPORTED_MCAP: $1,682,831 | @solana_scout | https://x.com/solana_scout/status/2133936278072701421
+REPORTED_LIQUIDITY: $0 | @solana_scout | https://x.com/solana_scout/status/2133936278072701421
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: now trading at $130.46K that's a 2x move vol $172.97K | @solinsidecalls | https://x.com/solinsidecalls/status/2133572314956702075
+REPORTED_OTHER_STATS: Volume 24H $0 | @solana_scout | https://x.com/solana_scout/status/2133936278072701421
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/dyt5050/status/2133575297379467519 | @dyt5050 | followers n/a | 2026-12-17 09:49 ET | likes 1 reposts 0 replies 0 quotes 1 views 13 | "Entered $RAUL at a $9.3K MC, positioning early ahead of wider market exposure. CA: 3Bmp2p64YQrAae6y8XD894tA6JZMLukWRtcz5oeCR8U3"
-- https://x.com/solinsidecalls/status/2133572314956702075 | @solinsidecalls | followers n/a | 2026-12-17 09:37 ET | likes 0 reposts 0 replies 0 quotes 0 views 28 | "$RAUL spotted at $55.46K Now trading at $130.46K That's a 2x move! Liq: $26.39K Vol: $172.97K CA: 3Bmp2p64YQrAae6y8XD894tA6JZMLukWRtcz5oeCR8U3"
-
---- TOKEN ---
-TICKER: MCAT
-NAME: MOSH CAT
-CHAIN: Robinhood
-CA: 0x54b23b781d0921168b508cd24528788819255da6
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-17 09:49 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: MCAT (MOSH CAT). Es un #token lanzado hace apenas 2 días dentro de la plataforma mosh.trade con un enfoque claro en generar ingresos pasivos para la comunidad. (@DrCryptonita)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $48.93K | @DrCryptonita | https://x.com/DrCryptonita/status/2133575270648983723
-REPORTED_LIQUIDITY: $20K | @DrCryptonita | https://x.com/DrCryptonita/status/2133575270648983723
-REPORTED_HOLDERS: 224 | @DrCryptonita | https://x.com/DrCryptonita/status/2133575270648983723
-REPORTED_OTHER_STATS: volume $24.38K in 24h 97.6% supply in circulation price $0.00005012 | @DrCryptonita | https://x.com/DrCryptonita/status/2133575270648983723
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/DrCryptonita/status/2133575270648983723 | @DrCryptonita | followers 248 | 2026-12-17 09:49 ET | likes 0 reposts 0 replies 0 quotes 0 views 3 | "Si estás buscando movimientos tempranos en Robinhood Chain, échale un ojo a MCAT (MOSH CAT). C.A: 0x54b23b781d0921168b508cd24528788819255da6 Capitalización y liquidez: Market Cap de $48.93K"
+- https://x.com/solana_scout/status/2133936278072701421 | @solana_scout | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "Detected PAID DEXScreener: $CHUMP Chump Coin CHAIN: UNISWAP ROBINHOOD CA: 0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B MC: $1,682,831 Liquid: $0"
+- https://x.com/dex_kolwatcher/status/2133936150029217860 | @dex_kolwatcher | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views 169 | "Detect PAID DEXScreener: $CHUMP UNISWAP ROBINHOOD CA: 0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B Liquid: $0 | MC: $1,682,831"
 
 === WATCHLIST ACCOUNT ACTIVITY ===
-- @blknoiz06 | posts_in_window 10 | tokens_mentioned none
-- @MustStopMurad | posts_in_window 10 | tokens_mentioned SPX6900 (FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump)
-- @a1lon9 | posts_in_window 10 | tokens_mentioned none
+- @blknoiz06 | posts_in_window 0 | tokens_mentioned none
+- @MustStopMurad | posts_in_window 1 | tokens_mentioned none
+- @a1lon9 | posts_in_window 0 | tokens_mentioned none
 - @Cupseyy | posts_in_window 0 | tokens_mentioned none
-- @SolJakey | posts_in_window 4 | tokens_mentioned none
-- @SalsaTekila | posts_in_window 9 | tokens_mentioned none
-- @loomdart | posts_in_window 3 | tokens_mentioned none
-- @frankdegods | posts_in_window 5 | tokens_mentioned none
-- @notthreadguy | posts_in_window 5 | tokens_mentioned none
+- @SolJakey | posts_in_window 0 | tokens_mentioned none
+- @SalsaTekila | posts_in_window 1 | tokens_mentioned none
+- @loomdart | posts_in_window 0 | tokens_mentioned none
+- @frankdegods | posts_in_window 0 | tokens_mentioned none
+- @notthreadguy | posts_in_window 3 | tokens_mentioned none
 - @orangie | posts_in_window 1 | tokens_mentioned none
-- @banditxbt | posts_in_window 1 | tokens_mentioned none
-- @0xSisyphus | posts_in_window 1 | tokens_mentioned none
-- @DegenerateNews | posts_in_window 6 | tokens_mentioned none
-- @CryptoGodJohn | posts_in_window 1 | tokens_mentioned none
+- @banditxbt | posts_in_window 7 | tokens_mentioned none
+- @0xSisyphus | posts_in_window 0 | tokens_mentioned none
+- @DegenerateNews | posts_in_window 5 | tokens_mentioned none
+- @CryptoGodJohn | posts_in_window 0 | tokens_mentioned none
 
 === TRENDING / NEWS ITEMS ===
-- none in window
+- Robinhood Chain memes showing activity with PNUT migration crash, CLAWD, CHUMP, CASHCAT reported down | https://x.com/cryptiogaga/status/2133936113307795561 | 2026-12-18 09:43 ET | $PNUT (0xA25B2aB5E74227445177479216626cCfFc42019A), $CLAWD (0x3dDeEA73A656cB789d5cD70f292071b14e9D8579)
+- Solana memes RTM, SAKURA, GIGI, CATFI drawing calls | multiple posts | 2026-12-18 09:41 ET | $RTM (QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump), $SAKURA (EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump)
 
 === CRAWL LOG ===
-SEARCHES_RUN: from:blknoiz06 since:2026-12-16, from:MustStopMurad since:2026-12-16, from:a1lon9 since:2026-12-16, from:Cupseyy since:2026-12-16, from:SolJakey since:2026-12-16, from:SalsaTekila since:2026-12-16, from:loomdart since:2026-12-16, from:frankdegods since:2026-12-16, from:notthreadguy since:2026-12-16, "pump.fun" OR pumpfun since:2026-12-16, "new meme" OR "meme coin" OR memecoin OR "solana meme" OR "base meme" since:2026-12-16, $SPX6900 OR $SPX since:2026-12-16, 3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV since:2026-12-16, "CA:" OR "ca below" OR "contract address" since:2026-12-16, from:orangie OR from:banditxbt OR from:0xSisyphus OR from:DegenerateNews OR from:CryptoGodJohn since:2026-12-16, $AgenC OR $BRO OR $RAUL since:2026-12-16, robinhood chain OR "robinhood l2" OR "robinhood meme" OR "RWA meme" since:2026-12-16, 0x54b23b781d0921168b508cd24528788819255da6 since:2026-12-16, honeypot OR "rug" OR "scam token" OR "fake CA" OR copycat OR bundled OR "dev sold" OR "LP pulled" since:2026-12-16, SPX6900 since:2026-12-16, SPX6900 CA OR "contract" OR address since:2026-12-16, 3Bmp2p64YQrAae6y8XD894tA6JZMLukWRtcz5oeCR8U3 since:2026-12-16, "just launched" OR "stealth launch" OR bonded OR migrated OR raydium OR aerodrome since:2026-12-16
-ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @Cupseyy, @SolJakey, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @orangie, @banditxbt, @0xSisyphus, @DegenerateNews, @CryptoGodJohn, @Theblackbullxxx, @speedyswimmerr, @DrCryptonita
-FAILED_OR_EMPTY: from:Cupseyy returned empty, $SPX6900 returned no results (stock index noise), many keyword searches returned off-topic or low engagement results
+SEARCHES_RUN: pump.fun OR pumpfun OR "CA:" OR "new meme" OR memecoin OR "solana meme" OR "base meme" OR "robinhood chain" OR dexscreener OR honeypot OR rug OR 100x, from:watchlist accounts, $RTM, $CATFI, $CHUMP, $PNUT, CASHCAT, $SAKURA, $CLAWD, $GIGI, $MOOSE, $ONLSD
+ACCOUNTS_READ: @MustStopMurad, @banditxbt, @notthreadguy, @orangie, @SalsaTekila, @DegenerateNews, @Theblackbullxxx, @itsmeflow18, @cryptiogaga, @RealAlexBob, @jiuge1130, @MemesRobinhood, @solana_scout, @dex_kolwatcher, @whales_snipe, @solblender99, @TheHoodRadar
+FAILED_OR_EMPTY: many primary watchlist accounts silent on specific memes in window, base meme searches returned little relevant, some keyword searches off-topic
 END_OF_REPORT
