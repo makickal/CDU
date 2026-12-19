@@ -1,8 +1,8 @@
 AIRDROP CRAWL
-RUN_DATE: 2026-12-18
-AS_OF: 2026-12-18 09:48 ET (EST)
-WINDOW: last 24h, from 2026-12-17 09:48 ET to 2026-12-18 09:48 ET
-PROJECT_COUNT: 5
+RUN_DATE: 2026-12-19
+AS_OF: 2026-12-19 13:30 ET (EST)
+WINDOW: last 24h, from 2026-12-18 13:30 ET to 2026-12-19 13:30 ET
+PROJECT_COUNT: 4
 
 === PROJECTS ===
 
@@ -41,175 +41,138 @@ X_POSTS: (one block per post, newest first)
   LIKES: 3308 | REPOSTS: 2868 | REPLIES: 654 | VIEWS: 168112
   QUOTE: "$CSM checker is now live."
   NOTES: none
-  POST_URL: https://x.com/CashmereLabs/status/2133506219482435848
-  HANDLE: @CashmereLabs
+FIRST_SEEN_TODAY: no
+--- END PROJECT ---
+
+--- PROJECT ---
+NAME: TimeGPT
+TICKER: TIMEGPT
+CHAIN: Solana
+CATEGORY: other
+OFFICIAL_X: @timegpt_io
+OFFICIAL_SITE: not found
+STAGE: TGE announced
+TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+STEPS: (one line each, as stated by the source)
+  - Stay tuned for launch details on Solana token | SOURCE: https://x.com/timegpt_io/status/2134319524908274045 | official
+COST: not stated | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+DEADLINES: (one line each)
+  - not stated | TGE soon on Solana | official | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+TGE_NEWS: We’ll soon move forward with our token launch on Solana. Stay tuned for launch details. | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+ELIGIBILITY_RULES: (one line each)
+  - not stated | official | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+SYBIL_RULES: (one line each)
+  - not stated | official | SOURCE: https://x.com/timegpt_io
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/timegpt_io
+SOCIAL_QUESTS: rarelistio campaign wraps Dec 22 | SOURCE: https://x.com/JafrinZiba/status/2134355475596722609
+DOCS_CONFIRMATION: unconfirmed | Official post states TGE soon, details TBA | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/timegpt_io/status/2134319524908274045
+  HANDLE: @timegpt_io
   OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-17 05:14 ET
-  LIKES: 50 | REPOSTS: 6 | REPLIES: 14 | VIEWS: 23858
-  QUOTE: "Dates (UTC) Thu 17 Dec, 10:00: the Drop Checker and the fees open. Sat 19 Dec, 10:00: fees deadline."
+  POSTED_ET: 2026-12-19 11:06 ET
+  LIKES: 295 | REPOSTS: 63 | REPLIES: 219 | VIEWS: 19315
+  QUOTE: "TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana."
+  NOTES: none
+FIRST_SEEN_TODAY: yes
+--- END PROJECT ---
+
+--- PROJECT ---
+NAME: Variational
+TICKER: VAR
+CHAIN: not stated
+CATEGORY: perps
+OFFICIAL_X: @variational_io
+OFFICIAL_SITE: https://variational.io
+STAGE: points program
+TOKEN_STATUS: rumored | SOURCE: https://x.com/me_cool_off/status/2134352555714994613
+STEPS: (one line each, as stated by the source)
+  - Farm points via trading volume before TGE | SOURCE: https://x.com/me_cool_off/status/2134352555714994613 | unofficial
+COST: not stated | SOURCE: https://x.com/variational_io
+DEADLINES: (one line each)
+  - not stated | final week of points program | unofficial | SOURCE: https://x.com/me_cool_off/status/2134352555714994613
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/variational_io
+TGE_NEWS: community states final week before TGE; pre-market points about $26-29 | SOURCE: https://x.com/me_cool_off/status/2134352555714994613
+ELIGIBILITY_RULES: (one line each)
+  - not stated | unofficial | SOURCE: https://x.com/me_cool_off/status/2134352555714994613
+SYBIL_RULES: (one line each)
+  - not stated | official | SOURCE: https://x.com/variational_io
+GEO_EXCLUSIONS: Omni is not available to US persons, Canadian persons, persons in Taiwan or persons in sanctioned or other restricted jurisdictions | SOURCE: https://x.com/variational_io/status/2134287729274003912
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/variational_io
+DOCS_CONFIRMATION: unconfirmed | Official posts about trading costs; no TGE date stated | SOURCE: https://x.com/variational_io/status/2134287714073911652
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/me_cool_off/status/2134352555714994613
+  HANDLE: @me_cool_off
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-19 13:17 ET
+  LIKES: 12 | REPOSTS: 0 | REPLIES: 5 | VIEWS: 144
+  QUOTE: "Looks like the final week of the points program. Farming the remaining 46 points this week to reach 2,000+ before TGE."
+  NOTES: none
+  POST_URL: https://x.com/variational_io/status/2134287714073911652
+  HANDLE: @variational_io
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-19 09:00 ET
+  LIKES: 257 | REPOSTS: 28 | REPLIES: 29 | VIEWS: 12390
+  QUOTE: "A $10,000 EURUSD round trip on 14 Dec 2026 cost $1.12 on Omni and $4.09 on Interactive Brokers."
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
 
 --- PROJECT ---
-NAME: Canborsa
-TICKER: not stated
-CHAIN: Canton, multichain
-CATEGORY: perps
-OFFICIAL_X: @Canborsa_DEX
-OFFICIAL_SITE: https://canborsa.com
-STAGE: points program
-TOKEN_STATUS: not stated | SOURCE: https://x.com/Canborsa_DEX/status/2133903015753256988
-STEPS: (one line each, as stated by the source)
-  - Trade perps, hold positions, refer, create content to earn points in S2 | SOURCE: https://x.com/Canborsa_DEX/status/2133903015753256988 | official
-COST: not stated | SOURCE: https://x.com/Canborsa_DEX
-DEADLINES: (one line each)
-  - not stated | S2 ongoing with first 4 weeks $5000 rewards | official | SOURCE: https://x.com/Canborsa_DEX/status/2133903015753256988
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/Canborsa_DEX
-TGE_NEWS: none | SOURCE: https://x.com/Canborsa_DEX
-ELIGIBILITY_RULES: (one line each)
-  - Season 1 points remain separate; new points for S2 | official | SOURCE: https://x.com/Canborsa_DEX/status/2133903015753256988
-SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/Canborsa_DEX
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/Canborsa_DEX
-SOCIAL_QUESTS: content creation counts for points | SOURCE: https://x.com/Canborsa_DEX/status/2133903015753256988
-DOCS_CONFIRMATION: confirmed | Official post announces S2 live with redesigned system | SOURCE: https://x.com/Canborsa_DEX/status/2133903015753256988
-X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/Canborsa_DEX/status/2133903015753256988
-  HANDLE: @Canborsa_DEX
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-18 07:31 ET
-  LIKES: 70 | REPOSTS: 13 | REPLIES: 36 | VIEWS: 7793
-  QUOTE: "Canborsa Points Program S2 is LIVE! A new season begins with a completely redesigned points system, more ways to earn and $5,000 in USDT prizes up for grabs!"
-  NOTES: none
-FIRST_SEEN_TODAY: yes
---- END PROJECT ---
-
---- PROJECT ---
-NAME: Binance Alpha O
-TICKER: O
-CHAIN: Base, Solana, BNB Chain
+NAME: MyAge
+TICKER: AGE
+CHAIN: TON
 CATEGORY: other
-OFFICIAL_X: @BinanceWallet
-OFFICIAL_SITE: https://www.binance.com
-STAGE: claim live
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/BinanceWallet/status/2133864872320413854
+OFFICIAL_X: not found
+OFFICIAL_SITE: not found
+STAGE: claim not live
+TOKEN_STATUS: rumored | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
 STEPS: (one line each, as stated by the source)
-  - Hold at least 240 Alpha Points and claim 35 O tokens FCFS on Alpha Events page within 24 hours | SOURCE: https://x.com/BinanceWallet/status/2133864872320413854 | official
-COST: 15 Alpha Points consumed on claim | SOURCE: https://x.com/BinanceWallet/status/2133864872320413854
+  - Check allocation in MyAge app | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076 | unofficial
+COST: not stated | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
 DEADLINES: (one line each)
-  - within 24 hours of open | confirm claim or forfeit | official | SOURCE: https://x.com/BinanceWallet/status/2133864872320413854
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/BinanceWallet
-TGE_NEWS: none | SOURCE: https://x.com/BinanceWallet
+  - 2026-12-25 to 2026-12-31 | expected listing | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
+TGE_NEWS: team previously mentioned December 18 for TGE, date passed with no official update; listing expected Dec 25-31; claim not live | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
 ELIGIBILITY_RULES: (one line each)
-  - Minimum 240 Binance Alpha Points; threshold drops 5 points every 5 min if not depleted | official | SOURCE: https://x.com/BinanceWallet/status/2133864872320413854
+  - not stated | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
 SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/BinanceWallet
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/BinanceWallet
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/BinanceWallet
-DOCS_CONFIRMATION: confirmed | Official announcement for second wave o1.exchange (O) airdrop | SOURCE: https://x.com/BinanceWallet/status/2133864872320413854
+  - not stated | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
+DOCS_CONFIRMATION: unconfirmed | Community posts state token showing on TON at about $0.0009483, team silent, claim not live | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/BinanceWallet/status/2133864872320413854
-  HANDLE: @BinanceWallet
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-18 05:00 ET
-  LIKES: 79 | REPOSTS: 7 | REPLIES: 23 | VIEWS: 38141
-  QUOTE: "Binance Alpha's second wave of o1. exchange (O) airdrop rewards are here! Users with at least 240 Binance Alpha Points can claim an airdrop of 35 O tokens"
-  NOTES: none
-FIRST_SEEN_TODAY: yes
---- END PROJECT ---
-
---- PROJECT ---
-NAME: Longyu Network
-TICKER: LONG
-CHAIN: BNB Chain
-CATEGORY: L2
-OFFICIAL_X: @LongyuNetwork
-OFFICIAL_SITE: https://longyu.network
-STAGE: TGE announced
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
-STEPS: (one line each, as stated by the source)
-  - Participate in community sale paying USDT or BNB | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635 | official
-COST: not stated | SOURCE: https://x.com/LongyuNetwork
-DEADLINES: (one line each)
-  - 2026-12-31 08:00 ET | community sale closes | official | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
-  - 2027-01-07 | TGE | official | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/LongyuNetwork
-TGE_NEWS: TGE 7 January 2027 | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
-ELIGIBILITY_RULES: (one line each)
-  - Community sale open to all at one price | official | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
-SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/LongyuNetwork
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/LongyuNetwork
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/LongyuNetwork
-DOCS_CONFIRMATION: confirmed | Official post states sale open until 31 Dec 13:00 UTC, TGE 7 Jan 2027 | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
-X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/LongyuNetwork/status/2133926645895688635
-  HANDLE: @LongyuNetwork
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-18 09:05 ET
-  LIKES: 103 | REPOSTS: 65 | REPLIES: 49 | VIEWS: 2025
-  QUOTE: "The LONG community sale is open. 75M LONG for sale. One price for everyone. Open until 31 Dec, 13:00 UTC TGE: 7 January 2027"
-  NOTES: none
-FIRST_SEEN_TODAY: yes
---- END PROJECT ---
-
---- PROJECT ---
-NAME: Ammora
-TICKER: not stated
-CHAIN: GIWA Sepolia testnet
-CATEGORY: other
-OFFICIAL_X: @AmmoraHQ
-OFFICIAL_SITE: https://ammora.org
-STAGE: points program
-TOKEN_STATUS: not stated | SOURCE: https://x.com/XjohnvxOne/status/2133896255554334801
-STEPS: (one line each, as stated by the source)
-  - Complete daily missions, swaps, staking on testnet for points | SOURCE: https://x.com/HannieUlysses/status/2133871580803706907 | unofficial
-COST: not stated | SOURCE: https://x.com/AmmoraHQ
-DEADLINES: (one line each)
-  - not stated | Season 2 live on testnet | unofficial | SOURCE: https://x.com/XjohnvxOne/status/2133896255554334801
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/AmmoraHQ
-TGE_NEWS: none | SOURCE: https://x.com/AmmoraHQ
-ELIGIBILITY_RULES: (one line each)
-  - Active on Season 2 testnet missions | unofficial | SOURCE: https://x.com/XjohnvxOne/status/2133896255554334801
-SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/AmmoraHQ
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/AmmoraHQ
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/AmmoraHQ
-DOCS_CONFIRMATION: unconfirmed | Community posts state Season 2 live with airdrop confirmed; no official X confirmation found in window | SOURCE: https://x.com/XjohnvxOne/status/2133896255554334801
-X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/XjohnvxOne/status/2133896255554334801
-  HANDLE: @XjohnvxOne
+  POST_URL: https://x.com/CryptoLakhan/status/2134335011734299076
+  HANDLE: @CryptoLakhan
   OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-18 07:04 ET
-  LIKES: 0 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 12
-  QUOTE: "Ammora Season 2 is LIVE on Testnet Airdrop Confirmed."
+  POSTED_ET: 2026-12-19 12:08 ET
+  LIKES: 21 | REPOSTS: 2 | REPLIES: 9 | VIEWS: 5204
+  QUOTE: "MyAge Token Showing on TON at $0.0009483 - Airdrop Claim Live Update. The airdrop claim is still not live."
   NOTES: none
 FIRST_SEEN_TODAY: yes
 --- END PROJECT ---
 
 === DEADLINES NEXT 30 DAYS ===
-2026-12-19 05:00 ET | Cashmere Labs | fees deadline | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
 2026-12-21 05:00 ET | Cashmere Labs | TGE | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
 2026-12-21 09:00 ET | Cashmere Labs | claims open | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
-2026-12-28 | Ondo Perps | claim closes | official | SOURCE: prior official
+2026-12-25 to 2026-12-31 | MyAge | expected listing | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2134335011734299076
 2026-12-31 08:00 ET | Longyu Network | community sale closes | official | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
 2027-01-07 | Longyu Network | TGE | official | SOURCE: https://x.com/LongyuNetwork/status/2133926645895688635
 2027-01-20 09:00 ET | Cashmere Labs | claims close | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
 
 === CLAIMS LIVE ===
 Cashmere Labs | closes: 2027-01-20 09:00 ET | OFFICIAL_CLAIM_URL: https://mountain.cashmere.exchange/#airdrop
-Binance Alpha O | closes: not stated | OFFICIAL_CLAIM_URL: https://www.binance.com
 
 === SUSPECTED SCAMS AND IMPERSONATORS ===
-Fake CSM tokens and unofficial claim links mentioned in community posts | various | official checker is mountain.cashmere.exchange/#airdrop | SOURCE: https://x.com/brbk85/status/2133595355673399526
+none found in window
 
 === CRAWL LOG ===
 ACCOUNTS_CHECKED: @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet
-KEYWORD_SEARCHES_RUN: airdrop, claim live, points program, TGE, snapshot, Cashmere, Canborsa, Binance Alpha, Longyu, Ammora, Variational, Ondo Perps, GenLayer
-CHAIN_SEARCHES_RUN: Solana airdrop, Base airdrop, Robinhood Chain, Hyperliquid points, perp DEX points
-DOCS_CHECKED: https://mountain.cashmere.exchange/#airdrop, https://canborsa.com, https://www.binance.com, https://longyu.network, https://ammora.org
-ERRORS: AirdropDet returned no recent posts; some keyword searches returned non-crypto noise; limited official posts on prior projects in window
-WRITTEN: 2026-12-18 09:48 ET
+KEYWORD_SEARCHES_RUN: airdrop, airdrop checker, claim live, TGE, points program, points season, season 2, farming, Cashmere, Variational, TimeGPT, MyAge, Canborsa, Longyu, Ammora
+CHAIN_SEARCHES_RUN: Solana airdrop, Base airdrop, Hyperliquid points, perp DEX points
+DOCS_CHECKED: https://mountain.cashmere.exchange/#airdrop
+ERRORS: AirdropDet returned no recent posts; CashmereLabs returned no posts in window; many keyword searches returned non-crypto noise or low-engagement promotional posts; limited new official announcements beyond TimeGPT
+WRITTEN: 2026-12-19 13:30 ET
 
 END OF CRAWL
