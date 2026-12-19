@@ -1,95 +1,101 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-18
-RUN: scheduled 09:48 ET (Grok Build)
-AS_OF: 2026-12-18 09:48 ET
-WINDOW: 2026-12-17 09:30 ET to 2026-12-18 09:48 ET
+DATE: 2026-12-19
+RUN: scheduled 13:31 ET (Grok Build)
+AS_OF: 2026-12-19 13:31 ET
+WINDOW: 2026-12-18 13:31 ET to 2026-12-19 13:31 ET
 FORMAT_VERSION: 3
 MODEL: Grok Build
 
 ## 1. MARKET SNAPSHOT
-WEB | CoinGlass | 09:48 ET | BTC price=$44472 24h=-1.79% funding=0.0057% OI=$34.80B liq24h=$211.74M mcap~$891.05B | https://www.coinglass.com/
-WEB | CoinGlass | 09:48 ET | ETH price=$1442.05 24h=-0.06% funding=0.0038% OI=$19.21B liq24h=$149.13M | https://www.coinglass.com/
-WEB | CoinGlass | 09:48 ET | SOL price=$55.24 24h=-2.75% funding=0.0036% OI=$3.19B liq24h=$11.73M | https://www.coinglass.com/
-WEB | CoinGlass | 09:48 ET | HYPE price=$63.696 24h=-3.05% funding=0.0036% OI=$2.62B liq24h=$2.95M | https://www.coinglass.com/
-WEB | CoinGlass | 09:48 ET | total_OI=$93.65B total_liq24h=$486.88M | https://www.coinglass.com/
-WEB | secondary aggregators | 09:48 ET | total_mcap~$1.66T to $1.71T | https://www.altlar.com/en/monthly-summary/2026-12
-WEB | DefiLlama | 09:48 ET | stablecoin_supply=$278.563B change1d=+0.07% change7d=+0.02% USDT=$171.464B USDC=$69.245B USDe=$4.692B USDT_dominance=61.55% | https://defillama.com/stablecoins
+WEB | Coinlytica / CoinDesk | 13:31 ET | BTC price=$46859 to $47200 24h=+2.55% to +6% funding~+0.0073% OI=$31.37B liq24h shorts~$171.6M mcap~$945B | https://coinlytica.com/
+WEB | Coinlytica | 13:31 ET | ETH price=$1545 to $1565 24h=+3.08% to +8.5% funding~+0.0083% OI=$17.17B liq24h shorts~$141.8M | https://coinlytica.com/
+WEB | Coinlytica | 13:31 ET | SOL price=$59.45 to $60.23 24h=+3.57% to +5.5% OI=$2.96B | https://coinlytica.com/
+WEB | Coinlytica | 13:31 ET | HYPE price=$65.495 24h=+0.54% OI=$2.59B | https://coinlytica.com/
+WEB | Coinlytica | 13:31 ET | total_OI=$70.65B total_liq24h=$174.29M (77% shorts) | https://coinlytica.com/
+WEB | secondary aggregators / GasNow / Altlar | 13:31 ET | total_mcap~$1.77T to $1.82T | https://www.altlar.com/en/daily-summary/2026-12-19
+WEB | MaxBit / DefiLlama | 13:31 ET | stablecoin_supply=$280.82B change1d=-0.17% change7d=-0.43% USDT=$170.00B USDC=$69.32B USDT_dominance=60.54% | https://maxbit.cc/stablecoin-market-cap
 
 ## 2. PINNED ASSETS ON X
 ASSET: BTC
-X | NexusDecoded | 2026-12-18 09:47 ET | likes=0 reposts=0 replies=0 views=14 | about $66M of shorts got wiped in the last hour btc went from 44.1k to 45.4k, eth is up almost 4% | https://x.com/NexusDecoded/status/2133937233228894406
-X | theHarveyLiu | 2026-12-18 09:48 ET | likes=0 reposts=0 replies=0 views=n/a | Dec 15: $BTC slid 5.1% (down 4.6% for the week) with $333M+ in futures wiped out in 24h. Dec 17: Stocks caught a massive bid. | https://x.com/theHarveyLiu/status/2133937550477729939
+X | gabrielgpg | 2026-12-19 13:01 ET | likes=0 reposts=0 replies=0 views=10 | Spot BTC ETFs: +$12.55M (snapping a 6-day outflow streak) | https://x.com/gabrielgpg/status/2134348430789218755
+X | investplanets | 2026-12-19 12:24 ET | likes=0 reposts=0 replies=1 views=22 | The $BTC ETF outflow streak just ended at 6 days. Size of the flip: +$12.55M on Friday. 85% of the $504M liquidated was shorts. | https://x.com/investplanets/status/2134339136316137765
 ASSET: ETH
-NONE FOUND in fresh retrieves with significant engagement
+X | gabrielgpg | 2026-12-19 13:01 ET | likes=0 reposts=0 replies=0 views=10 | Spot ETH ETFs: +$43.00M (BlackRock's ETHA alone took $37.9M) | https://x.com/gabrielgpg/status/2134348430789218755
 ASSET: SOL
-NONE FOUND in fresh retrieves
+NONE FOUND in fresh retrieves with significant engagement
 ASSET: HYPE
-X | voidHL | 2026-12-18 09:48 ET | likes=2 reposts=0 replies=0 views=24 | hyperliquid | https://x.com/voidHL/status/2133937549714530493
-X | GodricData | 2026-12-18 09:48 ET | likes=0 reposts=0 replies=1 views=1 | JUST IN: A Hyperliquid trader is fully liquidated on $6.97 million of Bitcoin shorts. | https://x.com/GodricData/status/2133937501437907261
+X | huaviduc753 | 2026-12-19 10:00 ET | likes=27 reposts=0 replies=27 views=360 | One whale, liquidated both ways. The same Hyperliquid wallet faced an $11.2M BTC long liquidation yesterday and another $2.36M in short liquidations today | https://x.com/huaviduc753/status/2134302750036910143
 
 ## 3. DERIVATIVES AND LIQUIDATIONS
-WEB | CoinGlass | 09:48 ET | total_liq24h=$486.88M | BTC liq=$211.74M OI=$34.80B funding=0.0057% | ETH liq=$149.13M OI=$19.21B funding=0.0038% | SOL liq=$11.73M OI=$3.19B funding=0.0036% | HYPE liq=$2.95M OI=$2.62B funding=0.0036% | https://www.coinglass.com/
-X | NexusDecoded | 2026-12-18 09:47 ET | likes=0 reposts=0 replies=0 views=14 | about $66M of shorts got wiped in the last hour. over 90% of the last hour's liquidations were shorts. | https://x.com/NexusDecoded/status/2133937233228894406
+WEB | CoinDesk / Coinlytica | 13:31 ET | total_liq24h shorts BTC+ETH ~$313M | BTC shorts liq=$171.6M OI=$31.37B funding=+0.0073% | ETH shorts liq=$141.8M OI=$17.17B funding=+0.0083% | SOL OI=$2.96B | HYPE OI=$2.59B | https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts
+X | investplanets | 2026-12-19 12:24 ET | likes=0 reposts=0 replies=1 views=22 | 85% of the $504M liquidated was shorts. This was a squeeze, not a stampede. | https://x.com/investplanets/status/2134339136316137765
+X | huaviduc753 | 2026-12-19 10:00 ET | likes=27 reposts=0 replies=27 views=360 | Hyperliquid wallet faced $11.2M BTC long liquidation yesterday and $2.36M short liquidations today | https://x.com/huaviduc753/status/2134302750036910143
 
 ## 4. FLOWS
-WEB | DefiLlama / ByKaranteli / btc-pulse | 09:48 ET | US spot Bitcoin ETF net flow Dec 17 ~-$89.4M (IBIT -$36.4M, FBTC -$33M, GBTC -$62.1M, BTC +$47M). Sixth consecutive outflow day. | https://defillama.com/etfs
-WEB | DefiLlama | 09:48 ET | ETH ETFs +$49.2M Dec 17; SOL ETFs $0; HYPE ETFs +$1.8M | https://defillama.com/etfs
-X | kriptokonuss | 2026-12-18 09:25 ET | likes=6 reposts=3 replies=0 views=40 | Spot Ethereum ETF’lerine 49,29 milyon dolarlık net giriş kaydedildi. | https://x.com/kriptokonuss/status/2133931707904520255
+WEB | NinjaTools / TokenPost / ByKaranteli / SoSoValue | 13:31 ET | US spot Bitcoin ETF net flow Dec 18 +$12.55M to +$12.6M (IBIT +$18.57M, FBTC +$2.97M to +$3M, BTCW -$13.2M). Ended six consecutive outflow days. Weekly ~-$902M. | https://ninjatools.io/tools/bitcoin-etf-flows
+WEB | TokenPost | 13:31 ET | ETH ETFs +$43M Dec 18 (ETHA +$37.9M); other assets positive but smaller. | https://www.tokenpost.com/news/investing/78766
+X | gabrielgpg | 2026-12-19 13:01 ET | likes=0 reposts=0 replies=0 views=10 | ETF flows flipped green yesterday: Spot BTC ETFs +$12.55M; Spot ETH ETFs +$43.00M | https://x.com/gabrielgpg/status/2134348430789218755
 
 ## 5. MACRO AND REGULATORY
-X | theHarveyLiu | 2026-12-18 09:48 ET | likes=0 reposts=0 replies=0 views=n/a | Dec 17: Stocks caught a massive bid $DOW surged +2.01% (+963 pts) led by AI chips. Every equity dip is bought within 48 hours. Every crypto bounce is sold into leverage liquidations. | https://x.com/theHarveyLiu/status/2133937550477729939
+X | samkot13 | 2026-12-19 12:36 ET | likes=1 reposts=0 replies=0 views=12 | Short interest in BlackRock's IBIT climbed to all-time high of 51.3M shares. Bitcoin bounced near $47,241 as Fear & Greed stayed at 12 Extreme Fear. | https://x.com/samkot13/status/2134342232782107054
 NONE FOUND additional fresh regulatory posts in retrieved window
 
 ## 6. SECTOR ROTATION ON X
-X | CCatalyst_2 | 2026-12-18 09:48 ET | likes=0 reposts=0 replies=0 views=10 | Coinbase Launches Tokenized ETFs on Base. Coinbase has launched tokenized versions of 11 BlackRock iShares ETFs. | https://x.com/CCatalyst_2/status/2133937474195832928
-X | lukedalu | 2026-12-18 09:47 ET | likes=0 reposts=0 replies=0 views=2 | The value of tokenized stocks issued by Coinbase on Base has reached $66.7 million, with approximately 60% deposited in DeFi protocols. | https://x.com/lukedalu/status/2133937125590434126
-X | 0xtopsecret | 2026-12-18 09:47 ET | likes=1 reposts=0 replies=0 views=6 | Kraken xPO pre-IPO, Latitude ATS Nasdaq tokenized stocks venue Q2 2027. | https://x.com/0xtopsecret/status/2133937083500630122
+X | gabrielgpg | 2026-12-19 13:01 ET | likes=0 reposts=0 replies=0 views=10 | Retail panicking in single-digit Fear & Greed. Institutional desks quietly bidding ETH. | https://x.com/gabrielgpg/status/2134348430789218755
+NONE FOUND additional fresh sector rotation posts beyond ETF and liquidations in retrieved window
 
 ## 6B. HOT NARRATIVES AND LEADING PROJECTS
-NARRATIVE: Perps DEXs / Hyperliquid liquidations
+NARRATIVE: ETF flows / short squeeze / liquidations
 DISTINCT_ACCOUNTS_24H: 4
-WHY_HOT_NOW: Retrieved posts track Hyperliquid short liquidations on BTC bounce and ongoing OI activity.
-LEADER_1: Hyperliquid | $HYPE | 3 | Mentions of trader liquidations on $6.97M BTC shorts and volume tracking.
+WHY_HOT_NOW: Retrieved posts track Dec 18 US spot BTC ETF first inflow after 6-day outflow streak (+$12.55M) coinciding with BTC bounce above $47k and large short liquidations.
+LEADER_1: Bitcoin | $BTC | 3 | Mentions of ETF inflow ending streak and short liquidations driving the weekend rally.
+LEADER_2: Ethereum | $ETH | 2 | Mentions of concurrent ETH ETF inflows +$43M and short covering.
+X | gabrielgpg | 2026-12-19 13:01 ET | likes=0 reposts=0 replies=0 views=10 | ETF flows flipped green: BTC +$12.55M, ETH +$43M | https://x.com/gabrielgpg/status/2134348430789218755
+X | investplanets | 2026-12-19 12:24 ET | likes=0 reposts=0 replies=1 views=22 | $BTC ETF outflow streak ended at 6 days. +$12.55M. 85% of liquidations shorts. | https://x.com/investplanets/status/2134339136316137765
+X | coinscopecs | 2026-12-19 12:17 ET | likes=1 reposts=0 replies=0 views=56 | Weekly ETF flows check: BTC +$12.6M after outflows; ETH +$47.83M across Dec 14-18. | https://x.com/coinscopecs/status/2134337388327673920
+
+NARRATIVE: Perps DEXs / Hyperliquid liquidations
+DISTINCT_ACCOUNTS_24H: 1
+WHY_HOT_NOW: Isolated posts continue to note Hyperliquid whale liquidations on both sides during the bounce.
+LEADER_1: Hyperliquid | $HYPE | 1 | Mentions of same wallet liquidated $11.2M long then $2.36M short.
 LEADER_2: NONE FOUND additional project reaching threshold in retrieved posts
-X | GodricData | 2026-12-18 09:48 ET | likes=0 reposts=0 replies=1 views=1 | A Hyperliquid trader is fully liquidated on $6.97 million of Bitcoin shorts. | https://x.com/GodricData/status/2133937501437907261
-X | voidHL | 2026-12-18 09:48 ET | likes=2 reposts=0 replies=0 views=24 | hyperliquid | https://x.com/voidHL/status/2133937549714530493
-X | XiaoLeemx04 | 2026-12-18 09:49 ET | likes=0 reposts=0 replies=0 views=n/a | Hyperliquid tracked BTC whale positions ~29% long vs Bybit retail ~71% long. | https://x.com/XiaoLeemx04/status/2133937579448041486
+X | huaviduc753 | 2026-12-19 10:00 ET | likes=27 reposts=0 replies=27 views=360 | Hyperliquid wallet $11.2M BTC long then $2.36M short liquidations | https://x.com/huaviduc753/status/2134302750036910143
 
 NONE FOUND for other narratives reaching 5 distinct accounts in posts retrieved this run
 
 ## 7. NETWORK-LEVEL NEWS
 CHAIN: Bitcoin
-X | theHarveyLiu | 2026-12-18 09:48 ET | likes=0 reposts=0 replies=0 views=n/a | BTC divergence from equities on Dec 15-17. | https://x.com/theHarveyLiu/status/2133937550477729939
+X | investplanets | 2026-12-19 12:24 ET | likes=0 reposts=0 replies=1 views=22 | BTC ETF streak ended; shorts liquidated on bounce. | https://x.com/investplanets/status/2134339136316137765
 CHAIN: Ethereum
-NONE FOUND in fresh retrieves
+X | gabrielgpg | 2026-12-19 13:01 ET | likes=0 reposts=0 replies=0 views=10 | ETH ETFs +$43M | https://x.com/gabrielgpg/status/2134348430789218755
 CHAIN: Solana
 NONE FOUND in fresh retrieves
 CHAIN: Hyperliquid
-X | GodricData | 2026-12-18 09:48 ET | likes=0 reposts=0 replies=1 views=1 | Hyperliquid trader fully liquidated on $6.97 million of Bitcoin shorts. | https://x.com/GodricData/status/2133937501437907261
+X | huaviduc753 | 2026-12-19 10:00 ET | likes=27 reposts=0 replies=27 views=360 | Hyperliquid dual-side liquidations on one wallet | https://x.com/huaviduc753/status/2134302750036910143
 CHAIN: Base
-X | lukedalu | 2026-12-18 09:47 ET | likes=0 reposts=0 replies=0 views=2 | Tokenized stocks on Base reached $66.7 million. | https://x.com/lukedalu/status/2133937125590434126
+NONE FOUND in fresh retrieves
 
 ## 8. MARKET CATALYSTS NEXT 7 DAYS
-WEB | multiple | 09:48 ET | Ongoing daily US spot BTC ETF flow reporting for Dec 18 pending.
+WEB | multiple | 13:31 ET | US markets closed weekend; next BTC ETF print for Dec 19 pending Monday. Fear & Greed at 12 Extreme Fear. | https://ninjatools.io/tools/bitcoin-etf-flows
 NONE FOUND additional specific catalysts in retrieved X posts for the next 7 days
 
 ## 9. MARKET-WIDE CLAIMS TO VERIFY
-CLAIM | DefiLlama / ByKaranteli | 2026-12-18 | US spot BTC ETF Dec 17 net flow ~-$89.4M | https://defillama.com/etfs
-CLAIM | lukedalu | 2026-12-18 09:47 ET | "The value of tokenized stocks issued by Coinbase on Base has reached $66.7 million" | https://x.com/lukedalu/status/2133937125590434126
-CLAIM | GodricData | 2026-12-18 09:48 ET | "A Hyperliquid trader is fully liquidated on $6.97 million of Bitcoin shorts" | https://x.com/GodricData/status/2133937501437907261
+CLAIM | NinjaTools / TokenPost | 2026-12-19 | US spot BTC ETF Dec 18 net flow +$12.55M to +$12.6M ending 6-day outflow streak | https://ninjatools.io/tools/bitcoin-etf-flows
+CLAIM | CoinDesk | 2026-12-19 | ~$313M in BTC and ETH shorts liquidated as BTC topped $47k | https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts
+CLAIM | huaviduc753 | 2026-12-19 10:00 ET | Hyperliquid wallet liquidated $11.2M BTC long then $2.36M short | https://x.com/huaviduc753/status/2134302750036910143
 
 ## 10. X TRENDS AND NEWS
-TREND | 09:48 ET | Dec 17 US spot BTC ETF outflows ~$89.4M, continuing multi-day streak while ETH ETFs saw +$49.2M | https://defillama.com/etfs
-TREND | 09:48 ET | Short liquidations on Hyperliquid during BTC bounce from ~44.1k | https://x.com/NexusDecoded/status/2133937233228894406
-TREND | 09:47 ET | Coinbase tokenized BlackRock iShares ETFs on Base value tracked at $66.7M | https://x.com/lukedalu/status/2133937125590434126
+TREND | 13:31 ET | Dec 18 US spot BTC ETF inflows +$12.55M ending 6-day streak; ETH ETFs +$43M amid weekend BTC bounce above $47k and short liquidations | https://www.tokenpost.com/news/investing/78766
+TREND | 13:31 ET | Large short covering liquidations (~$313M BTC+ETH) driving relief rally in extreme fear (index 12) | https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts
+TREND | 10:00 ET | Isolated Hyperliquid whale liquidations noted during bounce | https://x.com/huaviduc753/status/2134302750036910143
 
 ## 11. DIGEST
 DIGEST | https://makcapitaldaily.grok.me | as_of=2026-09-22 22:43 ET | status=STALE
 
 ## 12. CRAWL LOG
-SEARCHES_RUN: 16+
+SEARCHES_RUN: 14+
 ACCOUNTS_CHECKED: 0
-X_POSTS_CAPTURED: 35+
-WEB_LOOKUPS: 11
-GAPS: CoinGecko direct page not fully scraped; total mcap from secondary aggregators (Altlar, BallPure, Maketo ~$1.66-1.71T). Farside not opened; ETF figures from DefiLlama, ByKaranteli, btc-pulse. Section 6B counts are distinct accounts in posts retrieved this run only. No narrative reached 5 distinct accounts in targeted fresh searches; perps/Hyperliquid closest at 4. Pinned asset posts for ETH/SOL sparse in latest window.
+X_POSTS_CAPTURED: 20+
+WEB_LOOKUPS: 12
+GAPS: CoinGlass direct page not fully scraped this run; figures aggregated from Coinlytica, CoinDesk, NinjaTools, TokenPost, ByKaranteli, MaxBit, Altlar. Section 6B counts are distinct accounts in posts retrieved this run only. No narrative reached 5 distinct accounts; ETF/short squeeze closest at 4. Pinned asset posts for SOL sparse.
 === END ===
