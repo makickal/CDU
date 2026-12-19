@@ -1,209 +1,227 @@
 MEME TRENCHES X CRAWL
-DATE: 2026-12-18
-RUN_TIME: 2026-12-18 09:43 ET
-WINDOW: 2026-12-17 09:43 ET to 2026-12-18 09:43 ET
-TOKEN_COUNT: 7
-POST_COUNT: 22
+DATE: 2026-12-19
+RUN_TIME: 2026-12-19 13:29 ET
+WINDOW: 2026-12-18 13:29 ET to 2026-12-19 13:29 ET
+TOKEN_COUNT: 8
+POST_COUNT: 18
 
 === TOKENS ===
 
 --- TOKEN ---
-TICKER: RTM
-NAME: Return To Memes
+TICKER: SPX6900
+NAME: SPX6900
 CHAIN: Solana
-CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-18 09:41 ET
-DISTINCT_ACCOUNTS: 4
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 4
-HOOK_AS_DESCRIBED: Best anti coin ever $RTM Return To Memes. Called at $2K MC moved to $60K MC. (@ChrisTheNode, @itsmeflow18)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $60.32K | @mlaeqe11 | https://x.com/mlaeqe11/status/2133936188654252286
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: from $2K to $60K MC 30x | @itsmeflow18 | https://x.com/itsmeflow18/status/2133935901302767749
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/itsmeflow18/status/2133935753457750267 | @itsmeflow18 | followers n/a | 2026-12-18 09:41 ET | likes 1 reposts 0 replies 0 quotes 1 views 89 | "$RTM — $2K MC Eyes on this one. CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
-- https://x.com/itsmeflow18/status/2133935901302767749 | @itsmeflow18 | followers n/a | 2026-12-18 09:42 ET | likes 1 reposts 0 replies 0 quotes 0 views 78 | "$2K → $60K MC = 30x My $RTM call. CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
-- https://x.com/ChrisTheNode/status/2133935771157721343 | @ChrisTheNode | followers n/a | 2026-12-18 09:41 ET | likes 0 reposts 0 replies 0 quotes 0 views 13 | "Best anti coin ever $RTM Return To Memes QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
-- https://x.com/mlaeqe11/status/2133936188654252286 | @mlaeqe11 | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views 10 | "MOST VIEWED ACROSS ALL CHAINS — TOP 5 2. $RTM (SOL) Views: 251 | MC: $60.32K CA: QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump"
-
---- TOKEN ---
-TICKER: CATFI
-NAME: CatFi 2.0
-CHAIN: Solana
-CA: CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-18 09:34 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: CatFi 2.0 is LIVE NOW! Only $10K MCAP RIGHT NOW! Original CatFi hit $1M MCAP. (@Theblackbullxxx)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $10K | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2133934014620741765
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: Live on PumpSwap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2133934014620741765
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/Theblackbullxxx/status/2133934014620741765 | @Theblackbullxxx | followers n/a | 2026-12-18 09:34 ET | likes 18 reposts 18 replies 18 quotes 12 views 109 | "CatFi 2.0 ($CATFI) IS LIVE NOW! CA: CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq SOLANA CHAIN | ONLY $10K MCAP RIGHT NOW!"
-- https://x.com/Theblackbullxxx/status/2133936288927465702 | @Theblackbullxxx | followers n/a | 2026-12-18 09:43 ET | likes 1 reposts 1 replies 0 quotes 0 views n/a | "I told you to buy $TripleT at 130k mcap ( it did 70x ) Now buy this Ca CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq CatFi 2.0 Only 10k marketcap"
-- https://x.com/Theblackbullxxx/status/2133935900774314340 | @Theblackbullxxx | followers n/a | 2026-12-18 09:42 ET | likes 6 reposts 6 replies 6 quotes 0 views 35 | "I told you to buy $Claude at 38k mcap ( it did 20x ) Now buy this Ca CToUukcuQQFZyqqmr7Ue1JPYhaVPaKBX2nwXQA86YpHq CatFi 2.0"
-
---- TOKEN ---
-TICKER: SAKURA
-NAME: Sakura
-CHAIN: Solana
-CA: EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump
+CA: FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump
 CATEGORY: mid-cap
-FIRST_SEEN_IN_WINDOW: 2026-12-18 09:26 ET
+FIRST_SEEN_IN_WINDOW: 2026-12-19 12:17 ET
 DISTINCT_ACCOUNTS: 3
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: Sakura, a manga/anime reader for Solana Seeker phones with AI swap+bridge, is the #1 trending token on FOMO today. $1.08M mcap. (@cryptiogaga)
+WATCHLIST_ACCOUNTS: @MustStopMurad
+TOTAL_POSTS_CAPTURED: 4
+HOOK_AS_DESCRIBED: spx6900 isn't just going to be the largest crypto asset. It's going to be the single largest asset in all markets. Patient Holders will inherit the earth. (@MustStopMurad)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $1.08M | @cryptiogaga | https://x.com/cryptiogaga/status/2133935867395817738
+REPORTED_MCAP: not mentioned
 REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: $1.05M volume, 271 posts in 24h, +650% | @cryptiogaga | https://x.com/cryptiogaga/status/2133935867395817738
+REPORTED_OTHER_STATS: not mentioned
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/cryptiogaga/status/2133935867395817738 | @cryptiogaga | followers n/a | 2026-12-18 09:42 ET | likes 0 reposts 0 replies 1 quotes 0 views 9 | "BIG WINNER: $SAKURA +650% Sakura, a manga/anime reader for Solana Seeker phones with AI swap+bridge, is the #1 trending token on FOMO today. $1.08M mcap"
-- https://x.com/jiuge1130/status/2133932005620646086 | @jiuge1130 | followers n/a | 2026-12-18 09:26 ET | likes 0 reposts 0 replies 1 quotes 0 views 94 | "1、SAKURA（Sakura）所在链：Solana 概念叙事：Solana Seeker 上的 AI 漫画、动画创作应用 Sakura。今天继续走强，24 小时涨了三倍多。目前市值：0.6M附近 CA：EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump"
-- https://x.com/Theblackbullxxx/status/2133935412074955135 | @Theblackbullxxx | followers n/a | 2026-12-18 09:40 ET | likes 9 reposts 9 replies 8 quotes 0 views 30 | "I told you to buy $SAKURA at 55k mcap ( it did 112x ) Now buy this"
+- https://x.com/MustStopMurad/status/2134261962452148273 | @MustStopMurad | followers n/a | 2026-12-19 12:17 ET | likes 436 reposts 73 replies 87 quotes 9 views 33105 | "The key to creating insane amounts of Wealth in Crypto in the age of AI: 1. Build an Asset with extremely High levels of Mutual Trust, Persistence, Patience, Meaning and Diamond-handedness"
+- https://x.com/MustStopMurad/status/2134021571207713042 | @MustStopMurad | followers n/a | 2026-12-18 20:22 ET | likes 768 reposts 151 replies 97 quotes 10 views 41383 | "spx6900 isn't just going to be the largest crypto asset It's going to be the single largest asset in all markets."
+- https://x.com/SPX6900BTC/status/2134341625333637337 | @SPX6900BTC | followers n/a | 2026-12-19 12:34 ET | likes 5 reposts 2 replies 1 quotes 1 views 97 | "SPX6900 did a reading on our future, and the deck only knows one direction: gold, profits, and pure conviction. CA: FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump"
+- https://x.com/MustStopMurad/status/2134346396274663679 | @MustStopMurad | followers n/a | 2026-12-19 12:53 ET | likes 294 reposts 44 replies 71 quotes 2 views 17010 | "Patient Holders will inherit the earth."
 
 --- TOKEN ---
-TICKER: GIGI
+TICKER: PEPE
 NAME: not mentioned
-CHAIN: Solana
-CA: 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-18 08:04 ET
-DISTINCT_ACCOUNTS: 3
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: $GIGI called at $3.2K MC Moved to $50K MC | 13.5X. (@whales_snipe, @solblender99)
+CHAIN: other: Ethereum
+CA: not found
+CATEGORY: mid-cap
+FIRST_SEEN_IN_WINDOW: 2026-12-19 00:44 ET
+DISTINCT_ACCOUNTS: 2
+WATCHLIST_ACCOUNTS: @DegenerateNews
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: $PEPE NOW MAKES UP 9.93% OF THE ENTIRE MEMECOIN MARKET CAP - ITS HIGHEST SHARE SINCE JULY 2024. (@DegenerateNews)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $50K | @solblender99 | https://x.com/solblender99/status/2133911906310361202
+REPORTED_MCAP: not mentioned
 REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: from $3.2K to $50K 15.63x | @solblender99 | https://x.com/solblender99/status/2133911906310361202
+REPORTED_OTHER_STATS: 9.93% of entire memecoin market cap | @DegenerateNews | https://x.com/DegenerateNews/status/2134087449861378086
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/whales_snipe/status/2133936208476881027 | @whales_snipe | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views 6 | "THE ENTRY MAKES THE DIFFERENCE $GiGi called at $3.2K MC Moved to $50K MC | 13.5X CA: 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump"
-- https://x.com/solblender99/status/2133911906310361202 | @solblender99 | followers n/a | 2026-12-18 08:06 ET | likes 4 reposts 0 replies 0 quotes 0 views 141 | "$GIGI 15.63X $3.2K $50K MC CA> 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump"
-- https://x.com/solblender99/status/2133911199091671082 | @solblender99 | followers n/a | 2026-12-18 08:04 ET | likes 4 reposts 0 replies 0 quotes 1 views 174 | "$GIGI $3.2K MC CA> 2CHXByWDhVQvYVvwAhvce6RedatHEaxoJLNi9TJdpump"
+- https://x.com/DegenerateNews/status/2134087449861378086 | @DegenerateNews | followers n/a | 2026-12-19 00:44 ET | likes 533 reposts 72 replies 51 quotes 25 views 39870 | "$PEPE NOW MAKES UP 9.93% OF THE ENTIRE MEMECOIN MARKET CAP - ITS HIGHEST SHARE SINCE JULY 2024"
+- https://x.com/Sukuna_degen/status/2134352871864877493 | @Sukuna_degen | followers n/a | 2026-12-19 13:19 ET | likes 1 reposts 0 replies 1 quotes 0 views 14 | "$PEPE has the OG meme status, no argument."
 
 --- TOKEN ---
-TICKER: PNUT
-NAME: not mentioned
-CHAIN: Robinhood
-CA: 0xA25B2aB5E74227445177479216626cCfFc42019A
-CATEGORY: mid-cap, reported dead/collapsed
-FIRST_SEEN_IN_WINDOW: 2026-12-18 07:15 ET
-DISTINCT_ACCOUNTS: 3
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: $PNUT migration might be one of the worst decisions in memecoin history. From $25.6M to $7.7M, delisted from Binance. (@RealAlexBob)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $7.7M | @RealAlexBob | https://x.com/RealAlexBob/status/2133928571840193010
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: 238 by next morning | @cryptiogaga | https://x.com/cryptiogaga/status/2133936113307795561
-REPORTED_OTHER_STATS: -70% since announcement | @RealAlexBob | https://x.com/RealAlexBob/status/2133928571840193010
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- migration to Robinhood Chain same day Binance pulled spot, listing = exit liquidity not rescue | @cryptiogaga | https://x.com/cryptiogaga/status/2133936113307795561 | 2026-12-18 09:43 ET
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/RealAlexBob/status/2133928571840193010 | @RealAlexBob | followers n/a | 2026-12-18 09:13 ET | likes 10 reposts 1 replies 2 quotes 0 views 389 | "$PNUT migration might be one of the worst decisions in memecoin history → $25.6M when migration was announced → $21M on migration day → $7.7M now + got delisted from Binance lol -70%"
-- https://x.com/cryptiogaga/status/2133936113307795561 | @cryptiogaga | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 1 quotes 0 views 3 | "NEW LISTING: $PNUT migrated to Robinhood Chain the same day Binance pulled spot. 238 holders by the next morning. Listing = exit liquidity, not rescue."
-- https://x.com/TheHoodRadar/status/2133838492748702107 | @TheHoodRadar | followers n/a | 2026-12-18 03:15 ET | likes 6 reposts 0 replies 2 quotes 0 views 459 | "ON RADAR: $Pnut just crossed $250K market cap on Robinhood Chain, now at $18.8M with 316 holders."
-
---- TOKEN ---
-TICKER: CLAWD
-NAME: Clawd
-CHAIN: Robinhood
-CA: 0x3dDeEA73A656cB789d5cD70f292071b14e9D8579
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-18 09:26 ET
-DISTINCT_ACCOUNTS: 3
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: CLAWD (Clawd) from Claude Code terminal crab meme, trading pair Anthropic stock token. Today opened, 24h up over 3x. MC 0.2M. (@jiuge1130)
-RWA_TIE_AS_DESCRIBED: trading pair is Anthropic stock token
-REPORTED_MCAP: 0.2M | @jiuge1130 | https://x.com/jiuge1130/status/2133932005620646086
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: +311% on one heatmap | @useGIWAdex | https://x.com/useGIWAdex/status/2133905303208927610
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/jiuge1130/status/2133932005620646086 | @jiuge1130 | followers n/a | 2026-12-18 09:26 ET | likes 0 reposts 0 replies 1 quotes 0 views 94 | "4、CLAWD（Clawd）所在链：Robinhood Chain 概念叙事：从 Claude Code 终端里跑出来的螃蟹 meme，交易对是 Anthropic 的股票代币。今天凌晨开盘，24 小时涨了三倍多。目前市值：0.2M附近 CA：0x3dDeEA73A656cB789d5cD70f292071b14e9D8579"
-- https://x.com/MemesRobinhood/status/2133927078231986610 | @MemesRobinhood | followers n/a | 2026-12-18 09:07 ET | likes 5 reposts 2 replies 1 quotes 0 views 308 | "Hot Memecoins on Robinhood last 24H $CLAWD @ClawdCrab"
-- https://x.com/Theblackbullxxx/status/2133933895275913462 | @Theblackbullxxx | followers n/a | 2026-12-18 09:34 ET | likes 6 reposts 6 replies 4 quotes 0 views 198 | "I told you to buy $CLAWD at 50k mcap ( it did 17x )"
-
---- TOKEN ---
-TICKER: CHUMP
-NAME: Chump Coin
-CHAIN: Robinhood
-CA: 0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-18 09:43 ET
+TICKER: TOSHI
+NAME: Toshi
+CHAIN: Base
+CA: not found
+CATEGORY: mid-cap
+FIRST_SEEN_IN_WINDOW: 2026-12-19 13:05 ET
 DISTINCT_ACCOUNTS: 2
 WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 2
-HOOK_AS_DESCRIBED: Detected PAID DEXScreener: $CHUMP Chump Coin CHAIN: UNISWAP ROBINHOOD MC: $1,682,831. (@solana_scout)
+HOOK_AS_DESCRIBED: Team pick: $TOSHI from @Toshi, Base's blue cat community memecoin named after Brian Armstrong's cat and Satoshi Nakamoto. (@FlazeCoin)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $1,682,831 | @solana_scout | https://x.com/solana_scout/status/2133936278072701421
-REPORTED_LIQUIDITY: $0 | @solana_scout | https://x.com/solana_scout/status/2133936278072701421
+REPORTED_MCAP: not mentioned
+REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: Volume 24H $0 | @solana_scout | https://x.com/solana_scout/status/2133936278072701421
+REPORTED_OTHER_STATS: not mentioned
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/solana_scout/status/2133936278072701421 | @solana_scout | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "Detected PAID DEXScreener: $CHUMP Chump Coin CHAIN: UNISWAP ROBINHOOD CA: 0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B MC: $1,682,831 Liquid: $0"
-- https://x.com/dex_kolwatcher/status/2133936150029217860 | @dex_kolwatcher | followers n/a | 2026-12-18 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views 169 | "Detect PAID DEXScreener: $CHUMP UNISWAP ROBINHOOD CA: 0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B Liquid: $0 | MC: $1,682,831"
+- https://x.com/FlazeCoin/status/2134340512790577581 | @FlazeCoin | followers n/a | 2026-12-19 12:30 ET | likes 2 reposts 0 replies 0 quotes 0 views 65 | "12 Days of Base: Toshi 🔵🦌 Team pick: $TOSHI from @Toshi, Base's blue cat community memecoin named after Brian Armstrong's cat and Satoshi Nakamoto."
+- https://x.com/Never_Changed01/status/2134349444791328851 | @Never_Changed01 | followers n/a | 2026-12-19 13:05 ET | likes 0 reposts 0 replies 0 quotes 1 views 24 | "Some of you are waiting for the perfect entry while the cat that already did 1B+ volume days sits at these levels."
+
+--- TOKEN ---
+TICKER: BAWK
+NAME: not mentioned
+CHAIN: Solana
+CA: 8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-19 13:29 ET
+DISTINCT_ACCOUNTS: 1
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 1
+HOOK_AS_DESCRIBED: $BAWK stream is popping all over my timeline… ca and stream below. (@PennWritesX)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: not mentioned
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: not mentioned
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/PennWritesX/status/2134355385519677669 | @PennWritesX | followers n/a | 2026-12-19 13:29 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "$BAWK stream is popping all over my timeline… ca and stream below 8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump"
+
+--- TOKEN ---
+TICKER: Punch
+NAME: Punch the Macaque
+CHAIN: Solana
+CA: NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump
+CATEGORY: mid-cap
+FIRST_SEEN_IN_WINDOW: 2026-12-19 13:21 ET
+DISTINCT_ACCOUNTS: 2
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: Punch was a 1-year-old macaque at Japan's Ichikawa Zoo who went viral clinging to an orangutan plushie; after his Dec 11 passing, memorial and justice threads kept this community coin alive. MC $1.13M. (@ZachAurum)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $1.13M | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_LIQUIDITY: $248.0K | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_HOLDERS: 108,100 | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_OTHER_STATS: Top 10 at 11.1%, 99.98% LP locked | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/ZachAurum/status/2134335813106237837 | @ZachAurum | followers n/a | 2026-12-19 12:11 ET | likes 0 reposts 0 replies 0 quotes 0 views 57 | "🟢 $Punch (Punch the Macaque) 💡 The meme: Punch was a 1-year-old macaque at Japan's Ichikawa Zoo who went viral clinging to an orangutan plushie; after his Dec 11 passing, memorial and justice threads kept this community coin alive. 📊 Real pool｜Solana｜MC $1.13M｜LP $248.0K"
+- https://x.com/KyleBands1/status/2134354164796776687 | @KyleBands1 | followers n/a | 2026-12-19 13:24 ET | likes 0 reposts 0 replies 0 quotes 0 views 64 | "$doudou is the next $punch This will be so viral the next 7 days, study punch first few days after launch"
+
+--- TOKEN ---
+TICKER: CLAUDIA
+NAME: Claudia AI Popstar
+CHAIN: Solana
+CA: 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM
+CATEGORY: mid-cap
+FIRST_SEEN_IN_WINDOW: 2026-12-19 13:28 ET
+DISTINCT_ACCOUNTS: 2
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: Virtual AI popstar created by an indie dev that broke out after Elon interactions and a creator-announced Grok voice tie-in — now an established Solana AI-entertainment bellwether. MC $11.55M. (@ZachAurum)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $11.55M | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_LIQUIDITY: $531.3K | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_HOLDERS: 78,561 | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_OTHER_STATS: Top 10 at 15.0%, 100% LP locked | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/ZachAurum/status/2134335813106237837 | @ZachAurum | followers n/a | 2026-12-19 12:11 ET | likes 0 reposts 0 replies 0 quotes 0 views 57 | "🟢 $CLAUDIA (Claudia AI Popstar) 💡 The meme: Virtual AI popstar created by an indie dev that broke out after Elon interactions and a creator-announced Grok voice tie-in — now an established Solana AI-entertainment bellwether. 📊 Real pool｜Solana｜MC $11.55M"
+- https://x.com/Wealth9115/status/2134355236907008222 | @Wealth9115 | followers n/a | 2026-12-19 13:28 ET | likes 0 reposts 0 replies 0 quotes 0 views 3 | "Watch out for solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM SOONER OR LATER, IT WILL HAPPEN JUST AS I ANALYZED IT. CA: 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM"
+
+--- TOKEN ---
+TICKER: STONK
+NAME: StonkFun
+CHAIN: Solana
+CA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx
+CATEGORY: mid-cap
+FIRST_SEEN_IN_WINDOW: 2026-12-19 13:26 ET
+DISTINCT_ACCOUNTS: 2
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: Native token of Solana launchpad StonkFun, pitching fee buyback-and-burn plus holder rev-share as a direct challenger to Pump launchpad rather than a pure joke meme. MC $64.10M. (@ZachAurum)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $64.10M | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_LIQUIDITY: $467.9K | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_HOLDERS: 367,612 | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+REPORTED_OTHER_STATS: 0% LP locked | @ZachAurum | https://x.com/ZachAurum/status/2134335813106237837
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/ZachAurum/status/2134335813106237837 | @ZachAurum | followers n/a | 2026-12-19 12:11 ET | likes 0 reposts 0 replies 0 quotes 0 views 57 | "🟢 $STONK (StonkFun) 💡 The meme: Native token of Solana launchpad StonkFun, pitching fee buyback-and-burn plus holder rev-share as a direct challenger to Pump launchpad rather than a pure joke meme. 📊 Real pool｜Solana｜MC $64.10M"
+- https://x.com/questzilla/status/2134354736493322651 | @questzilla | followers n/a | 2026-12-19 13:26 ET | likes 0 reposts 0 replies 0 quotes 0 views 1 | "Time to lock in and pay attention to the $STONK ecosystem."
+
+--- TOKEN ---
+TICKER: CHIPS
+NAME: Chip Chameleon
+CHAIN: Solana
+CA: 8Aqi2NcFoySkNE15D92yCxUjuYbgFhtBdmDoLaV8pump
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-19 13:19 ET
+DISTINCT_ACCOUNTS: 1
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 1
+HOOK_AS_DESCRIBED: $CHIPS — Chip Chameleon Liq: $2.43 | Holders: 24 Top10: 41.9% | Rug: 0%. (@SolanaMemesScan)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: not mentioned
+REPORTED_LIQUIDITY: $2.43 | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2134352942815924488
+REPORTED_HOLDERS: 24 | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2134352942815924488
+REPORTED_OTHER_STATS: Top10 41.9%, Rug 0% | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2134352942815924488
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/SolanaMemesScan/status/2134352942815924488 | @SolanaMemesScan | followers n/a | 2026-12-19 13:19 ET | likes 1 reposts 0 replies 0 quotes 0 views 124 | "🟢 PUMP MIGRATION SPOTTED $CHIPS — Chip Chameleon 💧 Liq: $2.43 | 👥 Holders: 24 ⚠️ Top10: 41.9% | Rug: 0% CA: 8Aqi2NcFoySkNE15D92yCxUjuYbgFhtBdmDoLaV8pump"
 
 === WATCHLIST ACCOUNT ACTIVITY ===
-- @blknoiz06 | posts_in_window 0 | tokens_mentioned none
-- @MustStopMurad | posts_in_window 1 | tokens_mentioned none
-- @a1lon9 | posts_in_window 0 | tokens_mentioned none
+- @blknoiz06 | posts_in_window 10 | tokens_mentioned none
+- @MustStopMurad | posts_in_window 10 | tokens_mentioned SPX6900 (FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump)
+- @a1lon9 | posts_in_window 10 | tokens_mentioned none
 - @Cupseyy | posts_in_window 0 | tokens_mentioned none
-- @SolJakey | posts_in_window 0 | tokens_mentioned none
-- @SalsaTekila | posts_in_window 1 | tokens_mentioned none
-- @loomdart | posts_in_window 0 | tokens_mentioned none
-- @frankdegods | posts_in_window 0 | tokens_mentioned none
+- @SolJakey | posts_in_window 8 | tokens_mentioned none
+- @SalsaTekila | posts_in_window 3 | tokens_mentioned none
+- @loomdart | posts_in_window 2 | tokens_mentioned none
+- @frankdegods | posts_in_window 5 | tokens_mentioned none
 - @notthreadguy | posts_in_window 3 | tokens_mentioned none
-- @orangie | posts_in_window 1 | tokens_mentioned none
-- @banditxbt | posts_in_window 7 | tokens_mentioned none
+- @orangie | posts_in_window 0 | tokens_mentioned none
+- @banditxbt | posts_in_window 2 | tokens_mentioned none
 - @0xSisyphus | posts_in_window 0 | tokens_mentioned none
-- @DegenerateNews | posts_in_window 5 | tokens_mentioned none
-- @CryptoGodJohn | posts_in_window 0 | tokens_mentioned none
+- @DegenerateNews | posts_in_window 4 | tokens_mentioned PEPE (not found)
+- @CryptoGodJohn | posts_in_window 1 | tokens_mentioned none
 
 === TRENDING / NEWS ITEMS ===
-- Robinhood Chain memes showing activity with PNUT migration crash, CLAWD, CHUMP, CASHCAT reported down | https://x.com/cryptiogaga/status/2133936113307795561 | 2026-12-18 09:43 ET | $PNUT (0xA25B2aB5E74227445177479216626cCfFc42019A), $CLAWD (0x3dDeEA73A656cB789d5cD70f292071b14e9D8579)
-- Solana memes RTM, SAKURA, GIGI, CATFI drawing calls | multiple posts | 2026-12-18 09:41 ET | $RTM (QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump), $SAKURA (EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump)
+- $PEPE now 9.93% of entire memecoin market cap highest since July 2024 | https://x.com/DegenerateNews/status/2134087449861378086 | 2026-12-19 00:44 ET | $PEPE (not found)
+- SPX6900 community activity and meetups continuing | multiple from @MustStopMurad | 2026-12-19 12:17 ET | SPX6900 (FLjEZpyXGmnpakZy5hCbsXrE1DxDBKizVwekfXCkpump)
+- Pump.fun Christmas Comp with high swaps by @Cupseyy and @sernimazaki | https://x.com/a1lon9/status/2134345222871994635 | 2026-12-19 12:48 ET | none specific
 
 === CRAWL LOG ===
-SEARCHES_RUN: pump.fun OR pumpfun OR "CA:" OR "new meme" OR memecoin OR "solana meme" OR "base meme" OR "robinhood chain" OR dexscreener OR honeypot OR rug OR 100x, from:watchlist accounts, $RTM, $CATFI, $CHUMP, $PNUT, CASHCAT, $SAKURA, $CLAWD, $GIGI, $MOOSE, $ONLSD
-ACCOUNTS_READ: @MustStopMurad, @banditxbt, @notthreadguy, @orangie, @SalsaTekila, @DegenerateNews, @Theblackbullxxx, @itsmeflow18, @cryptiogaga, @RealAlexBob, @jiuge1130, @MemesRobinhood, @solana_scout, @dex_kolwatcher, @whales_snipe, @solblender99, @TheHoodRadar
-FAILED_OR_EMPTY: many primary watchlist accounts silent on specific memes in window, base meme searches returned little relevant, some keyword searches off-topic
+SEARCHES_RUN: from:watchlist accounts, "pump.fun" OR pumpfun, "solana meme" OR "base meme", CA: OR "contract address", $SPX OR $SPX6900, honeypot OR rug, "robinhood chain", $BAWK, $Punch, $CLAUDIA, $STONK, $SQUEEZE, $WIF OR $BONK, "just launched" OR bonded OR migrated, from:DegenerateNews, $PEPE, $TOSHI, $ANT OR $HYPE
+ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @SolJakey, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @banditxbt, @DegenerateNews, @CryptoGodJohn, @SPX6900BTC, @PennWritesX, @ZachAurum, @FlazeCoin, @SolanaMemesScan
+FAILED_OR_EMPTY: Cupseyy, orangie, 0xSisyphus silent; many keyword searches returned off-topic or low engagement; $SQUEEZE no results; some CA searches limited
 END_OF_REPORT
