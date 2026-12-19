@@ -1,58 +1,35 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-18
+Date: 2026-12-19
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-18 09:48 ET
-Window: 2026-12-17 08:30 ET to 2026-12-18 09:48 ET
-Item count: 7
+As of: 2026-12-19 13:30 ET
+Window: 2026-12-18 08:30 ET to 2026-12-19 13:30 ET
+Item count: 6
 
 == MARKET SNAPSHOT ==
-BTC: $45267 (+0.6% 24h) at 09:45 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1453 (+0.7% 24h) at 09:45 ET | source: https://www.coingecko.com/en/coins/ethereum
-Fear & Greed: 10 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
-BTC ETF flow, last published day: 2026-12-17 -$89.4M | source: https://farside.co.uk/btc/
-ETH ETF flow, last published day: 2026-12-17 +$49.2M | source: https://farside.co.uk/eth/
+BTC: $46718 (+1.9% 24h) at 13:25 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1540 (+4.0% 24h) at 13:25 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 12 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC ETF flow, last published day: 2026-12-18 +$12.6M | source: https://farside.co.uk/btc/
+ETH ETF flow, last published day: 2026-12-18 +$43.0M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-rebound-etf-outflows
-Time: 2026-12-18 05:02 ET
-Headline: Bitcoin ETFs post sixth consecutive outflow day of $89.4 million
-Detail: Spot Bitcoin ETFs recorded $89.4 million net outflow on December 17, the sixth straight day, with GBTC -$62.1M and IBIT -$36.4M leading, offset by BTC Mini +$47M. ETH ETFs reversed to +$49.2M inflow led by ETHA +$48.5M. BTC traded around $45,267 after overnight dip to about $43,774 following BoJ hike. Fear & Greed rose to 10 Extreme Fear.
+ID: btc-etf-flows-dec18
+Time: 2026-12-19 09:00 ET
+Headline: US spot Bitcoin ETFs post first inflow day of $12.6 million after six outflows
+Detail: Spot Bitcoin ETFs recorded net inflows of $12.55M to $12.6M on December 18, ending a six-day outflow streak that totaled about $1.15B from December 10-17. IBIT led with +$18.6M and FBTC +$3.0M. ETH ETFs posted +$43.0M on the same day, led by ETHA +$37.9M. BTC traded near $45.7k-$47.3k with reports of short liquidations around $313M.
 Assets: BTC, ETH
 Status: CONFIRMED
-Continuing: yes, ongoing multi-day ETF outflow streak continues for sixth day with smaller redemption and mixed ETH flows
+Continuing: yes, ongoing multi-day ETF outflow streak ends with small inflow after prior $89.4M outflow on Dec 17
 X posts:
-- https://x.com/FarsideUK/status/2133789995894751490 | @FarsideUK | 2026-12-18 00:02 ET | views 4456 | likes 33 | reposts 3 | replies 6
+- https://x.com/CryptoforniaX/status/2134353237499089083 | @CryptoforniaX | 2026-12-19 13:20 ET | views 8 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- Farside Investors | https://farside.co.uk/btc/
-- Farside Investors | https://farside.co.uk/eth/
-
---- ITEM ---
-ID: abraxas-eth-deposit-binance
-Time: 2026-12-18 08:47 ET
-Headline: Abraxas Capital deposits 22,590 ETH worth $32.5 million to Binance
-Detail: Lookonchain reported Abraxas Capital deposited 22,590 ETH valued at $32.5 million into Binance about one hour prior.
-Assets: ETH
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/lookonchain/status/2133922171416408276 | @lookonchain | 2026-12-18 08:47 ET | views 30697 | likes 100 | reposts 2 | replies 13
-Confirming sources:
-- Arkham | https://arkm.com/explorer/entity/abraxas-capital-heka-funds
+- NinjaTools | https://ninjatools.io/tools/bitcoin-etf-flows
+- ByKaranteli | https://bykaranteli.com/etf/btc
+- Coin365 | https://coin365.io/daily/2026-12-18
 
 == SECURITY INCIDENTS ==
---- ITEM ---
-ID: drift-v1-refund-vault-drained
-Time: 2026-12-17 14:00 ET
-Headline: Drift v1 refund vault drained of remaining USDC after years
-Detail: DeFi Audit reported the Drift v1 refund vault, shut down in May 2022, was drained of 540,258 USDC down to 162 and essentially zero by morning. Funds were unclaimed user refunds sitting for four and a half years.
-Assets: n/a
-Status: UNVERIFIED
-Continuing: no
-X posts:
-- https://x.com/DeFiAudit/status/2133936624560152581 | @DeFiAudit | 2026-12-18 09:45 ET | views 4 | likes 0 | reposts 0 | replies 1
-Confirming sources:
-- none
+none
 
 == EXCHANGES AND LISTINGS ==
 none
@@ -62,59 +39,37 @@ none
 
 == INSTITUTIONS AND TREASURIES ==
 --- ITEM ---
-ID: monaco-crypto-advice-bill
-Time: 2026-12-18 09:15 ET
-Headline: Monaco passes bill allowing banks to offer Bitcoin and crypto advice
-Detail: Watcher Guru reported Monaco passed a bill allowing approved banks and investment firms to offer Bitcoin and crypto investment advice to wealthy clients.
+ID: dormant-btc-wallets-4341
+Time: 2026-12-18 15:00 ET
+Headline: Two 10-year dormant Bitcoin wallets move 4341 BTC worth $198 million
+Detail: Lookonchain reported two Bitcoin OG wallets dormant since 2016 moved their entire balances of 4341 BTC valued at $198.2 million. Coins split into new addresses with no immediate exchange deposits noted. Broader reports indicated about 7522 BTC ($343M) in dormant moves over 45 hours, many linked to addresses in a New York abandoned-wallet lawsuit.
 Assets: BTC
 Status: REPORTED
 Continuing: no
 X posts:
-- https://x.com/WatcherGuru/status/2133929050897047793 | @WatcherGuru | 2026-12-18 09:15 ET | views 113086 | likes 873 | reposts 121 | replies 111
+- https://x.com/lookonchain/status/2134163090250056049 | @lookonchain | 2026-12-19 00:45 ET | views 51154 | likes 222 | reposts 18 | replies 69
 Confirming sources:
-- none
+- Stalkchain | https://stalkchain.com/news/bitcoin-og-wallets-move-4341-btc-10-years
+- Bitcoin.com | https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/
 
 == MACRO ==
---- ITEM ---
-ID: boj-rate-hike-1-5
-Time: 2026-12-18 00:00 ET
-Headline: Bank of Japan raises policy rate to 1.5 percent 31-year high
-Detail: Bank of Japan raised its benchmark interest rate by 25 basis points to 1.5 percent in a 7-2 vote, the third hike of 2026 and first time in 37 years for three hikes in one year. Highest since 1995. Governor Ueda signaled more hikes possible, citing yen impact on inflation. BTC dipped overnight after the decision.
-Assets: n/a
-Status: CONFIRMED
-Continuing: no
-X posts:
 none
-Confirming sources:
-- Bloomberg | https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989
-- Reuters | https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/
-- BBC | https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo
 
 == POLICY AND REGULATION ==
---- ITEM ---
-ID: cz-usd1-conversion-response
-Time: 2026-12-18 09:18 ET
-Headline: CZ calls Bloomberg USD1 report misleading after conversion
-Detail: Wu Blockchain reported CZ said he converted the USD1 he received into other assets long ago, responding to a Bloomberg report that he exchanged $2 billion in USD1 for Bitcoin and other assets. He does not hold stablecoins or fiat long term and described the framing as misleading.
-Assets: BTC
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/WuBlockchain/status/2133929919092768852 | @WuBlockchain | 2026-12-18 09:18 ET | views 8270 | likes 20 | reposts 1 | replies 7
-Confirming sources:
-- none
+none
 
 == NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: extreme-fear-rebound-narrative
-Time: 2026-12-18 09:00 ET
-Headline: Extreme fear continues as BTC holds higher low after BoJ hike
-Detail: Fear & Greed at 10 Extreme Fear. Chatter focuses on BTC holding above prior lows around $42.5k after overnight dip post-BoJ rate hike to $43.8k, with sixth day of ETF outflows but smaller size and ETH inflows. Questions on higher-low structure and whether cycle bottom is in.
-Assets: BTC
+ID: extreme-fear-rebound-etf-inflow
+Time: 2026-12-19 13:00 ET
+Headline: Extreme fear persists at 12 as BTC rebounds above $46.5k on short squeeze
+Detail: Fear & Greed Index at 12 Extreme Fear, up from 10. Chatter notes BTC recovery to about $46.7k-$47.3k with reported short liquidations of $313M, first ETF inflow day after multi-day outflows, and ETH up 4-9% to around $1540-$1560. Questions on whether rebound holds or is fragile given elevated open interest.
+Assets: BTC, ETH
 Status: UNVERIFIED
-Continuing: yes, continuing extreme fear and outflow narrative with new BoJ impact and higher-low hold
+Continuing: yes, continuing extreme fear narrative with new ETF inflow and short-squeeze bounce
 X posts:
-- https://x.com/Code3Bitcoin/status/2133935831178162413 | @Code3Bitcoin | 2026-12-18 09:42 ET | views 9 | likes 0 | reposts 0 | replies 0
+- https://x.com/CryptoforniaX/status/2134353237499089083 | @CryptoforniaX | 2026-12-19 13:20 ET | views 8 | likes 0 | reposts 0 | replies 0
+- https://x.com/VintzoneX/status/2134355735051944278 | @VintzoneX | 2026-12-19 13:30 ET | views 6 | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - none
 
@@ -122,11 +77,10 @@ Confirming sources:
 none
 
 == COLLECTION NOTES ==
-- X Latest searches on market moves, ETF flows, hacks, listings, key accounts (FarsideUK, WatcherGuru, WuBlockchain, lookonchain) returned items on ETF flows, Abraxas deposit, Monaco bill, CZ response, and BoJ impact.
-- Security searches yielded limited new hard events; Drift vault drain noted as older incident resurfacing.
-- Price data from CoinGecko at about $45.3k BTC and $1.45k ETH; Fear & Greed confirmed at 10 from alternative.me; ETF flows from Farside pages and posts for Dec 17.
-- Jobless claims were prior day (Dec 17 release); no new macro data releases in window today.
-- Some low-engagement posts filtered; focused on higher-view accounts and confirming web sources where available.
-- No new official agency posts of note in window for GENIUS Act or similar.
+- X Latest searches on market moves, ETF flows, liquidations, dormant wallets, key accounts (lookonchain, WatcherGuru, WuBlockchain, CryptoforniaX) returned items on ETF inflows, dormant BTC moves, and short liquidations.
+- Security, exchanges, chains, macro, and policy searches returned no major new hard events in the window beyond continuing stories.
+- Price data from CoinGecko at about $46.7k BTC (+1.9% 24h) and $1.54k ETH; Fear & Greed confirmed at 12 Extreme Fear from alternative.me and multiple outlets; ETF flows from NinjaTools, ByKaranteli, and Coin365 for Dec 18.
+- Weekend reduced official agency and exchange post volume. No new GENIUS Act, CLARITY, or Strategy purchase posts of note.
+- Low-engagement posts noted; focused on higher-view accounts like lookonchain and confirming web sources where available.
 
-== END OF CRAWL 2026-12-18 ==
+== END OF CRAWL 2026-12-19 ==
