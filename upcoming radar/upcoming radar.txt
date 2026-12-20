@@ -1,218 +1,113 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-19
-run_time_et: 2026-12-19 13:29 ET
-window_et: 2026-12-18 09:00 ET to 2026-12-19 13:29 ET
-projects_count: 6
-posts_count: 14
-
+date_et: 2026-12-20
+run_time_et: 2026-12-20 09:41 ET
+window_et: 2026-12-19 09:00 ET to 2026-12-20 09:41 ET
+projects_count: 3
+posts_count: 8
 === PROJECTS ===
-
 --- PROJECT ---
-name: Blink Trade
-handle: @blinktrade
-chain: Solana
-category: high-performance spot, perps and prediction exchange with onchain settlement
-stage: testnet
-token_status: no token announced yet
-newness_evidence: testnet access rolling out to waitlist, described as high-performance with CEX-like speed, no points or token announced
-discovered_via: Principia Research daily early projects post and keyword searches for Solana testnet
-mentioned_by: @PrincipiaRes, @shaeonxyz, @0x_Charon
-stated_figures: n/a
-official_links: n/a
-dated_events: testnet went live on Dec 17
-POST:
-  post_url: https://x.com/PrincipiaRes/status/2134259954290765861
-  handle: @PrincipiaRes
-  time_et: 2026-12-19 07:10 ET
-  engagement: likes=25 reposts=0 replies=5 views=1523
-  text: daily early projects ... @blinktrade – blink is a high-performance spot and perpetuals exchange on colocated physical infrastructure, with orders settled on Solana. Its testnet went live on Dec 17.
-  figures: none
-POST:
-  post_url: https://x.com/shaeonxyz/status/2134179452821336332
-  handle: @shaeonxyz
-  time_et: 2026-12-19 01:50 ET
-  engagement: likes=1 reposts=0 replies=1 views=41
-  text: New Solana opportunity: Blink (@blinktrade ) Blink is building a high-performance exchange for spot, perps & prediction markets with CEX-like speed and onchain settlement. → Testnet access started rolling out to waitlist users. → Focused on speed, fairness & transparency. → No points or token announced yet.
-  figures: none
-POST:
-  post_url: https://x.com/0x_Charon/status/2134339349286428749
-  handle: @0x_Charon
-  time_et: 2026-12-19 12:25 ET
-  engagement: likes=7 reposts=0 replies=2 views=282
-  text: Congrats to me, i got the access for @blinktrade testnet And believe me it's very smooth to trade plus predict. Just have some bugs (obviously it's in testnet)
-  figures: none
---- END PROJECT ---
-
---- PROJECT ---
-name: Freedom Browser
-handle: @freedom_browser
+name: Fast Money (Pi Squared)
+handle: @pisquared
 chain: n/a
-category: open-source browser for decentralized web (ENS, IPFS, Swarm) with built-in wallet
-stage: public beta / pre-seed
-token_status: no token
-newness_evidence: founder announced pre-seed round on Dec 18, open-source, no token
-discovered_via: Principia Research daily early projects post
-mentioned_by: @PrincipiaRes, @freedom_browser
-stated_figures: n/a
-official_links: https://freedom.baby/
-dated_events: pre-seed announced Dec 18
+category: AI agents payment and settlement infrastructure
+stage: waitlist / early access
+token_status: no token or airdrop confirmed yet
+newness_evidence: $12M+ raised led by Polychain Capital, waitlist opened, infrastructure for AI agent payments, no points or token confirmed
+discovered_via: keyword searches for no token / waitlist / AI agents payments
+mentioned_by: @income360pro, @9Xvenom, @Milania_Cult
+stated_figures: $12M+ raised
+official_links: https://fast.xyz
+dated_events: Fast Money waitlist opened Dec 20
 POST:
-  post_url: https://x.com/PrincipiaRes/status/2134259954290765861
-  handle: @PrincipiaRes
-  time_et: 2026-12-19 07:10 ET
-  engagement: likes=25 reposts=0 replies=5 views=1523
-  text: daily early projects ... @freedom_browser – Freedom is an open-source browser that opens ENS, IPFS and Swarm sites directly, with a built-in wallet and no token. Its founder announced a pre-seed round on Dec 18.
-  figures: none
+  post_url: https://x.com/income360pro/status/2134660091185975453
+  handle: @income360pro
+  time_et: 2026-12-20 09:40 ET
+  engagement: likes=3 reposts=0 replies=0 views=407
+  text: 🪂 $12M+ RAISED PROJECT ~ FREE WAITLIST OPEN @PiSquared just opened Fast Money waitlist. AI agents payment infrastructure, and early access is FREE right now. ... No points program confirmed yet No token airdrop confirmed yet
+  figures: $12M+
 POST:
-  post_url: https://x.com/freedom_browser/status/2134327861150457861
-  handle: @freedom_browser
-  time_et: 2026-12-19 11:39 ET
-  engagement: likes=1 reposts=0 replies=1 views=30
-  text: wdym? https://freedom.baby/ or bzz://freedombrowser.eth (in freedom browser)
-  figures: none
+  post_url: https://x.com/9Xvenom/status/2134580513960505482
+  handle: @9Xvenom
+  time_et: 2026-12-20 04:23 ET
+  engagement: likes=20 reposts=5 replies=6 views=1689
+  text: 💰 12M+ Backed AI Project Opens a Free Waitlist! Fast (Pi Squared) Waitlist Live ... Raised: $12M+ (Polychain led) ... No points or token confirmed yet
+  figures: $12M+
 --- END PROJECT ---
-
 --- PROJECT ---
-name: Hackhack
-handle: @hackhackai
+name: GTE
+handle: @GTE_XYZ
+chain: multi (Hyperliquid, Atlas, Solana, Robinhood Chain, Base, BNB, Elysium)
+category: trading frontend for perps and spot with AI agent Edge
+stage: early access live
+token_status: no token or airdrop announced
+newness_evidence: access opened to first users, fee reductions announced, free Edge credits, no token or airdrop announced
+discovered_via: keyword searches for no token / airdrop and trading apps
+mentioned_by: @0xalisonlamp, @GTE_XYZ
+stated_figures: perp fees 1bp, spot fees 35bps, $50 free Edge credits
+official_links: early access with code XLAUNCH
+dated_events: fee update Dec 19, access ongoing
+POST:
+  post_url: https://x.com/GTE_XYZ/status/2134429669156171943
+  handle: @GTE_XYZ
+  time_et: 2026-12-19 18:24 ET
+  engagement: likes=170 reposts=24 replies=30 views=209271
+  text: Thank you for all an amazing launch week! Some major updates moving forward: 1. Trading fees on Perps are now 1bp on both Hyperliquid and Atlas. 2. Spot trading fees are now 35bps across Solana, BNB, Base, Robinhood chain, and Elysium. 3. We’ve topped up everyone’s accounts with $50 in free Edge credits. New users will receive the same. Use code XLAUNCH to get early access.
+  figures: 1bp perps, 35bps spot, $50 credits
+POST:
+  post_url: https://x.com/0xalisonlamp/status/2134626336366866821
+  handle: @0xalisonlamp
+  time_et: 2026-12-20 07:25 ET
+  engagement: likes=3 reposts=1 replies=1 views=179
+  text: GTE just cut perp fees to 1bp ... no token or airdrop announced, so dyor, nfa
+  figures: 1bp
+--- END PROJECT ---
+--- PROJECT ---
+name: TimeGPT
+handle: @timegpt_io
 chain: Solana
-category: AI-driven security review for Solana programs
-stage: live product
-token_status: no token yet
-newness_evidence: live product with 1,000+ verified findings logged, team won top-20 at Colosseum, no token yet
-discovered_via: ohmybird_app discovery post and keyword searches
-mentioned_by: @ohmybird_app, @hackhackai
-stated_figures: 1,000+ verified findings
-official_links: n/a
-dated_events: n/a
-POST:
-  post_url: https://x.com/ohmybird_app/status/2134295236428107920
-  handle: @ohmybird_app
-  time_et: 2026-12-19 09:30 ET
-  engagement: likes=0 reposts=0 replies=0 views=11
-  text: @hackhackai is building AI-driven security review for Solana programs. Live product, 1,000+ verified findings logged. Team won top-20 at Colosseum. No token yet—watch the thesis, not the chart.
-  figures: 1,000+ verified findings
-POST:
-  post_url: https://x.com/hackhackai/status/2133949428838851012
-  handle: @hackhackai
-  time_et: 2026-12-18 10:36 ET
-  engagement: likes=14 reposts=0 replies=1 views=409
-  text: Highlighting our offering again: If you have an audit booked with ANY audit firm in the future, we're happy to provide you a FREE preaudit ... For Solana teams working with any audit firm.
-  figures: free preaudit worth $2,500 mentioned in quoted
---- END PROJECT ---
-
---- PROJECT ---
-name: Seeds Exchange
-handle: @SeedsExchange
-chain: n/a
-category: self-custody exchange with wallet-to-wallet settlement
-stage: beta trading live
-token_status: no token mentioned
-newness_evidence: beta trading with real funds live, full launch set for Jan 1 2027, 0% maker/taker fees
-discovered_via: Principia Research daily early projects post
-mentioned_by: @PrincipiaRes, @SeedsExchange
-stated_figures: 0% maker 0% taker no deposit/withdrawal fee
-official_links: n/a
-dated_events: full launch Jan 1 2027
-POST:
-  post_url: https://x.com/PrincipiaRes/status/2134259954290765861
-  handle: @PrincipiaRes
-  time_et: 2026-12-19 07:10 ET
-  engagement: likes=25 reposts=0 replies=5 views=1523
-  text: daily early projects ... @SeedsExchange – Seeds is a self-custody exchange where every trade settles wallet to wallet, so the venue never holds user coins. Beta trading with real funds is live, and the full launch is set for Jan 1, 2027.
-  figures: none
-POST:
-  post_url: https://x.com/SeedsExchange/status/2134302756231856439
-  handle: @SeedsExchange
-  time_et: 2026-12-19 10:00 ET
-  engagement: likes=3 reposts=0 replies=0 views=55
-  text: What Seeds charges you to trade: 0% maker 0% taker No deposit fee No withdrawal fee The blockchain still takes its own network fee, at cost. We get paid by coin teams for listings, not by you.
-  figures: 0% fees
---- END PROJECT ---
-
---- PROJECT ---
-name: Tessera Vault
-handle: @tesseravault
-chain: Robinhood Chain
-category: quantum-safe smart vaults with AI agent controls
-stage: live demo on mainnet
-token_status: no token yet
-newness_evidence: product live on Robinhood Chain, open source, no token yet, demo vault, agent tip ceiling shipped
-discovered_via: official posts and keyword searches for Robinhood no token
-mentioned_by: @tesseravault
+category: time series forecasting model and ecosystem
+stage: pre-TGE
+token_status: token launch soon, not yet trading
+newness_evidence: official TGE announcement for Solana token launch, designed for ecosystem utility, expected around Dec 22
+discovered_via: TGE / Solana token launch keyword searches in Latest
+mentioned_by: @timegpt_io, @Next_GemHunter, @stockspine
 stated_figures: n/a
 official_links: n/a
-dated_events: live demo Dec 19
+dated_events: TGE announcement Dec 19, launch window around Dec 22
 POST:
-  post_url: https://x.com/tesseravault/status/2134259247940518134
-  handle: @tesseravault
-  time_et: 2026-12-19 07:07 ET
-  engagement: likes=12 reposts=0 replies=3 views=378
-  text: Speed is now for sale on Robinhood Chain. ... So we shipped two things: → tessera-agent 0.1.2: priority tips with a hard ceiling (1 gwei default). ... → A live demo vault on mainnet. ... No wallet. No gas. Open source. No token yet.
-  figures: 1 gwei default tip ceiling
+  post_url: https://x.com/timegpt_io/status/2134319524908274045
+  handle: @timegpt_io
+  time_et: 2026-12-19 11:06 ET
+  engagement: likes=679 reposts=132 replies=491 views=78184
+  text: TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana. $TIMEGPT is designed to provide practical utility across the TimeGPT ecosystem. It will also help fund ongoing development. Stay tuned for launch details.
+  figures: none
 POST:
-  post_url: https://x.com/tesseravault/status/2133957435169882228
-  handle: @tesseravault
-  time_et: 2026-12-18 11:07 ET
-  engagement: likes=3 reposts=0 replies=0 views=11
-  text: 6/ Product live on Robinhood Chain. No token yet. Vault contracts not externally audited yet, so start small. Follow @tesseravault
+  post_url: https://x.com/Next_GemHunter/status/2134650887658459312
+  handle: @Next_GemHunter
+  time_et: 2026-12-20 09:03 ET
+  engagement: likes=8 reposts=2 replies=0 views=579
+  text: TimeGPT TGE is getting close now. Dec 22 feels like the real checkpoint. ... launch on Solana $TIMEGPT utility inside the ecosystem
   figures: none
 --- END PROJECT ---
-
---- PROJECT ---
-name: Worm
-handle: @wormwtf
-chain: Solana
-category: leveraged prediction market
-stage: waitlist / live markets
-token_status: no token announced yet
-newness_evidence: ~$4.5M pre-seed, backed by Solana Ventures Borderless Capital & 6MV, live markets with USDC, no token
-discovered_via: keyword searches for Solana no token prediction and Solana Hub recaps
-mentioned_by: @shaeonxyz, @wormwtf, @SolanaHub_
-stated_figures: ~$4.5M pre-seed
-official_links: n/a
-dated_events: waitlist open
-POST:
-  post_url: https://x.com/shaeonxyz/status/2134225650336616481
-  handle: @shaeonxyz
-  time_et: 2026-12-19 04:53 ET
-  engagement: likes=0 reposts=0 replies=0 views=23
-  text: New Solana opportunity: Worm (@wormwtf) Worm is building a leveraged prediction market where users trade YES/NO shares on real-world events. Interesting things: → ~$4.5M pre-seed funding. → Backed by Solana Ventures, Borderless Capital & 6MV. → Live markets with USDC trading. → No token announced yet.
-  figures: ~$4.5M pre-seed
-POST:
-  post_url: https://x.com/wormwtf/status/2134288612074180985
-  handle: @wormwtf
-  time_et: 2026-12-19 09:03 ET
-  engagement: likes=14 reposts=4 replies=3 views=797
-  text: ... New here? worm is the one and only leveraged prediction market, built on Solana. Take a position on what happens next, and if you're sure, be up to 3x sure. We make money when people trade, including on these markets.
-  figures: up to 3x
---- END PROJECT ---
-
 === ACCOUNT LOG ===
-@PrincipiaRes: daily early projects list including blink, freedom, seeds, others
-@tesseravault: official live demo and product posts on Robinhood Chain
-@wormwtf: official product posts about leveraged prediction market
-@SeedsExchange: official fee structure posts
-@freedom_browser: official site responses
-@hackhackai: official preaudit offer posts
-@blinktrade: official short posts
-@ohmybird_app: discovery mention for hackhack
-@shaeonxyz: discovery posts for worm and blink
-@0x_Charon: testnet access report for blink
-
+@timegpt_io: official TGE announcement
+@GTE_XYZ: official fee and access updates
+@pisquared / @PiSquared: referenced in waitlist posts
+@income360pro, @9Xvenom, @Milania_Cult: discovery and details on Fast Money
+@0xalisonlamp: details on GTE no token
+@Next_GemHunter: follow-up on TimeGPT TGE timing
 === SEARCH LOG ===
-("just launched" OR "mainnet live" OR "testnet live" OR "no token") (Solana OR Robinhood) Latest: Tessera, Worm, Blink, Freedom, Seeds found
-("new project" OR building OR infra) Solana Latest: various
-semantic early Solana or Robinhood no token: Principia list and others
-from:PrincipiaRes, from:tesseravault, from:wormwtf, from:SeedsExchange, from:freedom_browser, from:hackhackai, from:blinktrade official follow-through
-cashtag follow-through: no active cashtags for these no-token projects
-
+TGE OR token launch Solana / Robinhood Latest: TimeGPT found
+no token OR tokenless OR waitlist protocol/app: Fast Money / PiSquared, GTE found
+semantic early Solana Robinhood no token: additional context
+from:timegpt_io, from:GTE_XYZ official follow-through
+cashtag follow-through: $TIMEGPT mentions
 === CRAWL NOTES ===
 excluded_uncertain:
-Pacifica - points program and milestones, excluded under points/airdrops
-Various NFTs, memecoins, GameFi on Robinhood Chain and Solana (e.g. Pons launches, pixel games, DoShiPepe)
-AthoHQ, KasGate - chains or post-quantum payments chains as subjects excluded
-Loafmarkets, icchaxyz, privora_xyz - limited posts in window or broader, left for further verification if needed
+Mordelis $MDL - PoW mining coin preparing launch, borderline coin vs protocol
+Plether_fi - mainnet live no token but limited recent project-specific posts in window
+FUTURE Protocol - Devnet with pump-style CA, possible existing token
+Various memecoins, NFTs, points programs, established protocols
 access_issues:
-none significant; engagement and times taken from tool returns, converted to ET; texts as returned or key excerpts
+none; all data from X tool returns, times converted from GMT to ET, texts excerpted as reported
 === END ===
