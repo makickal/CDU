@@ -1,8 +1,8 @@
 AIRDROP CRAWL
-RUN_DATE: 2026-12-20
-AS_OF: 2026-12-20 09:44 ET (EST)
-WINDOW: last 24h, from 2026-12-19 09:44 ET to 2026-12-20 09:44 ET
-PROJECT_COUNT: 5
+RUN_DATE: 2026-12-21
+AS_OF: 2026-12-21 10:04 ET (EST)
+WINDOW: last 24h, from 2026-12-20 10:04 ET to 2026-12-21 10:04 ET
+PROJECT_COUNT: 4
 
 === PROJECTS ===
 
@@ -14,31 +14,45 @@ CATEGORY: infra
 OFFICIAL_X: @CashmereLabs
 OFFICIAL_SITE: https://mountain.cashmere.exchange
 STAGE: claim live
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/CashmereLabs/status/2134954301407527142
 STEPS: (one line each, as stated by the source)
-  - Register for Ecosystem Drop (no-fee) by Mon 21 Dec 10:00 UTC | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236 | official
-  - Check checker at mountain.cashmere.exchange/#airdrop | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236 | official
-COST: Ecosystem Drop no-fee; prior Proof-of-Commitment fees already paid for main drop | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+  - Claim $CSM at mountain.cashmere.exchange | SOURCE: https://x.com/CashmereLabs/status/2134954301407527142 | official
+  - Stake at mountain.cashmere.exchange/#haybales/open | SOURCE: https://x.com/CashmereLabs/status/2134974538303643895 | official
+COST: Ecosystem Drop no-fee; prior fees for Proof-of-Commitment | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
 DEADLINES: (one line each)
-  - 2026-12-21 05:00 ET | registration closes for Ecosystem Drop / TGE | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
-  - 2026-12-21 09:00 ET | all claims open | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+  - 2026-12-21 05:00 ET | registration closed / TGE | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+  - 2026-12-21 09:00 ET | claims opened | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
   - 2027-01-20 09:00 ET | claims close | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
-SNAPSHOT_NEWS: 46.24M $CSM reserved via Proof-of-Commitment; 6.66M additional for Ecosystem Drop | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
-TGE_NEWS: TGE Mon 21 Dec 10:00 UTC, claims +4h | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+SNAPSHOT_NEWS: 46.24M $CSM reserved via Proof-of-Commitment; 6.66M additional for Ecosystem Drop; total around 52-55M | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+TGE_NEWS: $CSM Launched. | SOURCE: https://x.com/CashmereLabs/status/2134954301407527142
 ELIGIBILITY_RULES: (one line each)
-  - Ecosystem Drop allocations depend on activity for community that built Mountain | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+  - Ecosystem Drop allocations depend on activity | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
 SYBIL_RULES: (one line each)
-  - not stated for Ecosystem Drop | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
-DOCS_CONFIRMATION: confirmed | Official post states Ecosystem Drop live no-fee, registration closes Mon 21 Dec 10:00 UTC, claims 14:00 UTC | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+  - Proof-of-Commitment used fee for sybil protection | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/CashmereLabs/status/2134954301407527142
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/CashmereLabs/status/2134954301407527142
+DOCS_CONFIRMATION: confirmed | Official posts confirm launch and claims open at mountain.cashmere.exchange | SOURCE: https://mountain.cashmere.exchange/
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/CashmereLabs/status/2134638734909833236
+  POST_URL: https://x.com/CashmereLabs/status/2134974538303643895
   HANDLE: @CashmereLabs
   OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-20 08:15 ET
-  LIKES: 165 | REPOSTS: 49 | REPLIES: 53 | VIEWS: 8678
-  QUOTE: "Now the Ecosystem Drop is live. (No-fee) 6.66M additional $CSM is allocated to the Ecosystem Drop"
+  POSTED_ET: 2026-12-21 06:29 ET
+  LIKES: 144 | REPOSTS: 34 | REPLIES: 78 | VIEWS: 11863
+  QUOTE: "$CSM Staking is now live."
+  NOTES: none
+  POST_URL: https://x.com/CashmereLabs/status/2134954301407527142
+  HANDLE: @CashmereLabs
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-21 05:09 ET
+  LIKES: 179 | REPOSTS: 43 | REPLIES: 62 | VIEWS: 23772
+  QUOTE: "$CSM Launched."
+  NOTES: none
+  POST_URL: https://x.com/CashmereLabs/status/2134921932655170034
+  HANDLE: @CashmereLabs
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-21 03:00 ET
+  LIKES: 2192 | REPOSTS: 2071 | REPLIES: 264 | VIEWS: 31594
+  QUOTE: "Launch day."
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
@@ -53,26 +67,26 @@ OFFICIAL_SITE: https://timegpt.io
 STAGE: TGE announced
 TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
 STEPS: (one line each, as stated by the source)
-  - Stay tuned for launch details on Solana | SOURCE: https://x.com/timegpt_io/status/2134319524908274045 | official
+  - Campaign on rarelistio ending Dec 22 | SOURCE: https://x.com/PlacidOnyekwere/status/2135028603759030711 | unofficial
 COST: not stated | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
 DEADLINES: (one line each)
-  - not stated | TGE soon on Solana | official | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+  - 2026-12-22 | campaign ends | unofficial | SOURCE: https://x.com/PlacidOnyekwere/status/2135028603759030711
 SNAPSHOT_NEWS: none | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
-TGE_NEWS: We’ll soon move forward with our token launch on Solana. Stay tuned for launch details. | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+TGE_NEWS: launching the $timegpt token on Solana chain soon | SOURCE: https://x.com/PlacidOnyekwere/status/2135028603759030711
 ELIGIBILITY_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+  - not stated | unofficial | SOURCE: https://x.com/PlacidOnyekwere/status/2135028603759030711
 SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/timegpt_io
+  - not stated | unofficial | SOURCE: https://x.com/PlacidOnyekwere/status/2135028603759030711
 GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/timegpt_io
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/timegpt_io
-DOCS_CONFIRMATION: unconfirmed | Official announcement of upcoming Solana token launch, details TBA | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
+SOCIAL_QUESTS: rarelistio campaign | SOURCE: https://x.com/PlacidOnyekwere/status/2135028603759030711
+DOCS_CONFIRMATION: unconfirmed | Community posts reference upcoming Solana TGE; official announcement from prior day | SOURCE: https://x.com/timegpt_io/status/2134319524908274045
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/timegpt_io/status/2134319524908274045
-  HANDLE: @timegpt_io
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-19 11:06 ET
-  LIKES: 681 | REPOSTS: 132 | REPLIES: 491 | VIEWS: 78261
-  QUOTE: "TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana."
+  POST_URL: https://x.com/PlacidOnyekwere/status/2135028603759030711
+  HANDLE: @PlacidOnyekwere
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-21 10:04 ET
+  LIKES: 0 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 1
+  QUOTE: "The project will equally be launching the $timegpt token on Solana chain soon."
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
@@ -85,118 +99,69 @@ CATEGORY: perps
 OFFICIAL_X: @variational_io
 OFFICIAL_SITE: https://variational.io
 STAGE: points program
-TOKEN_STATUS: rumored | SOURCE: https://x.com/tokyouxbt/status/2134646250318270481
+TOKEN_STATUS: rumored | SOURCE: https://x.com/ProMint_X/status/2135021220324380826
 STEPS: (one line each, as stated by the source)
-  - Trade to earn points; current trading competition ends on Dec. 23 | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705 | unofficial
+  - Trade to earn points | SOURCE: https://x.com/ProMint_X/status/2135021220324380826 | unofficial
 COST: not stated | SOURCE: https://x.com/variational_io
 DEADLINES: (one line each)
   - 2026-12-23 | trading competition ends | unofficial | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
 SNAPSHOT_NEWS: none | SOURCE: https://x.com/variational_io
-TGE_NEWS: TGE is rumored to be announced shortly after competition ends; some posts speculate Dec 30 | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
+TGE_NEWS: TGE rumor continues; some posts note difficulty predicting exact date | SOURCE: https://x.com/ProMint_X/status/2135021220324380826
 ELIGIBILITY_RULES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
+  - not stated | unofficial | SOURCE: https://x.com/ProMint_X/status/2135021220324380826
 SYBIL_RULES: (one line each)
   - not stated | official | SOURCE: https://x.com/variational_io
 GEO_EXCLUSIONS: Omni is not available to US persons, Canadian persons, persons in Taiwan or persons in sanctioned or other restricted jurisdictions | SOURCE: https://x.com/variational_io/status/2134287729274003912
 SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/variational_io
-DOCS_CONFIRMATION: unconfirmed | Official posts about trading; no TGE date stated by project | SOURCE: https://x.com/variational_io/status/2134287714073911652
+DOCS_CONFIRMATION: unconfirmed | No new official TGE date; points program ongoing | SOURCE: https://x.com/variational_io
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/TheDeFinvestor/status/2134610294269706705
-  HANDLE: @TheDeFinvestor
+  POST_URL: https://x.com/ProMint_X/status/2135021220324380826
+  HANDLE: @ProMint_X
   OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-20 06:22 ET
-  LIKES: 61 | REPOSTS: 6 | REPLIES: 7 | VIEWS: 6428
-  QUOTE: "Variational - Variational's current trading competition ends on Dec. 23. The TGE is rumored to be announced shortly after"
-  NOTES: none
-  POST_URL: https://x.com/variational_io/status/2134287714073911652
-  HANDLE: @variational_io
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-19 09:00 ET
-  LIKES: 338 | REPOSTS: 36 | REPLIES: 33 | VIEWS: 21417
-  QUOTE: "A $10,000 EURUSD round trip on 14 Dec 2026 cost $1.12 on Omni and $4.09 on Interactive Brokers."
+  POSTED_ET: 2026-12-21 09:35 ET
+  LIKES: 18 | REPOSTS: 0 | REPLIES: 3 | VIEWS: 878
+  QUOTE: "Variational will go head to head with Lighter and Hyperliquid for the #1 Perp DEX spot in crypto"
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
 
 --- PROJECT ---
-NAME: Flint
-TICKER: not stated
-CHAIN: Solana
-CATEGORY: perps
-OFFICIAL_X: @flinttrade
-OFFICIAL_SITE: https://flint.trade
-STAGE: testnet
-TOKEN_STATUS: not stated | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
+NAME: NODAL
+TICKER: NODAL
+CHAIN: Robinhood Chain
+CATEGORY: DeFi
+OFFICIAL_X: @Nodaltracesi
+OFFICIAL_SITE: not found
+STAGE: TGE announced
+TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
 STEPS: (one line each, as stated by the source)
-  - Join waitlist at flint.trade/waitlist with name, Telegram, email, Solana wallet | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872 | unofficial
-  - Follow @flinttrade and like mainnet post | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872 | unofficial
-COST: free to join | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
+  - Launch on Pons launchpad | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067 | official
+COST: not stated | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
 DEADLINES: (one line each)
-  - not stated | waitlist open, spots limited | unofficial | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
-TGE_NEWS: none | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
+  - 2026-12-21 12:00 ET | TGE at 17:00 UTC | official | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
+TGE_NEWS: $NODAL goes live on Monday, December 21 at 17:00 UTC. On Robinhood Chain, via Pons launchpad. | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
 ELIGIBILITY_RULES: (one line each)
-  - Perps went live in closed alpha on Dec 16; add other perp DEX wallets to move up list | unofficial | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
+  - Official contract address will only be shared on our X and Telegram | official | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
 SYBIL_RULES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
-SOCIAL_QUESTS: follow and like | SOURCE: https://x.com/Dhrubo830/status/2134607546208198872
-DOCS_CONFIRMATION: unconfirmed | Community posts describe closed alpha and waitlist; no official token announcement | SOURCE: https://x.com/solana/status/2134650036814488064
+  - not stated | official | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
+DOCS_CONFIRMATION: unconfirmed | Official announcement of TGE time and chain; no full docs checked | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/solana/status/2134650036814488064
-  HANDLE: @solana
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-20 09:00 ET
-  LIKES: 227 | REPOSTS: 49 | REPLIES: 75 | VIEWS: 35622
-  QUOTE: "@flinttrade’s Flint Perps entered closed alpha on mainnet with a fully onchain order book"
-  NOTES: none
-  POST_URL: https://x.com/Dhrubo830/status/2134607546208198872
-  HANDLE: @Dhrubo830
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-20 06:11 ET
-  LIKES: 0 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 85
-  QUOTE: "Flint is an onchain spot and perps exchange on Solana... Perps went live in closed alpha on Dec 16, and the waitlist is open now."
+  POST_URL: https://x.com/Nodaltracesi/status/2134730935795102067
+  HANDLE: @Nodaltracesi
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-20 14:21 ET
+  LIKES: 74 | REPOSTS: 19 | REPLIES: 35 | VIEWS: 9117
+  QUOTE: "$NODAL goes live on Monday, December 21 at 17:00 UTC. On Robinhood Chain, via Pons launchpad."
   NOTES: none
 FIRST_SEEN_TODAY: yes
 --- END PROJECT ---
 
---- PROJECT ---
-NAME: Lighter
-TICKER: LIT
-CHAIN: not stated
-CATEGORY: perps
-OFFICIAL_X: not found
-OFFICIAL_SITE: not found
-STAGE: points program
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-STEPS: (one line each, as stated by the source)
-  - not stated | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-COST: not stated | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-DEADLINES: (one line each)
-  - not stated | apply for U.S. license this month | unofficial | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-TGE_NEWS: none | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-ELIGIBILITY_RULES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-SYBIL_RULES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-DOCS_CONFIRMATION: unconfirmed | Mentioned in watchlist: confirmed they'll apply for U.S. license this month + soon launch full options trading | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
-X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/TheDeFinvestor/status/2134610294269706705
-  HANDLE: @TheDeFinvestor
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-20 06:22 ET
-  LIKES: 61 | REPOSTS: 6 | REPLIES: 7 | VIEWS: 6428
-  QUOTE: "LIT - Lighter confirmed they'll apply for a U.S. license this month + they'll soon launch full options trading"
-  NOTES: none
-FIRST_SEEN_TODAY: no
---- END PROJECT ---
-
 === DEADLINES NEXT 30 DAYS ===
-2026-12-21 05:00 ET | Cashmere Labs | registration closes / TGE | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
-2026-12-21 09:00 ET | Cashmere Labs | claims open | official | SOURCE: https://x.com/CashmereLabs/status/2134638734909833236
+2026-12-21 12:00 ET | NODAL | TGE | official | SOURCE: https://x.com/Nodaltracesi/status/2134730935795102067
+2026-12-22 | TimeGPT | campaign ends | unofficial | SOURCE: https://x.com/PlacidOnyekwere/status/2135028603759030711
 2026-12-23 | Variational | trading competition ends | unofficial | SOURCE: https://x.com/TheDeFinvestor/status/2134610294269706705
 2027-01-20 09:00 ET | Cashmere Labs | claims close | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
 
@@ -204,14 +169,14 @@ FIRST_SEEN_TODAY: no
 Cashmere Labs | closes: 2027-01-20 09:00 ET | OFFICIAL_CLAIM_URL: https://mountain.cashmere.exchange/#airdrop
 
 === SUSPECTED SCAMS AND IMPERSONATORS ===
-none found in window
+Multiple posts promoting unofficial claim links mountain-cashmere.xyz for $CSM | handles including @evikawolfETHH @caralynsmithETH | lookalike domain, not official mountain.cashmere.exchange | SOURCE: https://x.com/evikawolfETHH/status/2135027759550534110
 
 === CRAWL LOG ===
-ACCOUNTS_CHECKED: @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet
-KEYWORD_SEARCHES_RUN: airdrop, airdrop confirmed, airdrop checker, eligibility checker, check eligibility, snapshot, points program, points season, season 2, season 3, farming, how to farm, TGE, token launch, claim live, claim is live, Cashmere, TimeGPT, Variational, Lighter, Flint, GenLayer, Ondo
-CHAIN_SEARCHES_RUN: Solana airdrop, Base airdrop, Robinhood Chain airdrop, Hyperliquid points, perp DEX points
-DOCS_CHECKED: https://mountain.cashmere.exchange/ecodrop, https://mountain.cashmere.exchange/#airdrop
-ERRORS: AirdropDet returned no recent posts; many keyword searches returned high noise from non-crypto or low-engagement promotional content; limited new official announcements beyond Cashmere Ecosystem Drop and TimeGPT TGE
-WRITTEN: 2026-12-20 09:44 ET
+ACCOUNTS_CHECKED: @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet, @CashmereLabs, @timegpt_io, @Nodaltracesi
+KEYWORD_SEARCHES_RUN: airdrop, claim live, TGE, Cashmere, $CSM, TimeGPT, Variational, GenLayer, NODAL, Robinhood Chain
+CHAIN_SEARCHES_RUN: Solana airdrop, Robinhood Chain airdrop, Hyperliquid points, perp DEX points
+DOCS_CHECKED: https://mountain.cashmere.exchange/, https://docs.cashmere.exchange/
+ERRORS: Limited relevant posts from listed accounts in window; many keyword searches returned noise or low-engagement content; TimeGPT official recent posts not returned in search
+WRITTEN: 2026-12-21 10:04 ET
 
 END OF CRAWL
