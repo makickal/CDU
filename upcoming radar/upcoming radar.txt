@@ -1,113 +1,178 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-20
-run_time_et: 2026-12-20 09:41 ET
-window_et: 2026-12-19 09:00 ET to 2026-12-20 09:41 ET
-projects_count: 3
-posts_count: 8
+date_et: 2026-12-21
+run_time_et: 2026-12-21 10:00 ET
+window_et: 2026-12-20 09:00 ET to 2026-12-21 10:00 ET
+projects_count: 2
+posts_count: 5
 === PROJECTS ===
 --- PROJECT ---
-name: Fast Money (Pi Squared)
-handle: @pisquared
-chain: n/a
-category: AI agents payment and settlement infrastructure
-stage: waitlist / early access
-token_status: no token or airdrop confirmed yet
-newness_evidence: $12M+ raised led by Polychain Capital, waitlist opened, infrastructure for AI agent payments, no points or token confirmed
-discovered_via: keyword searches for no token / waitlist / AI agents payments
-mentioned_by: @income360pro, @9Xvenom, @Milania_Cult
-stated_figures: $12M+ raised
-official_links: https://fast.xyz
-dated_events: Fast Money waitlist opened Dec 20
-POST:
-  post_url: https://x.com/income360pro/status/2134660091185975453
-  handle: @income360pro
-  time_et: 2026-12-20 09:40 ET
-  engagement: likes=3 reposts=0 replies=0 views=407
-  text: 🪂 $12M+ RAISED PROJECT ~ FREE WAITLIST OPEN @PiSquared just opened Fast Money waitlist. AI agents payment infrastructure, and early access is FREE right now. ... No points program confirmed yet No token airdrop confirmed yet
-  figures: $12M+
-POST:
-  post_url: https://x.com/9Xvenom/status/2134580513960505482
-  handle: @9Xvenom
-  time_et: 2026-12-20 04:23 ET
-  engagement: likes=20 reposts=5 replies=6 views=1689
-  text: 💰 12M+ Backed AI Project Opens a Free Waitlist! Fast (Pi Squared) Waitlist Live ... Raised: $12M+ (Polychain led) ... No points or token confirmed yet
-  figures: $12M+
---- END PROJECT ---
---- PROJECT ---
-name: GTE
-handle: @GTE_XYZ
-chain: multi (Hyperliquid, Atlas, Solana, Robinhood Chain, Base, BNB, Elysium)
-category: trading frontend for perps and spot with AI agent Edge
-stage: early access live
-token_status: no token or airdrop announced
-newness_evidence: access opened to first users, fee reductions announced, free Edge credits, no token or airdrop announced
-discovered_via: keyword searches for no token / airdrop and trading apps
-mentioned_by: @0xalisonlamp, @GTE_XYZ
-stated_figures: perp fees 1bp, spot fees 35bps, $50 free Edge credits
-official_links: early access with code XLAUNCH
-dated_events: fee update Dec 19, access ongoing
-POST:
-  post_url: https://x.com/GTE_XYZ/status/2134429669156171943
-  handle: @GTE_XYZ
-  time_et: 2026-12-19 18:24 ET
-  engagement: likes=170 reposts=24 replies=30 views=209271
-  text: Thank you for all an amazing launch week! Some major updates moving forward: 1. Trading fees on Perps are now 1bp on both Hyperliquid and Atlas. 2. Spot trading fees are now 35bps across Solana, BNB, Base, Robinhood chain, and Elysium. 3. We’ve topped up everyone’s accounts with $50 in free Edge credits. New users will receive the same. Use code XLAUNCH to get early access.
-  figures: 1bp perps, 35bps spot, $50 credits
-POST:
-  post_url: https://x.com/0xalisonlamp/status/2134626336366866821
-  handle: @0xalisonlamp
-  time_et: 2026-12-20 07:25 ET
-  engagement: likes=3 reposts=1 replies=1 views=179
-  text: GTE just cut perp fees to 1bp ... no token or airdrop announced, so dyor, nfa
-  figures: 1bp
---- END PROJECT ---
---- PROJECT ---
-name: TimeGPT
-handle: @timegpt_io
-chain: Solana
-category: time series forecasting model and ecosystem
-stage: pre-TGE
-token_status: token launch soon, not yet trading
-newness_evidence: official TGE announcement for Solana token launch, designed for ecosystem utility, expected around Dec 22
-discovered_via: TGE / Solana token launch keyword searches in Latest
-mentioned_by: @timegpt_io, @Next_GemHunter, @stockspine
+name: HoodBaskets
+handle: @Hoodbaskets
+chain: Robinhood Chain
+category: on-chain index protocol for tokenized equities
+stage: testnet live, mainnet soon
+token_status: no token mentioned or confirmed
+newness_evidence: product live on Robinhood Chain Testnet, announcing move to Mainnet soon, no token references in recent posts
+discovered_via: keyword searches for Robinhood Chain launch / protocol
+mentioned_by: @Hoodbaskets
 stated_figures: n/a
-official_links: n/a
-dated_events: TGE announcement Dec 19, launch window around Dec 22
+official_links: https://t.co/btPJx9bRC7 (explore platform), https://t.me/hoodbaskets
+dated_events: testnet live, mainnet move announced Dec 21
 POST:
-  post_url: https://x.com/timegpt_io/status/2134319524908274045
-  handle: @timegpt_io
-  time_et: 2026-12-19 11:06 ET
-  engagement: likes=679 reposts=132 replies=491 views=78184
-  text: TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana. $TIMEGPT is designed to provide practical utility across the TimeGPT ecosystem. It will also help fund ongoing development. Stay tuned for launch details.
+  post_url: https://x.com/Hoodbaskets/status/2134921433004323031
+  handle: @Hoodbaskets
+  time_et: 2026-12-21 02:58 ET
+  engagement: likes=3 reposts=0 replies=0 views=64
+  text: This is what we've built with HoodBaskets.
+
+A fully on-chain index protocol designed to make diversified exposure to tokenized equities easier to access, manage and customize.
+
+HoodBaskets brings multiple Stock Tokens together into a single ERC-20 basket, giving users one place to manage exposure across different assets.
+
+Here's what powers the platform:
+
+1. Diversified Stock Baskets
+
+Bundle multiple tokenized equities into one basket. Our flagship strategies include AI & Compute Leaders, Mega-Cap Growth and US Equity Core, bringing assets such as AMZN, TSLA, AMD, PLTR, NFLX and SPY together under defined allocations.
+
+2. One-Click Minting & Redemption
+
+Deposit supported settlement assets or underlying Stock Tokens to mint basket shares. Users can also redeem their shares through the platform, with fees, estimated shares and execution details displayed before confirmation.
+
+3. Oracle-Driven Automated Rebalancing
+
+Markets move, and portfolio allocations can drift away from their intended weights.
+
+HoodBaskets monitors allocation changes through on-chain oracle prices. When a basket crosses its predefined drift threshold, anyone or an AI agent can trigger a rebalance to restore its target allocation.
+
+4. Permissionless Basket Creation
+
+With BasketFactory Studio, users can create and deploy their own custom index vaults.
+
+Choose a name, ticker, constituent assets, allocation weights and fee parameters, then deploy a composable ERC-20 basket.
+
+5. Built for Robinhood Chain
+
+We're leveraging Robinhood Chain's infrastructure, including approximately 100ms block times, to support on-chain execution and composable financial applications.
+
+Desktop access and an instant Demo Mode also make it easier to explore the product.
+
+Our goal is to make index-based exposure to tokenized equities more programmable, transparent and accessible.
+
+HoodBaskets is currently live on @RobinhoodApp  Chain Testnet.
+
+The product is built. The next chapter is about pushing it further.
+
+Explore the platform:
+https://t.co/btPJx9bRC7
+
+HoodBaskets. The on-chain index layer for tokenized equities.
   figures: none
 POST:
-  post_url: https://x.com/Next_GemHunter/status/2134650887658459312
-  handle: @Next_GemHunter
-  time_et: 2026-12-20 09:03 ET
-  engagement: likes=8 reposts=2 replies=0 views=579
-  text: TimeGPT TGE is getting close now. Dec 22 feels like the real checkpoint. ... launch on Solana $TIMEGPT utility inside the ecosystem
+  post_url: https://x.com/Hoodbaskets/status/2135023697962361245
+  handle: @Hoodbaskets
+  time_et: 2026-12-21 09:44 ET
+  engagement: likes=2 reposts=1 replies=0 views=14
+  text: HoodBaskets is making its move to @RobinhoodApp Chain Mainnet soon
+
+We've been building an on-chain index protocol designed to make diversified exposure to tokenized equities simpler.
+
+With HoodBaskets, multiple Stock Tokens come together in a single basket, giving users a more streamlined way to access and manage different equity strategies.
+
+But there's more to the platform.
+
+→ Curated index baskets for different market themes.
+→ One-click minting and redemption.
+→ Oracle-driven portfolio rebalancing.
+→ Permissionless creation of custom baskets.
+→ Self-custodial vault infrastructure.
+
+From AI & Compute to Mega-Cap Growth and US Equity Core, we're bringing different approaches to on-chain equity exposure under one roof.
+
+This is about more than putting assets on-chain.
+
+It's about building better infrastructure around how those assets can be accessed, managed and combined.
+
+The testnet was the beginning.
+
+Very soon, we take the next step.
+
+HoodBaskets on Robinhood Chain Mainnet.
+  figures: none
+--- END PROJECT ---
+--- PROJECT ---
+name: Nodal
+handle: @Nodaltracesi
+chain: Robinhood Chain
+category: SI infrastructure / AI agent for custom financial systems
+stage: product live, token launching today
+token_status: $NODAL launching Dec 21 17:00 UTC via Pons, not yet live at crawl time
+newness_evidence: official announcement of launch today, product (Nodal Vault, MCP) live ahead of token, warning about fake tokens
+discovered_via: keyword searches for Robinhood Chain launch / TGE
+mentioned_by: @Nodaltracesi, @FabiusDefi
+stated_figures: n/a
+official_links: https://t.me/nodalportal, https://nodaltrace.si/mcp
+dated_events: $NODAL launch Dec 21 17:00 UTC on Robinhood Chain via Pons; Nodal MCP live Dec 18
+POST:
+  post_url: https://x.com/Nodaltracesi/status/2134730935795102067
+  handle: @Nodaltracesi
+  time_et: 2026-12-20 14:21 ET
+  engagement: likes=74 reposts=19 replies=35 views=9025
+  text: $NODAL goes live on Monday, December 21 at 17:00 UTC. 
+
+On Robinhood Chain, via Pons launchpad.
+
+The official contract address will only be shared on our X and Telegram.
+  figures: none
+POST:
+  post_url: https://x.com/Nodaltracesi/status/2134997332068643083
+  handle: @Nodaltracesi
+  time_et: 2026-12-21 08:00 ET
+  engagement: likes=39 reposts=16 replies=31 views=941
+  text: $NODAL isn't live yet.
+
+Every $NODAL token you see now is not ours.
+
+Official launch: Monday, December 21 at 17:00 UTC on Robinhood Chain via Pons.
+
+Official contract address will be shared via our X and Telegram.
+  figures: none
+POST:
+  post_url: https://x.com/FabiusDefi/status/2135021811968688302
+  handle: @FabiusDefi
+  time_et: 2026-12-21 09:37 ET
+  engagement: likes=12 reposts=2 replies=6 views=415
+  text: Another reason to watch Pons tonight haha.
+
+$NODAL is launching at 17:00 UTC today on Robinhood Chain.
+
+If you're also following the AI x DeFi narrative on RH, @Nodaltracesi might be worth a look.
+
+The idea is simple. Instead of opening 4-5 tabs to swap, find yield and deposit into a vault, you can have an AI agent handle all of that with a single prompt and sign the transactions yourself.
+
+The product is already live ahead of TGE, with plans to use protocol fees for $NODAL buybacks & burns.
+
+Pretty much what I've been looking for in projects lately.
+
+Just a few hours until launch. Let's see how this plays out 👀
   figures: none
 --- END PROJECT ---
 === ACCOUNT LOG ===
-@timegpt_io: official TGE announcement
-@GTE_XYZ: official fee and access updates
-@pisquared / @PiSquared: referenced in waitlist posts
-@income360pro, @9Xvenom, @Milania_Cult: discovery and details on Fast Money
-@0xalisonlamp: details on GTE no token
-@Next_GemHunter: follow-up on TimeGPT TGE timing
+@Hoodbaskets: official product and mainnet announcements
+@Nodaltracesi: official launch timing and fake token warnings
+@FabiusDefi: community mention of Nodal product live ahead of TGE
 === SEARCH LOG ===
-TGE OR token launch Solana / Robinhood Latest: TimeGPT found
-no token OR tokenless OR waitlist protocol/app: Fast Money / PiSquared, GTE found
-semantic early Solana Robinhood no token: additional context
-from:timegpt_io, from:GTE_XYZ official follow-through
-cashtag follow-through: $TIMEGPT mentions
+keyword (launch OR TGE OR protocol) (Solana OR "Robinhood Chain" OR Robinhood) Latest and Top: HoodBaskets, Nodal, Orbital, Longbow, Oak Agent Kit surfaced
+semantic early Solana / Robinhood no token: additional context on several RH projects
+from:Hoodbaskets, from:Nodaltracesi, from:orbitalpool official follow-through
+cashtag follow-through on $NODAL, $BOW: confirmed launch status for Nodal
 === CRAWL NOTES ===
 excluded_uncertain:
-Mordelis $MDL - PoW mining coin preparing launch, borderline coin vs protocol
-Plether_fi - mainnet live no token but limited recent project-specific posts in window
-FUTURE Protocol - Devnet with pump-style CA, possible existing token
-Various memecoins, NFTs, points programs, established protocols
+Orbital (@orbitalpool) - bringing stablecoin pool launch to Solana, live UI and tests mentioned, but unclear if new protocol or token status; limited project-specific details in window
+Longbow (@longbowlend) - credit layer on RH Chain with $BOW, loans mentioned going back to July, possible token age >90 days
+Oak Agent Kit (@OakAgentKit) - AI MCP tool on RH Chain with $OAK, low MC but token already trading, age unclear
+Raphael Exchange - DEX on RH with $RAPH emissions, established product features
+Various memecoins, NFTs, points programs, perps tier lists, market commentary
 access_issues:
-none; all data from X tool returns, times converted from GMT to ET, texts excerpted as reported
+none; all data from X tool returns, times converted from GMT/UTC to ET (UTC-5), texts as reported without invention
 === END ===
