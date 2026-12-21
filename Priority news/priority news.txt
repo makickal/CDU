@@ -1,125 +1,155 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-20
+Date: 2026-12-21
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-20 09:44 ET
-Window: 2026-12-19 08:30 ET to 2026-12-20 09:44 ET
-Item count: 8
+As of: 2026-12-21 10:04 ET
+Window: 2026-12-20 08:30 ET to 2026-12-21 10:04 ET
+Item count: 9
 
 == MARKET SNAPSHOT ==
-BTC: $46484 (-1.4% 24h) at 09:40 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1527.60 (+2.1% 24h) at 09:40 ET | source: https://www.coingecko.com/en/coins/ethereum
-Fear & Greed: 13 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC: $45050 (-2.9% 24h) at 10:00 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1485 (-3.0% 24h) at 10:00 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 14 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
 BTC ETF flow, last published day: 2026-12-18 +$12.6M | source: https://farside.co.uk/btc/
 ETH ETF flow, last published day: 2026-12-18 +$43.0M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-weekend-liquidations-etf-chatter
-Time: 2026-12-20 09:40 ET
-Headline: BTC slips to about $46.5k with reported weekend long liquidations and thin volume
-Detail: BTC traded near $46,400-$46,500, down about 1.4% to 2.3% in 24h. One post reported a drop of over $1,000 in 5 minutes wiping out $90 million in longs. Volume was described as thinner over the weekend. ETF flow chatter continued on the December 18 +$12.6M BTC inflow ending a six-day outflow streak and ETH +$43.0M.
+ID: btc-selloff-extreme-fear-14
+Time: 2026-12-21 09:31 ET
+Headline: BTC trades near $45k down about 3 percent with Fear and Greed at 14
+Detail: Posts reported BTC around $45,200 down about 3 percent in 24 hours and ETH around $1,490 down about 4 percent. The Crypto Fear and Greed Index rose to 14 Extreme Fear from 13. Weekly ETF outflows were cited around $902 million for BTC with ETH showing inflows. Thin holiday liquidity was noted as a factor.
 Assets: BTC, ETH
 Status: REPORTED
-Continuing: yes, ongoing post-selloff recovery and ETF flow discussion after prior multi-day outflows
+Continuing: yes, ongoing multi-week selloff and Extreme Fear readings with new price levels and index update
 X posts:
-- https://x.com/eliaspaul_EPA/status/2134660112619033020 | @eliaspaul_EPA | 2026-12-20 09:40 ET | views 28 | likes 0 | reposts 0 | replies 0
-- https://x.com/CryptoGates_io/status/2134660921620660643 | @CryptoGates_io | 2026-12-20 09:43 ET | views 6 | likes 0 | reposts 0 | replies 0
-- https://x.com/Whalewatcher220/status/2134660659551891546 | @Whalewatcher220 | 2026-12-20 09:42 ET | views 6 | likes 1 | reposts 0 | replies 1
+- https://x.com/OldmanScalping/status/2135020277595852931 | @OldmanScalping | 2026-12-21 09:31 ET | views 3715 | likes 4 | reposts 0 | replies 3
 Confirming sources:
 - none
 
 == SECURITY INCIDENTS ==
 --- ITEM ---
-ID: coldcard-2021-firmware-seed-issue
-Time: 2026-12-20 09:43 ET
-Headline: Posts claim 2021 Coldcard firmware reduced seed entropy leading to drains
-Detail: An X post described a 2021 Coldcard firmware change that reduced effective entropy of generated seeds from 128 bits to about 40 bits. It claimed thousands of wallets were drained in waves since July, with 73% of the BTC still sitting unmoved. Users with 2021-era seeds were advised to generate new seeds and move coins.
-Assets: BTC
+ID: wallet-seed-phishing-anecdote
+Time: 2026-12-21 10:01 ET
+Headline: User reports pasting seed phrase into phishing site by mistake
+Detail: A post described pasting a 12-word seed phrase into a password field that turned out to be a phishing website after more than five years in crypto. Other posts discussed general wallet hygiene and drains from connections or unrevoked approvals. No specific large on-chain drain amount was quantified in the window.
+Assets: n/a
 Status: UNVERIFIED
 Continuing: no
 X posts:
-- https://x.com/arbdog0/status/2134660986556526616 | @arbdog0 | 2026-12-20 09:43 ET | views 1 | likes 0 | reposts 0 | replies 0
+- https://x.com/coinfessions/status/2135027765082808708 | @coinfessions | 2026-12-21 10:01 ET | views 1303 | likes 7 | reposts 0 | replies 2
 Confirming sources:
 - none
 
 == EXCHANGES AND LISTINGS ==
-none
-
-== CHAINS, UPGRADES AND PROJECTS ==
 --- ITEM ---
-ID: solana-weekly-recap-tokenized-stocks
-Time: 2026-12-20 09:00 ET
-Headline: Solana weekly notes tokenized stock holders hit 2.35 million and post-quantum target moved earlier
-Detail: Solana posted a weekly summary stating tokenized stock holder addresses reached 2.35 million, up 23x this year and 36% of global holders. It also noted the post-quantum upgrade target moved to February 2027, one month earlier for asset security. Other items included xStocks Private Markets launch and WSOP enabling USDC/USDT payouts on Solana.
-Assets: SOL
-Status: REPORTED
-Continuing: yes, continuing growth in tokenized equities and post-quantum planning
-X posts:
-- https://x.com/solana/status/2134650036814488064 | @solana | 2026-12-20 09:00 ET | views 35790 | likes 230 | reposts 52 | replies 75
-Confirming sources:
-- none
-
---- ITEM ---
-ID: injective-institutional-funds-one-app
-Time: 2026-12-20 09:01 ET
-Headline: Injective notes Securitize institutional funds live and Injective One superapp launch
-Detail: Injective highlighted Securitize launching three institutional funds (HINC, STAC, HLSCOPE) on the chain with strategies from BNY, Hamilton Lane and Neuberger. It also announced Injective One, a financial superapp for buying and staking INJ via Coinbase or MoonPay onramps. Post-quantum implementation was said to be underway targeting Q1 2027.
-Assets: INJ
+ID: binance-pnut-delisting-report
+Time: 2026-12-21 09:49 ET
+Headline: Report says PNUT dropped after Binance plans to remove it from spot
+Detail: One post stated PNUT dropped 35 percent after Binance said it will pull the meme coin from spot trading. No official Binance announcement was located in the window searches.
+Assets: PNUT
 Status: REPORTED
 Continuing: no
 X posts:
-- https://x.com/injective/status/2134650373105226161 | @injective | 2026-12-20 09:01 ET | views 6446 | likes 110 | reposts 22 | replies 8
+- https://x.com/asianinspector/status/2135024839035330634 | @asianinspector | 2026-12-21 09:49 ET | views 58 | likes 0 | reposts 0 | replies 0
+Confirming sources:
+- none
+
+== CHAINS, UPGRADES AND PROJECTS ==
+--- ITEM ---
+ID: post-quantum-migrations-multiple-chains
+Time: 2026-12-21 10:02 ET
+Headline: Multiple chains advance post-quantum signature plans and migrations
+Detail: Posts noted Ethereum developers including account-migration proposals in the Hegotá upgrade targeting late December specifications. Other networks including Sui, Aptos, Flare and Algorand were described as having optional or production post-quantum signatures. Bitcoin holders were said to have moved substantial amounts from exposed public keys following earlier advisories.
+Assets: BTC, ETH, SOL, APT, SUI
+Status: REPORTED
+Continuing: yes, continuing industry response to quantum risk with new migration steps noted
+X posts:
+- https://x.com/TheHashMind/status/2135028016744894617 | @TheHashMind | 2026-12-21 10:02 ET | views 6 | likes 2 | reposts 0 | replies 0
+- https://x.com/gascope/status/2135027612128780499 | @gascope | 2026-12-21 10:00 ET | views 10 | likes 0 | reposts 0 | replies 1
 Confirming sources:
 - none
 
 == INSTITUTIONS AND TREASURIES ==
-none
+--- ITEM ---
+ID: strategy-1500-btc-purchase
+Time: 2026-12-21 10:04 ET
+Headline: Strategy bought 1500 BTC for about 68.3 million dollars last week
+Detail: Posts cited an SEC filing showing Strategy purchased 1,500 BTC at an average of $45,551 for $68.3 million between December 14 and 20. The same period saw larger amounts directed to STRC preferred buybacks and cash reserves from share sales. Lookonchain noted a net reduction of 4,404 BTC across public companies last week.
+Assets: BTC, MSTR
+Status: REPORTED
+Continuing: yes, continuing corporate treasury accumulation by Strategy amid broader net reductions
+X posts:
+- https://x.com/crisxai5/status/2135028649266917817 | @crisxai5 | 2026-12-21 10:04 ET | views n/a | likes 0 | reposts 0 | replies 1
+- https://x.com/lookonchain/status/2135021561283551574 | @lookonchain | 2026-12-21 09:36 ET | views 23476 | likes 18 | reposts 3 | replies 4
+Confirming sources:
+- none
 
 == MACRO ==
 --- ITEM ---
-ID: boj-rate-hike-1-5-percent
-Time: 2026-12-18 12:00 ET
-Headline: Bank of Japan raises policy rate to 1.5 percent effective December 21
-Detail: The BOJ raised its overnight call rate target from about 1.25% to about 1.5% by a 7-2 vote on December 18. The new rate is the highest since 1995 and takes effect December 21. Governor Ueda noted yen weakness as a factor in inflation and policy. The decision was the third hike of 2026.
+ID: boj-rate-effective-1-5-percent
+Time: 2026-12-21 00:00 ET
+Headline: Bank of Japan 1.5 percent policy rate takes effect today
+Detail: The Bank of Japan raised its overnight call rate target from about 1.25 percent to about 1.5 percent on December 18 by a 7-2 vote. The higher rate, the highest since 1995, takes effect December 21. Governor Ueda cited yen weakness among factors. This was the third hike of 2026.
 Assets: n/a
 Status: CONFIRMED
-Continuing: yes, continuing global rate normalization with yen carry trade implications for crypto leverage
+Continuing: yes, rate normalization continues with potential effects on yen carry and crypto leverage
 X posts:
-- https://x.com/HeyEva/status/2134661349238309131 | @HeyEva | 2026-12-20 09:45 ET | views n/a | likes 0 | reposts 0 | replies 0
+- none
 Confirming sources:
-- Nippon.com | https://www.nippon.com/en/articles/-/59208
 - Reuters | https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/
-- BOJ statement | https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
+- Nippon.com | https://www.nippon.com/en/articles/-/59163
 
 == POLICY AND REGULATION ==
-none
+--- ITEM ---
+ID: hong-kong-sfc-crypto-brokers-withdrawals
+Time: 2026-12-21 09:36 ET
+Headline: Hong Kong SFC directs crypto brokers to halt withdrawals unless standards met
+Detail: Hong Kong's Securities and Futures Commission directed crypto brokers to cease withdrawal services in an orderly manner unless they fully meet cybersecurity standards. This followed multiple incidents of client asset losses over the past 12 months. Requirements include real-time monitoring and stronger third-party oversight.
+Assets: n/a
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/WuBlockchain/status/2135021538193875452 | @WuBlockchain | 2026-12-21 09:36 ET | views 8292 | likes 11 | reposts 3 | replies 6
+Confirming sources:
+- none
+
+--- ITEM ---
+ID: sec-tokenized-stocks-no-action
+Time: 2026-12-21 10:04 ET
+Headline: SEC staff issues no-action letter for tokenized US stock conversion framework
+Detail: A post reported that SEC staff issued a no-action letter to Equiniti Trust Company clearing a framework for near-real-time conversion between traditional shares and tokenized securities that preserves shareholder rights. Equiniti had agreed to be acquired by Bullish. The letter was described as enabling regulated transfer agents to support tokenization.
+Assets: n/a
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/LarkDavisShorts/status/2135028671828070728 | @LarkDavisShorts | 2026-12-21 10:04 ET | views n/a | likes 0 | reposts 0 | replies 0
+Confirming sources:
+- none
 
 == NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: extreme-fear-13-weekend-thin-volume
-Time: 2026-12-20 09:31 ET
-Headline: Fear and Greed holds at 13 Extreme Fear amid weekend volume drop
-Detail: The Crypto Fear & Greed Index read 13 Extreme Fear. Posts noted thinner weekend volume, BTC near $46.5k, and questions about whether recent short liquidations and the small ETF inflow signal a turn or continued pressure. Stablecoin supply was described as largely parked rather than deploying into DeFi.
-Assets: BTC, ETH
+ID: satoshi-wallet-move-speculation
+Time: 2026-12-21 10:03 ET
+Headline: Speculation continues on whether Satoshi wallets might move for quantum upgrades
+Detail: Posts discussed Adam Back comments on early coins moving to modern address types and speculation that Satoshi-related wallets could move as part of quantum preparedness. Some viewed a potential move as initially bearish then bullish. No confirmed large Satoshi-linked movement was reported in the window.
+Assets: BTC
 Status: UNVERIFIED
-Continuing: yes, multi-week Extreme Fear reading continues with new weekend liquidity notes
+Continuing: yes, ongoing quantum and early-wallet discussion
 X posts:
-- https://x.com/OldmanScalping/status/2134657898768970045 | @OldmanScalping | 2026-12-20 09:31 ET | views 3164 | likes 6 | reposts 0 | replies 5
-- https://x.com/thechainreserve/status/2134654219802366341 | @thechainreserve | 2026-12-20 09:16 ET | views 12 | likes 0 | reposts 0 | replies 0
+- https://x.com/MylesGinvest/status/2135028422019862827 | @MylesGinvest | 2026-12-21 10:03 ET | views 423 | likes 2 | reposts 0 | replies 0
 Confirming sources:
 - none
 
 == SCHEDULED NEXT 72 HOURS ==
-- 2026-12-21 00:00 ET | BOJ new 1.5% policy rate takes effect | https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
-- 2026-12-22 00:00 ET | Binance delists GLMR, GNS, HEI, MOVR spot pairs | https://cryptodiffer.com/events
-- 2026-12-23 08:30 ET | US PCE inflation (November) and GDP third estimate | https://www.truehold.xyz/calendar
-- 2026-12-25 03:00 ET | BTC and ETH quarterly options expiry | https://www.truehold.xyz/calendar
+- 2026-12-21 00:00 ET | Bank of Japan 1.5 percent policy rate takes effect | https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/
+- 2026-12-23 08:30 ET | US PCE inflation release for November | https://www.bea.gov/
+- 2026-12-25 00:00 ET | Approximate large BTC and ETH options expiry | n/a
 
 == COLLECTION NOTES ==
-- X Latest keyword searches on market moves, liquidations, ETF flows, hacks, listings, upgrades, macro, and policy returned items primarily on weekend liquidations, continuing ETF flow discussion, Coldcard seed claims, Solana and Injective weekly updates, and the BOJ rate hike.
-- Key accounts checked (WatcherGuru, WuBlockchain, FarsideUK, solana, injective, lookonchain) produced limited new hard crypto events in the window; WatcherGuru noted an NRG Energy cyberattack (non-crypto).
-- Price data drawn from CoinGecko and NowPrice around $46.5k BTC and $1,528 ETH; Fear & Greed confirmed at 13 Extreme Fear on alternative.me; ETF flows from Farside for December 18.
-- Weekend reduced official and exchange post volume. No major new Strategy purchases, GENIUS Act developments, or confirmed large security incidents beyond unverified Coldcard claims.
-- Some low-engagement posts included; focused on those with concrete numbers or official/project accounts.
+- Keyword searches on X Latest for market moves, liquidations, ETF flows, hacks, listings, upgrades, macro, policy, and treasuries returned items on the continued BTC decline to about $45k, Strategy purchase, Hong Kong SFC action, post-quantum plans, and BOJ rate effective date.
+- Key accounts including WuBlockchain, lookonchain, and others produced the Hong Kong item and weekly treasury notes. Many wire accounts had limited crypto-specific posts in the window.
+- Price data aggregated from multiple trackers showing BTC near $45,000 to $45,150 down 2.5 to 3.1 percent and ETH near $1,480 to $1,510 down about 3 percent. Fear and Greed confirmed at 14 Extreme Fear. ETF flows remain the December 18 figures from Farside as December 21 data not yet published.
+- No major new confirmed hacks or exchange outages located. Some anecdotal phishing and delisting reports included as unverified or reported.
+- Window covered overnight and early morning ET activity with reduced volume expected around holidays.
 
-== END OF CRAWL 2026-12-20 ==
+== END OF CRAWL 2026-12-21 ==
