@@ -1,11 +1,81 @@
 MEME TRENCHES X CRAWL
-DATE: 2026-12-20
-RUN_TIME: 2026-12-20 09:41 ET
-WINDOW: 2026-12-19 09:41 ET to 2026-12-20 09:41 ET
-TOKEN_COUNT: 5
-POST_COUNT: 15
+DATE: 2026-12-21
+RUN_TIME: 2026-12-21 10:05 ET
+WINDOW: 2026-12-20 10:05 ET to 2026-12-21 10:05 ET
+TOKEN_COUNT: 4
+POST_COUNT: 12
 
 === TOKENS ===
+
+--- TOKEN ---
+TICKER: 가나디
+NAME: Ganadi
+CHAIN: Solana
+CA: 4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-21 10:00 ET
+DISTINCT_ACCOUNTS: 2
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 2
+HOOK_AS_DESCRIBED: Fresh Solana micro-cap on the radar. Early-stage market territory with a new name to track. (@TwingoR2)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $23K then $35K | @TwingoR2 | https://x.com/TwingoR2/status/2135027599802024438
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: not mentioned
+DEXSCREENER: https://dexscreener.com/solana/4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump | mcap $33K | liq $11K | 24h vol $47K | pair age 3h | checked 10:05 ET
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/TwingoR2/status/2135027782103015586 | @TwingoR2 | followers n/a | 2026-12-21 10:01 ET | likes 0 reposts 0 replies 0 quotes 0 views 3 | "🌐 #가나디 | $23K → $35K MC 1.5X growth! Market cap climbing, momentum building. $가나디 is on the radar. 📈 More early alpha in VIP Telegram — link in bio. CA: 4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump"
+- https://x.com/TwingoR2/status/2135027599802024438 | @TwingoR2 | followers n/a | 2026-12-21 10:00 ET | likes 0 reposts 0 replies 0 quotes 1 views 10 | "🌐 $가나디 | $23K MC Fresh Solana micro-cap on the radar. Early-stage market territory with a new name to track. DYOR. 👀 More early alpha in VIP Telegram — link in bio. CA: 4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump"
+
+--- TOKEN ---
+TICKER: Yoshi
+NAME: not mentioned
+CHAIN: Solana
+CA: 8Y8QWsQjHJFXC1YCgjRH8VwGFg9qvRELzBshFKAqpump
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-21 10:00 ET
+DISTINCT_ACCOUNTS: 1
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 1
+HOOK_AS_DESCRIBED: Yoshimitsu ⚔️ — not just a coin, but a code of warriors. 🥷 Every buy strengthens the clan. 👺🔥 Every holder carries the flame of legacy. ⚔️🥷 (@pepe_shogun)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: not mentioned
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: not mentioned
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/pepe_shogun/status/2135027524833013885 | @pepe_shogun | followers n/a | 2026-12-21 10:00 ET | likes 0 reposts 0 replies 0 quotes 0 views 3 | "Yoshimitsu ⚔️ — not just a coin, but a code of warriors. 🥷 Every buy strengthens the clan. 👺🔥 Every holder carries the flame of legacy. ⚔️🥷 Buy Yoshi: https://pump.fun/coin/8Y8QWsQjHJFXC1YCgjRH8VwGFg9qvRELzBshFKAqpump 📈 Join the TG: https://t.me/pepe_shogunate 😎"
+
+--- TOKEN ---
+TICKER: TGRD
+NAME: not mentioned
+CHAIN: Robinhood
+CA: not found
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-21 10:00 ET
+DISTINCT_ACCOUNTS: 1
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 1
+HOOK_AS_DESCRIBED: ON RADAR: $TGRD is up 45% in 8h on Robinhood Chain, $61K → $88K market cap. (@TheHoodRadar)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: $88K | @TheHoodRadar | https://x.com/TheHoodRadar/status/2135027579404890278
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: up 45% in 8h from $61K | @TheHoodRadar | https://x.com/TheHoodRadar/status/2135027579404890278
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/TheHoodRadar/status/2135027579404890278 | @TheHoodRadar | followers n/a | 2026-12-21 10:00 ET | likes 0 reposts 0 replies 0 quotes 0 views 5 | "ON RADAR: $TGRD is up 45% in 8h on Robinhood Chain, $61K → $88K market cap."
 
 --- TOKEN ---
 TICKER: SPX6900
@@ -13,11 +83,11 @@ NAME: SPX6900
 CHAIN: other: Ethereum
 CA: 0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c
 CATEGORY: mid-cap
-FIRST_SEEN_IN_WINDOW: 2026-12-19 14:29 ET
-DISTINCT_ACCOUNTS: 4
+FIRST_SEEN_IN_WINDOW: 2026-12-20 15:50 ET
+DISTINCT_ACCOUNTS: 1
 WATCHLIST_ACCOUNTS: @MustStopMurad
 TOTAL_POSTS_CAPTURED: 4
-HOOK_AS_DESCRIBED: Crypto’s greatest innovation wasn’t a technological one, it was a social one. Top Tier Memecoins will outperform everything. Patient Holders will inherit the earth. (@MustStopMurad)
+HOOK_AS_DESCRIBED: All crypto assets have been memecoins all along, deriving most of their value from community and belief. Once you understand this, the logical conclusion is to join the most hardcore “memecoin” community and Hold it until Trillions. (@MustStopMurad)
 RWA_TIE_AS_DESCRIBED: satirizes S&P 500 / flipping the stock market
 REPORTED_MCAP: not mentioned
 REPORTED_LIQUIDITY: not mentioned
@@ -28,132 +98,34 @@ REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/MustStopMurad/status/2134629538231464029 | @MustStopMurad | followers n/a | 2026-12-20 07:38 ET | likes 425 reposts 58 replies 118 quotes 9 views 26253 | "Crypto’s greatest innovation wasn’t a technological one, it was a social one. If you truly understand this, you will realize that Top Tier Memecoins will outperform everything."
-- https://x.com/MustStopMurad/status/2134431287582523457 | @MustStopMurad | followers n/a | 2026-12-19 18:30 ET | likes 293 reposts 82 replies 26 quotes 1 views 26492 | "SPX6900 CONFERENCE BARCELONA 2027 Join our Spaces Tomorrow Sunday (Dec 20) 2pm EST / 7pm UTC"
-- https://x.com/MustStopMurad/status/2134346396274663679 | @MustStopMurad | followers n/a | 2026-12-19 12:53 ET | likes 1169 reposts 153 replies 158 quotes 23 views 47591 | "Patient Holders will inherit the earth."
-- https://x.com/MustStopMurad/status/2134295083650363663 | @MustStopMurad | followers n/a | 2026-12-19 09:29 ET | likes 1077 reposts 155 replies 270 quotes 42 views 62189 | "Right now is actually the easiest time to identify the coins that will be the biggest outperformers in the coming Bull Run."
-
---- TOKEN ---
-TICKER: THREE
-NAME: not mentioned
-CHAIN: Solana
-CA: FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-20 09:41 ET
-DISTINCT_ACCOUNTS: 3
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: $THREE is up an incredible 163.22x! From $5.9K to $963K MCAP! (@Legend_Britney)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $963K | @Legend_Britney | https://x.com/Legend_Britney/status/2134660439241809939
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: 163.22x from $5.9K | @Legend_Britney | https://x.com/Legend_Britney/status/2134660439241809939
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/Legend_Britney/status/2134660439241809939 | @Legend_Britney | followers n/a | 2026-12-20 09:41 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "$THREE is up an incredible 163.22x! 🚀 From $5.9K to $963K MCAP! 🔥 Want early Solana memecoin alpha? Join my private Telegram for high-conviction calls. DM me! CA: FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump"
-- https://x.com/CoinRadarNews/status/2134608458250936480 | @CoinRadarNews | followers n/a | 2026-12-20 06:14 ET | likes 30 reposts 10 replies 1 quotes 1 views 6434 | "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump A Token That Has Already Shown It Can Make Some Serious Moves!"
-- https://x.com/MartinXsol/status/2134632861466808598 | @MartinXsol | followers n/a | 2026-12-20 07:51 ET | likes 1 reposts 0 replies 0 quotes 0 views 46 | "also watching $three. AI agents with actual 3D avatars you can embed on any website. old token waking up again"
-
---- TOKEN ---
-TICKER: BOB
-NAME: not mentioned
-CHAIN: Solana
-CA: BEfUuRCxzQ1NuDzXmFVGioHCueNU6U7BHW4fx4KRimkz
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-20 09:30 ET
-DISTINCT_ACCOUNTS: 3
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: 58X up on my call $BOB (@solCallermike_)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: 58X, 55X, 10X claims | multiple callers | various
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/solCallermike_/status/2134660336288477474 | @solCallermike_ | followers n/a | 2026-12-20 09:40 ET | likes 0 reposts 0 replies 0 quotes 0 views 25 | "58X up on my call $BOB CA>> BEfUuRCxzQ1NuDzXmFVGioHCueNU6U7BHW4fx4KRimkz"
-- https://x.com/Degeninvestor12/status/2134660299139535295 | @Degeninvestor12 | followers n/a | 2026-12-20 09:40 ET | likes 0 reposts 0 replies 0 quotes 0 views 4 | "10X from my call on $Bob Ca; BEfUuRCxzQ1NuDzXmFVGioHCueNU6U7BHW4fx4KRimkz"
-- https://x.com/sol_lord111/status/2134660277194952929 | @sol_lord111 | followers n/a | 2026-12-20 09:40 ET | likes 1 reposts 0 replies 0 quotes 0 views 31 | "Decent 2x profits from my call on $Bob CA>> BEfUuRCxzQ1NuDzXmFVGioHCueNU6U7BHW4fx4KRimkz"
-
---- TOKEN ---
-TICKER: PEPEMAS
-NAME: not mentioned
-CHAIN: Solana
-CA: BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-20 09:24 ET
-DISTINCT_ACCOUNTS: 2
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 2
-HOOK_AS_DESCRIBED: THIS IS THE NEXT 1000x coin THIS WILL HIT MILLIONS DO NOT FADE ME ALL YOU HAVE TO DO RN IS TO BUY AND HOLD $PEPEMAS (@Desalimfi)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $700K | @Zaynnode | https://x.com/Zaynnode/status/2134656091489538470
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: 10X from $70K to 700K in less than 24 hours | @Zaynnode | https://x.com/Zaynnode/status/2134656091489538470
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/Zaynnode/status/2134656091489538470 | @Zaynnode | followers n/a | 2026-12-20 09:24 ET | likes 37 reposts 9 replies 22 quotes 0 views 2986 | "10X ALREADY ON $PEPEMAS IN LESS THAN 24 HOURS 🚀🔥 From $70K to 700K market cap. THIS IS THE NEXT 100x coin CA - BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump"
-- https://x.com/lokishated/status/2134660198220411064 | @lokishated | followers n/a | 2026-12-20 09:40 ET | likes 2 reposts 0 replies 2 quotes 0 views 356 | "I’m warning you for the last time. The Christmas rally is beginning. THIS IS THE NEXT 1000x coin CA - BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump"
-
---- TOKEN ---
-TICKER: YARL
-NAME: not mentioned
-CHAIN: Robinhood
-CA: 0x3d183cf66fd654c0B14a26C9519e5053DF6A7791
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-20 01:13 ET
-DISTINCT_ACCOUNTS: 2
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 2
-HOOK_AS_DESCRIBED: Brick by brick on Robinhood Chain. Stay yellow. Keep building. 🟨 $YARL (@Yarl_OG_RH)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: not mentioned
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/Yarl_OG_RH/status/2134660430152843763 | @Yarl_OG_RH | followers n/a | 2026-12-20 09:41 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "The city sleeps. The timeline goes dark. Yarl is still up on the roof laying golden bricks. Brick by brick on Robinhood Chain. Stay yellow. Keep building. 🟨 $YARL"
-- https://x.com/Yarl_OG_RH/status/2134532709661937669 | @Yarl_OG_RH | followers n/a | 2026-12-20 01:13 ET | likes 18 reposts 8 replies 4 quotes 0 views 109 | "Its coming... $YARL"
+- https://x.com/MustStopMurad/status/2135021413828325438 | @MustStopMurad | followers n/a | 2026-12-21 09:35 ET | likes 232 reposts 36 replies 70 quotes 11 views 16428 | "All crypto assets have been memecoins all along, deriving most of their value from community and belief. Once you understand this, the logical conclusion is to join the most hardcore “memecoin” community and Hold it until Trillions."
+- https://x.com/MustStopMurad/status/2134752388594663552 | @MustStopMurad | followers n/a | 2026-12-20 15:46 ET | likes 901 reposts 166 replies 114 quotes 14 views 58558 | "SPX6900 will be the first “memecoin” to go above $100 Billion. SPX6900 will be the first “memecoin” to go above $1 Trillion."
+- https://x.com/MustStopMurad/status/2134704898864222222 | @MustStopMurad | followers n/a | 2026-12-20 12:38 ET | likes 2096 reposts 255 replies 242 quotes 33 views 76071 | "We are on the precipice of the single biggest Bull Run in Crypto history. I hope you are prepared. Because the whole world will be watching."
+- https://x.com/MustStopMurad/status/2134665792167772449 | @MustStopMurad | followers n/a | 2026-12-20 10:02 ET | likes 464 reposts 81 replies 99 quotes 8 views 38884 | "AI will benefit the assets that represent the ‘Human Community, Trust and Belonging' more than anything else, and of course these assets will be Crypto assets."
 
 === WATCHLIST ACCOUNT ACTIVITY ===
-- @blknoiz06 | posts_in_window 2 | tokens_mentioned none
+- @blknoiz06 | posts_in_window 10 | tokens_mentioned none
 - @MustStopMurad | posts_in_window 10 | tokens_mentioned SPX6900 (0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c)
 - @a1lon9 | posts_in_window 10 | tokens_mentioned none
 - @Cupseyy | posts_in_window 0 | tokens_mentioned none
-- @SolJakey | posts_in_window 6 | tokens_mentioned none
+- @SolJakey | posts_in_window 7 | tokens_mentioned none
 - @SalsaTekila | posts_in_window 5 | tokens_mentioned none
-- @loomdart | posts_in_window 2 | tokens_mentioned none
+- @loomdart | posts_in_window 0 | tokens_mentioned none
 - @frankdegods | posts_in_window 5 | tokens_mentioned none
 - @notthreadguy | posts_in_window 5 | tokens_mentioned none
 - @orangie | posts_in_window 5 | tokens_mentioned none
 - @banditxbt | posts_in_window 5 | tokens_mentioned none
 - @0xSisyphus | posts_in_window 5 | tokens_mentioned none
-- @DegenerateNews | posts_in_window 2 | tokens_mentioned none
-- @CryptoGodJohn | posts_in_window 2 | tokens_mentioned none
+- @DegenerateNews | posts_in_window 5 | tokens_mentioned none
+- @CryptoGodJohn | posts_in_window 5 | tokens_mentioned none
 
 === TRENDING / NEWS ITEMS ===
-- SPX6900 conference Barcelona 2027 and community persistence | https://x.com/MustStopMurad/status/2134431287582523457 | 2026-12-19 18:30 ET | SPX6900 (0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c)
-- Pump.fun app supporting Ink chain tokens | https://x.com/a1lon9/status/2134615026506096870 | 2026-12-20 06:40 ET | none specific
+- South Korean court upheld 4 years in prison for a pumpfun influencer who dumped 54% of his own coin's supply | https://x.com/BRM2246/status/2135027602020552958 | 2026-12-21 10:00 ET | none specific
+- SPX6900 Barcelona Pre-Meetup announcement March 5th-7th 2027 | https://x.com/MustStopMurad/status/2134959747866804422 | 2026-12-21 05:30 ET | SPX6900 (0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c)
 - none other specific meme token stories in window
 
 === CRAWL LOG ===
-SEARCHES_RUN: from:blknoiz06, from:MustStopMurad, from:a1lon9, from:Cupseyy, from:SolJakey, from:SalsaTekila, from:loomdart, from:frankdegods, from:notthreadguy, from:orangie, from:banditxbt, from:0xSisyphus, from:DegenerateNews, from:CryptoGodJohn, "pump.fun" OR pumpfun, "solana meme" OR "sol meme" OR "new meme" OR memecoin, $SPX OR $SPX6900, "base meme" OR "base memecoin", "robinhood chain" OR "robinhood l2" OR "robinhood meme", $THREE OR FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump, $BOB OR BEfUuRCxzQ1NuDzXmFVGioHCueNU6U7BHW4fx4KRimkz, $YARL OR 0x3d183cf66fd654c0B14a26C9519e5053DF6A7791, "SPX6900" OR $SPX6900, "just launched" OR "stealth launch" OR bonded OR migrated, dexscreener (meme OR memecoin), $CHOG OR chog, "100x" OR "1000x" (meme OR memecoin OR solana), $PEPEMAS OR BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump, $COCKROACH OR EuXmwrSj6rAPMwqdG7tM3wrJWwvS9yvxQNo2uHj2pump
-ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @SolJakey, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @orangie, @banditxbt, @0xSisyphus, @DegenerateNews, @CryptoGodJohn, @Legend_Britney, @CoinRadarNews, @solCallermike_, @Yarl_OG_RH, @Zaynnode, @lokishated
-FAILED_OR_EMPTY: Cupseyy silent; many keyword searches low engagement or off-topic; Base memes mentioned generically without specific CAs in window; some scanner bots low quality
+SEARCHES_RUN: from:blknoiz06 since:2026-12-20, from:MustStopMurad since:2026-12-20, from:a1lon9 since:2026-12-20, from:Cupseyy since:2026-12-20, from:SolJakey since:2026-12-20, from:SalsaTekila since:2026-12-20, from:loomdart since:2026-12-20, from:frankdegods since:2026-12-20, from:notthreadguy since:2026-12-20, from:orangie since:2026-12-20, from:banditxbt since:2026-12-20, from:0xSisyphus since:2026-12-20, from:DegenerateNews since:2026-12-20, from:CryptoGodJohn since:2026-12-20, "solana meme" OR "sol meme" OR pump.fun OR pumpfun, "base meme" OR "base memecoin" OR "robinhood chain" OR "robinhood l2" OR "robinhood meme", "new meme" OR "meme coin" OR memecoin OR "just launched" OR bonded OR migrated, $가나디 OR 4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump, $TGRD, $SPX6900, "CA:" OR "ca:" (solana OR base OR pump), honeypot OR "dev sold" OR rug OR "LP pulled" (meme OR memecoin)
+ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @SolJakey, @SalsaTekila, @frankdegods, @notthreadguy, @orangie, @banditxbt, @0xSisyphus, @DegenerateNews, @CryptoGodJohn, @TwingoR2, @pepe_shogun, @TheHoodRadar, @BRM2246
+FAILED_OR_EMPTY: Cupseyy silent; loomdart no results; multiple keyword searches hit 429 rate limit after initial batch; some searches returned low-engagement or off-topic posts; Base specific CAs sparse in window
 END_OF_REPORT
