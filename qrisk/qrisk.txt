@@ -1,323 +1,299 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-20
-as_of: 2026-12-20 09:43 ET
-window_start: 2026-12-19 09:30 ET
-window_end: 2026-12-20 09:43 ET
-x_searches_run: 15
-accounts_checked: 18
-items_total: 7
+run_date: 2026-12-21
+as_of: 2026-12-21 10:02 ET
+window_start: 2026-12-20 09:30 ET
+window_end: 2026-12-21 10:02 ET
+x_searches_run: 18
+accounts_checked: 22
+items_total: 9
 
 === HEADLINES ===
-- Q20261220-001 Solana official account states post-quantum upgrade target moved to February 2027 for asset security and consensus safety.
-- Q20261220-002 BNB Chain announces Hooke hardfork enabling opt-in post-quantum signature verification with ML-DSA-65 and SLH-DSA on testnet Dec 21.
-- Q20261220-003 Matt Corallo provides abridged history of Bitcoin post-quantum migration proposals including P2MR, P2TRv2, tripwire and current Waystone approach.
-- Q20261220-004 Arbitrum Offchain publishes 2027 roadmap for post-quantum and AI-resistant security with user key registration.
-- Q20261220-005 Sui Network shares interview on post-quantum implementations including key rotation without address changes.
-- Q20261220-006 FairMint launches post-quantum non-custodial launchpad on BSC Mainnet.
-- Q20261220-007 JOEY wallet adds support for post-quantum wallet creation on Sui testnet.
+- Q20261221-001 BNB Chain publishes four-phase post-quantum roadmap and confirms Hooke hardfork live on BSC Testnet with ML-DSA-65 and SLH-DSA verifiers.
+- Q20261221-002 Solana official posts restate post-quantum mainnet target for February 2027 covering asset security and consensus safety.
+- Q20261221-003 Hyperliquid activates opt-in SLH-DSA hybrid signatures on HyperCore testnet; mainnet and HyperEVM dates unset.
+- Q20261221-004 Sei voters approve quantum-resistant signatures (SIP-5); no implementation date set.
+- Q20261221-005 Slush Wallet (Sui) opens developer-mode alpha for quantum-resistant accounts ahead of early 2027 full release.
 
 === CORE CHAIN COVERAGE ===
-BTC: 1 items | Q20261220-003
-ETH: 1 items | Q20261220-004
-BNB: 1 items | Q20261220-002
-SOL: 1 items | Q20261220-001
+BTC: 2 items | Q20261221-006, Q20261221-007
+ETH: 1 items | Q20261221-008
+BNB: 2 items | Q20261221-001, Q20261221-009
+SOL: 1 items | Q20261221-002
 TRX: 0 items | no post-quantum items found in window
 ZEC: 0 items | no post-quantum items found in window
-HYPE: 0 items | no post-quantum items found in window
+HYPE: 1 items | Q20261221-003
 XMR: 0 items | no post-quantum items found in window
 NEAR: 0 items | no post-quantum items found in window
-SUI: 2 items | Q20261220-005, Q20261220-007
-ARB: 1 items | Q20261220-004
+SUI: 1 items | Q20261221-005
+ARB: 0 items | no post-quantum items found in window
 BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261220-001 ---
+--- ITEM Q20261221-001 ---
+chains: BNB
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @BNBCHAIN
+author: BNB Chain
+posted_et: 2026-12-21 07:00 ET
+url: https://x.com/BNBCHAIN/status/2134982285434802627
+likes: 89
+reposts: 8
+replies: 21
+quotes: 9
+views: 21676
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: BNB Chain announces a proposed four-phase roadmap for BSC post-quantum preparation covering native signature verification, network/transport security, signatures and accounts, and pairing-based cryptography.
+text: <<<
+BNB Chain is moving early to prepare for the quantum era with a proposed four-phase roadmap for BSC.
+
+🔸 Phase 0 - Native post-quantum signature verification
+🔸 Phase 1 - Network and transport security
+🔸 Phase 2 - Signatures and accounts
+🔸 Phase 3 - Pairing-based cryptography
+
+You can now track every phase, milestone, proposal and technical update in one place.
+
+Bookmark the roadmap and follow the progress 👇
+>>>
+--- END ITEM ---
+--- ITEM Q20261221-002 ---
 chains: SOL
 category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @solana
 author: Solana
-posted_et: 2026-12-20 09:00 ET
-url: https://x.com/solana/status/2134650036814488064
-likes: 225
-reposts: 48
-replies: 75
-quotes: 13
-views: 35319
+posted_et: 2026-12-20 11:13 ET
+url: https://x.com/solana/status/2134683681398612105
+likes: 1179
+reposts: 224
+replies: 174
+quotes: 41
+views: 98568
 in_reply_to_or_quoting: none
-linked_urls: none
+linked_urls: https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus
 late_catch: no
-summary: Solana weekly update states that the post-quantum upgrade target moved to February 2027, a month earlier for asset security and nine months earlier for consensus safety.
+summary: Solana states core developers are targeting February 2027 for both post-quantum asset security and consensus safety, listing prior milestones and the upcoming mainnet dates.
 text: <<<
-Private companies raising onchain, US small business credit, and World Series of Poker payouts all came to Solana in the same seven days, while tokenized stock holders passed 2.35M.
+Solana core developers are targeting February 2027 for both post-quantum asset security and consensus safety. 
 
-Here’s what happened this week:
+Here's a look at what's already live and what's coming in the next few months:
 
-📰 Headline News
+Live
 
-- Solana moved its post-quantum upgrade target to February 2027, a month earlier for asset security and nine months earlier for consensus safety
+> Jul 2026: Quantumglow proposal published 
+> Oct 2026: PQC Agave prototype cluster
+> Dec 2026: PQC Agave public testnest
+> Dec 2026: PQC multisig on mainnet
 
-- @Payward launched xStocks Private Markets (xPO) on Solana, with three initial issuers targeting $1B+ in fundraising
+Upcoming
 
-- Solana reached 2.35M tokenized stock holder addresses, up 23x this year and accounting for 36% of all holders globally
-
-- @WSOP enabled USDC and USDT payouts for the first time in its history, via Solana
-
-📰 Launches
-
-- @kamino brought US small business credit onchain via @HastraFi’s SMB, backed by $3B+ in originations from @credibly360
-
-- @plumenetwork debuted nBND, a Solana vault backed by tokenized shares of Fidelity’s Total Bond ETF (FBND)
-
-- @CoinbaseWallet added support for Solana limit orders on mobile and desktop
-
-- @coingecko rolled out Solana wallet tracking without requiring wallet connections or signatures
-
-- @try_folio unveiled RipStocks, featuring tokenized equity packs with instant buybacks
-
-- @birdeye_so shipped Social on Birdeye Terminal to track KOLs’ trading activity and investment theses, starting with @fomo
-
-- @flinttrade’s Flint Perps entered closed alpha on mainnet with a fully onchain order book
-
-- @FermiTrade outlined plans for equity perps using a new mechanism called “promissory quoting”
-
-- @morfimarkets went live on Solana for creating and trading opinion markets
-
-- @teneo_protocol began onboarding 500K Beacon devices to @peaq’s peaqOS on Solana, with 500 already live
-
-- @TryNoahAI upgraded Noah to 4.0 with adaptive reasoning and AI model routing for Solana development
-
-- @LiquidLabs_Inc shared its plans as the research lab behind Edge, GTE’s AI trading agent
-
-- @fairscalexyz released FairScale Widgets for embedding reputation scores, ratings and verified reviews on Solana websites
-
-- @clawpumptech returned with new fundraising tools for Solana founders
-
-- @dripshop_live expanded into luxury goods with jewelry, handbags and watches
-
-- @magicblock revealed Forge 02 winners, with @thebyefun recording 5x+ user growth in two weeks
-
-- @colosseum announced Crypto World’s Fair winners after 2,973 submissions, with 10 Solana projects receiving $10K each
-
-- @SuperteamUSA introduced @JoinGulfstream, a three-month founder residency in Miami with free housing and mentorship from 10 ecosystem teams
-
-- @solana_devs opened applications for Solana School’s Winter Class, a seven-week developer program running Jan 11-Feb 26
-
-- @solanaturbine invited applications for its Q1 2027 Builders program
-
-📰 Milestones
-
-- @Raydium surpassed $10B in cumulative tokenized equity trading volume across 170+ stocks
-
-- $ANT, issued by @Backpack Securities via @sunrise, crossed $1B in volume within a month of Anthropic’s IPO
-
-- @altitude processed $1B+ in payments this year
-
-- @coingecko’s Long Tail Hackathon drew 4,000+ submissions from 110 countries, with $125K+ in prizes across five tracks
-
-- @ForbesPolska featured @derpetual’s @antoni_kiszka and @kar888l for building prediction markets on Solana
-
-If you enjoyed this week’s newsletter, please share it with an RT.
-
-Cover art by @Qvtip88 🔥
+> Feb 2027: PQC signatures live on mainnet
+> Feb 2027: PQC finality and consensus safety on mainnet
 >>>
 --- END ITEM ---
---- ITEM Q20261220-002 ---
-chains: BNB
+--- ITEM Q20261221-003 ---
+chains: HYPE
 category: TESTNET
-source_type: x
-source_kind: official
-handle: @BNBCHAIN
-author: BNB Chain
-posted_et: 2026-12-19 15:00 ET
-url: https://x.com/BNBCHAIN/status/2134378255784325472
-likes: 200
-reposts: 24
-replies: 68
-quotes: 12
-views: 29696
-in_reply_to_or_quoting: https://x.com/BNBChainDevs/status/2133539013713641882
-linked_urls: none
-late_catch: no
-summary: BNB Chain states that with the Hooke hardfork, existing wallets continue to work without moving BNB or changing keys. Developers can build smart accounts requiring post-quantum signatures. Testnet activation scheduled for December 21 at 06:30 UTC.
-text: <<<
-With BNB Chain’s Hooke hardfork, you can keep using your existing wallet. There’s no need to move your BNB or change your keys because of this upgrade.
-
-Hooke gives developers tools to build smart accounts that require post-quantum signatures to approve transactions. That protection is optional and needs to be built into the account; existing wallets don’t receive it automatically.
-
-The testnet rollout gives developers somewhere to test those integrations, including how accounts handle signing and recovery.
-
-See the post below for the Hooke rollout details 👇
->>>
---- END ITEM ---
---- ITEM Q20261220-003 ---
-chains: BTC
-category: COMMENTARY
-source_type: x
-source_kind: core_dev
-handle: @TheBlueMatt
-author: Matt Corallo
-posted_et: 2026-12-19 10:19 ET
-url: https://x.com/TheBlueMatt/status/2134307680282198153
-likes: 465
-reposts: 73
-replies: 56
-quotes: 11
-views: 41678
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Matt Corallo outlines the history of Bitcoin post-quantum proposals focused on cryptographic agility, from P2MR and P2TRv2 with tripwire concepts to the current Waystone proposal that provides an optional migration path away from secp256k1 without deprecating it.
-text: <<<
-For those who weren't following previous discussions on post-quantum Bitcoin upgrades prior to the last two weeks, here's an abridged history that may be useful context:
-
-Over the past several years there have been many ideas and proposals for migrating Bitcoin to new cryptographic assumptions. The biggest challenge in all of this work has always been that our options for new cryptography kinda suck - post-quantum options with the features bitcoiners expect (cheap key derivation, small and fast signatures, etc) are few and have novel assumptions that we're skeptical are going to stand the test of time.
-
-Bitcoin keys, on the other hand must stand the test of time - we expect Bitcoin to be stored on offline devices for very long-term storage and protecting the security of those funds is critical.
-
-So what do we do - wait too long and a CRQC might appear, causing existing funds to be stolen. Move too quick and we risk using an algorithm that ends up being broken by classical attacks (eg by novel attacks frontier LLMs discover...).
-
-Instead, developers tended to focus on approaches to "cryptographic agility" - options for outputs to include public keys for many different cryptographic schemes and to migrate between them as the security of some of them became weak. Importantly, this would allow us to keep using secp256k1 until the moment it becomes insecure. Such a scheme would need a way to disable the old algorithms, though, to ensure existing coins can't be spent with them.
-
-The first attempt at a proposal was P2MR - simply make the output a merkle tree of scripts (ie public keys) containing different algorithms. The original P2MR proposal focused on a security model of "keep public keys private", and was thus largely dismissed as an impractical way to achieve "cryptographic agility" in Bitcoin on its own. In order to achieve "cryptographic agility", we'd instead need some way to take exposed, vulnerable public keys and make sure they couldn't be used to steal funds. Thus, most of the work focused on the practical question of, if we have a scheme like P2MR, how do you actually disable a type of public key without risking any kind of confiscation?
-
-The ideal, of course, would be some magic switch - everyone commits to every possible type of public key and the moment any of them are "insecure" those spend paths are disabled and wallets happily go on signing with other paths. This is impractical for many reasons, most importantly that Bitcoin doesn't have any central authority that can flip the magic switch, not to mention there isn't a clear definition of "insecure" that would apply in all cases.
-
-Developers struggled with this challenge and the P2TRv2 proposal originally tried to square this circle - it proposed a similar merkle tree structure as P2MR but with cheap secp256k1 spends ala Taproot and an explicit opt-in to a future soft-fork to provide a switch - in the event the future Bitcoin community decides that secp256k1 is "insecure", disable that spend path and require use of whatever fallback public keys existed.
-
-Under such a proposal, we'd be able to keep using secp256k1 until the day its deemed "insecure", which was a core goal - we want the efficient signatures and all the features we get with elliptic curves unless we really can't have them, and then we can fall back to something like SHRINCS.
-
-This line of design eventually also led to the tripwire proposal - its great to rely on the community to eventually decide secp256k1 is "insecure" and switch people over to SHRINCS, but it'd also be nice to have a consensus-enforced switch in case the community can't come to such consensus and secp256k1 is horribly, irredeemably broken, ensuring people take the switch seriously.
-
-All of this changed two weeks ago when the community had to switch from dealing with a potential long-term CRQC to a short-term reduction in the security of secp256k1 due to classical attacks.
-
-Some of the ideas carried over, though - the goal of having a switch to move to PQC in the event of a CRQC remained in our first proposal precisely because it was the only approach anyone had come up with to provide genuine "cryptographic agility". Sadly that has now been removed and instead we're left with only providing an option to migrate away from secp256k1 in the short-term, for those who want it.
-
-Its useful to mention, here, that at no point was any of this work seeking to "remove secp256k1" or anything like that - the goal has always been to use elliptic curve cryptography until its deemed unsafe, getting us the benefit of it as long as we can.
-
-With the current Waystone proposal, there's no reason to want to migrate unless you're reducing dependence on secp256k1 as a single-point-of-failure security model. That doesn't, of course, make it any kind of plan to "remove" or "deprecate" secp256k1, only that it provides an option to migrate for those who want to (which, based on my conversations in the past two weeks, is a lot of bitcoiners, just maybe not the loudest ones on social media).
-
-I'm hoping we can all come together after the holidays and push forward with a proposal that provides those bitcoiners who want to with a safe, simple way to migrate to stronger cryptography.
->>>
---- END ITEM ---
---- ITEM Q20261220-004 ---
-chains: ARB, ETH
-category: OFFICIAL_PLAN
 source_type: web
-source_kind: official
+source_kind: media
 handle: n/a
-author: Arbitrum Blog / Offchain
-posted_et: 2026-12-17 09:01 ET
-url: https://blog.arbitrum.io/post-quantum-roadmap-2027/
+author: underhyper / Blockonomi / TokenPost
+posted_et: 2026-12-20 11:18 ET
+url: https://underhyper.com/news/2026-12-20-hyperliquid-tests-post-quantum-signatures-on-testnet/
 likes: unknown
 reposts: unknown
 replies: unknown
 quotes: unknown
 views: unknown
 in_reply_to_or_quoting: none
-linked_urls: https://forum.arbitrum.foundation/t/arbitrum-roadmap-for-post-quantum-and-ai-resistant-security-in-2027/31817
-late_catch: yes
-summary: Offchain Labs published Arbitrum's roadmap for post-quantum and AI-resistant security in 2027. Most changes require no user action initially. Users will register a post-quantum key through wallets once registration opens, keeping the same address and balances. Plan aligns with Ethereum Hegota upgrades including Frame Transactions.
-text: <<<
-The Arbitrum Platform, including Arbitrum One and other Arbitrum chains, is on a path to become post-quantum and AI-resistant (PQAI) in 2027. This post lays out Offchain's proposed roadmap to get there. It covers important areas including the Arbitrum Security Council, user accounts, transaction signatures, data availability, and proofs. The plan is to ship in stages, in step with Ethereum's own 2027 post-quantum roadmap.
->>>
---- END ITEM ---
---- ITEM Q20261220-005 ---
-chains: SUI
-category: COMMENTARY
-source_type: x
-source_kind: official
-handle: @SuiNetwork
-author: Sui
-posted_et: 2026-12-19 10:00 ET
-url: https://x.com/SuiNetwork/status/2134302824733528097
-likes: 18
-reposts: 1
-replies: 2
-quotes: 0
-views: 4108
-in_reply_to_or_quoting: https://x.com/MSBIntel/status/2132535590801584561
 linked_urls: none
 late_catch: no
-summary: Sui Network shares a full interview with co-founder Eman Abio and cryptographer Aniket Kate discussing Sui's post-quantum implementations, including how users could change private keys without changing wallet addresses, and considerations for banks and institutions.
+summary: Hyperliquid published testnet-only /core endpoint docs supporting user-configurable post-quantum signatures beginning with SLH-DSA (FIPS 205, SLH-DSA-SHA2-128s). Hybrid ECDSA + SLH-DSA required after key registration. HyperEVM and CoreWriter unsupported. No mainnet date.
 text: <<<
-Watch the full interview: @EmanAbio and @Mysten_Labs cryptographer @aniketpkate talk Sui and post-quantum on @MSBIntel's The Intelligence Briefing ↓
+On 20 December 2026 Hyperliquid published docs for /core, a testnet-only version of its HyperCore write endpoint that supports post-quantum signatures, beginning with SLH-DSA (FIPS 205).
 >>>
 --- END ITEM ---
---- ITEM Q20261220-006 ---
-chains: BNB
-category: MAINNET
+--- ITEM Q20261221-004 ---
+chains: OTHER:Sei
+category: GOVERNANCE
 source_type: x
-source_kind: community
-handle: @FairMint_Dev
-author: Fair.Mint
-posted_et: 2026-12-20 09:43 ET
-url: https://x.com/FairMint_Dev/status/2134660882424824061
-likes: 0
+source_kind: media
+handle: @Piypiy_crypto
+author: PIYPIY STOCK/CRYPTO
+posted_et: 2026-12-21 10:02 ET
+url: https://x.com/Piypiy_crypto/status/2135028013850918931
+likes: 1
 reposts: 0
 replies: 0
 quotes: 0
-views: unknown
+views: 8
 in_reply_to_or_quoting: none
-linked_urls: https://t.co/kj0nPXGPVA
+linked_urls: none
 late_catch: no
-summary: FairMint announces it is live on BSC Mainnet as a post-quantum launchpad with non-custodial fair presales, on-chain term locks, and auto-launch on Flap.
+summary: Sei voters approved quantum-resistant signatures with approximately 2 billion SEI voting YES and zero voting NO. Users retain existing addresses and funds while adding a new quantum-resistant key. No implementation date announced.
 text: <<<
-⚛️ FairMint is officially LIVE on BSC Mainnet.
+JUST IN: 🚨 Sei voters approve quantum-resistant signatures with approximately 2 billion $SEI voting YES and zero voting NO.
 
-We did it. Post-quantum launchpad, non-custodial fair presales, on-chain term locks, auto-launch on Flap — all running live on-chain.
+Users will retain their existing wallet addresses and funds while adding a new quantum-resistant key.
 
-To every builder, early supporter and community member who believed in this: thank you. This is only the beginning. 🛠️
-
-🌐 https://t.co/kj0nPXGPVA
-
-#FairMint #PostQuantum #BSC #Launch #BuildInPublic
+The proposal passed, but no implementation date has been announced.
 >>>
 --- END ITEM ---
---- ITEM Q20261220-007 ---
+--- ITEM Q20261221-005 ---
 chains: SUI
 category: ECOSYSTEM
 source_type: x
+source_kind: official
+handle: @SlushWallet
+author: Slush
+posted_et: 2026-12-21 10:01 ET
+url: https://x.com/SlushWallet/status/2135027873262264539
+likes: 2
+reposts: 0
+replies: 1
+quotes: 0
+views: 847
+in_reply_to_or_quoting: none
+linked_urls: https://slush.app/guides/quantum-resistant-accounts-alpha
+late_catch: no
+summary: Official Sui wallet Slush announces developers can try quantum-resistant accounts in developer mode. Early alpha with expected changes; full release targeted early 2027.
+text: <<<
+Developers: you can now try quantum-resistant accounts in Slush. Turn them on in Developer mode.
+
+It's an early alpha, so expect changes and rough edges. We'll work through any issues that come up in preparation for the full release expected in early 2027.
+>>>
+--- END ITEM ---
+--- ITEM Q20261221-006 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: media
+handle: @BitcoinNews
+author: Bitcoin.com News
+posted_et: 2026-12-21 10:01 ET
+url: https://x.com/BitcoinNews/status/2135027816970195190
+likes: 4
+reposts: 1
+replies: 0
+quotes: 0
+views: 4954
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Bitcoin.com News reports Coinbase CSO Jeff Lunglhofer stating 92% of Bitcoin stored on Coinbase is now resistant to quantum and other known cryptographic attacks, with 76% of all assets quantum-resistant and a target of 85% by Feb 28. All BTC cold wallets use single-use keys.
+text: <<<
+NEW: 🔐 "92% of Bitcoin stored on Coinbase is now resistant to quantum and other known cryptographic attacks," says Coinbase CSO Jeff Lunglhofer.
+
+76% of all assets quantum-resistant, targeting 85% by Feb 28. All BTC cold wallets now use single-use keys.
+>>>
+--- END ITEM ---
+--- ITEM Q20261221-007 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
 source_kind: community
-handle: @joeyONsui
-author: JOEY
-posted_et: 2026-12-20 09:43 ET
-url: https://x.com/joeyONsui/status/2134660890234331194
+handle: @thecryptosharma
+author: Subhash
+posted_et: 2026-12-21 10:00 ET
+url: https://x.com/thecryptosharma/status/2135027529006354712
 likes: 0
 reposts: 0
-replies: 0
+replies: 1
 quotes: 0
 views: unknown
 in_reply_to_or_quoting: none
-linked_urls: https://t.co/rN1JPuieCU,https://t.co/oX7fMZ80QO
+linked_urls: https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273
 late_catch: no
-summary: JOEY announces support for Post-Quantum Wallet creation on Testnet Review, stating it matches Sui security standards.
+summary: Summary of Michael Saylor's X article opposing mandatory Bitcoin post-quantum upgrades, arguing for voluntary options and estimating extreme classical attack times on secp256k1.
 text: <<<
-HUGE UPGRADE: $JOEY now supports Post-Quantum Wallet creation on Testnet Review, matching the Sui security standard joining the top tier development teams pioneering Sui. 
+Michael Saylor is pushing back on mandatory Bitcoin post-quantum upgrades.
 
-As Sui pushes forward on post-quantum security, $JOEY is building right alongside it—giving the whole Sui ecosystem a home that’s ready for the future.
+In a new X article, the Strategy chairman argued developers should offer post-quantum signatures as voluntary options rather than forcing a rushed fork or retiring secp256k1. He estimated a 100MW data centre would need roughly 4 quadrillion years to crack a single private key via Pollard's rho, warning that a panicked overhaul risks introducing new bugs and attack surfaces.
 
-PS: Fully supports official Sui Doc https://t.co/rN1JPuieCU
+With Bitcoin devs split between the Waystone and Hashstone drafts — while Solana, Ethereum and Sei race ahead on PQ roadmaps — Bitcoin's conservatism is front and centre again. Optional PQ addresses avoid a messy fork, but the real question is whether institutional capital shares Saylor's patience. #BTC
+>>>
+--- END ITEM ---
+--- ITEM Q20261221-008 ---
+chains: ETH
+category: COMMENTARY
+source_type: x
+source_kind: community
+handle: @gascope
+author: CryptoNewsRoom.xyz
+posted_et: 2026-12-21 10:00 ET
+url: https://x.com/gascope/status/2135027612128780499
+likes: 0
+reposts: 0
+replies: 1
+quotes: 0
+views: 7
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Roundup notes Ethereum developers agreed Dec 17 to include account-migration proposals EIP-7851 and EIP-8151 in the Hegotá upgrade, with Dec 29 target to finalize specifications.
+text: <<<
+$30B in bitcoin moved from exposed keys — and the industry is racing to quantum-proof itself.
 
-Create your wallet now at https://t.co/oX7fMZ80QO
+The biggest signal for US traders this morning: Bitcoin’s quantum-security issue has become a coordinated industry response.
 
-@EmanAbio @SuiNetwork @blast__jose
+After the NSA, ONCD and CISA issued their December 2, 2026 advisory, Bitcoin holders moved more than $30 billion worth of $BTC from addresses with publicly visible keys in the following week. The migration involved more than 610,000 transfers, but no top blockchain is yet “Live” with a complete quantum-resistant solution.
+
+Coinbase says 92% of the Bitcoin held on its platform is now resistant to quantum and other known cryptographic attacks, with a January deadline approaching for its broader wallet transition.
+
+Ethereum developers agreed on December 17 to include account-migration proposals EIP-7851 and EIP-8151 in the Hegotá upgrade. The target is December 29 to finalize specifications. Grayscale says the proposals revoke old keys without revoking access to funds.
+
+Aptos tokenholders also took a major step: they unanimously approved AIP-137, enabling optional post-quantum signatures for mainnet accounts with 7,856-byte keys.
+
+Bitcoin, Ethereum, Aptos and Coinbase are now addressing the same risk from different directions: moving exposed funds, changing wallet cryptography or preparing protocol-level protections before a quantum computer can exploit today’s key security.
+
+The immediate market context is risk-off — Bitcoin fell below $47,000 as liquidations reached $121.46 million. But the structural story is bigger than price: crypto is starting to treat post-quantum security as an operational requirement, not a distant theoretical problem.
+
+NFA. Verify developments independently.
+>>>
+--- END ITEM ---
+--- ITEM Q20261221-009 ---
+chains: BNB
+category: TESTNET
+source_type: x
+source_kind: official
+handle: @BNBCHAIN
+author: BNB Chain
+posted_et: 2026-12-21 02:09 ET
+url: https://x.com/BNBCHAIN/status/2134909204146352510
+likes: 120
+reposts: 15
+replies: 37
+quotes: 7
+views: 27208
+in_reply_to_or_quoting: https://x.com/BNBChainDevs/status/2134908888394674244
+linked_urls: https://www.bnbchain.org/en/blog/introducing-hooke-hardfork-testnet-changes-post-quantum-security
+late_catch: no
+summary: BNB Chain confirms Hooke Hardfork is live on BSC Testnet, bringing post-quantum signature verification. Developers can use native ML-DSA-65 and SLH-DSA-SHA2-128s verifiers for smart accounts.
+text: <<<
+Hooke Hardfork is now live, bringing post-quantum signature verification to BSC Testnet 👇
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- Solana February 2027 PQ mainnet target | Q20261220-001 | Asset security and consensus safety (SIMD-0772) targeted for Feb 2027 with ML-DSA-44; Quantumglow by end of 2027.
-- BNB Chain Hooke hardfork PQ signatures | Q20261220-002 | Testnet activation Dec 21 06:30 UTC for opt-in ML-DSA-65 and SLH-DSA smart accounts; existing wallets unaffected.
-- Bitcoin cryptographic agility and Waystone proposal | Q20261220-003 | Ongoing discussion on optional migration paths from secp256k1 without deprecation; post-holidays push for proposal expected.
-- Arbitrum 2027 PQAI roadmap and Ethereum Hegota alignment | Q20261220-004 | User registration of PQ keys planned; Security Council upgrade underway; follows Ethereum Frame Transactions in Hegota Q1 2027.
-- Sui post-quantum key rotation | Q20261220-005 | Interview covers existing implementations and address-preserving key changes.
+- BNB Chain Hooke and four-phase PQ roadmap | Q20261221-001, Q20261221-009 | Testnet live with ML-DSA-65/SLH-DSA; mainnet targeted mid-to-late January 2027 per secondary reports; existing accounts unchanged.
+- Solana February 2027 PQ mainnet | Q20261221-002 | Asset security and consensus safety (including SIMD-0772 style finality) targeted Feb 2027; independent SIMD-0782 Q-Day Ed25519 cutover draft also circulated.
+- Hyperliquid SLH-DSA HyperCore testnet | Q20261221-003 | Hybrid signatures live on testnet; HyperEVM/mainnet dates unset; broader proposal expected Q1 2027.
+- Sei quantum-resistant signatures vote | Q20261221-004 | SIP-5 passed; no activation height or date set.
+- Sui Slush quantum-resistant accounts | Q20261221-005 | Developer alpha open; full release expected early 2027; optional ML-DSA-65 previously noted on mainnet.
+- Ethereum Hegotá account migration EIPs | Q20261221-008 | EIP-7851 and EIP-8151 included; specs target finalization Dec 29.
+- Bitcoin voluntary vs mandatory PQ migration debate | Q20261221-007 | Saylor opposes forced fork; Waystone/Hashcover drafts remain under discussion.
 
 === CRAWL NOTES ===
-- Ran required X keyword searches for post-quantum terms, PQC, ML-DSA/Dilithium/Kyber/SPHINCS, Q-Day/CRQC, chain-specific quantum queries, BIP-360, Hegota/leanSig, and account checks for Ethereum, Bitcoin, Solana, BNB, Sui, Arbitrum, and others in the window.
-- Web sources confirmed Solana acceleration details on solana.com and Arbitrum roadmap on blog.arbitrum.io and forum.
-- No new items found in window for TRX, ZEC, HYPE, XMR, NEAR, BASE, OP, or quantum hardware with direct crypto relevance beyond general coverage.
-- High volume of InterLink and other promotional posts filtered; focused on official and high-engagement factual items.
-- Engagement metrics at crawl time where visible; some views unknown for very recent posts.
+- Ran all required keyword searches (post-quantum, quantum-resistant/safe, PQC + crypto, ML-DSA/Dilithium/Kyber/SPHINCS, hash-based/XMSS/SHRINCS, Q-Day/CRQC, chain-specific quantum, BIP-360, Hegota/leanSig, NU8, etc.) sorted Latest within the window, plus Top skim.
+- Checked listed accounts: Solana, BNB Chain, Slush/Sui ecosystem, Hyperliquid references, Ethereum-related commentary, Bitcoin commentary. No new posts from @ethereumfndn, @VitalikButerin, @HyperliquidX, @zcash, @monero, @NEARProtocol in window on these topics.
+- Web confirmation for Hyperliquid testnet docs and Solana SIMD-0782 draft.
+- High volume of promotional or low-engagement posts filtered; focused on official statements, testnet activations, governance outcomes, and high-visibility commentary with concrete claims.
+- Some engagement figures are crawl-time snapshots; very recent posts may show low or partial views.
+- No new items for TRX, ZEC, XMR, NEAR, ARB, BASE, OP, or quantum hardware with direct crypto-relevant qubit/error-correction updates in the window.
 END_OF_CRAWL
