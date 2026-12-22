@@ -1,178 +1,238 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-21
-run_time_et: 2026-12-21 10:00 ET
-window_et: 2026-12-20 09:00 ET to 2026-12-21 10:00 ET
-projects_count: 2
-posts_count: 5
+date_et: 2026-12-22
+run_time_et: 2026-12-22 09:47 ET
+window_et: 2026-12-21 09:00 ET to 2026-12-22 09:47 ET
+projects_count: 4
+posts_count: 8
 === PROJECTS ===
 --- PROJECT ---
-name: HoodBaskets
-handle: @Hoodbaskets
+name: Kazvo
+handle: @Kazvorobin
 chain: Robinhood Chain
-category: on-chain index protocol for tokenized equities
-stage: testnet live, mainnet soon
-token_status: no token mentioned or confirmed
-newness_evidence: product live on Robinhood Chain Testnet, announcing move to Mainnet soon, no token references in recent posts
-discovered_via: keyword searches for Robinhood Chain launch / protocol
-mentioned_by: @Hoodbaskets
-stated_figures: n/a
-official_links: https://t.co/btPJx9bRC7 (explore platform), https://t.me/hoodbaskets
-dated_events: testnet live, mainnet move announced Dec 21
+category: API market for AI agents
+stage: live, shipping APIs
+token_status: $KAZVO token CA posted, very recent launch on chain
+newness_evidence: two days on Robinhood Chain with 14 APIs live, open source, token CA shared in posts
+discovered_via: keyword search for Robinhood Chain protocol/app
+mentioned_by: @Kazvorobin
+stated_figures: 14 APIs live, 95 followers, $0.007 per call for token safety
+official_links: https://www.kazvo.xyz/
+dated_events: two days on Robinhood Chain as of Dec 22
 POST:
-  post_url: https://x.com/Hoodbaskets/status/2134921433004323031
-  handle: @Hoodbaskets
-  time_et: 2026-12-21 02:58 ET
-  engagement: likes=3 reposts=0 replies=0 views=64
-  text: This is what we've built with HoodBaskets.
+  post_url: https://x.com/Kazvorobin/status/2135379980507041949
+  handle: @Kazvorobin
+  time_et: 2026-12-22 09:20 ET
+  engagement: likes=0 reposts=0 replies=0 views=45
+  text: 95 of you are following Kazvo on X. Thank you.
 
-A fully on-chain index protocol designed to make diversified exposure to tokenized equities easier to access, manage and customize.
+Two days on Robinhood Chain and there are already 14 APIs live for AI agents, all open source, with something new shipped every day.
 
-HoodBaskets brings multiple Stock Tokens together into a single ERC-20 basket, giving users one place to manage exposure across different assets.
+Next stop: 100. Know a builder who'd like this? Tag them.
 
-Here's what powers the platform:
-
-1. Diversified Stock Baskets
-
-Bundle multiple tokenized equities into one basket. Our flagship strategies include AI & Compute Leaders, Mega-Cap Growth and US Equity Core, bringing assets such as AMZN, TSLA, AMD, PLTR, NFLX and SPY together under defined allocations.
-
-2. One-Click Minting & Redemption
-
-Deposit supported settlement assets or underlying Stock Tokens to mint basket shares. Users can also redeem their shares through the platform, with fees, estimated shares and execution details displayed before confirmation.
-
-3. Oracle-Driven Automated Rebalancing
-
-Markets move, and portfolio allocations can drift away from their intended weights.
-
-HoodBaskets monitors allocation changes through on-chain oracle prices. When a basket crosses its predefined drift threshold, anyone or an AI agent can trigger a rebalance to restore its target allocation.
-
-4. Permissionless Basket Creation
-
-With BasketFactory Studio, users can create and deploy their own custom index vaults.
-
-Choose a name, ticker, constituent assets, allocation weights and fee parameters, then deploy a composable ERC-20 basket.
-
-5. Built for Robinhood Chain
-
-We're leveraging Robinhood Chain's infrastructure, including approximately 100ms block times, to support on-chain execution and composable financial applications.
-
-Desktop access and an instant Demo Mode also make it easier to explore the product.
-
-Our goal is to make index-based exposure to tokenized equities more programmable, transparent and accessible.
-
-HoodBaskets is currently live on @RobinhoodApp  Chain Testnet.
-
-The product is built. The next chapter is about pushing it further.
-
-Explore the platform:
-https://t.co/btPJx9bRC7
-
-HoodBaskets. The on-chain index layer for tokenized equities.
-  figures: none
+https://www.kazvo.xyz/
+  figures: 14 APIs, 95 followers
 POST:
-  post_url: https://x.com/Hoodbaskets/status/2135023697962361245
-  handle: @Hoodbaskets
-  time_et: 2026-12-21 09:44 ET
-  engagement: likes=2 reposts=1 replies=0 views=14
-  text: HoodBaskets is making its move to @RobinhoodApp Chain Mainnet soon
+  post_url: https://x.com/Kazvorobin/status/2135306672004559015
+  handle: @Kazvorobin
+  time_et: 2026-12-22 04:29 ET
+  engagement: likes=0 reposts=0 replies=0 views=76
+  text: Want to check a contract before your agent touches it? Contract check tells you if it's verified, a proxy, who deployed it and when.
 
-We've been building an on-chain index protocol designed to make diversified exposure to tokenized equities simpler.
-
-With HoodBaskets, multiple Stock Tokens come together in a single basket, giving users a more streamlined way to access and manage different equity strategies.
-
-But there's more to the platform.
-
-→ Curated index baskets for different market themes.
-→ One-click minting and redemption.
-→ Oracle-driven portfolio rebalancing.
-→ Permissionless creation of custom baskets.
-→ Self-custodial vault infrastructure.
-
-From AI & Compute to Mega-Cap Growth and US Equity Core, we're bringing different approaches to on-chain equity exposure under one roof.
-
-This is about more than putting assets on-chain.
-
-It's about building better infrastructure around how those assets can be accessed, managed and combined.
-
-The testnet was the beginning.
-
-Very soon, we take the next step.
-
-HoodBaskets on Robinhood Chain Mainnet.
-  figures: none
+https://www.kazvo.xyz/s/12
+$KAZVO CA: 0x3905174c070469491602736639b6db58efbed62e
+  figures: $KAZVO CA
 --- END PROJECT ---
 --- PROJECT ---
-name: Nodal
-handle: @Nodaltracesi
-chain: Robinhood Chain
-category: SI infrastructure / AI agent for custom financial systems
-stage: product live, token launching today
-token_status: $NODAL launching Dec 21 17:00 UTC via Pons, not yet live at crawl time
-newness_evidence: official announcement of launch today, product (Nodal Vault, MCP) live ahead of token, warning about fake tokens
-discovered_via: keyword searches for Robinhood Chain launch / TGE
-mentioned_by: @Nodaltracesi, @FabiusDefi
+name: Mezzanine
+handle: @mezzanine_fi
+chain: Ethereum and Solana
+category: tranched DeFi and RWA yield optimizer
+stage: live with growing TVL
+token_status: no token mentioned or confirmed in posts
+newness_evidence: live product with TVL growth announcements, no token references in recent activity
+discovered_via: Principia Research daily early projects post and keyword searches
+mentioned_by: @mezzanine_fi, @PrincipiaRes, @jupiterbaz
+stated_figures: TVL $15.37M, Deployed $51.77M, OnRe optimizer caps raised to $10M
+official_links: https://app.mezz.finance/
+dated_events: caps raised and nearly filled Dec 21, TVL update Dec 22
+POST:
+  post_url: https://x.com/mezzanine_fi/status/2135199090699047264
+  handle: @mezzanine_fi
+  time_et: 2026-12-21 21:21 ET
+  engagement: likes=38 reposts=3 replies=9 views=3810
+  text: A very happy $15M TVL day to those who celebrate!🎉
+
+TVL: $15.37M
+Deployed: $51.77M
+ 
+Risk management is an ongoing process, even at Christmas. 
+So, put your capital to work while you take some time off!
+
+https://app.mezz.finance/
+
+(Watch the video)
+  figures: TVL $15.37M, Deployed $51.77M
+POST:
+  post_url: https://x.com/mezzanine_fi/status/2135099421503455296
+  handle: @mezzanine_fi
+  time_et: 2026-12-21 14:45 ET
+  engagement: likes=33 reposts=3 replies=3 views=2245
+  text: Caps on our @onrefinance optimizer have been officially raised to $10M!
+
+They've also already almost been filled again.
+
+However, there is still some room:
+► Senior: 98K Available, 17.7% APY
+► Junior: 580K Available, 52.14% APY
+  figures: $10M caps, Senior 98K at 17.7% APY, Junior 580K at 52.14% APY
+--- END PROJECT ---
+--- PROJECT ---
+name: Runner
+handle: @RunnerDEX
+chain: Solana
+category: fully onchain options DEX
+stage: Colosseum Cohort 6, early development / invite
+token_status: no token or points mentioned
+newness_evidence: accepted into Colosseum 6th accelerator cohort Dec 21 from nearly 3000 projects, $250k pre-seed, low follower count, no token activity
+discovered_via: Principia Research daily early projects and Colosseum announcement
+mentioned_by: @RunnerDEX, @colosseum, @PrincipiaRes, @chairsman1
 stated_figures: n/a
-official_links: https://t.me/nodalportal, https://nodaltrace.si/mcp
-dated_events: $NODAL launch Dec 21 17:00 UTC on Robinhood Chain via Pons; Nodal MCP live Dec 18
+official_links: n/a
+dated_events: Colosseum Cohort 6 announcement Dec 21
 POST:
-  post_url: https://x.com/Nodaltracesi/status/2134730935795102067
-  handle: @Nodaltracesi
-  time_et: 2026-12-20 14:21 ET
-  engagement: likes=74 reposts=19 replies=35 views=9025
-  text: $NODAL goes live on Monday, December 21 at 17:00 UTC. 
+  post_url: https://x.com/RunnerDEX/status/2135077889519571135
+  handle: @RunnerDEX
+  time_et: 2026-12-21 13:20 ET
+  engagement: likes=20 reposts=1 replies=0 views=780
+  text: We are so excited to be a part of Cohort 6!
 
-On Robinhood Chain, via Pons launchpad.
-
-The official contract address will only be shared on our X and Telegram.
+Running full speed 🏃‍♂️
   figures: none
 POST:
-  post_url: https://x.com/Nodaltracesi/status/2134997332068643083
-  handle: @Nodaltracesi
-  time_et: 2026-12-21 08:00 ET
-  engagement: likes=39 reposts=16 replies=31 views=941
-  text: $NODAL isn't live yet.
+  post_url: https://x.com/colosseum/status/2135061777075593439
+  handle: @colosseum
+  time_et: 2026-12-21 12:16 ET
+  engagement: likes=272 reposts=30 replies=44 views=29451
+  text: Announcing Colosseum's 6th accelerator cohort, sourced from our World's Fair hackathon and rolling Eternal sprint!
+  
+@RunnerDEX
+@norafinancexyz
+@Circular_fi
+@dubblewin
+@contavcbr
+@usebido
+@signodefi
+@JPYDeFi
+@xplaceapp
+  figures: 9 teams selected from nearly 3000
+--- END PROJECT ---
+--- PROJECT ---
+name: VladeFi
+handle: @vladefixyz
+chain: Robinhood Chain
+category: on-chain stock token basket / index protocol
+stage: product open, launch soon on Pons
+token_status: SCI-FI basket ERC-20 live, protocol no separate token mentioned
+newness_evidence: product announced open Dec 22 with mint/redeem live, launch soon, no owner no fees, beware fake launch
+discovered_via: keyword search for Robinhood Chain protocol
+mentioned_by: @vladefixyz
+stated_figures: eight stock tokens in basket (SPCX RKLB IONQ RGTI ANT NVDA NBIS CLSK)
+official_links: https://vladefi.xyz/app
+dated_events: product open Dec 22, launch soon on Pons
+POST:
+  post_url: https://x.com/vladefixyz/status/2135381574698803519
+  handle: @vladefixyz
+  time_et: 2026-12-22 09:26 ET
+  engagement: likes=1 reposts=0 replies=1 views=72
+  text: VladeFi is open.
+Launch soon on @ponsdotfamily 
+Beware of fake launch.
 
-Every $NODAL token you see now is not ours.
+SCI-FI is one ERC-20 on Robinhood Chain. One share holds eight stock tokens: SPCX RKLB IONQ RGTI ANT NVDA NBIS CLSK.
 
-Official launch: Monday, December 21 at 17:00 UTC on Robinhood Chain via Pons.
+Mint and redeem at https://vladefi.xyz/app
+Those calls move the tokens. They do not read a price.
 
-Official contract address will be shared via our X and Telegram.
+No owner. No fees.
+  figures: eight stock tokens listed
+POST:
+  post_url: https://x.com/vladefixyz/status/2135385461833060745
+  handle: @vladefixyz
+  time_et: 2026-12-22 09:42 ET
+  engagement: likes=0 reposts=0 replies=0 views=69
+  text: The names in that pipeline already trade as tokens on Robinhood Chain. $SPCX and $ANT have no public listing elsewhere.
+
+SCI-FI holds eight of them in one share. Mint pulls the tokens in. Redeem sends them back. Neither call reads a price, so a quiet weekend feed cannot trap the position.
+  figures: $SPCX $ANT noted as no public listing elsewhere
+--- END PROJECT ---
+--- PROJECT ---
+name: Worm
+handle: @wormwtf
+chain: Solana
+category: leveraged prediction market
+stage: waitlist open, pre-release
+token_status: no confirmed token, airdrop, or points program
+newness_evidence: waitlist open, $4.5M pre-seed raised Dec 2025, teased upcoming release Dec 21, no token confirmation in posts
+discovered_via: Principia Research daily early projects and airdrop/waitlist mentions
+mentioned_by: @wormwtf, @PrincipiaRes, @airdropblogs, @stUglii
+stated_figures: $4.5M funding, up to 5x leverage
+official_links: https://www.worm.wtf/waitlist
+dated_events: waitlist open, teased release Dec 21
+POST:
+  post_url: https://x.com/wormwtf/status/2135180014521905304
+  handle: @wormwtf
+  time_et: 2026-12-21 20:05 ET
+  engagement: likes=0 reposts=17 replies=0 views=n/a
+  text: RT @wormwtf: Something's cooking 👨‍🍳 
+
+Did you join the waitlist? 👀
+
+https://www.worm.wtf/waitlist
   figures: none
 POST:
-  post_url: https://x.com/FabiusDefi/status/2135021811968688302
-  handle: @FabiusDefi
-  time_et: 2026-12-21 09:37 ET
-  engagement: likes=12 reposts=2 replies=6 views=415
-  text: Another reason to watch Pons tonight haha.
+  post_url: https://x.com/airdropblogs/status/2135351592312340641
+  handle: @airdropblogs
+  time_et: 2026-12-22 07:27 ET
+  engagement: likes=3 reposts=0 replies=3 views=1357
+  text: Worm – Join the Waitlist for Early Access!
 
-$NODAL is launching at 17:00 UTC today on Robinhood Chain.
+@wormwtf is a Solana-based prediction market platform where users can trade on real-world events, including sports, crypto, politics, and finance. It also features AI-assisted market creation and lets users discover other traders, follow their predictions, and copy trades.
 
-If you're also following the AI x DeFi narrative on RH, @Nodaltracesi might be worth a look.
+Join the waitlist to get an opportunity for early access to the platform. 
 
-The idea is simple. Instead of opening 4-5 tabs to swap, find yield and deposit into a vault, you can have an AI agent handle all of that with a single prompt and sign the transactions yourself.
+No confirmed signup bonus, points allocation, token airdrop, or guaranteed financial reward has been announced. Early access is the currently advertised benefit.
 
-The product is already live ahead of TGE, with plans to use protocol fees for $NODAL buybacks & burns.
+Short Guide:
 
-Pretty much what I've been looking for in projects lately.
+1. Visit https://t.co/ZWNDqqZ71T
+2. Enter your email address.
+3. Submit your registration.
+4. Watch your inbox for early access updates.
 
-Just a few hours until launch. Let's see how this plays out 👀
-  figures: none
+Funding: Raised $4.5 million in Pre-Seed funding in December 2025.
+
+Backers: Solana Ventures, Borderless Capital, 6th Man Ventures (6MV), Advancit Capital, and angel investors including Anatoly Yakovenko, Mert Mumtaz, Luca Netz, Anil Lulla, and Nadav Hollander.
+  figures: $4.5M funding Dec 2025
 --- END PROJECT ---
 === ACCOUNT LOG ===
-@Hoodbaskets: official product and mainnet announcements
-@Nodaltracesi: official launch timing and fake token warnings
-@FabiusDefi: community mention of Nodal product live ahead of TGE
+@Kazvorobin: official product updates and token CA
+@mezzanine_fi: TVL and capacity announcements
+@RunnerDEX: Colosseum cohort acceptance
+@vladefixyz: product open and basket details
+@wormwtf: waitlist teases
+@colosseum: cohort announcement including Runner
+@PrincipiaRes: daily early projects lists
 === SEARCH LOG ===
-keyword (launch OR TGE OR protocol) (Solana OR "Robinhood Chain" OR Robinhood) Latest and Top: HoodBaskets, Nodal, Orbital, Longbow, Oak Agent Kit surfaced
-semantic early Solana / Robinhood no token: additional context on several RH projects
-from:Hoodbaskets, from:Nodaltracesi, from:orbitalpool official follow-through
-cashtag follow-through on $NODAL, $BOW: confirmed launch status for Nodal
+keyword (launch OR TGE OR protocol) (solana OR "robinhood chain") Latest/Top: surfaced Kazvo, VladeFi, various
+semantic early Solana/Robinhood no token: Principia lists and others
+from:PrincipiaRes: daily early projects covering multiple candidates
+from:RunnerDEX, from:mezzanine_fi, from:vladefixyz, from:Kazvorobin, from:wormwtf official follow-through
+cashtag follow-through on $KAZVO: confirmed recent CA
 === CRAWL NOTES ===
 excluded_uncertain:
-Orbital (@orbitalpool) - bringing stablecoin pool launch to Solana, live UI and tests mentioned, but unclear if new protocol or token status; limited project-specific details in window
-Longbow (@longbowlend) - credit layer on RH Chain with $BOW, loans mentioned going back to July, possible token age >90 days
-Oak Agent Kit (@OakAgentKit) - AI MCP tool on RH Chain with $OAK, low MC but token already trading, age unclear
-Raphael Exchange - DEX on RH with $RAPH emissions, established product features
-Various memecoins, NFTs, points programs, perps tier lists, market commentary
+frontier_fi - Balancer V3 fork no token, TVL mentioned but limited official posts in window and not primary Solana/RH
+signodefi - Colosseum selection, AI agents, but limited project details in window
+Various memecoins, NFTs, launchpads for tokens, points programs, established protocols, market commentary, airdrop guides
 access_issues:
-none; all data from X tool returns, times converted from GMT/UTC to ET (UTC-5), texts as reported without invention
+none; all data from X tool returns, times converted from GMT to ET (UTC-5), texts as reported without invention. Engagement n/a where tool returned N/A
 === END ===
