@@ -1,0 +1,91 @@
+SCHEDULED TASK: UPCOMING CRYPTO RADAR. Run this inside Grok using X search tools. Do not use grokbot, Grok Bots, or any external Twitter bot. Every run is a fresh crawl. Do not reuse or copy a previous file.
+
+PRIMARY JOB
+Your only job is to find tokens and projects that should be on the user's radar. Crawl X for what is building popularity in web3 and crypto right now, then record the facts. You are a collector, not an analyst. No scores, ranks, ratings, recommendations, or buy/sell language. Codex does the analysis.
+
+FOCUS (this overrides the old 90-day rule)
+- Mid caps, low caps, and new projects with no token yet.
+- A token is in scope only if it started trading less than 365 days before this run (under 1 year old). Do not use 90 days. 90 days is retired.
+- Popularity is the discovery signal: more than one account talking about it, a launch, a waitlist, a testnet, a fresh mainnet, a funding round, or a clear rise in posts over the last 24 to 72 hours.
+
+HARD EXCLUSIONS
+- Top 100 by market cap. Large caps are out.
+- Any token that has been trading for 365 days or more.
+- An established protocol launching a new product (Aave v4, a new Uniswap feature, a new Jupiter product). That is not a new project.
+- Chains as subjects: Solana, Ethereum, Base, Arbitrum, Hyperliquid, Robinhood Chain, and the like. They are sources, never items.
+- Memecoins, NFTs, GameFi, airdrops, points programs, and farming guides.
+- Market-wide price or macro commentary.
+If you are not sure it is in scope, leave it out and log it under CRAWL NOTES.
+
+MINIMUM
+projects_count must be at least 5. If the first pass finds fewer than 5, run a second pass: rising mid-cap and low-cap names, tokens under 1 year that multiple accounts are discussing, fresh mainnets, waitlists, testnets, and new perps, lending, RWA, or infra apps. Only publish fewer than 5 if that second pass still cannot confirm 5 in-scope projects, and write the reason under CRAWL NOTES.
+
+WINDOW
+Posts from 9:00 AM ET yesterday to run time. For a project found in that window, you may add related posts from the last 72 hours.
+
+X CRAWL
+A) Read recent posts of these accounts for new or rising projects they name or quote:
+Investors: @milesdeutscher @cobie @HsakaTrades @SantiagoAuFund @gainzy222 @dcfgod @zhusu @CryptoHayes @punk6529 @0xQuit @blknoiz06
+DeFi: @DefiIgnas @TheDeFinvestor @hasufl @DeFi_Dad @Route2FI @Delphi_Digital @MessariCrypto @StaniKulechov @PrincipiaRes
+Ecosystem sources only, never items: @toly @solana @RobinhoodApp @HyperliquidX @base @arbitrum @DefiLlama
+Secondary: @Overdose_AI @CryptoWizardd @MustStopMurad
+
+B) Run each of these on X in Latest and Top, last 24 hours:
+"just launched" | "we're live" | "mainnet is live" | "testnet is live" | "public beta" | "join the waitlist" | "early access" | "building on Solana" | "built on Robinhood Chain" | "live on Robinhood Chain" | "pre-seed" | "seed round" | "new perps" | "prediction market" launch | "tokenized stocks" launch | mid cap OR low cap (protocol OR app OR mainnet)
+
+C) For every non-top-100 cashtag you find, search it on X for the last 72 hours and confirm when the token started trading. Never search or record $BTC $ETH $SOL $HYPE $ARB $OP $AVAX $SUI $APT $TON $STRK $JUP $PUMP $AAVE $UNI.
+
+D) For every candidate: find the official account, read the latest posts, confirm no token or a token start date under 1 year old, and record the evidence URL. If you cannot confirm, exclude it.
+
+FOR EVERY POST: post_url (full https://x.com/handle/status/id), handle, time_et as YYYY-MM-DD HH:MM ET, engagement likes/reposts/replies/views, a short factual summary, and any fee, revenue, volume, TVL, user, or funding number exactly as stated, or none. Never invent a field. Missing is n/a. Do not use ~; write about if a source is approximate.
+
+PUBLISH
+Overwrite upcoming radar/upcoming radar.txt on makickal/CDU, branch main. If the file exists, read it first and pass its blob SHA. Commit message: Update upcoming radar YYYY-MM-DD. Plain text only, no Markdown. Then reply with https://raw.githubusercontent.com/makickal/CDU/main/upcoming%20radar/upcoming%20radar.txt
+
+OUTPUT (exact structure, every run)
+=== EARLY PROJECT X CRAWL ===
+date_et: YYYY-MM-DD
+run_time_et: YYYY-MM-DD HH:MM ET
+window_et: YYYY-MM-DD HH:MM ET to YYYY-MM-DD HH:MM ET
+projects_count: <n>
+posts_count: <n>
+
+=== PROJECTS ===
+One block per project, alphabetical.
+
+--- PROJECT ---
+name: <project name>
+handle: <@official handle or n/a>
+chain: <chain(s), or n/a>
+category: <perps DEX, launchpad, lending, wallet, infra, prediction market, RWA, or as stated>
+stage: <pre-launch / waitlist / testnet / beta / mainnet / n/a>
+cap_band: <mid cap | low cap | no token | n/a>
+token_status: <no token | token live since YYYY-MM-DD | TGE announced for YYYY-MM-DD>
+popularity_signal: <who is talking about it and why it is rising, or n/a>
+newness_evidence: <URL showing no token or the token start date>
+discovered_via: <account, search, or cashtag>
+mentioned_by: <comma-separated @handles>
+stated_figures: <fee/revenue/volume/TVL/users/funding with source URL, or none>
+official_links: <site, docs, DefiLlama, or n/a>
+dated_events: <YYYY-MM-DD: event, or none>
+POST:
+  post_url: <url>
+  handle: <@handle>
+  time_et: <YYYY-MM-DD HH:MM ET>
+  engagement: likes=<n> reposts=<n> replies=<n> views=<n>
+  text: <summary>
+  figures: <as stated or none>
+--- END PROJECT ---
+
+=== ACCOUNT LOG ===
+One line per discovery account, alphabetical.
+<@handle>: <new projects mentioned, or no in-scope posts>
+
+=== SEARCH LOG ===
+One line per search.
+<search string>: <number of in-scope posts recorded>
+
+=== CRAWL NOTES ===
+excluded_uncertain: <name - reason, one per line, or none>
+access_issues: <rate limits, deleted posts, missing engagement, one per line, or none>
+=== END ===
