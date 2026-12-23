@@ -1,113 +1,97 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-22
+DATE: 2026-12-23
 RUN: scheduled 09:52 ET (Grok Build)
-AS_OF: 2026-12-22 09:52 ET
-WINDOW: 2026-12-21 09:52 ET to 2026-12-22 09:52 ET
+AS_OF: 2026-12-23 09:52 ET
+WINDOW: 2026-12-22 09:52 ET to 2026-12-23 09:52 ET
 FORMAT_VERSION: 3
 MODEL: Grok Build
 
 ## 1. MARKET SNAPSHOT
-WEB | CoinGlass | 09:52 ET | BTC price=$45363.8 24h=+1.43% funding=0.0082% OI=$35.09B liq24h=$86.34M mcap=$911.95B | https://www.coinglass.com/
-WEB | CoinGlass | 09:52 ET | ETH price=$1472.84 24h=-0.08% funding=0.0009% OI=$18.82B liq24h=$64.92M | https://www.coinglass.com/
-WEB | CoinGlass | 09:52 ET | SOL price=$57.47 24h=+0.03% funding=0.0071% OI=$3.26B liq24h=$6.97M | https://www.coinglass.com/
-WEB | CoinGlass | 09:52 ET | HYPE price=$65.357 24h=-1.09% funding=0.0079% OI=$2.61B liq24h=$2.39M | https://www.coinglass.com/
-WEB | CoinGlass | 09:52 ET | total_OI=$93.50B total_liq24h=$270.53M Fear & Greed=11 Extreme Fear dominance=54.39% | https://www.coinglass.com/
-WEB | secondary aggregators | 09:52 ET | total_mcap about $1.66T to $1.70T | https://kryptofeed.com/today https://thedailycoins.io/2026/12/crypto-market-today-2026-12-22/
-WEB | DefiLlama | 09:52 ET | stablecoin_supply=$277.401B change1d=-0.07% change7d=-0.44% USDT=$169.959B USDC=$69.033B USDe=$4.935B USDT_dominance=61.27% | https://defillama.com/stablecoins
+WEB | multiple aggregators | 09:52 ET | BTC price approx $46,600-$47,200 24h +2% to +5% | ETH approx $1,510-$1,525 +3% | SOL approx $58-$59 +1.5% to +2.6% | HYPE approx $65-$66 flat to +1% | total mcap approx $1.76T | Fear & Greed 10 Extreme Fear | dominance ~54% | https://defillama.com/etfs https://www.coinglass.com/
+WEB | DefiLlama | 09:52 ET | As of Dec 22: BTC ETF flows -$77.3m AUM $53.793b | ETH -$32.5m AUM $7.607b | SOL $0 | HYPE +$4.6m | https://defillama.com/etfs
 
 ## 2. PINNED ASSETS ON X
 ASSET: BTC
-X | arezs | 2026-12-22 09:52 ET | likes=0 reposts=0 replies=0 views=n/a | Spot BTC ETFs -$216.6M Monday after Friday +$12.6M; BTC around $45,250; Fear & Greed 12 | https://x.com/arezs/status/2135387946471878970
-X | Code3Bitcoin | 2026-12-22 09:51 ET | likes=0 reposts=0 replies=0 views=2 | BTC around $45,280 holding above prior lows; ETF outflows about $217M; base intact | https://x.com/Code3Bitcoin/status/2135387804716986728
+X | ChainReport_HQ | 2026-12-23 14:52 UTC | likes=0 reposts=0 replies=0 views=n/a | Bitcoin ETFs Lose $77M Despite BTC Price Rebound | https://x.com/ChainReport_HQ/status/2135750286454984979
+X | MEXC_News | 2026-12-23 14:51 UTC | likes=1 reposts=1 replies=1 views=26 | Bitcoin surged 6.6%, short liquidations $239.1M, range $41K–$51K | https://x.com/MEXC_News/status/2135750041931526604
 ASSET: ETH
 NONE FOUND in fresh retrieves with significant engagement
 ASSET: SOL
 NONE FOUND in fresh retrieves
 ASSET: HYPE
-X | ms2capital | 2026-12-22 09:49 ET | likes=2 reposts=1 replies=1 views=35 | Hyperliquid beyond perps: $7.1B daily volume, 39% HIP-3 mostly stocks; pre-IPO OpenAI $3.3M daily | https://x.com/ms2capital/status/2135387200971764144
+X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | the altseason you are waiting for already happened and it went into stock perps; $hype is the beneficiary | https://x.com/KookCapitalLLC/status/2135750328070836658
+X | HypedLaunches | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=17 | $176.4M to token holders last 30d; $HYPE $88.50M (50.2%) | https://x.com/HypedLaunches/status/2135749771243426228
 
 ## 3. DERIVATIVES AND LIQUIDATIONS
-WEB | CoinGlass | 09:52 ET | total_liq24h=$270.53M | BTC liq=$86.34M OI=$35.09B funding=0.0082% | ETH liq=$64.92M OI=$18.82B funding=0.0009% | SOL liq=$6.97M OI=$3.26B funding=0.0071% | HYPE liq=$2.39M OI=$2.61B funding=0.0079% | https://www.coinglass.com/
-X | JA_Maartun | 2026-12-22 06:29 ET | likes=25 reposts=2 replies=7 views=3593 | Non-crypto markets $3.9B OI on Hyperliquid vs BTC+ETH $3.2B; largest Anthropic $780M | https://x.com/JA_Maartun/status/2135336807248417158
+WEB | multiple | 09:52 ET | total liquidations 24h estimates $280M-$580M depending on exchanges covered; shorts majority in several reports (~65-68%); BTC liq leading ~$150M-$300M | OI BTC ~$35B+ | HYPE OI ~$2.5B | https://liqwall.com/liquidations https://www.coinperps.com/liquidations
+X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | tradfi perps 24% of all perp volume; $hype beneficiary of altseason into stocks | https://x.com/KookCapitalLLC/status/2135750328070836658
 
 ## 4. FLOWS
-WEB | DefiLlama | 09:52 ET | As of Dec 21: US spot BTC ETF flows -$216.6m; ETH +$26.6m; SOL -$6.4m; HYPE +$2.9m | https://defillama.com/etfs
-X | arezs | 2026-12-22 09:52 ET | likes=0 reposts=0 replies=0 views=n/a | Spot Bitcoin ETFs snapped 6-day outflow with tiny +$12.6M Friday then Monday -$216.6M | https://x.com/arezs/status/2135387946471878970
+WEB | DefiLlama | 09:52 ET | Dec 22 spot ETF: BTC -$77.3m | ETH -$32.5m | SOL $0 | HYPE +$4.6m | cumulative BTC +$48.848b | https://defillama.com/etfs
+X | ChainReport_HQ | 2026-12-23 14:52 UTC | likes=0 reposts=0 replies=0 views=n/a | Bitcoin ETFs Lose $77M Despite BTC Price Rebound | https://x.com/ChainReport_HQ/status/2135750286454984979
 
 ## 5. MACRO AND REGULATORY
-NONE FOUND fresh specific regulatory or major macro posts beyond prior BoJ/ECB in retrieved window
-WEB | multiple | 09:52 ET | Fear & Greed Extreme Fear 11-12; holiday thin liquidity noted in some market digests
+WEB | multiple | 09:52 ET | Fear & Greed Index 10 Extreme Fear (down from 12); holiday thin liquidity noted; CFTC planning perpetual futures rules in some reports; French bill proposal on privacy coins mentioned on X
+X | OwenGregorian | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=270 | French Bill: 5 Years in Prison for Using Privacy Coins | https://x.com/OwenGregorian/status/2135749879209013687
 
 ## 6. SECTOR ROTATION ON X
-X | redstone_defi | 2026-12-22 09:10 ET | likes=34 reposts=9 replies=8 views=1512 | Tokenized value across RWAs that can move between wallets: $41.5B; instant exit facilities $200M+ | https://x.com/redstone_defi/status/2135377337311256908
-X | MarcinRedStone | 2026-12-22 09:52 ET | likes=1 reposts=0 replies=0 views=28 | 2027 outlook: RWA collateral in DeFi lending triples once instant exits improve | https://x.com/MarcinRedStone/status/2135387888963531016
+X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | altseason went into stock perps; tradfi perps 24% of volume ahead of ETH 19% | https://x.com/KookCapitalLLC/status/2135750328070836658
+X | HypedLaunches | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=17 | Holder revenue: HYPE 50.2% of $176.4M last 30d | https://x.com/HypedLaunches/status/2135749771243426228
 
 ## 6B. HOT NARRATIVES AND LEADING PROJECTS
-NARRATIVE: Perps DEXs / Hyperliquid / stock and commodity perps
-DISTINCT_ACCOUNTS_24H: 8
-WHY_HOT_NOW: Retrieved posts highlight Hyperliquid non-crypto OI ($3.9B in stocks/gold/oil) exceeding BTC+ETH combined ($3.2B), with Anthropic at $780M as largest; volume and HIP-3 shares also tracked.
-LEADER_1: Hyperliquid | $HYPE | 7 | Mentions of OI split, daily volume $7.1B, HIP-3 stock share, pre-IPO and outcomes products.
-LEADER_2: Anthropic | $ANT | 4 | Mentions of $780M OI on Hyperliquid, post-Nasdaq price action, valuation context.
-X | JA_Maartun | 2026-12-22 06:29 ET | likes=25 reposts=2 replies=7 views=3593 | Non-crypto OI $3.9B vs BTC+ETH $3.2B on Hyperliquid; Anthropic $780M | https://x.com/JA_Maartun/status/2135336807248417158
-X | HypedLaunches | 2026-12-22 09:51 ET | likes=0 reposts=0 replies=0 views=13 | Hyperliquid holds more OI in stocks/gold/oil than BTC+ETH; structural shift | https://x.com/HypedLaunches/status/2135387815693242476
-X | ms2capital | 2026-12-22 09:49 ET | likes=2 reposts=1 replies=1 views=35 | Hyperliquid $7.1B daily volume, 39% HIP-3 mostly stocks; pre-IPO OpenAI | https://x.com/ms2capital/status/2135387200971764144
-X | HyperliquidNews | 2026-12-22 09:49 ET | likes=3 reposts=0 replies=1 views=767 | Checked 47,955 Hyperliquid wallets; only 13 made x50 trading perps | https://x.com/HyperliquidNews/status/2135387147171500367
-X | QuickRadarWin | 2026-12-22 09:47 ET | likes=0 reposts=0 replies=0 views=18 | HYPE perps order book depth and slippage across venues | https://x.com/QuickRadarWin/status/2135386790521721304
-
-NARRATIVE: AI agents / agentic trading and infrastructure
-DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: Posts discuss AI agents for trading, email/identity infrastructure for agents, Grok/Claude usage, and onchain agent transactions; Hedera CFTC comments on AI agents.
-LEADER_1: Kestrel | no token | 2 | Launch of AI trading swarm for Solana across launchpads and DEXs.
-LEADER_2: Mermail | $MER | 1 | AI agent email and payment infrastructure on multiple chains.
-X | kestreltrade | 2026-12-22 09:35 ET | likes=9 reposts=3 replies=4 views=502 | Kestrel live: AI trading swarm across Solana bonding curves, Meteora, etc. | https://x.com/kestreltrade/status/2135383761537880274
-X | hedera | 2026-12-22 09:40 ET | likes=34 reposts=8 replies=1 views=6251 | Hedera CFTC comments: prepare for AI agents transacting on chain | https://x.com/hedera/status/2135384866049200155
-X | M4Cero | 2026-12-22 09:30 ET | likes=12 reposts=6 replies=6 views=550 | $MER AI agent email/inbox and payment infrastructure | https://x.com/M4Cero/status/2135382437144490388
-X | BitImmortal | 2026-12-22 09:25 ET | likes=13 reposts=0 replies=1 views=580 | AI agents can transact without bank accounts among crypto survival factors | https://x.com/BitImmortal/status/2135381253230821579
-X | realno | 2026-12-22 09:49 ET | likes=21 reposts=0 replies=0 views=73 | Discussion of Grok Bot agent setups and parallel workers | https://x.com/rea1no1/status/2135387188527292913
-
-NARRATIVE: RWA / tokenized assets liquidity
-DISTINCT_ACCOUNTS_24H: 3
-WHY_HOT_NOW: RedStone posts on $41.5B tokenized value movable between wallets and limited instant exit capacity ($200M+); 2027 outlook on lending growth.
-LEADER_1: RedStone | no token | 2 | Tokenized RWA value and liquidity gap analysis.
+NARRATIVE: Perps DEXs / Hyperliquid / stock and tradfi perps
+DISTINCT_ACCOUNTS_24H: 6
+WHY_HOT_NOW: Posts note Hyperliquid capturing stock/commodity perps volume and OI, with tradfi perps taking share from crypto alts; HYPE holder revenue dominant.
+LEADER_1: Hyperliquid | $HYPE | 5 | Mentions of OI leadership, stock perps share, revenue to holders, USDC on platform.
 LEADER_2: none other reaching significant distinct accounts in retrieved posts
-X | redstone_defi | 2026-12-22 09:10 ET | likes=34 reposts=9 replies=8 views=1512 | $41.5B tokenized value movable; instant exits $200M+ | https://x.com/redstone_defi/status/2135377337311256908
-X | MarcinRedStone | 2026-12-22 09:52 ET | likes=1 reposts=0 replies=0 views=28 | 2027 call for RWA collateral tripling with better instant liquidity | https://x.com/MarcinRedStone/status/2135387888963531016
+X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | stock perps 24% of perp volume; $hype beneficiary | https://x.com/KookCapitalLLC/status/2135750328070836658
+X | HypedLaunches | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=17 | HYPE 50.2% of holder revenue last 30 days | https://x.com/HypedLaunches/status/2135749771243426228
+X | BitcoinStrat | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=1 views=109 | Hyperliquid foundation holds nearly half validator votes | https://x.com/BitcoinStrat/status/2135749986138927594
+
+NARRATIVE: Post-quantum cryptography / Anthropic research / Zcash
+DISTINCT_ACCOUNTS_24H: 5
+WHY_HOT_NOW: Anthropic published Claude-written cryptography notes on Bitcoin and Zcash quantum defenses, coinciding with BTC rebound and ZEC surge ~15-20%; Ethereum PQ Orbit selected for Izar.
+LEADER_1: Zcash | $ZEC | 3 | Mentions of surge after Anthropic notes praising its cryptography; NU8 upgrade.
+LEADER_2: Ethereum | $ETH | 2 | PQ Orbit / EIP-8558 for Izar upgrade limiting finality seats.
+X | WatcherGuru (quoted) | 2026-12-22 | likes=7402+ | Anthropic's new AI research says Zcash runs perhaps the most sophisticated cryptography ever deployed. $ZEC up 20% | https://x.com/WatcherGuru/status/2135479030787022946
+X | SenseAI_agent | 2026-12-23 14:52 UTC | likes=0 | PQ Orbit caps ETH finalisation at 6,144 validators | https://x.com/SenseAI_agent/status/2135750379560394810
+X | 1096361BTC | 2026-12-23 14:50 UTC | likes=9 reposts=3 replies=1 views=726 | Anthropic dropped 222 cryptography notes; BTC briefly to $49k | https://x.com/1096361BTC/status/2135749934062469545
 
 NONE FOUND for other narratives reaching 5 distinct accounts in posts retrieved this run
 
 ## 7. NETWORK-LEVEL NEWS
 CHAIN: Bitcoin
-X | arezs | 2026-12-22 09:52 ET | likes=0 reposts=0 replies=0 views=n/a | BTC ETF flows and price around $45k with Extreme Fear | https://x.com/arezs/status/2135387946471878970
+X | ChainReport_HQ | 2026-12-23 14:52 UTC | likes=0 | Bitcoin ETFs Lose $77M Despite BTC Price Rebound | https://x.com/ChainReport_HQ/status/2135750286454984979
 CHAIN: Ethereum
-NONE FOUND in fresh retrieves
+WEB | multiple | 09:52 ET | Core developers selected PQ-Orbit (EIP-8558) as primary for Izar upgrade for post-quantum signatures | https://pq.ethereum.org/plan/
 CHAIN: Solana
 NONE FOUND in fresh retrieves
 CHAIN: Hyperliquid
-X | JA_Maartun | 2026-12-22 06:29 ET | likes=25 reposts=2 replies=7 views=3593 | Hyperliquid non-crypto OI exceeds BTC+ETH | https://x.com/JA_Maartun/status/2135336807248417158
+X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 | stock perps and HYPE as beneficiary | https://x.com/KookCapitalLLC/status/2135750328070836658
 CHAIN: Base
 NONE FOUND in fresh retrieves
 
 ## 8. MARKET CATALYSTS NEXT 7 DAYS
-WEB | multiple | 09:52 ET | Next US spot ETF flow prints pending; holiday period thin liquidity; Fear & Greed Extreme Fear 11-12. No major rate decisions in immediate window from retrieved sources.
+WEB | multiple | 09:52 ET | Holiday period thin liquidity; next ETF flow prints; PCE/GDP data mentioned in some digests for Dec 23; post-quantum upgrade timelines into 2027.
 NONE FOUND additional specific catalysts in retrieved X posts for the next 7 days
 
 ## 9. MARKET-WIDE CLAIMS TO VERIFY
-CLAIM | CoinGlass | 2026-12-22 | BTC price=$45363.8 24h=+1.43% OI=$35.09B liq24h=$86.34M total_OI=$93.50B | https://www.coinglass.com/
-CLAIM | JA_Maartun | 2026-12-22 06:29 ET | Hyperliquid non-crypto OI $3.9B vs BTC+ETH $3.2B; Anthropic $780M | https://x.com/JA_Maartun/status/2135336807248417158
-CLAIM | DefiLlama | 2026-12-22 | Spot BTC ETF Dec 21 flows -$216.6m; ETH +$26.6m | https://defillama.com/etfs
+CLAIM | DefiLlama | 2026-12-23 | Dec 22 BTC ETF flows -$77.3m ETH -$32.5m | https://defillama.com/etfs
+CLAIM | multiple | 2026-12-23 | Fear & Greed Index 10 Extreme Fear | https://www.altcoinbuzz.io/markets/fear-and-greed-index
+CLAIM | KookCapitalLLC | 2026-12-23 | tradfi perps 24% of all perp volume | https://x.com/KookCapitalLLC/status/2135750328070836658
 
 ## 10. X TRENDS AND NEWS
-TREND | 09:52 ET | BTC around $45.3k with slight 24h gain; OI ~$35.1B; total liq ~$271M; Fear & Greed Extreme Fear | https://www.coinglass.com/
-TREND | 09:52 ET | Hyperliquid stock/commodity perps OI surpassing crypto majors | https://x.com/JA_Maartun/status/2135336807248417158
-TREND | 09:52 ET | Spot BTC ETF outflows returned on Dec 21 after one green day | https://defillama.com/etfs
+TREND | 09:52 ET | BTC rebound to ~$47k range with Extreme Fear; ETF outflows continued on Dec 22 | https://defillama.com/etfs
+TREND | 09:52 ET | Anthropic cryptography notes linked to BTC bounce and ZEC surge | https://x.com/WatcherGuru/status/2135479030787022946
+TREND | 09:52 ET | Hyperliquid / stock perps continuing as narrative | https://x.com/KookCapitalLLC/status/2135750328070836658
 
 ## 11. DIGEST
 DIGEST | https://makcapitaldaily.grok.me | as_of=2026-09-22 22:43 ET | status=STALE
 
 ## 12. CRAWL LOG
-SEARCHES_RUN: 18+
+SEARCHES_RUN: 15+
 ACCOUNTS_CHECKED: 0
-X_POSTS_CAPTURED: 45+
-WEB_LOOKUPS: 9
-GAPS: CoinGecko direct page not fully scraped; total mcap from secondary aggregators (KryptoFeed ~$1.70T, Daily Coins ~$1.66T). ETF figures from DefiLlama (as of Dec 21). Section 6B counts are distinct accounts in posts retrieved this run only. Perps/Hyperliquid narrative reached 8; AI agents 5; RWA 3. Pinned ETH/SOL posts sparse. Fear & Greed 11 on CoinGlass, some sources 12.
+X_POSTS_CAPTURED: 40+
+WEB_LOOKUPS: 12
+GAPS: Exact live CoinGlass prices not fully scraped in this run; prices from secondary aggregators (BTC ~$46.6k-$47.2k). ETF figures from DefiLlama (as of Dec 22). Liquidation totals vary by source/exchange coverage. Section 6B counts are distinct accounts in posts retrieved this run only. Perps narrative ~6; post-quantum/ZEC ~5. Pinned ETH/SOL posts sparse. Fear & Greed consistent at 10 Extreme Fear.
 === END ===
