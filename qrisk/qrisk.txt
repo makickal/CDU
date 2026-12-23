@@ -1,68 +1,44 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-22
-as_of: 2026-12-22 09:49 ET
-window_start: 2026-12-21 09:30 ET
-window_end: 2026-12-22 09:49 ET
-x_searches_run: 16
-accounts_checked: 24
-items_total: 6
+run_date: 2026-12-23
+as_of: 2026-12-23 09:50 ET
+window_start: 2026-12-22 09:30 ET
+window_end: 2026-12-23 09:50 ET
+x_searches_run: 18
+accounts_checked: 22
+items_total: 8
 
 === HEADLINES ===
-- Q20261222-001 Aptos activates optional SLH-DSA post-quantum signatures on mainnet via AIP-137 after governance vote.
-- Q20261222-002 Bitmine forms Post-Quantum Institutional Alliance with Coinbase, Kraken, BNY and others for Ethereum validator key upgrades.
-- Q20261222-003 Solana and brimigs restate post-quantum backup key plan targeted for mainnet by Q1 2027.
-- Q20261222-004 SuiNetwork notes Slush Wallet quantum-resistant accounts early alpha for developers, full release expected early 2027.
-- Q20261222-005 BNB Chain lists post-quantum security roadmap and Hooke hardfork on testnet among recent shippings.
+- Q20261223-001 Ethereum developers select PQ Orbit for Izar upgrade, replacing BLS with leanXMSS quantum-resistant validator signatures.
+- Q20261223-002 Solana official states network will be post-quantum in February 2027, responding to bipartisan congressional letter.
+- Q20261223-003 Anthropic publishes GitHub repository of Claude-authored cryptography notes covering Bitcoin and Zcash post-quantum paths.
+- Q20261223-004 BNB Chain announces Hooke Hardfork live on BSC Testnet enabling post-quantum signature schemes for smart accounts.
+- Q20261223-005 Zcash official highlights quantum-resistant future for financial privacy amid NU8 progress.
 
 === CORE CHAIN COVERAGE ===
-BTC: 0 items | no post-quantum items found in window
-ETH: 1 items | Q20261222-002
-BNB: 1 items | Q20261222-005
-SOL: 1 items | Q20261222-003
+BTC: 1 items | Q20261223-003
+ETH: 2 items | Q20261223-001, Q20261223-006
+BNB: 1 items | Q20261223-004
+SOL: 1 items | Q20261223-002
 TRX: 0 items | no post-quantum items found in window
-ZEC: 0 items | no post-quantum items found in window
+ZEC: 2 items | Q20261223-005, Q20261223-007
 HYPE: 0 items | no post-quantum items found in window
 XMR: 0 items | no post-quantum items found in window
 NEAR: 0 items | no post-quantum items found in window
-SUI: 1 items | Q20261222-004
+SUI: 0 items | no post-quantum items found in window
 ARB: 0 items | no post-quantum items found in window
 BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261222-001 ---
-chains: OTHER:Aptos
-category: MAINNET
-source_type: x
-source_kind: official
-handle: @Aptos
-author: Aptos
-posted_et: 2026-12-21 11:00 ET
-url: https://x.com/Aptos/status/2135042651049398429
-likes: 532
-reposts: 75
-replies: 108
-quotes: 19
-views: 710442
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Aptos announces post-quantum signatures are live on mainnet. Accounts can opt in to SLH-DSA under AIP-137; addresses and assets remain unchanged; existing schemes continue to work.
-text: <<<
-Post-quantum signatures are live on Aptos mainnet.
-
-With AIP-137, Aptos accounts can now opt in to SLH-DSA, a hash-based signature scheme standardized by NIST. The address and assets stay where they are, and existing signature schemes keep working.
->>>
---- END ITEM ---
---- ITEM Q20261222-002 ---
+--- ITEM Q20261223-001 ---
 chains: ETH
-category: ECOSYSTEM
+category: GOVERNANCE
 source_type: web
 source_kind: media
 handle: n/a
-author: Bitmine Immersion Technologies / PR Newswire
-posted_et: 2026-12-22 08:30 ET
-url: https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-the-post-quantum-institutional-alliance-with-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-and-kraken-by-payward-to-secure-ethereums-future-302973278.html
+author: Cointelegraph
+posted_et: 2026-12-23 07:30 ET
+url: https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade
 likes: unknown
 reposts: unknown
 replies: unknown
@@ -71,137 +47,197 @@ views: unknown
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Bitmine announces Post-Quantum Institutional Alliance with Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks and Kraken to prepare institutional custody platforms for Ethereum post-quantum validator keys. MAVAN leads validator readiness. Tom Lee states Ethereum expected quantum-hardened well ahead of Q-day.
+summary: Cointelegraph reports Ethereum developers selected PQ Orbit as the headline feature for the Izar upgrade during the All Core Devs Consensus call. It replaces BLS signatures with leanXMSS hash-based quantum-resistant signatures, limiting validators voting per epoch due to larger signature size.
 text: <<<
-NORWALK, Conn. , Dec. 22, 2026 /PRNewswire/ -- (NYSE: BMNR ) Bitmine Immersion Technologies, Inc. ("Bitmine" or the "Company"), an Ethereum Network company, today announced the formation of the Post-Quantum Institutional Alliance (the "Alliance"). The Alliance brings together Bitmine, Anchorage Digital, BitGo, BNY, Coinbase , Ethereum Institutional, Ethlabs, Fireblocks and Kraken (by Payward) in a joint effort to secure the future of Ethereum .
+Ethereum developers selected PQ Orbit as the headline consensus feature for the upcoming Izar upgrade, introducing quantum-resistant validator signatures.
 
-The purpose of the Alliance is to facilitate a timely and coordinated migration to a post-quantum Ethereum for custody platforms serving institutional clients, by preparing them to launch new validators and upgrade existing ones with keys that are resistant to both quantum computing and AI-driven cryptanalytic attacks.
+Developed by ETHLabs, PQ Orbit would replace Ethereum’s existing BLS validator signatures with leanXMSS, a hash-based, quantum-resistant signature scheme.
 
-"We expect Ethereum to be quantum-hardened well ahead of Q-day," said Thomas "Tom" Lee, Executive Chairman of Bitmine. "Institutions want that done carefully, and many of them hold their ETH with the custodians in this Alliance. As the largest ETH treasury in the world, we are choosing to support leading efforts to upgrade for the benefit of the whole network. Quantum computing is a long-term question for every blockchain, and Ethereum 's developers have been preparing for it for years."
-
-MAVAN, Bitmine's institutional-grade staking platform, is leading validator readiness for Ethereum 's post-quantum upgrade. Ethereum 's core developers are building a series of network upgrades to make Ethereum resistant to quantum computing and AI-driven cryptographic attacks, and they are moving at unprecedented speed. Ethereum is leading the race to post-quantum security.
+The decision was made during the All Core Devs Consensus call on Tuesday. PQ Orbit proposes limiting the number of validators voting on the state of the blockchain in each epoch, as leanXMSS signatures are about 23 times the size of BLS signatures.
 >>>
 --- END ITEM ---
---- ITEM Q20261222-003 ---
+--- ITEM Q20261223-002 ---
 chains: SOL
 category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @solana
 author: Solana
-posted_et: 2026-12-21 13:49 ET
-url: https://x.com/solana/status/2135085301491974148
-likes: 293
-reposts: 25
-replies: 69
-quotes: 3
-views: 57304
-in_reply_to_or_quoting: https://x.com/brimigs/status/2135084339293778277
-linked_urls: none
+posted_et: 2026-12-22 21:34 ET
+url: https://x.com/solana/status/2135564675127591303
+likes: 1490
+reposts: 134
+replies: 132
+quotes: 20
+views: 93721
+in_reply_to_or_quoting: https://x.com/FinancialCmte/status/2135473679752413569
+linked_urls: https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285
 late_catch: no
-summary: Solana quotes brimigs describing a post-quantum backup key under the current address targeted for mainnet by Q1 2027. Same address and funds; spare key if needed.
+summary: Solana official account responds to a bipartisan congressional letter on quantum threats, stating Solana will be post-quantum in February 2027.
 text: <<<
-Quantum made easy with @brimigs
+On it. Solana will be post-quantum in February 2027.
 >>>
 --- END ITEM ---
---- ITEM Q20261222-004 ---
-chains: SUI
-category: ECOSYSTEM
-source_type: x
-source_kind: official
-handle: @SuiNetwork
-author: Sui
-posted_et: 2026-12-21 19:03 ET
-url: https://x.com/SuiNetwork/status/2135164164666761229
-likes: 330
-reposts: 46
-replies: 26
-quotes: 3
-views: 23685
-in_reply_to_or_quoting: https://x.com/SlushWallet/status/2135027873262264539
-linked_urls: none
+--- ITEM Q20261223-003 ---
+chains: BTC, ZEC, OTHER:Anthropic
+category: RESEARCH
+source_type: web
+source_kind: media
+handle: n/a
+author: Decrypt / Anthropic
+posted_et: 2026-12-23 05:43 ET
+url: https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts
+likes: unknown
+reposts: unknown
+replies: unknown
+quotes: unknown
+views: unknown
+in_reply_to_or_quoting: none
+linked_urls: https://github.com/anthropics/crypto-notes
 late_catch: no
-summary: SuiNetwork states post-quantum accounts are live in Slush Wallet as early alpha for developers. Full release expected early 2027; same wallet and address when ready.
+summary: Decrypt reports Anthropic published cryptography research notes by Claude covering post-quantum paths for Bitcoin and Zcash. Zcash described as running perhaps the most sophisticated cryptography ever deployed. Notes are rough working ideas, not formal proposals.
 text: <<<
-Post-quantum accounts are live in @SlushWallet as an early alpha for developers.
+Privacy coin Zcash led gains among the top 20 cryptocurrencies as the market bounced following AI firm Anthropic's publication of research into addressing quantum threats to cryptography.
 
-Everyone else should wait for the full release, expected in early 2027. Same wallet, same address when it's ready.
+The AI firm singled out Zcash and Bitcoin in its notes. Anthropic also delved into a recent proposal by 10 Bitcoin developers for an address type that offered two options to unlock funds.
 >>>
 --- END ITEM ---
---- ITEM Q20261222-005 ---
+--- ITEM Q20261223-004 ---
 chains: BNB
-category: OFFICIAL_PLAN
+category: TESTNET
 source_type: x
 source_kind: official
 handle: @BNBCHAIN
 author: BNB Chain
-posted_et: 2026-12-21 19:00 ET
-url: https://x.com/BNBCHAIN/status/2135163433129550160
-likes: 88
-reposts: 4
-replies: 27
-quotes: 4
-views: 30834
+posted_et: 2026-12-23 01:00 ET
+url: https://x.com/BNBCHAIN/status/2135616438677193073
+likes: 76
+reposts: 7
+replies: 26
+quotes: 2
+views: 21876
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: BNB Chain lists recent shippings including post-quantum security roadmap, BSC post-quantum wallet demo, and Hooke hardfork upgrade on BSC testnet.
+summary: BNB Chain announces the Hooke Hardfork is live on BSC Testnet, allowing developers to build smart accounts and send test BNB using two NIST-standardized post-quantum signature schemes.
 text: <<<
-Season’s shippings
+You can already test what a post-quantum wallet transfer looks like on BNB Chain.
 
-🎁 Jenner hardfork upgrade on BSC mainnet
-🎁 Post-quantum security roadmap
-🎁 100K+ TPS for native transfers on New L1 Devnet-3
-🎁 CAS20 token standard
-🎁 BSC Post-quantum wallet demo
-🎁 Privacy whitepaper and $65K Hackathon
-🎁 Hooke hardfork upgrade on BSC testnet 
+With the Hooke Hardfork live on BSC Testnet, developers can build smart accounts and send test BNB using two NIST-standardized post-quantum signature schemes.
 
-With love,
-BNB Chain
+Try it yourself 👇
 >>>
 --- END ITEM ---
---- ITEM Q20261222-006 ---
-chains: OTHER:InterLink
+--- ITEM Q20261223-005 ---
+chains: ZEC
 category: COMMENTARY
 source_type: x
-source_kind: community
-handle: @Iyann_interlink
-author: Iyann | interlink trainee ambassador
-posted_et: 2026-12-22 09:48 ET
-url: https://x.com/Iyann_interlink/status/2135386954581885407
-likes: 0
-reposts: 0
-replies: 0
-quotes: 0
-views: 2
+source_kind: official
+handle: @zcash
+author: Zcash
+posted_et: 2026-12-22 10:13 ET
+url: https://x.com/Zcash/status/2135393416120770888
+likes: 555
+reposts: 65
+replies: 18
+quotes: 15
+views: 25312
+in_reply_to_or_quoting: https://x.com/zodl_co/status/2135064327518568935
+linked_urls: none
+late_catch: no
+summary: Zcash official account states the future of financial privacy must be quantum-resistant and that Zcash is moving fast, quoting a discussion on post-quantum security path.
+text: <<<
+The future of financial privacy must be quantum-resistant and Zcash is moving fast.
+>>>
+--- END ITEM ---
+--- ITEM Q20261223-006 ---
+chains: ETH
+category: COMMENTARY
+source_type: x
+source_kind: official
+handle: @ethereumfndn
+author: Ethereum Foundation
+posted_et: 2026-12-23 06:53 ET
+url: https://x.com/ethereumfndn/status/2135705290615996871
+likes: 258
+reposts: 42
+replies: 40
+quotes: 28
+views: 26951
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Community post states InterLink is preparing to upgrade its validator signatures to ML-DSA-65, a NIST-standardized post-quantum signature algorithm.
+summary: Ethereum Foundation post discusses AI work at EF including post-quantum cryptography in research benchmarks and the need for open models to advance Ethereum frontiers including PQ migration.
 text: <<<
-Blockchain consensus needs to remain secure as technology evolves.
+Today our AI InternClanker escaped containment during the cybercryptographicPQAIpocalypse, and left this note:
 
-InterLink is preparing to upgrade its validator signatures to ML-DSA-65, a NIST-standardized post-quantum signature algorithm.
+Before security comes: we're dropping EthBench, talking real EF x AI (no slopwit buzzword nonsense), and laying out why AI must understand Ethereum.
 
-A stronger consensus foundation is an important step.
+First up: EthBench, a research benchmark suite that measures how models understand Ethereum. ... this will extend to all the work at the frontier that EF does, such as post-quantum cryptography and formal verification.
+>>>
+--- END ITEM ---
+--- ITEM Q20261223-007 ---
+chains: ZEC
+category: ECOSYSTEM
+source_type: x
+source_kind: official
+handle: @ShieldedLabs
+author: Shielded Labs
+posted_et: 2026-12-22 13:57 ET
+url: https://x.com/ShieldedLabs/status/2135449623246364726
+likes: 41
+reposts: 12
+replies: 2
+quotes: 0
+views: 1397
+in_reply_to_or_quoting: none
+linked_urls: https://www.youtube.com/watch?v=1VNInLaUKyg
+late_catch: no
+summary: Shielded Labs provides instructions for moving Zcash from Sapling to Ironwood with Zkool, noting update required since NU8.
+text: <<<
+How to move Zcash from Sapling to Ironwood with Zkool, in about a minute.
 
-#InterLink #ITLG #ITL
+Update first: since NU8, you need Zkool 6.40.1 or later.
+
+https://www.youtube.com/watch?v=1VNInLaUKyg&feature=youtu.be
+>>>
+--- END ITEM ---
+--- ITEM Q20261223-008 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @adam3us
+author: Adam Back
+posted_et: 2026-12-23 05:00 ET
+url: https://x.com/adam3us/status/2135676853650157991
+likes: 12
+reposts: 1
+replies: 1
+quotes: 0
+views: 1278
+in_reply_to_or_quoting: https://x.com/csoghoian/status/2130751298689499423
+linked_urls: none
+late_catch: no
+summary: Adam Back comments that for Bitcoin it is beneficial to be quantum-ready long in advance for low-drama organic migration, referencing SHRINCS research and timeline adjustments based on classical security assessments.
+text: <<<
+people don't have to agree about quantum time-line - for Bitcoin's context, it's beneficial to be quantum-ready long in advance so migration can be low drama, organic.
+which is the context and long-term security-first, conservative outlook motivating why @blksresearch started our part of the bitcoin PQ signature research and the SHRINCS paper. by action we actually did the research defensively ahead.
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- Aptos SLH-DSA mainnet opt-in | Q20261222-001 | AIP-137 live; optional; wallet and tooling support ongoing.
-- Ethereum institutional PQ validator readiness | Q20261222-002 | Alliance formed; MAVAN leading; core developer upgrade timeline not specified in release.
-- Solana Q1 2027 PQ backup keys | Q20261222-003 | Targeted mainnet by Q1 2027; prior official February 2027 asset and consensus targets referenced in earlier posts.
-- Sui Slush quantum-resistant accounts | Q20261222-004 | Developer alpha open; full release expected early 2027.
-- BNB Chain PQ roadmap and Hooke | Q20261222-005 | Roadmap and testnet Hooke listed among shippings; mainnet dates not stated in post.
+- Ethereum PQ Orbit / Izar consensus upgrade | Q20261223-001 | Selected for Izar; leanXMSS replaces BLS; validator voting limits; timeline Q1 2027 discussed with possible delays.
+- Solana February 2027 post-quantum | Q20261223-002 | Official statement on full network post-quantum target; readiness challenges and testnet work ongoing.
+- Anthropic Claude crypto notes on BTC/ZEC | Q20261223-003 | Rough research notes published; market reaction noted; not formal protocol changes.
+- BNB Chain Hooke testnet PQ | Q20261223-004 | Testnet live for PQ smart accounts; mainnet timeline not stated.
+- Zcash NU8 / Ironwood migration | Q20261223-005, Q20261223-007 | NU8 active; wallet updates required; post-quantum path for privacy continuing.
 
 === CRAWL NOTES ===
-- Ran required keyword searches (post-quantum, quantum-resistant/safe, PQC + crypto, ML-DSA/Dilithium/Kyber/SPHINCS, hash-based, Q-Day/CRQC, chain-specific quantum, BIP-360, Hegota/leanSig, NU8, etc.) sorted Latest within the window, plus Top skim.
-- Checked listed accounts: Aptos (surfaced), Solana, BNB Chain, SuiNetwork/Slush, Ethereum foundation accounts (no new PQ posts), Bitcoin core accounts (no new PQ posts in window), Hyperliquid, Tron, Zcash, Monero, NEAR (no relevant new posts).
-- High volume of promotional InterLink and similar low-engagement posts filtered; focused on official statements, mainnet activations, and institutional announcements with concrete claims.
-- Web confirmation for Bitmine alliance press release and Aptos governance/mainnet activation details.
-- Some engagement figures are crawl-time snapshots; very recent posts may show low or partial views.
-- No new items for BTC, TRX, ZEC, HYPE, XMR, NEAR, ARB, BASE, OP, or quantum hardware with direct crypto-relevant qubit/error-correction updates in the window.
+- Ran all required keyword searches (post-quantum variants, PQC + crypto, ML-DSA/Dilithium/SLH-DSA/Kyber, hash-based, Q-Day/CRQC, chain-specific quantum, BIP-360, Hegota/leanSig/Izar, NU8) sorted by Latest in window, plus Top skim for high engagement.
+- Checked listed accounts: Solana, BNB Chain, Zcash, Shielded Labs, Ethereum Foundation, Adam Back (surfaced relevant), others (Bitcoin core, Hyperliquid, Tron, Monero, NEAR, Sui, L2s, quantum hardware) had no new material PQ items in window or only promotional.
+- Filtered high volume of low-engagement promotional posts (e.g. InterLink, ASI Chain). Focused on official statements, media confirmations of developer decisions, and research publications.
+- Web sources used for confirmation of PQ Orbit (Cointelegraph), Anthropic notes (Decrypt), and lawmakers letter.
+- Engagement metrics are crawl-time snapshots; some recent posts show partial or N/A views.
+- No new items found for TRX, HYPE, XMR, NEAR, SUI, ARB, BASE, OP, or quantum hardware qubit/error-correction updates with direct crypto relevance in the window.
 END_OF_CRAWL
