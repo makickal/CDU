@@ -1,45 +1,44 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-22
+Date: 2026-12-23
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-22 09:51 ET
-Window: 2026-12-21 08:30 ET to 2026-12-22 09:51 ET
-Item count: 7
+As of: 2026-12-23 09:51 ET
+Window: 2026-12-22 08:30 ET to 2026-12-23 09:51 ET
+Item count: 6
 
 == MARKET SNAPSHOT ==
-BTC: $45150 (+0.25% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1465 (-1.16% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/ethereum
-Fear & Greed: 12 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
-BTC ETF flow, last published day: 2026-12-21 -$216.6M | source: https://farside.co.uk/btc/
-ETH ETF flow, last published day: 2026-12-21 +$26.6M | source: https://farside.co.uk/eth/
+BTC: $46950 (+4.0% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1510 (+3.0% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 10 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC ETF flow, last published day: 2026-12-22 -$77.3M | source: https://farside.co.uk/btc/
+ETH ETF flow, last published day: 2026-12-22 -$32.5M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-eth-etf-flows-dec21
-Time: 2026-12-22 00:00 ET
-Headline: US spot BTC ETFs see $216.6M outflows while ETH ETFs see $26.6M inflows
-Detail: Farside Investors reported US spot Bitcoin ETFs recorded total net outflows of $216.6 million on December 21, led by IBIT -$102M and FBTC -$100.8M. US spot Ethereum ETFs recorded net inflows of $26.6 million, led by ETHA +$14.6M and FETH +$5.8M. This marked a return to BTC outflows after the prior day's small inflow.
+ID: btc-eth-etf-flows-dec22
+Time: 2026-12-23 00:00 ET
+Headline: US spot BTC ETFs see $77.3M outflows while ETH ETFs see $32.5M outflows
+Detail: Farside Investors reported US spot Bitcoin ETFs recorded total net outflows of $77.3 million on December 22, with BITB leading at -$45.0M and IBIT at +$8.3M. US spot Ethereum ETFs recorded net outflows of $32.5 million, led by ETHA -$32.5M. This follows prior day BTC outflows of $216.6M and ETH inflows of $26.6M.
 Assets: BTC, ETH
 Status: CONFIRMED
-Continuing: yes, ongoing multi-day ETF flow divergence with BTC net outflows and ETH net inflows
+Continuing: yes, ongoing multi-day ETF flow volatility with recent BTC outflows
 X posts:
-- https://x.com/FarsideUK/status/2135239075485434018 | @FarsideUK | 2026-12-22 00:00 ET | views 4042 | likes 20 | reposts 0 | replies 3
-- https://x.com/WuBlockchain/status/2135250315087696214 | @WuBlockchain | 2026-12-22 00:45 ET | views 16421 | likes 48 | reposts 4 | replies 35
+- https://x.com/lookonchain/status/2135730997614539198 | @lookonchain | 2026-12-23 08:35 ET | views 30829 | likes 67 | reposts 7 | replies 30
 Confirming sources:
 - Farside Investors | https://farside.co.uk/btc/
 - Farside Investors | https://farside.co.uk/eth/
 
 --- ITEM ---
-ID: btc-price-stabilizes-45k-fear-12
-Time: 2026-12-22 09:00 ET
-Headline: BTC stabilizes near $45.1k as Fear and Greed holds at 12 Extreme Fear
-Detail: BTC traded around $45,150 up about 0.25 percent in 24 hours after prior declines, with ETH near $1,465 down about 1.2 percent. The Crypto Fear and Greed Index stood at 12 Extreme Fear, down from 14. Posts noted mixed flows and thin liquidity into the holiday period.
-Assets: BTC, ETH
+ID: btc-rebound-anthropic-quantum-liquidations
+Time: 2026-12-23 09:00 ET
+Headline: BTC rebounds toward $47k on Anthropic quantum research with short liquidations
+Detail: BTC traded near $46,950 up about 4 percent in 24 hours after Anthropic highlighted post-quantum cryptography efforts, sparking roughly $239 million in BTC short liquidations. Fear and Greed remained at 10 Extreme Fear. Multiple posts linked the bounce to squeeze rather than fresh ETF buying.
+Assets: BTC, ZEC
 Status: REPORTED
-Continuing: yes, continued Extreme Fear and range trading after multi-week selloff
+Continuing: yes, continued Extreme Fear after multi-week selloff with relief bounce
 X posts:
-- https://x.com/OldmanScalping/status/2135384017117835278 | @OldmanScalping | 2026-12-22 09:36 ET | views 181 | likes 1 | reposts 0 | replies 1
+- https://x.com/DxmondN/status/2135749330338234587 | @DxmondN | 2026-12-23 09:48 ET | views 10 | likes 1 | reposts 0 | replies 1
 Confirming sources:
-- none
+- Decrypt | https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts
 
 == SECURITY INCIDENTS ==
 none
@@ -48,71 +47,22 @@ none
 none
 
 == CHAINS, UPGRADES AND PROJECTS ==
---- ITEM ---
-ID: bitmine-post-quantum-alliance-eth
-Time: 2026-12-22 09:01 ET
-Headline: Bitmine forms Post-Quantum Institutional Alliance for Ethereum with Coinbase Kraken BNY
-Detail: Watcher Guru and others reported Bitmine launched a Post-Quantum Institutional Alliance including Coinbase, Kraken, BNY, Anchorage Digital, BitGo, Fireblocks and others to help institutional custodians upgrade Ethereum validators with quantum-resistant keys. Bitmine holds about 6.1 million ETH, roughly 5 percent of supply, with a large portion staked.
-Assets: ETH
-Status: REPORTED
-Continuing: yes, ongoing industry efforts on post-quantum readiness for Ethereum and other chains
-X posts:
-- https://x.com/WatcherGuru/status/2135375130998313296 | @WatcherGuru | 2026-12-22 09:01 ET | views 140514 | likes 1453 | reposts 133 | replies 192
-Confirming sources:
-- none
+none
 
 == INSTITUTIONS AND TREASURIES ==
---- ITEM ---
-ID: strategy-1500-btc-purchase-dec20
-Time: 2026-12-21 08:00 ET
-Headline: Strategy bought 1500 BTC for $68.3 million at average $45551 last week
-Detail: Strategy disclosed in an SEC Form 8-K that it purchased 1,500 BTC for $68.3 million at an average of $45,551 between December 14 and 20, bringing holdings to 855,000 BTC acquired for $64.42 billion at an overall average of $75,340. The same week it repurchased $328.3 million of STRC preferred stock from proceeds of MSTR share sales totaling $629.5 million.
-Assets: BTC, MSTR
-Status: CONFIRMED
-Continuing: yes, continuing weekly BTC accumulation by Strategy with larger preferred buybacks
-X posts:
-- https://x.com/Charliehunts11/status/2135387050782433544 | @Charliehunts11 | 2026-12-22 09:48 ET | views 9 | likes 0 | reposts 0 | replies 0
-Confirming sources:
-- Decrypt | https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase
-- Bitcoin Magazine | https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551
-
---- ITEM ---
-ID: whale-btc-to-eth-swap-ongoing
-Time: 2026-12-22 08:20 ET
-Headline: Mysterious whale continues swapping large amounts of BTC for ETH
-Detail: Lookonchain reported a whale has swapped a total of 3,914 BTC (about $177 million) for 127,232 ETH (about $186 million) over the past month at an average ETH/BTC rate around 0.0305. The activity continued into the window.
-Assets: BTC, ETH
-Status: REPORTED
-Continuing: yes, ongoing large BTC to ETH conversion by one entity
-X posts:
-- https://x.com/lookonchain/status/2135364869042159807 | @lookonchain | 2026-12-22 08:20 ET | views 34328 | likes 179 | reposts 18 | replies 31
-Confirming sources:
-- none
-
---- ITEM ---
-ID: genesis-creditor-eth-dump
-Time: 2026-12-22 02:53 ET
-Headline: Large Genesis Trading creditor continues dumping received ETH
-Detail: Lookonchain reported the largest creditor of Genesis Trading, who received 136,705 ETH in repayments, has sold 29,850 ETH (about $43.53 million) over the past week and still holds 72,535 ETH (about $105 million).
-Assets: ETH
-Status: REPORTED
-Continuing: yes, continued selling of repayment ETH by the creditor
-X posts:
-- https://x.com/lookonchain/status/2135282557545754880 | @lookonchain | 2026-12-22 02:53 ET | views 47445 | likes 162 | reposts 15 | replies 53
-Confirming sources:
-- none
+none
 
 == MACRO ==
 --- ITEM ---
-ID: pce-gdp-scheduled-dec23
-Time: 2026-12-22 09:00 ET
-Headline: November PCE and Q3 GDP third estimate scheduled for December 23
-Detail: Posts noted November PCE inflation data and the third estimate of Q3 GDP are scheduled for release on December 23 at 8:30 AM ET, along with durable goods and other figures. Jobless claims follow on December 24. Prior October core PCE was cited at 3.3 percent year over year.
+ID: us-core-pce-november-3-4
+Time: 2026-12-23 08:30 ET
+Headline: US core PCE rises to 3.4 percent year over year in November
+Detail: Wu Blockchain and others reported the US core PCE price index rose 3.4 percent year on year in November, a three-year high in line with expectations, while monthly rose 0.2 percent. Initial jobless claims for the week ending December 19 came in at 181,000. Overall PCE was cited around 3.8 percent.
 Assets: n/a
-Status: REPORTED
+Status: CONFIRMED
 Continuing: no
 X posts:
-- https://x.com/OldmanScalping/status/2135360570186768796 | @OldmanScalping | 2026-12-22 08:03 ET | views 485 | likes 1 | reposts 0 | replies 2
+- https://x.com/WuBlockchain/status/2135734094462087300 | @WuBlockchain | 2026-12-23 08:47 ET | views 10391 | likes 18 | reposts 3 | replies 8
 Confirming sources:
 - none
 
@@ -121,28 +71,27 @@ none
 
 == NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: christmas-options-expiry-volatility
-Time: 2026-12-22 09:47 ET
-Headline: Posts note about 12.6 billion in BTC options expire on Christmas Day
-Detail: One post stated $12.6 billion in BTC options expire on Christmas Day with max pain at $60k while spot was near $45k. Other posts discussed potential amplified volatility amid thinning holiday liquidity and large options expiry.
+ID: extreme-fear-persists-despite-bounce
+Time: 2026-12-23 09:40 ET
+Headline: Extreme Fear holds at 10 as BTC bounces but ETF outflows continue
+Detail: Posts noted Fear and Greed at 10 Extreme Fear even after the 4 percent bounce, with ongoing ETF outflows and questions whether the move is sustainable. Some tied it to short covering rather than organic demand.
 Assets: BTC
 Status: UNVERIFIED
-Continuing: no
+Continuing: yes, multi-day Extreme Fear readings
 X posts:
-- https://x.com/AvberEth/status/2135386629137199502 | @AvberEth | 2026-12-22 09:47 ET | views 32 | likes 3 | reposts 1 | replies 1
+- https://x.com/cycleindicators/status/2135749348428234831 | @cycleindicators | 2026-12-23 09:48 ET | views 13 | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - none
 
 == SCHEDULED NEXT 72 HOURS ==
-- 2026-12-23 08:30 ET | US November PCE inflation and Q3 GDP third estimate | https://www.bea.gov/
 - 2026-12-24 08:30 ET | US weekly initial jobless claims | https://www.dol.gov/
 - 2026-12-25 00:00 ET | Approximate large BTC and ETH options expiry | n/a
 
 == COLLECTION NOTES ==
-- X Latest keyword searches for market moves, ETF flows, hacks, listings, upgrades, macro, policy and treasuries captured the December 21 ETF flow figures from Farside, Strategy's 1,500 BTC purchase disclosure, Bitmine quantum alliance, ongoing whale and creditor activity, and scheduled data releases.
-- Key accounts WatcherGuru, Lookonchain, WuBlockchain and FarsideUK provided the main confirmed and reported items. Many other monitored accounts had limited or no relevant posts in the window.
-- Price data drawn from multiple trackers showing BTC near $45,150 up about 0.25 percent and ETH near $1,465 down about 1.2 percent. Fear and Greed confirmed at 12 Extreme Fear. ETF flows updated to December 21 Farside figures.
-- No major new confirmed security incidents or exchange outages located in the window. Anecdotal security posts were not material enough to include as items.
-- Window covered the prior afternoon through early morning ET with typical holiday-period lower volume.
+- X Latest keyword searches for market moves, ETF flows, hacks, listings, upgrades, macro, policy and treasuries captured December 22 ETF flows from Farside, the Anthropic-related bounce and liquidations, and the November PCE release.
+- Key accounts Lookonchain, WuBlockchain, WatcherGuru and Decrypt provided the main items. Many other monitored accounts had limited relevant posts in the window.
+- Price data drawn from multiple trackers showing BTC near $46,950 up about 4 percent and ETH near $1,510 up about 3 percent. Fear and Greed confirmed at 10 Extreme Fear. ETF flows updated to December 22 Farside figures.
+- No major new confirmed security incidents or exchange outages located in the window.
+- Window covered the prior afternoon through early morning ET into the PCE release.
 
-== END OF CRAWL 2026-12-22 ==
+== END OF CRAWL 2026-12-23 ==
