@@ -1,108 +1,10 @@
 AIRDROP CRAWL
-RUN_DATE: 2026-12-23
-AS_OF: 2026-12-23 09:51 ET (EST)
-WINDOW: last 24h, from 2026-12-22 09:51 ET to 2026-12-23 09:51 ET
-PROJECT_COUNT: 5
+RUN_DATE: 2026-12-24
+AS_OF: 2026-12-24 09:52 ET (EST)
+WINDOW: last 24h, from 2026-12-23 09:52 ET to 2026-12-24 09:52 ET
+PROJECT_COUNT: 4
 
 === PROJECTS ===
-
---- PROJECT ---
-NAME: TimeGPT
-TICKER: TIMEGPT
-CHAIN: Solana
-CATEGORY: other
-OFFICIAL_X: @timegpt_io
-OFFICIAL_SITE: https://timegpt.io
-STAGE: TGE announced
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-STEPS: (one line each, as stated by the source)
-  - TGE takes place at 15:00 UTC on Solana | SOURCE: https://x.com/timegpt_io/status/2135708892445163901 | official
-  - Official CA will be posted exclusively from @timegpt_io | SOURCE: https://x.com/timegpt_io/status/2135737449779232822 | official
-COST: not stated | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-DEADLINES: (one line each)
-  - 2026-12-23 10:00 ET | TGE | official | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-TGE_NEWS: TGE scheduled for Dec 23 at 15:00 UTC on Solana | SOURCE: https://x.com/timegpt_io/status/2135674679910130119
-ELIGIBILITY_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
-DOCS_CONFIRMATION: confirmed | Official posts and site confirm TGE time and network | SOURCE: https://timegpt.io
-X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/timegpt_io/status/2135737449779232822
-  HANDLE: @timegpt_io
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-23 09:01 ET
-  LIKES: 219 | REPOSTS: 38 | REPLIES: 193 | VIEWS: 6323
-  QUOTE: "1 hour until the launch. The CA will be posted exclusively from this account."
-  NOTES: none
-  POST_URL: https://x.com/timegpt_io/status/2135708892445163901
-  HANDLE: @timegpt_io
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-23 07:07 ET
-  LIKES: 343 | REPOSTS: 54 | REPLIES: 276 | VIEWS: 21732
-  QUOTE: "We’re just 3 hours away from launching $TIMEGPT. The TGE takes place at 15:00 UTC on Solana."
-  NOTES: none
-  POST_URL: https://x.com/timegpt_io/status/2135674679910130119
-  HANDLE: @timegpt_io
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-23 04:51 ET
-  LIKES: 402 | REPOSTS: 68 | REPLIES: 317 | VIEWS: 32751
-  QUOTE: "LAUNCH ANNOUNCEMENT $TIMEGPT launches on @solana today at 15:00 UTC. The official CA will be posted from this account."
-  NOTES: none
-FIRST_SEEN_TODAY: no
---- END PROJECT ---
-
---- PROJECT ---
-NAME: Dawn Network
-TICKER: DAWN
-CHAIN: not stated
-CATEGORY: infra
-OFFICIAL_X: @dawninternet
-OFFICIAL_SITE: https://infrastructure.finance
-STAGE: points program
-TOKEN_STATUS: rumored | SOURCE: https://x.com/CryptoLakhan/status/2135693795849330925
-STEPS: (one line each, as stated by the source)
-  - Season 2 live; check Season 1 points via dropdown | SOURCE: https://x.com/CryptoLakhan/status/2135693795849330925 | unofficial
-  - Deposit stables in USD.infra Vault or run extension for points | SOURCE: https://x.com/smolwyne/status/2135744538329383041 | unofficial
-COST: stablecoin deposits for Bytes points; extension free | SOURCE: https://x.com/smolwyne/status/2135744538329383041
-DEADLINES: (one line each)
-  - 2027-03-23 | Season 2 ends | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2135693795849330925
-SNAPSHOT_NEWS: Season 1 ended Dec 22 | SOURCE: https://x.com/smolwyne/status/2135744538329383041
-TGE_NEWS: Coinbase added $DAWN to asset roadmap; TGE not confirmed | SOURCE: https://x.com/CryptoLakhan/status/2135744469744128392
-ELIGIBILITY_RULES: (one line each)
-  - Eligible non-U.S. persons for vault | official | SOURCE: https://x.com/dawninternet/status/2135466160023822639
-SYBIL_RULES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2135693795849330925
-GEO_EXCLUSIONS: eligible non-U.S. persons only for vault | SOURCE: https://x.com/dawninternet/status/2135466160023822639
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/dawninternet/status/2135466145356403090
-DOCS_CONFIRMATION: unconfirmed | Official posts confirm vault loans live and non-U.S. eligibility | SOURCE: https://infrastructure.finance
-X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/smolwyne/status/2135744538329383041
-  HANDLE: @smolwyne
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-23 09:29 ET
-  LIKES: 21 | REPOSTS: 0 | REPLIES: 5 | VIEWS: 1417
-  QUOTE: "$DAWN Internet TGE coming in 2026? Coinbase just added $DAWN to its roadmap. @dawninternet USD.infra Vault Season 1 ended yesterday, and Season 2 is now running."
-  NOTES: none
-  POST_URL: https://x.com/CryptoLakhan/status/2135693795849330925
-  HANDLE: @CryptoLakhan
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-23 06:07 ET
-  LIKES: 37 | REPOSTS: 3 | REPLIES: 10 | VIEWS: 8468
-  QUOTE: "Dawn Network Season 2 finally went live on December 22. You can now check your Season 1 points."
-  NOTES: none
-  POST_URL: https://x.com/dawninternet/status/2135466145356403090
-  HANDLE: @dawninternet
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-22 15:02 ET
-  LIKES: 151 | REPOSTS: 16 | REPLIES: 26 | VIEWS: 12943
-  QUOTE: "Two Additional USD.infra Vault Loans Are Now Live In Total: Value - $120,000 APY - 17% and 18%"
-  NOTES: none
-FIRST_SEEN_TODAY: yes
---- END PROJECT ---
 
 --- PROJECT ---
 NAME: Variational
@@ -114,27 +16,35 @@ OFFICIAL_SITE: https://variational.io
 STAGE: points program
 TOKEN_STATUS: confirmed by project | SOURCE: https://docs.variational.io/omni/rewards/points
 STEPS: (one line each, as stated by the source)
-  - Register and sign terms inside Omni app for points allocation | SOURCE: https://x.com/go_dr8/status/2135747867100758339 | unofficial
+  - Omni progresses towards exclusive on Arc in three phases: new accounts on Arc, one-click migrate deposits/positions, then remaining Arbitrum accounts | SOURCE: https://x.com/variational_io/status/2135876514046718255 | official
+  - Points from trading volume; register and sign terms | SOURCE: https://x.com/me_cool_off/status/2136102918558216588 | unofficial
 COST: trading volume and fees | SOURCE: https://docs.variational.io/omni/rewards/points
 DEADLINES: (one line each)
-  - 2027-02-27 19:00 ET | hard registration deadline | unofficial | SOURCE: https://x.com/go_dr8/status/2135747867100758339
+  - 2027-02-27 19:00 ET | hard registration deadline | unofficial | SOURCE: https://x.com/me_cool_off/status/2136102918558216588
   - end of Q4 2026 | points program conclude | official | SOURCE: https://docs.variational.io/omni/rewards/points
-SNAPSHOT_NEWS: none | SOURCE: https://docs.variational.io/omni/rewards/points
-TGE_NEWS: 32% of supply to points holders, 100% unlocked at TGE | SOURCE: https://x.com/go_dr8/status/2135747867100758339
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/variational_io/status/2135876514046718255
+TGE_NEWS: Unofficial rumors of TGE by Dec 30 or end of year; team testing token on Arc; no official confirmation | SOURCE: https://x.com/Ryuzaki_SEI/status/2136112236238389455
 ELIGIBILITY_RULES: (one line each)
-  - Points from trading; must register and sign terms | unofficial | SOURCE: https://x.com/go_dr8/status/2135747867100758339
+  - Active on other perp DEXs for some eligibility tiers; volume milestones for points | unofficial | SOURCE: https://x.com/me_cool_off/status/2136102918558216588
 SYBIL_RULES: (one line each)
   - reserves rights to modify for inorganic behavior | official | SOURCE: https://docs.variational.io/omni/rewards/points
-GEO_EXCLUSIONS: No US or Canada | SOURCE: https://x.com/go_dr8/status/2135747867100758339
-SOCIAL_QUESTS: none mentioned | SOURCE: https://docs.variational.io/omni/rewards/points
+GEO_EXCLUSIONS: No US or Canada | SOURCE: https://x.com/me_cool_off/status/2136102918558216588
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/variational_io/status/2135876514046718255
 DOCS_CONFIRMATION: confirmed | Docs state points details and geo restrictions | SOURCE: https://docs.variational.io/omni/rewards/points
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/go_dr8/status/2135747867100758339
-  HANDLE: @go_dr8
+  POST_URL: https://x.com/Ryuzaki_SEI/status/2136112236238389455
+  HANDLE: @Ryuzaki_SEI
   OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-23 09:42 ET
-  LIKES: 0 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 16
-  QUOTE: "32% of ethereum:0x3a050fd9cc79d0d9f22eb0da381dcd6f1e238f95 goes to points holders, 100% unlocked at TGE. Hard deadline: Feb 27, 2027, 00:00 UTC."
+  POSTED_ET: 2026-12-24 09:50 ET
+  LIKES: 1 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 168
+  QUOTE: "variational airdrop soon expecting on 30th dec like lighter perp tge last year i don't think variational tge is getting pushed to q1 team is tesing the token on arc chain"
+  NOTES: none
+  POST_URL: https://x.com/variational_io/status/2135876514046718255
+  HANDLE: @variational_io
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-23 18:13 ET
+  LIKES: 581 | REPOSTS: 53 | REPLIES: 97 | VIEWS: 54849
+  QUOTE: "Some FAQs on yesterday’s partnership announcement with @circle / @arc: Omni will progress towards being exclusive on Arc in three phases."
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
@@ -147,86 +57,118 @@ CATEGORY: infra
 OFFICIAL_X: @CashmereLabs
 OFFICIAL_SITE: https://mountain.cashmere.exchange
 STAGE: claim live
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
+TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/CashmereLabs/status/2136084008937377902
 STEPS: (one line each, as stated by the source)
-  - Claim $CSM at mountain.cashmere.exchange/#airdrop | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848 | official
-COST: Proof-of-Commitment fees previously paid | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
+  - Goat Street Airdrop Phase 4 completed; dropped 5.5M $CSM to top 50 goat street holders and active community users; check wallets | SOURCE: https://x.com/CashmereLabs/status/2136084008937377902 | official
+COST: Prior Proof-of-Commitment fees | SOURCE: https://x.com/nftdre/status/2136108125979574583
 DEADLINES: (one line each)
   - 2027-01-20 09:00 ET | claims close | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
-SNAPSHOT_NEWS: none new | SOURCE: https://x.com/CashmereLabs/status/2135342489410363503
+SNAPSHOT_NEWS: Phase 4 based on top holders and active users | SOURCE: https://x.com/CashmereLabs/status/2136084008937377902
 TGE_NEWS: TGE and trading opened Dec 21; claims open | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
 ELIGIBILITY_RULES: (one line each)
-  - Prior Proof-of-Commitment and Ecosystem Drop allocations | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
+  - Top 50 goat street holders and active community users for Phase 4 | official | SOURCE: https://x.com/CashmereLabs/status/2136084008937377902
 SYBIL_RULES: (one line each)
   - Proof-of-Commitment fee used for sybil protection | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/CashmereLabs/status/2135292817433903189
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/CashmereLabs/status/2135292817433903189
-DOCS_CONFIRMATION: confirmed | Official site confirms claims | SOURCE: https://mountain.cashmere.exchange
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/CashmereLabs/status/2136084008937377902
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/CashmereLabs/status/2136084008937377902
+DOCS_CONFIRMATION: confirmed | Official post confirms Phase 4 drop | SOURCE: https://x.com/CashmereLabs/status/2136084008937377902
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/CashmereVictims/status/2135674228095811775
-  HANDLE: @CashmereVictims
-  OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-23 04:49 ET
-  LIKES: 7 | REPOSTS: 1 | REPLIES: 3 | VIEWS: 441
-  QUOTE: "@CashmereLabs @0xfust $CSM #CashmereScam"
+  POST_URL: https://x.com/CashmereLabs/status/2136084008937377902
+  HANDLE: @CashmereLabs
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-24 07:58 ET
+  LIKES: 66 | REPOSTS: 17 | REPLIES: 24 | VIEWS: 6073
+  QUOTE: "Goat Street Airdrop Phase 4 completed. Dropped 5.5M $CSM. It depends on: Top 50 goat street holders Active community users Check your wallets."
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
 
 --- PROJECT ---
-NAME: Jumper
-TICKER: JUMP
-CHAIN: not stated
-CATEGORY: other
-OFFICIAL_X: @jumperapp
-OFFICIAL_SITE: not found
-STAGE: TGE announced
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/zord4n/status/2135722097166913773
+NAME: Meteora
+TICKER: MET
+CHAIN: Solana
+CATEGORY: DeFi
+OFFICIAL_X: @MeteoraAG
+OFFICIAL_SITE: https://meteora.ag
+STAGE: mainnet farming
+TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
 STEPS: (one line each, as stated by the source)
-  - Spin-out from LI.FI in final stages | SOURCE: https://x.com/zord4n/status/2135722097166913773 | official
-COST: not stated | SOURCE: https://x.com/zord4n/status/2135722097166913773
+  - Referral Staking Cycle 5 rewards live; Winter Bonuses for Perfect Streak, Diamond Stakers, top referrers | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341 | official
+COST: Stake MET and provide liquidity for fees and bonuses | SOURCE: https://x.com/jussy_world/status/2136110611746722222
 DEADLINES: (one line each)
-  - Q1 2027 | TGE | official | SOURCE: https://x.com/zord4n/status/2135722097166913773
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/zord4n/status/2135722097166913773
-TGE_NEWS: TGE timeline moved from Q4 to Q1 2027 | SOURCE: https://x.com/zord4n/status/2135722097166913773
+  - not stated | other | official | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
+TGE_NEWS: none | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
 ELIGIBILITY_RULES: (one line each)
-  - Public sale on Legion and Jumper user allocations | official | SOURCE: https://x.com/zord4n/status/2135722097166913773
+  - Staked all 5 cycles without unstaking for Perfect Streak; added 200+ MET without unstaking for Diamond Stakers; top 100 referrers | official | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
 SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/zord4n/status/2135722097166913773
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/zord4n/status/2135722097166913773
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/zord4n/status/2135722097166913773
-DOCS_CONFIRMATION: unconfirmed | Official post confirms delay | SOURCE: https://x.com/zord4n/status/2135722097166913773
+  - not stated | official | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
+DOCS_CONFIRMATION: unconfirmed | Official post confirms bonuses | SOURCE: https://x.com/MeteoraAG/status/2136085382630621341
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/zord4n/status/2135722097166913773
-  HANDLE: @zord4n
+  POST_URL: https://x.com/MeteoraAG/status/2136085382630621341
+  HANDLE: @MeteoraAG
   OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-23 08:00 ET
-  LIKES: 213 | REPOSTS: 28 | REPLIES: 134 | VIEWS: 26907
-  QUOTE: "An update on @jumperapp TGE timeline: We have to move the $JUMP TGE timeline from the Q4 target date to Q1 2027."
+  POSTED_ET: 2026-12-24 08:03 ET
+  LIKES: 107 | REPOSTS: 23 | REPLIES: 24 | VIEWS: 14515
+  QUOTE: "We’re ending the year with $250,000 in bonuses for the community. Referral Staking Cycle 5 rewards are now live alongside three special one-time Winter Bonuses:"
   NOTES: none
 FIRST_SEEN_TODAY: yes
 --- END PROJECT ---
 
+--- PROJECT ---
+NAME: Dawn Network
+TICKER: DAWN
+CHAIN: not stated
+CATEGORY: infra
+OFFICIAL_X: @dawninternet
+OFFICIAL_SITE: https://infrastructure.finance
+STAGE: points program
+TOKEN_STATUS: rumored | SOURCE: https://x.com/mr_cbillionaire/status/2136105079828562418
+STEPS: (one line each, as stated by the source)
+  - Check if Season 1 points got saved; Season 2 live | SOURCE: https://x.com/mr_cbillionaire/status/2136105079828562418 | unofficial
+COST: stablecoin deposits or extension for points | SOURCE: https://x.com/mr_cbillionaire/status/2136105079828562418
+DEADLINES: (one line each)
+  - 2027-03-23 | Season 2 ends | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2135693795849330925
+SNAPSHOT_NEWS: Season 1 ended Dec 22 | SOURCE: https://x.com/mr_cbillionaire/status/2136105079828562418
+TGE_NEWS: Listed on Coinbase Asset; TGE is coming | SOURCE: https://x.com/mr_cbillionaire/status/2136105079828562418
+ELIGIBILITY_RULES: (one line each)
+  - Eligible non-U.S. persons for vault | official | SOURCE: https://x.com/dawninternet/status/2135466160023822639
+SYBIL_RULES: (one line each)
+  - not stated | unofficial | SOURCE: https://x.com/mr_cbillionaire/status/2136105079828562418
+GEO_EXCLUSIONS: eligible non-U.S. persons only for vault | SOURCE: https://x.com/dawninternet/status/2135466160023822639
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/mr_cbillionaire/status/2136105079828562418
+DOCS_CONFIRMATION: unconfirmed | No new official confirmation in window | SOURCE: https://infrastructure.finance
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/mr_cbillionaire/status/2136105079828562418
+  HANDLE: @mr_cbillionaire
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-24 09:21 ET
+  LIKES: 16 | REPOSTS: 0 | REPLIES: 0 | VIEWS: 3107
+  QUOTE: "$DAWN now listed on Coinbase Asset TGE is coming go and check if your dawn network season 1 points got saved"
+  NOTES: none
+FIRST_SEEN_TODAY: no
+--- END PROJECT ---
+
 === DEADLINES NEXT 30 DAYS ===
-2026-12-23 10:00 ET | TimeGPT | TGE | official | SOURCE: https://x.com/timegpt_io/status/2135708892445163901
 2027-01-20 09:00 ET | Cashmere Labs | claims close | official | SOURCE: https://x.com/CashmereLabs/status/2133506219482435848
-2027-02-27 19:00 ET | Variational | hard registration deadline | unofficial | SOURCE: https://x.com/go_dr8/status/2135747867100758339
-end of Q4 2026 | Variational | weekly points conclude | official | SOURCE: https://docs.variational.io/omni/rewards/points
-Q1 2027 | Jumper | TGE | official | SOURCE: https://x.com/zord4n/status/2135722097166913773
+2027-02-27 19:00 ET | Variational | hard registration deadline | unofficial | SOURCE: https://x.com/me_cool_off/status/2136102918558216588
+end of Q4 2026 | Variational | points program conclude | official | SOURCE: https://docs.variational.io/omni/rewards/points
 2027-03-23 | Dawn Network | Season 2 ends | unofficial | SOURCE: https://x.com/CryptoLakhan/status/2135693795849330925
 
 === CLAIMS LIVE ===
 Cashmere Labs | closes: 2027-01-20 09:00 ET | OFFICIAL_CLAIM_URL: https://mountain.cashmere.exchange/#airdrop
 
 === SUSPECTED SCAMS AND IMPERSONATORS ===
-Cashmere Labs victim posts alleging scam after token drop and Discord deletion | @CashmereVictims | community claims of paid participation then changes | SOURCE: https://x.com/CashmereVictims/status/2135674228095811775
+none new in window
 
 === CRAWL LOG ===
 ACCOUNTS_CHECKED: @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet
-KEYWORD_SEARCHES_RUN: airdrop, airdrop confirmed, airdrop checker, eligibility checker, check eligibility, snapshot, snapshot date, points program, points season, season 2, season 3, farming, how to farm, TGE, token launch, claim live, claim is live, claim deadline, claim closes, sybil, sybil filter, anti-sybil, testnet, incentivized testnet, retroactive, allocation, vesting, unclaimed
+KEYWORD_SEARCHES_RUN: airdrop, airdrop confirmed, airdrop checker, eligibility checker, check eligibility, snapshot, snapshot date, points program, points season, season 2, season 3, farming, how to farm, TGE, token launch, claim live, claim is live, claim deadline, claim closes, sybil, sybil filter, anti-sybil, testnet, incentivized testnet, retroactive, allocation, vesting, unclaimed, Variational, Cashmere, TimeGPT, Dawn Network, Meteora
 CHAIN_SEARCHES_RUN: Solana airdrop, Base airdrop, Robinhood Chain airdrop, Robinhood L2, Arbitrum airdrop, Optimism airdrop, Linea airdrop, Scroll airdrop, zkSync airdrop, Starknet airdrop, Monad airdrop, MegaETH airdrop, Hyperliquid points, perp DEX points, prediction market points, RWA points
-DOCS_CHECKED: https://timegpt.io, https://docs.variational.io/omni/rewards/points, https://infrastructure.finance, https://mountain.cashmere.exchange
+DOCS_CHECKED: https://docs.variational.io/omni/rewards/points, https://mountain.cashmere.exchange, https://meteora.ag, https://infrastructure.finance
 ERRORS: Limited relevant airdrop-specific posts from listed accounts in the 24h window; many keyword searches returned non-crypto or low-engagement noise
-WRITTEN: 2026-12-23 09:51 ET
+WRITTEN: 2026-12-24 09:52 ET
 
 END OF CRAWL
