@@ -1,132 +1,77 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-23
-run_time_et: 2026-12-23 09:47 ET
-window_et: 2026-12-22 09:00 ET to 2026-12-23 09:47 ET
+date_et: 2026-12-24
+run_time_et: 2026-12-24 09:48 ET
+window_et: 2026-12-23 09:00 ET to 2026-12-24 09:48 ET
 projects_count: 6
-posts_count: 10
+posts_count: 8
 === PROJECTS ===
 --- PROJECT ---
 name: Blink
 handle: @blinktrade
 chain: Solana
 category: zk-rollup L2 exchange / perps and prediction
-stage: testnet live, Discord open
-token_status: no token, no points mentioned
-newness_evidence: testnet with perps/spot and coin race markets, Discord live Dec 21, patch notes Dec 22, described as super early with no token
-discovered_via: keyword search for testnet Solana protocol and user posts
-mentioned_by: @blinktrade, @zloyarab
-stated_figures: n/a
+stage: testnet
+cap_band: no token
+token_status: no token
+popularity_signal: official one-week testnet update, Discord open, coin race live
+newness_evidence: https://x.com/blinktrade/status/2136100835440370009 testnet one week update
+discovered_via: official account
+mentioned_by: @blinktrade
+stated_figures: none
 official_links: https://app.blink.trade/
-dated_events: Discord live Dec 21, coin race and patch notes Dec 22
+dated_events: testnet ongoing
 POST:
-  post_url: https://x.com/blinktrade/status/2135459053937549810
+  post_url: https://x.com/blinktrade/status/2136100835440370009
   handle: @blinktrade
-  time_et: 2026-12-22 14:34 ET
-  engagement: likes=81 reposts=1 replies=20 views=1624
-  text: testnet patch notes 01
-
-here’s what changed:
+  time_et: 2026-12-24 09:05 ET
+  engagement: likes=30 reposts=0 replies=7 views=568
+  text: one week of testnet update with video
   figures: none
-POST:
-  post_url: https://x.com/blinktrade/status/2135389680065446366
-  handle: @blinktrade
-  time_et: 2026-12-22 09:59 ET
-  engagement: likes=59 reposts=5 replies=13 views=2449
-  text: five coins, one race
-
-every 15 minutes, BTC, ETH, SOL, XRP and HYPE race for the highest return. pick the coin you think comes out on top.
-
-coin race is live on blink’s testnet, in the predict tab: https://app.blink.trade/unlock?returnTo=%2Ftrade%2FBTC
-  figures: none
---- END PROJECT ---
---- PROJECT ---
-name: Kazvo
-handle: @Kazvorobin
-chain: Robinhood Chain
-category: API market for AI agents
-stage: live, shipping daily updates
-token_status: $KAZVO token CA posted, recent launch
-newness_evidence: shipping multiple updates Dec 22, open source, early usage noted, CA shared
-discovered_via: official account follow-through and previous window continuity
-mentioned_by: @Kazvorobin
-stated_figures: 5 updates shipped Dec 22
-official_links: https://www.kazvo.xyz/
-dated_events: updates shipped Dec 22
-POST:
-  post_url: https://x.com/Kazvorobin/status/2135465550218211806
-  handle: @Kazvorobin
-  time_et: 2026-12-22 15:00 ET
-  engagement: likes=3 reposts=0 replies=1 views=255
-  text: Five Kazvo updates landed on @HeyResearch today, each one source-backed and linked to evidence.
-
-Reviews on API pages, try any API right on its page, alerts in the app, side-by-side compare, and agents that run on a schedule.
-
-If you want to see what a team actually ships, the Building tab is the honest place to look.
-
-Built on Robinhood Chain
-https://t.co/1OEGR2RACe
-
-CA: 0x3905174c070469491602736639b6db58efbed62e
-  figures: 5 updates, CA
 --- END PROJECT ---
 --- PROJECT ---
 name: Okean Perps
 handle: @okeanperps
 chain: Robinhood Chain
 category: perps DEX with rune launcher
-stage: testnet, v1.3.0 released
-token_status: no token mentioned
-newness_evidence: v1.3.0 GitHub release Dec 22 with rune-style launches live on Robinhood Chain testnet, no owner no admin
-discovered_via: keyword search for testnet perps Robinhood Chain
+stage: testnet
+cap_band: no token
+token_status: no token
+popularity_signal: v1.3.0 release and demo market updates on RH testnet
+newness_evidence: https://x.com/okeanperps/status/2135586201403080727 demo markets update
+discovered_via: keyword search
 mentioned_by: @okeanperps
-stated_figures: n/a
-official_links: https://github.com (code referenced)
-dated_events: v1.3.0 release Dec 22
+stated_figures: none
+official_links: n/a
+dated_events: demo markets update Dec 23
 POST:
-  post_url: https://x.com/okeanperps/status/2135419380947427341
+  post_url: https://x.com/okeanperps/status/2135586201403080727
   handle: @okeanperps
-  time_et: 2026-12-22 11:57 ET
-  engagement: likes=0 reposts=0 replies=0 views=29
-  text: Okean Perps v1.3.0 is out on GitHub 🌊
-
-Everything we shipped this past week, in one release:
-
-• Runes-style launches. Etch a token with fixed mint terms, anyone mints it at the same price, and once it mints out its pool opens and a perp market follows after a 24-hour watch
-
-• Each rune's market gets its own creator contract that can never pull the stake or wind the market down, and the etcher earns 10% of every trading fee
-
-• A live activity feed and an Earnings page that show where every fee goes: creators, the vault, insurance and the treasury
-
-• Demo markets whose prices actually move, plus a free test tokens button and smoother trading on our testnets
-
-No owner, no admin, no pause, no upgrade on the new contracts, with unit, fuzz and invariant tests behind them. The rune launcher is live on Robinhood Chain testnet and Elysium testnet.
-
-Full release notes:
+  time_et: 2026-12-22 23:00 ET
+  engagement: likes=0 reposts=0 replies=0 views=39
+  text: demo markets now move like real ones on testnets
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: Seeds Exchange
-handle: @SeedsExchange
-chain: TEXITcoin
-category: self-custody exchange
-stage: beta, full launch Jan 1
-token_status: no token mentioned
-newness_evidence: launching at midnight Central Dec 31 / Jan 1, sign-ups open Dec 25, self-custody with optional instant access
-discovered_via: semantic search for early projects
-mentioned_by: @SeedsExchange
-stated_figures: n/a
+name: Soroe
+handle: @soroexyz
+chain: Robinhood Chain
+category: Uniswap v4 hook for arb rebate
+stage: testnet
+cap_band: no token
+token_status: no token, $SOROE planned later
+popularity_signal: community posts on testnet hook returning arb profit to traders
+newness_evidence: https://x.com/soroexyz/status/2136082550225309942 mainnet coming soon
+discovered_via: keyword search
+mentioned_by: @soroexyz, @hdstreamlink
+stated_figures: none
 official_links: n/a
-dated_events: launch 12:00 AM Central Jan 1, sign-ups Dec 25
+dated_events: testnet live
 POST:
-  post_url: https://x.com/SeedsExchange/status/2135359716393947424
-  handle: @SeedsExchange
-  time_et: 2026-12-22 08:00 ET
-  engagement: likes=10 reposts=2 replies=1 views=149
-  text: Diary update: we're launching at midnight Central. 🕛
-
-Seeds goes live and The Seed Round opens at 12:00 AM Central on New Year's Eve, which is 06:00 UTC on 1 Jan, live on air during our launch livestream. (Earlier posts said 00:00 UTC. Ignore those.)
-
-Sign-ups open 25 Dec and close at the countdown.
+  post_url: https://x.com/hdstreamlink/status/2136111583457591795
+  handle: @hdstreamlink
+  time_et: 2026-12-24 09:47 ET
+  engagement: likes=0 reposts=0 replies=0 views=2
+  text: description of Soroe v4 hook on RH testnet returning 50% arb profit
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
@@ -134,75 +79,96 @@ name: Syndicate
 handle: @SyndicateRHC
 chain: Robinhood Chain
 category: perpetual trading platform
-stage: testnet cohort recruitment open
-token_status: no token mentioned
-newness_evidence: targeting January 2027 mainnet, first testnet trader cohort open Dec 22
-discovered_via: keyword search for perps Robinhood Chain
+stage: testnet
+cap_band: no token
+token_status: no token
+popularity_signal: testnet trader cohort recruitment, community engagement
+newness_evidence: previous cohort open, ongoing posts
+discovered_via: official account
 mentioned_by: @SyndicateRHC
-stated_figures: n/a
+stated_figures: none
 official_links: n/a
-dated_events: testnet cohort open Dec 22, mainnet target Jan 2027
+dated_events: testnet ongoing, mainnet target Jan 2027
 POST:
-  post_url: https://x.com/SyndicateRHC/status/2135401657244790904
+  post_url: https://x.com/SyndicateRHC/status/2136082181512650998
   handle: @SyndicateRHC
-  time_et: 2026-12-22 10:46 ET
-  engagement: likes=73 reposts=32 replies=18 views=1881
-  text: PERPS TRADERS WANTED. 
-
-We're bringing perpetual trading to Robinhood Chain, targeting January 2027.
-
-Recruitment for our first cohort of testnet traders is now open.
-
-Want early access and a chance to shape the platform?
-
-DM us or open a support ticket in our Discord.
+  time_et: 2026-12-24 07:50 ET
+  engagement: likes=32 reposts=12 replies=12 views=759
+  text: Merry Christmas community thank you
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: TimeGPT
-handle: @timegpt_io
-chain: Solana
-category: AI time series forecasting for crypto
-stage: TGE Dec 23
-token_status: $TIMEGPT launching Dec 23 15:00 UTC on Solana
-newness_evidence: TGE confirmed for Dec 23 after nearly a year of development, 60% accuracy test, API limited then public soon
-discovered_via: keyword search for TGE Solana
-mentioned_by: @timegpt_io, @TD_bbboys258
-stated_figures: 60% accuracy on BTC 5-min, 30k observations context
+name: TradrBot
+handle: @itsTradrBot
+chain: Robinhood Chain
+category: perps for humans and AI agents
+stage: testnet
+cap_band: no token
+token_status: no token
+popularity_signal: $76m traded on testnet by 78 people in two weeks
+newness_evidence: https://x.com/itsTradrBot/status/2136080376799891766 testnet volume
+discovered_via: semantic search
+mentioned_by: @itsTradrBot
+stated_figures: $76m traded, 78 people
 official_links: n/a
-dated_events: TGE Dec 23 15:00 UTC
+dated_events: testnet active
 POST:
-  post_url: https://x.com/timegpt_io/status/2135414882216321366
-  handle: @timegpt_io
-  time_et: 2026-12-22 11:39 ET
-  engagement: likes=550 reposts=84 replies=378 views=52863
-  text: The $TIMEGPT launch is scheduled for tomorrow, Dec 23.
-
-Time: 15:00 UTC
-Network: Solana
-
-TimeGPT is an AI forecasting system for crypto markets.
-
-By learning patterns across diverse time series, it can predict price movements and quantify uncertainty even for assets it has never been trained on.
+  post_url: https://x.com/itsTradrBot/status/2136080376799891766
+  handle: @itsTradrBot
+  time_et: 2026-12-24 07:43 ET
+  engagement: likes=0 reposts=6 replies=0 views=n/a
+  text: $76m traded on testnet in last two weeks by 78 people
+  figures: $76m traded, 78 people
+--- END PROJECT ---
+--- PROJECT ---
+name: VPERP
+handle: @vperp_io
+chain: own L1
+category: post-quantum L1 perps DEX
+stage: testnet
+cap_band: no token
+token_status: no token
+popularity_signal: $15M raise, 13,000+ test accounts, Christmas challenge
+newness_evidence: https://x.com/vperp_io/status/2136109057027330233 challenge and prior funding posts
+discovered_via: keyword search
+mentioned_by: @vperp_io, @marcus_vperp
+stated_figures: $15M funding, 13,000+ test accounts
+official_links: n/a
+dated_events: testnet live, challenge Dec 24-31
+POST:
+  post_url: https://x.com/vperp_io/status/2136109057027330233
+  handle: @vperp_io
+  time_et: 2026-12-24 09:37 ET
+  engagement: likes=11 reposts=2 replies=3 views=259
+  text: Christmas Mystery Box Challenge for testnet feedback
   figures: none
+POST:
+  post_url: https://x.com/marcus_vperp/status/2136103021406982301
+  handle: @marcus_vperp
+  time_et: 2026-12-24 09:13 ET
+  engagement: likes=6 reposts=1 replies=2 views=217
+  text: hiring post noting 13,000+ test accounts and $15M raise
+  figures: 13,000+ test accounts, $15M funding
 --- END PROJECT ---
 === ACCOUNT LOG ===
-@blinktrade: testnet updates and coin race
-@Kazvorobin: daily shipping updates and CA
-@okeanperps: v1.3.0 release on RH testnet
-@SeedsExchange: launch timing announcement
-@SyndicateRHC: testnet cohort for perps
-@timegpt_io: TGE confirmation
+@blinktrade: testnet one week update
+@itsTradrBot: testnet volume stats
+@okeanperps: demo market updates
+@soroexyz: mainnet soon notes
+@SyndicateRHC: community holiday post
+@vperp_io: Christmas challenge and funding
 === SEARCH LOG ===
-keyword (launch OR TGE OR protocol) (solana OR "robinhood chain") Latest: TimeGPT, various
-keyword testnet (solana OR robinhood): Blink, Okean, Syndicate
-semantic early Solana/Robinhood no token: Principia-style lists, Blink, Seeds
-official follow-through from:blinktrade, from:okeanperps, from:SyndicateRHC, from:Kazvorobin, from:timegpt_io, from:SeedsExchange
+keyword just launched testnet mainnet: VPERP, Soroe, Vexlore (excluded)
+keyword from accounts: limited new mentions
+semantic early projects: TradrBot, Seeds (not recent enough)
+official from:blinktrade, from:vperp_io, from:soroexyz, from:okeanperps, from:SyndicateRHC, from:itsTradrBot
 === CRAWL NOTES ===
 excluded_uncertain:
-Moshdottrade - has $BUN token, robotics launchpad but established presence
-Privora - private perps educational posts, Colosseum winner but limited product announcements in window
-Various memecoins, NFTs, airdrop/points, established protocols, market commentary
+TimeGPT - token live since Dec 23, now trading
+Vexlore - has Solana token CA, quantum stack but token present
+Kazvo - has $KAZVO token CA posted
+Privora - educational posts only, no new product launches in window
+SeedsExchange - no fresh posts in window
 access_issues:
-none; all data from X tool returns, times converted from GMT to ET (UTC-5), texts as reported without invention. Engagement from tool results.
+none; times converted GMT to ET, engagement from tool results, some views n/a
 === END ===
