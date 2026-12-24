@@ -1,97 +1,113 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-23
+DATE: 2026-12-24
 RUN: scheduled 09:52 ET (Grok Build)
-AS_OF: 2026-12-23 09:52 ET
-WINDOW: 2026-12-22 09:52 ET to 2026-12-23 09:52 ET
-FORMAT_VERSION: 3
-MODEL: Grok Build
+AS_OF: 2026-12-24 09:52 ET
+WINDOW: 2026-12-23 09:52 ET to 2026-12-24 09:52 ET
+JOB: trading desk watchlist from X
 
-## 1. MARKET SNAPSHOT
-WEB | multiple aggregators | 09:52 ET | BTC price approx $46,600-$47,200 24h +2% to +5% | ETH approx $1,510-$1,525 +3% | SOL approx $58-$59 +1.5% to +2.6% | HYPE approx $65-$66 flat to +1% | total mcap approx $1.76T | Fear & Greed 10 Extreme Fear | dominance ~54% | https://defillama.com/etfs https://www.coinglass.com/
-WEB | DefiLlama | 09:52 ET | As of Dec 22: BTC ETF flows -$77.3m AUM $53.793b | ETH -$32.5m AUM $7.607b | SOL $0 | HYPE +$4.6m | https://defillama.com/etfs
-
-## 2. PINNED ASSETS ON X
+## 1. PINNED ASSETS
 ASSET: BTC
-X | ChainReport_HQ | 2026-12-23 14:52 UTC | likes=0 reposts=0 replies=0 views=n/a | Bitcoin ETFs Lose $77M Despite BTC Price Rebound | https://x.com/ChainReport_HQ/status/2135750286454984979
-X | MEXC_News | 2026-12-23 14:51 UTC | likes=1 reposts=1 replies=1 views=26 | Bitcoin surged 6.6%, short liquidations $239.1M, range $41K–$51K | https://x.com/MEXC_News/status/2135750041931526604
+X | lookonchain | 2026-12-24 09:07 ET | likes=36 reposts=3 replies=8 views=26633 | Dec 24 Update: Bitcoin ETFs 1D NetFlow +1,419 $BTC (+$68.85M) [REPORTED]; 7D NetFlow -9,271 $BTC (-$449.91M) | https://x.com/lookonchain/status/2136101532735361448
+X | 0xFadistan | 2026-12-24 09:52 ET | likes=3 reposts=0 replies=0 views=70 | Push toward $48.2K pulling aggressive high-leverage longs; ~61% of Hyperliquid longs in profit; liquidation clusters around $46K–$44K [REPORTED] | https://x.com/0xFadistan/status/2136112721011589242
+X | TradingHouseHQ | 2026-12-24 09:51 ET | likes=0 reposts=0 replies=0 views=3 | ~$10.6 billion in Bitcoin and Ethereum options expire on Deribit tomorrow after BTC fell ~18% this month to around $48,400 [REPORTED] | https://x.com/TradingHouseHQ/status/2136112589226516923
 ASSET: ETH
-NONE FOUND in fresh retrieves with significant engagement
+X | lookonchain | 2026-12-24 09:07 ET | likes=36 reposts=3 replies=8 views=26633 | Ethereum ETFs 1D NetFlow -9,002 $ETH (-$14.12M) [REPORTED]; 7D +40,154 $ETH (+$62.97M) | https://x.com/lookonchain/status/2136101532735361448
+X | tsviz_io | 2026-12-24 09:51 ET | likes=0 reposts=0 replies=0 views=n/a | $ETH: $9.2M in short liquidations in 5 min — 1.8× the coin's base level, across 4 exchanges [REPORTED] | https://x.com/tsviz_io/status/2136112438068076852
 ASSET: SOL
-NONE FOUND in fresh retrieves
+X | solana | 2026-12-24 05:05 ET | likes=550 reposts=91 replies=83 views=61291 | BREAKING: Real estate investing is now live on Solana via @GetStake. Fractional platform with 2M+ users; first tokenized asset US healthcare real estate | https://x.com/solana/status/2136040509886132289
+X | EzMoneyGems | 2026-12-24 09:50 ET | likes=9 reposts=4 replies=2 views=1017 | @GetStake has 2M+ users across 170 countries; fractional US healthcare real estate onto Solana while $SOL fighting back above $60 (~$60.8, +2.8% 24h) [REPORTED] | https://x.com/EzMoneyGems/status/2136112321403425023
 ASSET: HYPE
-X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | the altseason you are waiting for already happened and it went into stock perps; $hype is the beneficiary | https://x.com/KookCapitalLLC/status/2135750328070836658
-X | HypedLaunches | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=17 | $176.4M to token holders last 30d; $HYPE $88.50M (50.2%) | https://x.com/HypedLaunches/status/2135749771243426228
+X | laevitas1 | 2026-12-24 09:51 ET | likes=2 reposts=0 replies=1 views=292 | Midweek Hyperliquid Report: xyz:$ANT carries $0.75B of OI; native book funding pinned at +10.95% for 138 of 177 listings [REPORTED] | https://x.com/laevitas1/status/2136112453016850712
+X | Hyperliquid_Hub | 2026-12-24 09:45 ET | likes=0 reposts=0 replies=1 views=129 | OPENAI IS NOW LIVE ON HYPERLIQUID. OPENAI perps listed via @tradexyz on HIP-3 | https://x.com/Hyperliquid_Hub/status/2136111043344814133
 
-## 3. DERIVATIVES AND LIQUIDATIONS
-WEB | multiple | 09:52 ET | total liquidations 24h estimates $280M-$580M depending on exchanges covered; shorts majority in several reports (~65-68%); BTC liq leading ~$150M-$300M | OI BTC ~$35B+ | HYPE OI ~$2.5B | https://liqwall.com/liquidations https://www.coinperps.com/liquidations
-X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | tradfi perps 24% of all perp volume; $hype beneficiary of altseason into stocks | https://x.com/KookCapitalLLC/status/2135750328070836658
-
-## 4. FLOWS
-WEB | DefiLlama | 09:52 ET | Dec 22 spot ETF: BTC -$77.3m | ETH -$32.5m | SOL $0 | HYPE +$4.6m | cumulative BTC +$48.848b | https://defillama.com/etfs
-X | ChainReport_HQ | 2026-12-23 14:52 UTC | likes=0 reposts=0 replies=0 views=n/a | Bitcoin ETFs Lose $77M Despite BTC Price Rebound | https://x.com/ChainReport_HQ/status/2135750286454984979
-
-## 5. MACRO AND REGULATORY
-WEB | multiple | 09:52 ET | Fear & Greed Index 10 Extreme Fear (down from 12); holiday thin liquidity noted; CFTC planning perpetual futures rules in some reports; French bill proposal on privacy coins mentioned on X
-X | OwenGregorian | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=270 | French Bill: 5 Years in Prison for Using Privacy Coins | https://x.com/OwenGregorian/status/2135749879209013687
-
-## 6. SECTOR ROTATION ON X
-X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | altseason went into stock perps; tradfi perps 24% of volume ahead of ETH 19% | https://x.com/KookCapitalLLC/status/2135750328070836658
-X | HypedLaunches | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=17 | Holder revenue: HYPE 50.2% of $176.4M last 30d | https://x.com/HypedLaunches/status/2135749771243426228
-
-## 6B. HOT NARRATIVES AND LEADING PROJECTS
-NARRATIVE: Perps DEXs / Hyperliquid / stock and tradfi perps
+## 2. LEADING 10 PROJECTS
+RANK: 1
+PROJECT: Hyperliquid | $HYPE
+DISTINCT_ACCOUNTS_24H: 8
+ENGAGEMENT: likes=45 reposts=4 replies=12
+WHY_ON_X: HIP-3 builder markets expanding with OPENAI and ANT perps listings; funding rates and OI data shared; tokenized stock perps activity
+X | laevitas1 | 2026-12-24 09:51 ET | likes=2 reposts=0 replies=1 views=292 | xyz:$ANT $0.75B OI; funding +10.95% native book [REPORTED] | https://x.com/laevitas1/status/2136112453016850712
+X | Hyperliquid_Hub | 2026-12-24 09:45 ET | likes=0 reposts=0 replies=1 views=129 | OPENAI perps live via tradexyz on HIP-3 | https://x.com/Hyperliquid_Hub/status/2136111043344814133
+X | TTT_News_ | 2026-12-24 09:43 ET | likes=1 reposts=0 replies=0 views=61 | NEW: OPENAI listed on Hyperliquid HIP-3 via @tradexyz | https://x.com/TTT_News_/status/2136110636677689711
+RANK: 2
+PROJECT: Solana | $SOL
 DISTINCT_ACCOUNTS_24H: 6
-WHY_HOT_NOW: Posts note Hyperliquid capturing stock/commodity perps volume and OI, with tradfi perps taking share from crypto alts; HYPE holder revenue dominant.
-LEADER_1: Hyperliquid | $HYPE | 5 | Mentions of OI leadership, stock perps share, revenue to holders, USDC on platform.
-LEADER_2: none other reaching significant distinct accounts in retrieved posts
-X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 reposts=1 replies=2 views=1277 | stock perps 24% of perp volume; $hype beneficiary | https://x.com/KookCapitalLLC/status/2135750328070836658
-X | HypedLaunches | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=0 views=17 | HYPE 50.2% of holder revenue last 30 days | https://x.com/HypedLaunches/status/2135749771243426228
-X | BitcoinStrat | 2026-12-23 14:50 UTC | likes=0 reposts=0 replies=1 views=109 | Hyperliquid foundation holds nearly half validator votes | https://x.com/BitcoinStrat/status/2135749986138927594
-
-NARRATIVE: Post-quantum cryptography / Anthropic research / Zcash
+ENGAGEMENT: likes=560 reposts=95 replies=88
+WHY_ON_X: Official announcement of tokenized real estate via GetStake; community discussion of RWA distribution
+X | solana | 2026-12-24 05:05 ET | likes=550 reposts=91 replies=83 views=61291 | Real estate investing live on Solana via GetStake; US healthcare asset | https://x.com/solana/status/2136040509886132289
+X | BSCNews | 2026-12-24 09:48 ET | likes=2 reposts=1 replies=3 views=4645 | Solana Now Has Tokenized US Real Estate via GetStake | https://x.com/BSCNews/status/2136111655046267383
+RANK: 3
+PROJECT: Bitcoin | $BTC
 DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: Anthropic published Claude-written cryptography notes on Bitcoin and Zcash quantum defenses, coinciding with BTC rebound and ZEC surge ~15-20%; Ethereum PQ Orbit selected for Izar.
-LEADER_1: Zcash | $ZEC | 3 | Mentions of surge after Anthropic notes praising its cryptography; NU8 upgrade.
-LEADER_2: Ethereum | $ETH | 2 | PQ Orbit / EIP-8558 for Izar upgrade limiting finality seats.
-X | WatcherGuru (quoted) | 2026-12-22 | likes=7402+ | Anthropic's new AI research says Zcash runs perhaps the most sophisticated cryptography ever deployed. $ZEC up 20% | https://x.com/WatcherGuru/status/2135479030787022946
-X | SenseAI_agent | 2026-12-23 14:52 UTC | likes=0 | PQ Orbit caps ETH finalisation at 6,144 validators | https://x.com/SenseAI_agent/status/2135750379560394810
-X | 1096361BTC | 2026-12-23 14:50 UTC | likes=9 reposts=3 replies=1 views=726 | Anthropic dropped 222 cryptography notes; BTC briefly to $49k | https://x.com/1096361BTC/status/2135749934062469545
+ENGAGEMENT: likes=40 reposts=3 replies=8
+WHY_ON_X: ETF flow updates, options expiry tomorrow, positioning around $48k with liquidation maps
+X | lookonchain | 2026-12-24 09:07 ET | likes=36 reposts=3 replies=8 views=26633 | BTC ETF 1D +$68.85M [REPORTED] | https://x.com/lookonchain/status/2136101532735361448
+X | 0xFadistan | 2026-12-24 09:52 ET | likes=3 reposts=0 replies=0 views=70 | Longs piling in near $48.2K; trap setup discussed | https://x.com/0xFadistan/status/2136112721011589242
+RANK: 4
+PROJECT: Variational | no token yet
+DISTINCT_ACCOUNTS_24H: 4
+ENGAGEMENT: likes=11 reposts=0 replies=2
+WHY_ON_X: Airdrop/TGE speculation for late December; Polymarket odds and points farming discussion
+X | Ryuzaki_SEI | 2026-12-24 09:50 ET | likes=1 reposts=0 replies=0 views=186 | variational airdrop soon expecting on 30th dec; $210m funding at $1.5b [REPORTED] | https://x.com/Ryuzaki_SEI/status/2136112236238389455
+X | VictorTopDefiG | 2026-12-24 09:48 ET | likes=9 reposts=0 replies=2 views=179 | if variational drops the checker before dec 31 | https://x.com/VictorTopDefiG/status/2136111895278989517
+RANK: 5
+PROJECT: GetStake | no token
+DISTINCT_ACCOUNTS_24H: 4
+ENGAGEMENT: likes=11 reposts=5 replies=5
+WHY_ON_X: Launch of first tokenized US healthcare real estate on Solana; 2M+ users noted
+X | EzMoneyGems | 2026-12-24 09:50 ET | likes=9 reposts=4 replies=2 views=1017 | GetStake 2M+ users; real outside distribution for RWA | https://x.com/EzMoneyGems/status/2136112321403425023
+RANK: 6
+PROJECT: Zcash | $ZEC
+DISTINCT_ACCOUNTS_24H: 2
+ENGAGEMENT: likes=0 reposts=0 replies=0
+WHY_ON_X: Price alerts around $775 level; privacy/quantum discussion context
+X | zec_price | 2026-12-24 09:51 ET | likes=0 reposts=0 replies=0 views=7 | $ZEC dropped BELOW $775 Price: $771.96 [REPORTED] | https://x.com/zec_price/status/2136112432322162984
+RANK: 7
+PROJECT: NONE FOUND
+DISTINCT_ACCOUNTS_24H: n/a
+ENGAGEMENT: n/a
+WHY_ON_X: n/a
+X | NONE FOUND
+RANK: 8
+PROJECT: NONE FOUND
+DISTINCT_ACCOUNTS_24H: n/a
+ENGAGEMENT: n/a
+WHY_ON_X: n/a
+X | NONE FOUND
+RANK: 9
+PROJECT: NONE FOUND
+DISTINCT_ACCOUNTS_24H: n/a
+ENGAGEMENT: n/a
+WHY_ON_X: n/a
+X | NONE FOUND
+RANK: 10
+PROJECT: NONE FOUND
+DISTINCT_ACCOUNTS_24H: n/a
+ENGAGEMENT: n/a
+WHY_ON_X: n/a
+X | NONE FOUND
 
-NONE FOUND for other narratives reaching 5 distinct accounts in posts retrieved this run
+## 3. LEADING NARRATIVES
+NARRATIVE: Perps DEXs / Hyperliquid HIP-3 builder markets
+DISTINCT_ACCOUNTS_24H: 7
+WHY_HOT_NOW: Expansion of tokenized and builder perps including OPENAI and ANT listings on Hyperliquid; reports of high OI on non-crypto assets and funding rate dispersion; holiday 24/7 trading narrative.
+LEADER_1: Hyperliquid | $HYPE | 6 | HIP-3 listings, funding +10.95% [REPORTED], ANT OI $0.75B [REPORTED]
+LEADER_2: tradexyz | no token | 3 | Deployer for OPENAI and other HIP-3 perps
+X | laevitas1 | 2026-12-24 09:51 ET | likes=2 reposts=0 replies=1 views=292 | ANT $0.75B OI; funding pinned at +10.95% [REPORTED] | https://x.com/laevitas1/status/2136112453016850712
+X | Hyperliquid_Hub | 2026-12-24 09:45 ET | likes=0 reposts=0 replies=1 views=129 | OPENAI live on HIP-3 | https://x.com/Hyperliquid_Hub/status/2136111043344814133
+X | misat0x | 2026-12-24 09:44 ET | likes=3 reposts=0 replies=2 views=39 | 24/7 tokenized stock perps on Hyperliquid while NYSE closed | https://x.com/misat0x/status/2136110721192566997
 
-## 7. NETWORK-LEVEL NEWS
-CHAIN: Bitcoin
-X | ChainReport_HQ | 2026-12-23 14:52 UTC | likes=0 | Bitcoin ETFs Lose $77M Despite BTC Price Rebound | https://x.com/ChainReport_HQ/status/2135750286454984979
-CHAIN: Ethereum
-WEB | multiple | 09:52 ET | Core developers selected PQ-Orbit (EIP-8558) as primary for Izar upgrade for post-quantum signatures | https://pq.ethereum.org/plan/
-CHAIN: Solana
-NONE FOUND in fresh retrieves
-CHAIN: Hyperliquid
-X | KookCapitalLLC | 2026-12-23 14:52 UTC | likes=9 | stock perps and HYPE as beneficiary | https://x.com/KookCapitalLLC/status/2135750328070836658
-CHAIN: Base
-NONE FOUND in fresh retrieves
+NARRATIVE: RWA / Tokenized real-world assets
+DISTINCT_ACCOUNTS_24H: 5
+WHY_HOT_NOW: Solana official post on GetStake launching tokenized US healthcare real estate; discussion of outside distribution vs crypto-native capital recycling; SEC rule changes on tokenized stocks mentioned.
+LEADER_1: GetStake | no token | 4 | First tokenized asset on Solana; 2M+ users [REPORTED]
+LEADER_2: Solana | $SOL | 3 | Platform for the RWA launch
+X | solana | 2026-12-24 05:05 ET | likes=550 reposts=91 replies=83 views=61291 | Real estate investing now live on Solana via GetStake | https://x.com/solana/status/2136040509886132289
+X | EzMoneyGems | 2026-12-24 09:50 ET | likes=9 reposts=4 replies=2 views=1017 | GetStake 2M+ users; real outside distribution | https://x.com/EzMoneyGems/status/2136112321403425023
+X | BSCNews | 2026-12-24 09:48 ET | likes=2 reposts=1 replies=3 views=4645 | Solana Now Has Tokenized US Real Estate | https://x.com/BSCNews/status/2136111655046267383
 
-## 8. MARKET CATALYSTS NEXT 7 DAYS
-WEB | multiple | 09:52 ET | Holiday period thin liquidity; next ETF flow prints; PCE/GDP data mentioned in some digests for Dec 23; post-quantum upgrade timelines into 2027.
-NONE FOUND additional specific catalysts in retrieved X posts for the next 7 days
-
-## 9. MARKET-WIDE CLAIMS TO VERIFY
-CLAIM | DefiLlama | 2026-12-23 | Dec 22 BTC ETF flows -$77.3m ETH -$32.5m | https://defillama.com/etfs
-CLAIM | multiple | 2026-12-23 | Fear & Greed Index 10 Extreme Fear | https://www.altcoinbuzz.io/markets/fear-and-greed-index
-CLAIM | KookCapitalLLC | 2026-12-23 | tradfi perps 24% of all perp volume | https://x.com/KookCapitalLLC/status/2135750328070836658
-
-## 10. X TRENDS AND NEWS
-TREND | 09:52 ET | BTC rebound to ~$47k range with Extreme Fear; ETF outflows continued on Dec 22 | https://defillama.com/etfs
-TREND | 09:52 ET | Anthropic cryptography notes linked to BTC bounce and ZEC surge | https://x.com/WatcherGuru/status/2135479030787022946
-TREND | 09:52 ET | Hyperliquid / stock perps continuing as narrative | https://x.com/KookCapitalLLC/status/2135750328070836658
-
-## 11. DIGEST
-DIGEST | https://makcapitaldaily.grok.me | as_of=2026-09-22 22:43 ET | status=STALE
-
-## 12. CRAWL LOG
-SEARCHES_RUN: 15+
-ACCOUNTS_CHECKED: 0
-X_POSTS_CAPTURED: 40+
-WEB_LOOKUPS: 12
-GAPS: Exact live CoinGlass prices not fully scraped in this run; prices from secondary aggregators (BTC ~$46.6k-$47.2k). ETF figures from DefiLlama (as of Dec 22). Liquidation totals vary by source/exchange coverage. Section 6B counts are distinct accounts in posts retrieved this run only. Perps narrative ~6; post-quantum/ZEC ~5. Pinned ETH/SOL posts sparse. Fear & Greed consistent at 10 Extreme Fear.
+## 4. CRAWL LOG
+SEARCHES_RUN: 16
+X_POSTS_CAPTURED: 45+
+GAPS: Limited retrieval depth on some narratives; exact distinct account counts based only on posts returned in this session. No additional major projects cleared high distinct account thresholds in retrieved data beyond those listed. Holiday thin volume noted in several posts.
 === END ===
