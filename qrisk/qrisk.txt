@@ -1,26 +1,26 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-23
-as_of: 2026-12-23 09:50 ET
-window_start: 2026-12-22 09:30 ET
-window_end: 2026-12-23 09:50 ET
-x_searches_run: 18
-accounts_checked: 22
-items_total: 8
+run_date: 2026-12-24
+as_of: 2026-12-24 09:50 ET
+window_start: 2026-12-23 09:30 ET
+window_end: 2026-12-24 09:50 ET
+x_searches_run: 16
+accounts_checked: 20
+items_total: 6
 
 === HEADLINES ===
-- Q20261223-001 Ethereum developers select PQ Orbit for Izar upgrade, replacing BLS with leanXMSS quantum-resistant validator signatures.
-- Q20261223-002 Solana official states network will be post-quantum in February 2027, responding to bipartisan congressional letter.
-- Q20261223-003 Anthropic publishes GitHub repository of Claude-authored cryptography notes covering Bitcoin and Zcash post-quantum paths.
-- Q20261223-004 BNB Chain announces Hooke Hardfork live on BSC Testnet enabling post-quantum signature schemes for smart accounts.
-- Q20261223-005 Zcash official highlights quantum-resistant future for financial privacy amid NU8 progress.
+- Q20261224-001 BNB Chain states Phase 0 live on BSC Testnet and Phase 1 underway in four-phase post-quantum roadmap covering accounts to validator consensus.
+- Q20261224-002 BNB Chain summarizes December post-quantum preparations including Hooke Hardfork on testnet, open-source wallet demo, and public PQC tracker.
+- Q20261224-003 Zcash official highlights next major milestone of post-quantum soundness and privacy for Ironwood.
+- Q20261224-004 Injective community announces IIP-729 governance proposal for first public post-quantum testnet Frontier using ML-DSA-65.
+- Q20261224-005 Tezos community notes one testnet wallet for quantum-safe accounts using ML-DSA-44 on Quantumnet.
 
 === CORE CHAIN COVERAGE ===
-BTC: 1 items | Q20261223-003
-ETH: 2 items | Q20261223-001, Q20261223-006
-BNB: 1 items | Q20261223-004
-SOL: 1 items | Q20261223-002
+BTC: 0 items | no post-quantum items found in window
+ETH: 0 items | no post-quantum items found in window
+BNB: 2 items | Q20261224-001, Q20261224-002
+SOL: 0 items | no post-quantum items found in window
 TRX: 0 items | no post-quantum items found in window
-ZEC: 2 items | Q20261223-005, Q20261223-007
+ZEC: 1 items | Q20261224-003
 HYPE: 0 items | no post-quantum items found in window
 XMR: 0 items | no post-quantum items found in window
 NEAR: 0 items | no post-quantum items found in window
@@ -30,214 +30,170 @@ BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261223-001 ---
-chains: ETH
-category: GOVERNANCE
-source_type: web
-source_kind: media
-handle: n/a
-author: Cointelegraph
-posted_et: 2026-12-23 07:30 ET
-url: https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade
-likes: unknown
-reposts: unknown
-replies: unknown
-quotes: unknown
-views: unknown
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Cointelegraph reports Ethereum developers selected PQ Orbit as the headline feature for the Izar upgrade during the All Core Devs Consensus call. It replaces BLS signatures with leanXMSS hash-based quantum-resistant signatures, limiting validators voting per epoch due to larger signature size.
-text: <<<
-Ethereum developers selected PQ Orbit as the headline consensus feature for the upcoming Izar upgrade, introducing quantum-resistant validator signatures.
-
-Developed by ETHLabs, PQ Orbit would replace Ethereum’s existing BLS validator signatures with leanXMSS, a hash-based, quantum-resistant signature scheme.
-
-The decision was made during the All Core Devs Consensus call on Tuesday. PQ Orbit proposes limiting the number of validators voting on the state of the blockchain in each epoch, as leanXMSS signatures are about 23 times the size of BLS signatures.
->>>
---- END ITEM ---
---- ITEM Q20261223-002 ---
-chains: SOL
-category: OFFICIAL_PLAN
-source_type: x
-source_kind: official
-handle: @solana
-author: Solana
-posted_et: 2026-12-22 21:34 ET
-url: https://x.com/solana/status/2135564675127591303
-likes: 1490
-reposts: 134
-replies: 132
-quotes: 20
-views: 93721
-in_reply_to_or_quoting: https://x.com/FinancialCmte/status/2135473679752413569
-linked_urls: https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285
-late_catch: no
-summary: Solana official account responds to a bipartisan congressional letter on quantum threats, stating Solana will be post-quantum in February 2027.
-text: <<<
-On it. Solana will be post-quantum in February 2027.
->>>
---- END ITEM ---
---- ITEM Q20261223-003 ---
-chains: BTC, ZEC, OTHER:Anthropic
-category: RESEARCH
-source_type: web
-source_kind: media
-handle: n/a
-author: Decrypt / Anthropic
-posted_et: 2026-12-23 05:43 ET
-url: https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts
-likes: unknown
-reposts: unknown
-replies: unknown
-quotes: unknown
-views: unknown
-in_reply_to_or_quoting: none
-linked_urls: https://github.com/anthropics/crypto-notes
-late_catch: no
-summary: Decrypt reports Anthropic published cryptography research notes by Claude covering post-quantum paths for Bitcoin and Zcash. Zcash described as running perhaps the most sophisticated cryptography ever deployed. Notes are rough working ideas, not formal proposals.
-text: <<<
-Privacy coin Zcash led gains among the top 20 cryptocurrencies as the market bounced following AI firm Anthropic's publication of research into addressing quantum threats to cryptography.
-
-The AI firm singled out Zcash and Bitcoin in its notes. Anthropic also delved into a recent proposal by 10 Bitcoin developers for an address type that offered two options to unlock funds.
->>>
---- END ITEM ---
---- ITEM Q20261223-004 ---
+--- ITEM Q20261224-001 ---
 chains: BNB
-category: TESTNET
+category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @BNBCHAIN
 author: BNB Chain
-posted_et: 2026-12-23 01:00 ET
-url: https://x.com/BNBCHAIN/status/2135616438677193073
-likes: 76
-reposts: 7
-replies: 26
-quotes: 2
-views: 21876
+posted_et: 2026-12-24 07:01 ET
+url: https://x.com/BNBCHAIN/status/2136069654460379503
+likes: 101
+reposts: 15
+replies: 21
+quotes: 5
+views: 20708
+in_reply_to_or_quoting: none
+linked_urls: https://pqc.bnbchain.org/
+late_catch: no
+summary: BNB Chain official post states the chain is accelerating its transition to post-quantum security with Phase 0 live on BSC Testnet and Phase 1 underway, moving beyond wallet signatures to secure network communication under a four-phase roadmap from individual accounts to validator consensus.
+text: <<<
+BNB Chain is accelerating its transition to post-quantum security.
+
+With Phase 0 live on BSC Testnet and Phase 1 already underway, we’re moving beyond wallet signatures to secure how the network communicates.
+
+Our four-phase roadmap sets the course for a quantum-resilient BSC, from individual accounts to validator consensus.
+>>>
+--- END ITEM ---
+--- ITEM Q20261224-002 ---
+chains: BNB
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @BNBCHAIN
+author: BNB Chain
+posted_et: 2026-12-23 19:00 ET
+url: https://x.com/BNBCHAIN/status/2135888224601972980
+likes: 130
+reposts: 24
+replies: 33
+quotes: 6
+views: 25153
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: BNB Chain announces the Hooke Hardfork is live on BSC Testnet, allowing developers to build smart accounts and send test BNB using two NIST-standardized post-quantum signature schemes.
+summary: BNB Chain official post lists December preparations for the quantum era including proposed four-phase migration roadmap, open-source post-quantum wallet demo, Hooke Hardfork activation on BSC Testnet, native verification for two NIST-standardized post-quantum signature schemes, post-quantum wallet transfers on testnet, and launch of public Post-Quantum Tracker.
 text: <<<
-You can already test what a post-quantum wallet transfer looks like on BNB Chain.
+Santa has a checklist, and so do we 🎅
 
-With the Hooke Hardfork live on BSC Testnet, developers can build smart accounts and send test BNB using two NIST-standardized post-quantum signature schemes.
+Here's how we've been preparing BNB Chain for the quantum era in December alone:
 
-Try it yourself 👇
+✅ Proposed a four-phase migration roadmap
+✅ Released an open-source post-quantum wallet demo
+✅ Activated the Hooke Hardfork on BSC Testnet
+✅ Enabled native verification for two NIST-standardized post-quantum signature schemes
+✅ Brought post-quantum wallet transfers to developers on testnet
+✅ Launched our public Post-Quantum Tracker  
+
+Bookmark our PQC tracker 👇
 >>>
 --- END ITEM ---
---- ITEM Q20261223-005 ---
+--- ITEM Q20261224-003 ---
 chains: ZEC
-category: COMMENTARY
+category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @zcash
 author: Zcash
-posted_et: 2026-12-22 10:13 ET
-url: https://x.com/Zcash/status/2135393416120770888
-likes: 555
-reposts: 65
-replies: 18
-quotes: 15
-views: 25312
-in_reply_to_or_quoting: https://x.com/zodl_co/status/2135064327518568935
-linked_urls: none
-late_catch: no
-summary: Zcash official account states the future of financial privacy must be quantum-resistant and that Zcash is moving fast, quoting a discussion on post-quantum security path.
-text: <<<
-The future of financial privacy must be quantum-resistant and Zcash is moving fast.
->>>
---- END ITEM ---
---- ITEM Q20261223-006 ---
-chains: ETH
-category: COMMENTARY
-source_type: x
-source_kind: official
-handle: @ethereumfndn
-author: Ethereum Foundation
-posted_et: 2026-12-23 06:53 ET
-url: https://x.com/ethereumfndn/status/2135705290615996871
-likes: 258
-reposts: 42
-replies: 40
-quotes: 28
-views: 26951
+posted_et: 2026-12-23 12:39 ET
+url: https://x.com/Zcash/status/2135792362400202950
+likes: 259
+reposts: 39
+replies: 25
+quotes: 20
+views: 11889
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Ethereum Foundation post discusses AI work at EF including post-quantum cryptography in research benchmarks and the need for open models to advance Ethereum frontiers including PQ migration.
+summary: Zcash official account states the next major milestone is post-quantum soundness and privacy for Ironwood.
 text: <<<
-Today our AI InternClanker escaped containment during the cybercryptographicPQAIpocalypse, and left this note:
-
-Before security comes: we're dropping EthBench, talking real EF x AI (no slopwit buzzword nonsense), and laying out why AI must understand Ethereum.
-
-First up: EthBench, a research benchmark suite that measures how models understand Ethereum. ... this will extend to all the work at the frontier that EF does, such as post-quantum cryptography and formal verification.
+The next major milestone: post-quantum soundness and privacy for Ironwood 🛡️
 >>>
 --- END ITEM ---
---- ITEM Q20261223-007 ---
-chains: ZEC
+--- ITEM Q20261224-004 ---
+chains: OTHER:Injective
+category: GOVERNANCE
+source_type: x
+source_kind: community
+handle: @InjectiveTR_Fan
+author: Unofficial Fan Account | Injective Türkiye
+posted_et: 2026-12-24 09:50 ET
+url: https://x.com/InjectiveTR_Fan/status/2136112237089558821
+likes: 0
+reposts: 0
+replies: 0
+quotes: 0
+views: unknown
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Unofficial Injective fan account announces IIP-729 governance proposal for the first public post-quantum testnet Frontier, using NIST-standardized ML-DSA-65 lattice-based signatures for RWA, native transactions, onchain trading, and validator consensus testing.
+text: <<<
+Injective Frontier ile Tanışın: Finansın Post-Quantum Geleceği
+
+Injective, kurumsal düzeyde RWA'ları, perpetual piyasalarını, onchain gizliliği ve AI ajanları tarafından yönetilen finansı kapsayan, küresel finans piyasaları için post-quantum altyapısı geliştiriyor.
+
+Kuantuma dayanıklı imzalar, hesap migrasyonu ve validator güvenliği üzerine yürütülen teknik çalışmaların ardından Injective, bugün ilk herkese açık post-quantum testnet'i olan Injective Frontier'ın hayata geçirilmesine yönelik IIP-729 yönetişim teklifini resmen duyuruyor.
+>>>
+--- END ITEM ---
+--- ITEM Q20261224-005 ---
+chains: OTHER:Tezos
 category: ECOSYSTEM
 source_type: x
-source_kind: official
-handle: @ShieldedLabs
-author: Shielded Labs
-posted_et: 2026-12-22 13:57 ET
-url: https://x.com/ShieldedLabs/status/2135449623246364726
-likes: 41
-reposts: 12
-replies: 2
+source_kind: community
+handle: @AG_Alerts
+author: ↪AG
+posted_et: 2026-12-24 09:50 ET
+url: https://x.com/AG_Alerts/status/2136112176809074769
+likes: 0
+reposts: 0
+replies: 0
 quotes: 0
-views: 1397
+views: 2
 in_reply_to_or_quoting: none
-linked_urls: https://www.youtube.com/watch?v=1VNInLaUKyg
-late_catch: no
-summary: Shielded Labs provides instructions for moving Zcash from Sapling to Ironwood with Zkool, noting update required since NU8.
-text: <<<
-How to move Zcash from Sapling to Ironwood with Zkool, in about a minute.
-
-Update first: since NU8, you need Zkool 6.40.1 or later.
-
-https://www.youtube.com/watch?v=1VNInLaUKyg&feature=youtu.be
->>>
---- END ITEM ---
---- ITEM Q20261223-008 ---
-chains: BTC
-category: COMMENTARY
-source_type: x
-source_kind: core_dev
-handle: @adam3us
-author: Adam Back
-posted_et: 2026-12-23 05:00 ET
-url: https://x.com/adam3us/status/2135676853650157991
-likes: 12
-reposts: 1
-replies: 1
-quotes: 0
-views: 1278
-in_reply_to_or_quoting: https://x.com/csoghoian/status/2130751298689499423
 linked_urls: none
 late_catch: no
-summary: Adam Back comments that for Bitcoin it is beneficial to be quantum-ready long in advance for low-drama organic migration, referencing SHRINCS research and timeline adjustments based on classical security assessments.
+summary: Community post notes Tezos has one testnet wallet for quantum-safe accounts so far. Signet, built by a community developer, lets holders try tz5 ML-DSA-44 signing on Quantumnet.
 text: <<<
-people don't have to agree about quantum time-line - for Bitcoin's context, it's beneficial to be quantum-ready long in advance so migration can be low drama, organic.
-which is the context and long-term security-first, conservative outlook motivating why @blksresearch started our part of the bitcoin PQ signature research and the SHRINCS paper. by action we actually did the research defensively ahead.
+Tezos ($XTZ) has one testnet wallet for quantum-safe accounts so far. Signet, built by a community developer, lets holders try tz5 ML-DSA-44 signing on Quantumnet.
+>>>
+--- END ITEM ---
+--- ITEM Q20261224-006 ---
+chains: OTHER:Dash
+category: CODE
+source_type: x
+source_kind: community
+handle: @iseungh89354068
+author: POLKADOT is
+posted_et: 2026-12-24 09:46 ET
+url: https://x.com/iseungh89354068/status/2136111243144597753
+likes: 0
+reposts: 0
+replies: 0
+quotes: 0
+views: 3
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Community post states Dash adds three quantum-resistant signature tools to Dash Core designed to help protect DASH transactions against potential future quantum attacks.
+text: <<<
+JUST IN: Dash adds three quantum-resistant signature tools to Dash Core
+
+The new cryptographic tools are designed to help protect $DASH transactions against potential future quantum attacks.
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- Ethereum PQ Orbit / Izar consensus upgrade | Q20261223-001 | Selected for Izar; leanXMSS replaces BLS; validator voting limits; timeline Q1 2027 discussed with possible delays.
-- Solana February 2027 post-quantum | Q20261223-002 | Official statement on full network post-quantum target; readiness challenges and testnet work ongoing.
-- Anthropic Claude crypto notes on BTC/ZEC | Q20261223-003 | Rough research notes published; market reaction noted; not formal protocol changes.
-- BNB Chain Hooke testnet PQ | Q20261223-004 | Testnet live for PQ smart accounts; mainnet timeline not stated.
-- Zcash NU8 / Ironwood migration | Q20261223-005, Q20261223-007 | NU8 active; wallet updates required; post-quantum path for privacy continuing.
+- BNB Chain four-phase PQ roadmap | Q20261224-001, Q20261224-002 | Phase 0 live on BSC Testnet, Phase 1 underway; public tracker at pqc.bnbchain.org; mainnet timeline not stated.
+- Zcash Ironwood post-quantum | Q20261224-003 | Next major milestone stated as post-quantum soundness and privacy for Ironwood; no date given.
+- Injective Frontier PQ testnet | Q20261224-004 | IIP-729 governance proposal for public testnet using ML-DSA-65; community vote pending.
 
 === CRAWL NOTES ===
-- Ran all required keyword searches (post-quantum variants, PQC + crypto, ML-DSA/Dilithium/SLH-DSA/Kyber, hash-based, Q-Day/CRQC, chain-specific quantum, BIP-360, Hegota/leanSig/Izar, NU8) sorted by Latest in window, plus Top skim for high engagement.
-- Checked listed accounts: Solana, BNB Chain, Zcash, Shielded Labs, Ethereum Foundation, Adam Back (surfaced relevant), others (Bitcoin core, Hyperliquid, Tron, Monero, NEAR, Sui, L2s, quantum hardware) had no new material PQ items in window or only promotional.
-- Filtered high volume of low-engagement promotional posts (e.g. InterLink, ASI Chain). Focused on official statements, media confirmations of developer decisions, and research publications.
-- Web sources used for confirmation of PQ Orbit (Cointelegraph), Anthropic notes (Decrypt), and lawmakers letter.
-- Engagement metrics are crawl-time snapshots; some recent posts show partial or N/A views.
-- No new items found for TRX, HYPE, XMR, NEAR, SUI, ARB, BASE, OP, or quantum hardware qubit/error-correction updates with direct crypto relevance in the window.
+- Ran required keyword searches (post-quantum variants, quantum resistant/safe, PQC + crypto, ML-DSA/Dilithium/SLH-DSA/Kyber, hash-based, Q-Day/CRQC, chain-specific quantum, BIP-360, Hegota/leanSig/Izar, NU8) sorted by Latest in window, plus account checks for listed official accounts.
+- Official BNB Chain and Zcash posts surfaced with high engagement; Ethereum Foundation, Solana, Bitcoin core (Adam Back), Hyperliquid, Tron, Monero, NEAR, Sui, L2s had no new material PQ items inside the window.
+- High volume of low-engagement promotional posts (InterLink, Verona, others) filtered; focused on official statements and concrete proposals.
+- Web sources checked for confirmation of ongoing Anthropic notes and lawmaker letters from prior window; no new major web-only items inside current window beyond X-surfaced items.
+- Engagement metrics are crawl-time snapshots; some very recent posts show partial or N/A views.
+- No new items found for BTC, ETH, SOL, TRX, HYPE, XMR, NEAR, SUI, ARB, BASE, OP, or quantum hardware qubit/error-correction updates with direct crypto relevance in the window.
 END_OF_CRAWL
