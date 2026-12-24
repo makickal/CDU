@@ -1,25 +1,25 @@
 MEME TRENCHES X CRAWL
-DATE: 2026-12-23
-RUN_TIME: 2026-12-23 09:47 ET
-WINDOW: 2026-12-22 09:47 ET to 2026-12-23 09:47 ET
-TOKEN_COUNT: 12
-POST_COUNT: 28
+DATE: 2026-12-24
+RUN_TIME: 2026-12-24 09:48 ET
+WINDOW: 2026-12-23 09:48 ET to 2026-12-24 09:48 ET
+TOKEN_COUNT: 6
+POST_COUNT: 18
 
 === TOKENS ===
 
 --- TOKEN ---
-TICKER: PUMPC
-NAME: not mentioned
+TICKER: TREE
+NAME: Cosmic Christmas Tree
 CHAIN: Solana
-CA: CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT
+CA: 8SzRQFxKSexWgUp9FW9W7T9R514ky1WSRbqtXBJRpump
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:43 ET
+FIRST_SEEN_IN_WINDOW: 2026-12-24 09:44 ET
 DISTINCT_ACCOUNTS: 3
 WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 3
-HOOK_AS_DESCRIBED: 3X up on my call $PUMPC (Alph_gems); Watch your entries on $PUMPC
+HOOK_AS_DESCRIBED: $TREE dev gives me the old trenches vibe.. see what top holders think about the launch (PennWritesX); 2.4X Called around $10.8K Now around $25.9K (BullishCallsSol)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
+REPORTED_MCAP: $10.8K to $25.9K | @BullishCallsSol | https://x.com/BullishCallsSol/status/2136110810489405813
 REPORTED_LIQUIDITY: not mentioned
 REPORTED_HOLDERS: not mentioned
 REPORTED_OTHER_STATS: not mentioned
@@ -28,210 +28,21 @@ REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/Alph_gems/status/2135748207531659771 | @Alph_gems | followers n/a | 2026-12-23 09:43 ET | likes 0 reposts 0 replies 0 quotes 0 views 27 | "3X up on my call $PUMPC CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT"
-- https://x.com/alphaviper01/status/2135749095902113988 | @alphaviper01 | followers n/a | 2026-12-23 09:47 ET | likes 0 reposts 0 replies 0 quotes 0 views 27 | "CA CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT"
-- https://x.com/Ochain_Alpha/status/2135749092781285628 | @Ochain_Alpha | followers n/a | 2026-12-23 09:47 ET | likes 1 reposts 0 replies 0 quotes 0 views 9 | "Entry ca CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT"
+- https://x.com/PennWritesX/status/2136111721806709241 | @PennWritesX | followers n/a | 2026-12-24 09:48 ET | likes 0 reposts 0 replies 0 quotes 0 views n/a | "$TREE dev gives me the old trenches vibe.. see what top holders think about the launch 8SzRQFxKSexWgUp9FW9W7T9R514ky1WSRbqtXBJRpump"
+- https://x.com/BullishCallsSol/status/2136110810489405813 | @BullishCallsSol | followers n/a | 2026-12-24 09:44 ET | likes 0 reposts 0 replies 0 quotes 0 views 29 | "👀 $TREE update: 2.4X Called around $10.8K Now around $25.9K CA: 8SzRQFxKSexWgUp9FW9W7T9R514ky1WSRbqtXBJRpump"
+- https://x.com/OccupyIndustry/status/2136110789329027496 | @OccupyIndustry | followers n/a | 2026-12-24 09:44 ET | likes 0 reposts 0 replies 0 quotes 0 views 5 | "Check out $TREE on https://pump.fun app!"
 
 --- TOKEN ---
-TICKER: Shoggoth
+TICKER: Assthropic
 NAME: not mentioned
 CHAIN: Solana
-CA: 9CcyereQp6H1rbrrSWbDCS5ZquoBZrfcfbDb7Spyzh5q
+CA: 6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:45 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 2
-HOOK_AS_DESCRIBED: $Shoggoth caught at $19.5K then to $316K MCAP approx 16.2x (VELTRIX)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $19.5K to $316K | @VeltrixCapital_ | https://x.com/VeltrixCapital_/status/2135749034321350899
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: not mentioned
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: 2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump
-POSTS:
-- https://x.com/VeltrixCapital_/status/2135749034321350899 | @VeltrixCapital_ | followers n/a | 2026-12-23 09:47 ET | likes 1 reposts 0 replies 0 quotes 0 views 5 | "#🚀 $Shoggoth | $19.5K → $316K MCAP That’s approximately 16.2× growth from our entry. CA: 9CcyereQp6H1rbrrSWbDCS5ZquoBZrfcfbDb7Spyzh5q"
-- https://x.com/VeltrixCapital_/status/2135748625170890837 | @VeltrixCapital_ | followers n/a | 2026-12-23 09:45 ET | likes 1 reposts 0 replies 0 quotes 1 views 12 | "👀$Shoggoth caught at $19.5K!🔥 Early call. CA: 9CcyereQp6H1rbrrSWbDCS5ZquoBZrfcfbDb7Spyzh5q"
-
---- TOKEN ---
-TICKER: Shoggoth
-NAME: not mentioned
-CHAIN: Solana
-CA: 2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:42 ET
+FIRST_SEEN_IN_WINDOW: 2026-12-24 09:47 ET
 DISTINCT_ACCOUNTS: 3
 WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 4
-HOOK_AS_DESCRIBED: 5x up on my call $Shoggoth; $17K to $95K MCAP (callerfiona11 / TrueAlphaPump)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $17K to $95K | @TrueAlphaPump | https://x.com/TrueAlphaPump/status/2135748889982521761
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: not mentioned
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: 9CcyereQp6H1rbrrSWbDCS5ZquoBZrfcfbDb7Spyzh5q
-POSTS:
-- https://x.com/callerfiona11/status/2135749090587591146 | @callerfiona11 | followers n/a | 2026-12-23 09:47 ET | likes 0 reposts 0 replies 0 quotes 0 views 21 | "5x up on my call $Shoggoth 2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump"
-- https://x.com/TrueAlphaPump/status/2135748889982521761 | @TrueAlphaPump | followers n/a | 2026-12-23 09:46 ET | likes 1 reposts 0 replies 0 quotes 0 views 185 | "🔥 $Shoggoth: $17K → $95K MCAP 🚀 5.588× from entry. CA:2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump"
-- https://x.com/Ochain_Alpha/status/2135748941878907086 | @Ochain_Alpha | followers n/a | 2026-12-23 09:46 ET | likes 1 reposts 0 replies 0 quotes 0 views 24 | "3X up from my call on $SHOGGOTH CA>> 2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump"
-- https://x.com/TrueAlphaPump/status/2135748707148525575 | @TrueAlphaPump | followers n/a | 2026-12-23 09:45 ET | likes 1 reposts 0 replies 0 quotes 1 views 197 | "$Shoggoth spotted at $17K MCAP 👀 CA:2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump"
-
---- TOKEN ---
-TICKER: GrinchPump
-NAME: not mentioned
-CHAIN: Solana
-CA: BCvfbQPqjZDSsNcNq2qUv3uhynMBnGbAR1FkSZ5jQTM1
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:41 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 2
-HOOK_AS_DESCRIBED: $10K MCAP TO $1M TARGET! $GrinchPump IS LIVE ON SOLANA; I told you to buy $CASHCAT at 120k mcap ( it did 23x ) Now buy this (Theblackbullxxx)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $10K | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2135748861347991965
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: original Grinch hit $1M mcap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2135748861347991965
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/Theblackbullxxx/status/2135748861347991965 | @Theblackbullxxx | followers n/a | 2026-12-23 09:46 ET | likes 14 reposts 13 replies 13 quotes 8 views 54 | "🚨 $10K MCAP TO $1M TARGET! 🎄 $GrinchPump IS LIVE ON SOLANA! CA: BCvfbQPqjZDSsNcNq2qUv3uhynMBnGbAR1FkSZ5jQTM1"
-- https://x.com/Theblackbullxxx/status/2135747741599109127 | @Theblackbullxxx | followers n/a | 2026-12-23 09:41 ET | likes 11 reposts 11 replies 11 quotes 0 views 43 | "I told you to buy $CASHCAT at 120k mcap ( it did 23x ) Now buy this Ca BCvfbQPqjZDSsNcNq2qUv3uhynMBnGbAR1FkSZ5jQTM1 Grinch Pump Only 11k marketcap"
-
---- TOKEN ---
-TICKER: KOALA
-NAME: not mentioned
-CHAIN: Solana
-CA: 6u4EZgStoPwtHXPv2mZACErrptiRfa3HgmkuX2FXed6b
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:37 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: FRESH PUMP MIGRATED $KOALA | MC $3.86K | Liq $64.08 Holders 25 Burn Yes Locked Yes (GemChaserSOL)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $3.86K | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135746618884513931
-REPORTED_LIQUIDITY: $64.08 | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135746618884513931
-REPORTED_HOLDERS: 25 | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135746618884513931
-REPORTED_OTHER_STATS: Burn Yes Locked Yes CTO No DEX No | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135746618884513931
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/GemChaserSOL/status/2135746618884513931 | @GemChaserSOL | followers n/a | 2026-12-23 09:37 ET | likes 1 reposts 0 replies 0 quotes 0 views 65 | "⚡️ FRESH PUMP MIGRATED $KOALA | MC $3.86K | Liq $64.08 Holders 25 | CTO No | DEX No Burn Yes | Locked Yes CA: 6u4EZgStoPwtHXPv2mZACErrptiRfa3HgmkuX2FXed6b"
-
---- TOKEN ---
-TICKER: ICEFROG
-NAME: not mentioned
-CHAIN: Solana
-CA: 8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:23 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: FRESH PUMP MIGRATED $ICEFROG | MC $67.3K | Liq $12.4K Holders 104 Burn Yes Locked Yes (GemChaserSOL)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $67.3K | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135743009685926257
-REPORTED_LIQUIDITY: $12.4K | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135743009685926257
-REPORTED_HOLDERS: 104 | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135743009685926257
-REPORTED_OTHER_STATS: Burn Yes Locked Yes | @GemChaserSOL | https://x.com/GemChaserSOL/status/2135743009685926257
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/GemChaserSOL/status/2135743009685926257 | @GemChaserSOL | followers n/a | 2026-12-23 09:23 ET | likes 0 reposts 0 replies 0 quotes 0 views 107 | "⚡️ FRESH PUMP MIGRATED $ICEFROG | MC $67.3K | Liq $12.4K Holders 104 | CTO No | DEX No Burn Yes | Locked Yes CA: 8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump"
-
---- TOKEN ---
-TICKER: MEMEOS
-NAME: not mentioned
-CHAIN: Solana
-CA: 3tBHmQBxaMDGbq3TEBu3JM39UJ8tX82Na3g3YMmemeos
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 08:17 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: MEMEOS has officially migrated to Raydium! custom CA ending in “memeos.” (luxeedreamer)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: migrated to Raydium | @luxeedreamer | https://x.com/luxeedreamer/status/2135726447587385439
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/luxeedreamer/status/2135726447587385439 | @luxeedreamer | followers n/a | 2026-12-23 08:17 ET | likes 0 reposts 0 replies 0 quotes 0 views 17 | "MEMEOS has officially migrated to Raydium! We now have our very own custom CA ending in “memeos.” 3tBHmQBxaMDGbq3TEBu3JM39UJ8tX82Na3g3YMmemeos"
-
---- TOKEN ---
-TICKER: QDOG
-NAME: not mentioned
-CHAIN: Solana
-CA: 8gGKPXjBXxUpAicDyaBr5dRiiqZ1zUg8CKMBXHnQavvi
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 08:12 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: WALLET FLOW CHECK | $QDOG Pump Fun Migrated Liq: $7.67K Holders: 174 Sniper Hold: 0.4% (SolTokenScan)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
-REPORTED_LIQUIDITY: $7.67K | @SolTokenScan | https://x.com/SolTokenScan/status/2135725292345872631
-REPORTED_HOLDERS: 174 | @SolTokenScan | https://x.com/SolTokenScan/status/2135725292345872631
-REPORTED_OTHER_STATS: Sniper Hold 0.4% Bot Degen Rate 46.8% Dev Team Hold 0.4% Top10 Holders 28.6% | @SolTokenScan | https://x.com/SolTokenScan/status/2135725292345872631
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/SolTokenScan/status/2135725292345872631 | @SolTokenScan | followers n/a | 2026-12-23 08:12 ET | likes 1 reposts 0 replies 0 quotes 0 views 235 | "🧬  WALLET FLOW CHECK | $QDOG CA: 8gGKPXjBXxUpAicDyaBr5dRiiqZ1zUg8CKMBXHnQavvi Pump Fun Migrated 💧 Liq: $7.67K | Holders: 174"
-
---- TOKEN ---
-TICKER: SCHOOL
-NAME: not mentioned
-CHAIN: Solana
-CA: 5mZKhQFVmPoEkuLA95D5j3ENuL99TYyF6dkPFNkzpump
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 08:07 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: FRESH PUMP MIGRATED $SCHOOL | MC $5.42K | Liq $65.86 Holders 17 Burn Yes Locked Yes (SolanaMemesScan)
-RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: $5.42K | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2135723994435158076
-REPORTED_LIQUIDITY: $65.86 | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2135723994435158076
-REPORTED_HOLDERS: 17 | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2135723994435158076
-REPORTED_OTHER_STATS: Burn Yes Locked Yes | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2135723994435158076
-DEXSCREENER: not checked
-REPORTED_RED_FLAG_CLAIMS:
-- none reported
-SAME_NAME_COPIES_SEEN: none seen
-POSTS:
-- https://x.com/SolanaMemesScan/status/2135723994435158076 | @SolanaMemesScan | followers n/a | 2026-12-23 08:07 ET | likes 0 reposts 0 replies 0 quotes 0 views 158 | "⚡️ FRESH PUMP MIGRATED $SCHOOL | MC $5.42K | Liq $65.86 Holders 17 | CTO No | DEX No Burn Yes | Locked Yes CA: 5mZKhQFVmPoEkuLA95D5j3ENuL99TYyF6dkPFNkzpump"
-
---- TOKEN ---
-TICKER: ZOGE
-NAME: not mentioned
-CHAIN: Solana
-CA: 61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A
-CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:46 ET
-DISTINCT_ACCOUNTS: 1
-WATCHLIST_ACCOUNTS: none
-TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: $ZCAT has built a strong identity around the $ZEC ecosystem. $ZOGE has its own lane, bringing the privacy narrative into Solana meme culture. (Yahto_113)
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: 25x up from my call $Assthropic Printing still ongoing (moonix000); It’s a good sign when dev go live after launch… join $Assthropic stream (SaulDeFi_)
 RWA_TIE_AS_DESCRIBED: none mentioned
 REPORTED_MCAP: not mentioned
 REPORTED_LIQUIDITY: not mentioned
@@ -242,42 +53,68 @@ REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/Yahto_113/status/2135748815894241417 | @Yahto_113 | followers n/a | 2026-12-23 09:46 ET | likes 0 reposts 0 replies 0 quotes 0 views 6 | "$ZCAT has built a strong identity around the $ZEC ecosystem. $ZOGE has its own lane, bringing the privacy narrative into Solana meme culture. CA: 61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A"
+- https://x.com/SaulDeFi_/status/2136111718891978958 | @SaulDeFi_ | followers n/a | 2026-12-24 09:48 ET | likes 0 reposts 0 replies 0 quotes 0 views 1 | "It’s a good sign when dev go live after launch… join $Assthropic stream if you believe 6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump"
+- https://x.com/moonix000/status/2136111553896501291 | @moonix000 | followers n/a | 2026-12-24 09:47 ET | likes 0 reposts 0 replies 0 quotes 0 views 6 | "25x up from my call $Assthropic Printing still ongoing"
+- https://x.com/solid_call/status/2136110711600193946 | @solid_call | followers n/a | 2026-12-24 09:44 ET | likes 1 reposts 0 replies 0 quotes 0 views 47 | "25x up from my call on $Assthropic"
 
 --- TOKEN ---
-TICKER: BUTTFACE
-NAME: ButtFace
+TICKER: ISWEAR
+NAME: On God no sell until listed
 CHAIN: Solana
-CA: not found
+CA: CZdBEh5ZDAGvSUc789QiWgHt4SkDJrWLMtQ3DtwFpump
 CATEGORY: new
-FIRST_SEEN_IN_WINDOW: 2026-12-23 09:35 ET
+FIRST_SEEN_IN_WINDOW: 2026-12-24 09:47 ET
 DISTINCT_ACCOUNTS: 1
 WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 1
-HOOK_AS_DESCRIBED: $BUTTFACE is a Solana meme coin inspired by an angry, bald face with a chin shaped like a hairy butt. (0xnnico)
+HOOK_AS_DESCRIBED: Pump migration: $$ISWEAR just hit the AMM. Sitting at $17.2K MC with $19.88 liquidity and 25 holders. Mint is renounced and LP shows locked. (SolanaMemesScan)
 RWA_TIE_AS_DESCRIBED: none mentioned
-REPORTED_MCAP: not mentioned
-REPORTED_LIQUIDITY: not mentioned
-REPORTED_HOLDERS: not mentioned
-REPORTED_OTHER_STATS: not mentioned
+REPORTED_MCAP: $17.2K | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2136111594446753904
+REPORTED_LIQUIDITY: $19.88 | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2136111594446753904
+REPORTED_HOLDERS: 25 | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2136111594446753904
+REPORTED_OTHER_STATS: Mint is renounced and LP shows locked | @SolanaMemesScan | https://x.com/SolanaMemesScan/status/2136111594446753904
 DEXSCREENER: not checked
 REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/0xnnico/status/2135746216256590148 | @0xnnico | followers n/a | 2026-12-23 09:35 ET | likes 0 reposts 0 replies 1 quotes 0 views 24 | "$BUTTFACE (ButtFace) $BUTTFACE is a Solana meme coin inspired by an angry, bald face with a chin shaped like a hairy butt."
+- https://x.com/SolanaMemesScan/status/2136111594446753904 | @SolanaMemesScan | followers n/a | 2026-12-24 09:47 ET | likes 0 reposts 0 replies 0 quotes 0 views 71 | "Pump migration: $$ISWEAR (On God no sell until listed ) just hit the AMM. Sitting at $17.2K MC with $19.88 liquidity and 25 holders. Mint is renounced and LP shows locked. CA: CZdBEh5ZDAGvSUc789QiWgHt4SkDJrWLMtQ3DtwFpump"
 
 --- TOKEN ---
-TICKER: SPX6900
-NAME: not mentioned
-CHAIN: other: Ethereum
-CA: not found
-CATEGORY: mid-cap
-FIRST_SEEN_IN_WINDOW: 2026-12-22 15:57 ET
+TICKER: OPENAI
+NAME: OpenAI PreStocks
+CHAIN: Solana
+CA: 9q3j9dkpoiHwaAS6BdadQqWtfyGNqnwfVHxwRDeHpump
+CATEGORY: new | RWA-linked
+FIRST_SEEN_IN_WINDOW: 2026-12-24 09:45 ET
 DISTINCT_ACCOUNTS: 2
-WATCHLIST_ACCOUNTS: @MustStopMurad
+WATCHLIST_ACCOUNTS: none
 TOTAL_POSTS_CAPTURED: 2
-HOOK_AS_DESCRIBED: I feel like I’m front-running the whole world by buying SPX6900 (MustStopMurad); SPX6900 compresses the trust vector (Matthew_C_Beck RT)
+HOOK_AS_DESCRIBED: SOL RADAR | $OPENAI Stage 1: $27.0K → Now: $39.8K MC (1.5x) Liquidity: $11.3K | 2689 holders Rug check: Passed (TheGoblinRadar)
+RWA_TIE_AS_DESCRIBED: OpenAI PreStocks as described
+REPORTED_MCAP: $39.8K | @TheGoblinRadar | https://x.com/TheGoblinRadar/status/2136110950227062918
+REPORTED_LIQUIDITY: $11.3K | @TheGoblinRadar | https://x.com/TheGoblinRadar/status/2136110950227062918
+REPORTED_HOLDERS: 2689 | @TheGoblinRadar | https://x.com/TheGoblinRadar/status/2136110950227062918
+REPORTED_OTHER_STATS: Rug check: Passed | @TheGoblinRadar | https://x.com/TheGoblinRadar/status/2136110950227062918
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/TheGoblinRadar/status/2136110950227062918 | @TheGoblinRadar | followers n/a | 2026-12-24 09:45 ET | likes 0 reposts 0 replies 0 quotes 0 views 14 | "🚨 SOL RADAR | $OPENAI OpenAI PreStocks Stage 1: $27.0K → Now: $39.8K MC (1.5x) Liquidity: $11.3K | 2689 holders CA: 9q3j9dkpoiHwaAS6BdadQqWtfyGNqnwfVHxwRDeHpump"
+- https://x.com/alex_hunter20/status/2136110475310211232 | @alex_hunter20 | followers n/a | 2026-12-24 09:43 ET | likes 17 reposts 1 replies 1 quotes 0 views 375 | "$OPENAI is now available on Hyperliquid with @tradexyz as the deployer."
+
+--- TOKEN ---
+TICKER: SANTA
+NAME: not mentioned
+CHAIN: Solana
+CA: FWBi3kg3m9jiTGWunUgnKVyUzmuuSijsuQBByHuS3V6q
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-24 09:44 ET
+DISTINCT_ACCOUNTS: 3
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: Sweet 10x pump from my call on $SANTA (earlydex1); 2.1x from my $SANTA call (Ochain_Alpha); $SANTA stream is popping (ClayAlphaX)
 RWA_TIE_AS_DESCRIBED: none mentioned
 REPORTED_MCAP: not mentioned
 REPORTED_LIQUIDITY: not mentioned
@@ -288,31 +125,56 @@ REPORTED_RED_FLAG_CLAIMS:
 - none reported
 SAME_NAME_COPIES_SEEN: none seen
 POSTS:
-- https://x.com/MustStopMurad/status/2135479837296931318 | @MustStopMurad | followers n/a | 2026-12-22 15:57 ET | likes 901 reposts 156 replies 88 quotes 17 views 42081 | "I feel like I’m front-running the whole world by buying SPX6900"
-- https://x.com/MustStopMurad/status/2135743298199515201 | @MustStopMurad | followers n/a | 2026-12-23 09:24 ET | likes 0 reposts 86 replies 0 quotes 0 views 12532 | "RT @Matthew_C_Beck: SPX6900 compresses the trust vector behind an asset to the willpower and persistence of people and memetics"
+- https://x.com/earlydex1/status/2136110721003823508 | @earlydex1 | followers n/a | 2026-12-24 09:44 ET | likes 0 reposts 0 replies 0 quotes 0 views 14 | "Sweet 10x pump from my call on $SANTA CA>> FWBi3kg3m9jiTGWunUgnKVyUzmuuSijsuQBByHuS3V6q"
+- https://x.com/Ochain_Alpha/status/2136110920120312319 | @Ochain_Alpha | followers n/a | 2026-12-24 09:45 ET | likes 0 reposts 0 replies 0 quotes 0 views 30 | "2.1x from my $SANTA call. CA>> FWBi3kg3m9jiTGWunUgnKVyUzmuuSijsuQBByHuS3V6q"
+- https://x.com/ClayAlphaX/status/2136111211276095992 | @ClayAlphaX | followers n/a | 2026-12-24 09:46 ET | likes 0 reposts 0 replies 0 quotes 0 views 8 | "$SANTA stream is popping all over my timeline… ca and stream below FWBi3kg3m9jiTGWunUgnKVyUzmuuSijsuQBByHuS3V6q"
+
+--- TOKEN ---
+TICKER: Qavvi World
+NAME: Qavvi World
+CHAIN: Solana
+CA: DTxE2r1dwtmHViLbM6sq6Bndx878bhkxEexM39CHEjB7
+CATEGORY: new
+FIRST_SEEN_IN_WINDOW: 2026-12-24 09:46 ET
+DISTINCT_ACCOUNTS: 1
+WATCHLIST_ACCOUNTS: none
+TOTAL_POSTS_CAPTURED: 3
+HOOK_AS_DESCRIBED: Now buy this Ca DTxE2r1dwtmHViLbM6sq6Bndx878bhkxEexM39CHEjB7 Qavvi World Only 10k marketcap, Live on PumpSwap. (Theblackbullxxx)
+RWA_TIE_AS_DESCRIBED: none mentioned
+REPORTED_MCAP: 10k | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2136111232918950157
+REPORTED_LIQUIDITY: not mentioned
+REPORTED_HOLDERS: not mentioned
+REPORTED_OTHER_STATS: Live on PumpSwap | @Theblackbullxxx | https://x.com/Theblackbullxxx/status/2136111232918950157
+DEXSCREENER: not checked
+REPORTED_RED_FLAG_CLAIMS:
+- none reported
+SAME_NAME_COPIES_SEEN: none seen
+POSTS:
+- https://x.com/Theblackbullxxx/status/2136111232918950157 | @Theblackbullxxx | followers n/a | 2026-12-24 09:46 ET | likes 8 reposts 8 replies 8 quotes 0 views 66 | "I told you to buy $AZL at 68k mcap ( it did 24x ) Now buy this Ca DTxE2r1dwtmHViLbM6sq6Bndx878bhkxEexM39CHEjB7 Qavvi World Only 10k marketcap, Live on PumpSwap."
+- https://x.com/Theblackbullxxx/status/2136110954819805578 | @Theblackbullxxx | followers n/a | 2026-12-24 09:45 ET | likes 8 reposts 8 replies 8 quotes 0 views 66 | "I told you to buy $NOVA at 50k mcap ( it did 17x ) Now buy this Ca DTxE2r1dwtmHViLbM6sq6Bndx878bhkxEexM39CHEjB7 Qavvi World"
+- https://x.com/Theblackbullxxx/status/2136110765941903487 | @Theblackbullxxx | followers n/a | 2026-12-24 09:44 ET | likes 10 reposts 10 replies 11 quotes 0 views 52 | "I told you to buy $POB at 110k mcap ( it did 96x ) Now buy this Ca DTxE2r1dwtmHViLbM6sq6Bndx878bhkxEexM39CHEjB7 Qavvi World"
 
 === WATCHLIST ACCOUNT ACTIVITY ===
-- @blknoiz06 | posts_in_window 5 | tokens_mentioned none
-- @MustStopMurad | posts_in_window 5 | tokens_mentioned SPX6900 (not found)
-- @a1lon9 | posts_in_window 5 | tokens_mentioned none
+- @blknoiz06 | posts_in_window 0 | tokens_mentioned none
+- @MustStopMurad | posts_in_window 1 | tokens_mentioned none
+- @a1lon9 | posts_in_window 2 | tokens_mentioned none
 - @Cupseyy | posts_in_window 0 | tokens_mentioned none
 - @SolJakey | posts_in_window 0 | tokens_mentioned none
-- @SalsaTekila | posts_in_window 5 | tokens_mentioned none
-- @loomdart | posts_in_window 1 | tokens_mentioned none
-- @frankdegods | posts_in_window 5 | tokens_mentioned none
-- @notthreadguy | posts_in_window 5 | tokens_mentioned none
-- @orangie | posts_in_window 5 | tokens_mentioned none
-- @banditxbt | posts_in_window 1 | tokens_mentioned none
-- @0xSisyphus | posts_in_window 0 | tokens_mentioned none
-- @DegenerateNews | posts_in_window 4 | tokens_mentioned none
+- @SalsaTekila | posts_in_window 2 | tokens_mentioned none
+- @loomdart | posts_in_window 0 | tokens_mentioned none
+- @frankdegods | posts_in_window 3 | tokens_mentioned none
+- @notthreadguy | posts_in_window 0 | tokens_mentioned none
+- @orangie | posts_in_window 1 | tokens_mentioned none
+- @banditxbt | posts_in_window 0 | tokens_mentioned none
+- @0xSisyphus | posts_in_window 1 | tokens_mentioned none
+- @DegenerateNews | posts_in_window 2 | tokens_mentioned none
 - @CryptoGodJohn | posts_in_window 0 | tokens_mentioned none
 
 === TRENDING / NEWS ITEMS ===
-- Robinhood Chain just made crypto's loudest shortlist. On Dec 23, @DecryptMedia and @phantom launched The Trenches, a live meme coin and launchpad hub with one-tap trading on just 3 chains: Solana, Robinhood Chain, and Arc. | https://x.com/HoodWhisp4663/status/2135746345957052891 | 2026-12-23 09:36 ET | CASHCAT $MOW
-- $1.16B traded on Robinhood Chain in the last 24h across the top 20 pools, 189k trades. Biggest mover: $MOW +2.2%. Most traded token: CASHCAT $60.9M. | https://x.com/robinswaptrade/status/2135748848635011153 | 2026-12-23 09:46 ET | CASHCAT $MOW
+- none in window
 
 === CRAWL LOG ===
-SEARCHES_RUN: from:blknoiz06 since:2026-12-22, from:MustStopMurad since:2026-12-22, from:a1lon9 since:2026-12-22, from:Cupseyy since:2026-12-22, from:SolJakey since:2026-12-22, from:SalsaTekila since:2026-12-22, from:loomdart since:2026-12-22, from:frankdegods since:2026-12-22, from:notthreadguy since:2026-12-22, from:orangie since:2026-12-22, from:banditxbt OR from:0xSisyphus OR from:DegenerateNews OR from:CryptoGodJohn since:2026-12-22, "pump.fun" OR pumpfun since:2026-12-22, "solana meme" OR "sol meme" OR "base meme" since:2026-12-22, "robinhood chain" OR "robinhood meme" OR "robinhood l2" since:2026-12-22, CA: OR "contract address" meme OR memecoin since:2026-12-22, $PUMPC OR CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT, $Shoggoth OR 9CcyereQp6H1rbrrSWbDCS5ZquoBZrfcfbDb7Spyzh5q, "new meme" OR "just launched" OR bonded OR migrated pump OR raydium, $SPX6900 OR SPX6900, $MOW OR CASHCAT OR "robinhood chain" meme, $KOALA OR 6u4EZgStoPwtHXPv2mZACErrptiRfa3HgmkuX2FXed6b, "base meme" OR "base memecoin" OR aerodrome OR "uniswap base" meme, CASHCAT OR $MOW OR 0x94641b97010608c3827fb058074889f19868ff33, $BUTTFACE OR "ButtFace" meme
-ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @orangie, @banditxbt, @DegenerateNews, @Alph_gems, @VeltrixCapital_, @TrueAlphaPump, @callerfiona11, @Theblackbullxxx, @GemChaserSOL, @SolTokenScan, @SolanaMemesScan, @Yahto_113, @0xnnico, @robinswaptrade, @HoodWhisp4663
-FAILED_OR_EMPTY: Cupseyy, SolJakey, 0xSisyphus, CryptoGodJohn returned no or low results in window for memes; Base-specific meme CAs sparse in searches; some keyword searches returned off-topic or low engagement posts
+SEARCHES_RUN: from:blknoiz06 OR from:MustStopMurad OR from:a1lon9 OR from:Cupseyy OR from:SolJakey since:2026-12-23, from:SalsaTekila OR from:loomdart OR from:frankdegods OR from:notthreadguy OR from:orangie since:2026-12-23, from:banditxbt OR from:0xSisyphus OR from:DegenerateNews OR from:CryptoGodJohn since:2026-12-23, "pump.fun" OR pumpfun since:2026-12-23, "solana meme" OR "sol meme" OR "base meme" OR "robinhood meme" OR "robinhood chain" since:2026-12-23, CA: OR "contract address" OR "new meme" OR memecoin OR "meme coin" filter:links since:2026-12-23, $PUMPC OR $Shoggoth OR $GrinchPump OR $KOALA OR $ICEFROG OR $MEMEOS OR $QDOG OR $SCHOOL OR $ZOGE OR $BUTTFACE OR $SPX6900 since:2026-12-23, "pump.fun" OR "just launched" OR bonded OR migrated OR raydium since:2026-12-23 filter:media, from:Cupseyy OR from:SolJakey OR from:loomdart OR from:frankdegods OR from:notthreadguy OR from:banditxbt since:2026-12-23, "CA:" solana OR "CA:" pump since:2026-12-23, ($SANTA OR $ISWEAR OR $OPENAI OR $TREE OR $Assthropic OR $ZCAT OR $ZOGE) since:2026-12-23, "pump.fun" OR "just launched" OR "stealth launch" OR bonded since:2026-12-23 min_faves:5, from:MustStopMurad OR from:a1lon9 OR from:Cupseyy OR from:SolJakey OR from:frankdegods OR from:notthreadguy OR from:banditxbt OR from:0xSisyphus since:2026-12-23, SPX6900 OR $SPX since:2026-12-23, "pump.fun" OR "CA:" (solana OR sol) since:2026-12-23 min_faves:2, honeypot OR rug OR "dev sold" OR "LP pulled" OR scam OR copycat meme OR memecoin since:2026-12-23, 8SzRQFxKSexWgUp9FW9W7T9R514ky1WSRbqtXBJRpump OR $TREE since:2026-12-23, 6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump OR $Assthropic since:2026-12-23, CZdBEh5ZDAGvSUc789QiWgHt4SkDJrWLMtQ3DtwFpump OR $ISWEAR since:2026-12-23, 9q3j9dkpoiHwaAS6BdadQqWtfyGNqnwfVHxwRDeHpump OR $OPENAI since:2026-12-23, FWBi3kg3m9jiTGWunUgnKVyUzmuuSijsuQBByHuS3V6q OR $SANTA since:2026-12-23, DTxE2r1dwtmHViLbM6sq6Bndx878bhkxEexM39CHEjB7 OR "Qavvi" since:2026-12-23, "base meme" OR "robinhood meme" OR "robinhood chain" meme OR $NANA OR $CTALS since:2026-12-23
+ACCOUNTS_READ: @blknoiz06, @MustStopMurad, @a1lon9, @Cupseyy, @SolJakey, @SalsaTekila, @loomdart, @frankdegods, @notthreadguy, @orangie, @banditxbt, @0xSisyphus, @DegenerateNews, @CryptoGodJohn, @PennWritesX, @BullishCallsSol, @SaulDeFi_, @moonix000, @SolanaMemesScan, @TheGoblinRadar, @earlydex1, @Ochain_Alpha, @Theblackbullxxx, @ClayAlphaX
+FAILED_OR_EMPTY: Most watchlist accounts returned no meme-specific posts in the window; keyword searches for base/robinhood memes and some cashtags returned limited or off-topic results; follower counts not visible in tool results so marked n/a
 END_OF_REPORT
