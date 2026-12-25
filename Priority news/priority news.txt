@@ -1,92 +1,83 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-24
+Date: 2026-12-25
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-24 09:52 ET
-Window: 2026-12-23 08:30 ET to 2026-12-24 09:52 ET
-Item count: 6
+As of: 2026-12-25 09:51 ET
+Window: 2026-12-24 08:30 ET to 2026-12-25 09:51 ET
+Item count: 4
 
 == MARKET SNAPSHOT ==
-BTC: $48392 (+2.9% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1570 (+3.3% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/ethereum
-Fear & Greed: 13 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
-BTC ETF flow, last published day: 2026-12-23 +$19.8M | source: https://farside.co.uk/btc/
-ETH ETF flow, last published day: 2026-12-23 -$13.7M | source: https://farside.co.uk/eth/
+BTC: $49457 (+2.6% 24h) at 09:51 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1579 (+1.3% 24h) at 09:51 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 15 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC ETF flow, last published day: 2026-12-24 +$281.7M | source: https://farside.co.uk/btc/
+ETH ETF flow, last published day: 2026-12-24 +$36.4M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-eth-etf-flows-dec23
-Time: 2026-12-23 23:59 ET
-Headline: US spot BTC ETFs see $19.8M inflows while ETH ETFs see $13.7M outflows
-Detail: Farside Investors reported US spot Bitcoin ETFs recorded total net inflows of $19.8 million on December 23, led by IBIT +$58.7M, FBTC +$5.1M and BITB +$3.3M, with GBTC -$39.2M. US spot Ethereum ETFs recorded net outflows of $13.7 million, entirely from ETHA. This follows December 22 BTC outflows of $77.3M and ETH outflows of $32.5M.
+ID: btc-eth-etf-flows-dec24
+Time: 2026-12-24 23:59 ET
+Headline: US spot BTC ETFs see $281.7M inflows and ETH ETFs see $36.4M inflows on Dec 24
+Detail: Farside Investors reported US spot Bitcoin ETFs recorded total net inflows of $281.7 million on December 24, led by FBTC +$140.8M and IBIT +$135.7M with BITB +$5.2M. US spot Ethereum ETFs recorded net inflows of $36.4 million, entirely from Grayscale ETH. This follows December 23 BTC inflows of $19.8M and ETH outflows of $13.7M, pulling the holiday week into net positive for BTC.
 Assets: BTC, ETH
 Status: CONFIRMED
-Continuing: yes, ongoing multi-day ETF flow volatility with BTC turning positive after outflows
+Continuing: yes, ongoing multi-day ETF flow volatility with strong Christmas Eve inflows after mixed prior days
 X posts:
-- https://x.com/FarsideUK/status/2135963644890423399 | @FarsideUK | 2026-12-23 23:59 ET | views 3740 | likes 24 | reposts 2 | replies 1
-- https://x.com/FarsideUK/status/2135963578859393215 | @FarsideUK | 2026-12-23 23:59 ET | views 2397 | likes 5 | reposts 2 | replies 0
+- https://x.com/FarsideUK/status/2136325859149816142 | @FarsideUK | 2026-12-24 23:59 ET | views 4313 | likes 38 | reposts 4 | replies 5
+- https://x.com/FarsideUK/status/2136325784067575907 | @FarsideUK | 2026-12-24 23:58 ET | views 2454 | likes 9 | reposts 2 | replies 0
 Confirming sources:
 - Farside Investors | https://farside.co.uk/btc/
 - Farside Investors | https://farside.co.uk/eth/
 
 --- ITEM ---
-ID: btc-eth-rebound-extreme-fear-13
-Time: 2026-12-24 09:00 ET
-Headline: BTC rises above $48k and ETH near $1570 while Fear remains Extreme at 13
-Detail: BTC traded near $48,392 up about 2.9 percent in 24 hours and ETH near $1,570 up about 3.3 percent. Multiple reports and posts noted the Crypto Fear and Greed Index at 13 Extreme Fear, up from 10 the prior day, with volume lower and short liquidations contributing to the bounce. Posts described 89 of the top 100 coins green while sentiment lagged price.
+ID: btc-eth-christmas-bounce-extreme-fear-15
+Time: 2026-12-25 09:00 ET
+Headline: BTC rises near $49500 and ETH near $1580 while Fear stays Extreme at 15
+Detail: BTC traded near $49,457 up about 2.6 percent in 24 hours and ETH near $1,579 up about 1.3 percent. Multiple reports and posts noted the Crypto Fear and Greed Index at 15 Extreme Fear, up from 13 the prior day. Holiday thin liquidity and prior ETF inflows contributed to the bounce as BTC approached $50,000 in some sessions.
 Assets: BTC, ETH
 Status: CONFIRMED
-Continuing: yes, continued Extreme Fear after multi-week selloff with further relief bounce
+Continuing: yes, continued Extreme Fear after multi-week selloff with further relief bounce on Christmas
 X posts:
-- https://x.com/OldmanScalping/status/2136107583534780424 | @OldmanScalping | 2026-12-24 09:31 ET | views 3324 | likes 11 | reposts 0 | replies 3
+- https://x.com/lookonchain/status/2136467748725395531 | @lookonchain | 2026-12-25 09:23 ET | views 25704 | likes 35 | reposts 5 | replies 15
 Confirming sources:
 - CoinGecko | https://www.coingecko.com/en/coins/bitcoin
 - alternative.me | https://alternative.me/crypto/fear-and-greed-index/
 
 == SECURITY INCIDENTS ==
-none
+--- ITEM ---
+ID: coinbase-deposit-bug-exploit-2026-12-25
+Time: 2026-12-25 08:06 ET
+Headline: Coinbase confirms deposit processing bug exploited for small amount of corporate cash
+Detail: Coinbase CSO Jeff Lunglhofer and Coinbase Support stated a deposit processing bug was exploited earlier on December 25 to take a small amount of corporate cash. The bug has been patched, no systems or customer accounts were accessed, and no customer funds were affected. On-chain trackers including Lookonchain and others reported linked wallets withdrawing roughly $80 million to $86 million, mostly USDC and some cbBTC, which were then swapped into ETH and DAI. Coinbase has not confirmed the exact amount or direct link to all tracked withdrawals and is pursuing recovery.
+Assets: USDC, cbBTC, ETH, DAI
+Status: CONFIRMED
+Continuing: no
+X posts:
+- https://x.com/JLunglhofer/status/2136448524996812950 | @JLunglhofer | 2026-12-25 08:06 ET | views n/a | likes n/a | reposts n/a | replies n/a
+- https://x.com/CoinbaseSupport/status/2136475009266708661 | @CoinbaseSupport | 2026-12-25 09:51 ET | views 2 | likes 0 | reposts 0 | replies 0
+- https://x.com/WuBlockchain/status/2136472431992905815 | @WuBlockchain | 2026-12-25 09:41 ET | views 698 | likes 1 | reposts 0 | replies 0
+Confirming sources:
+- CoinDesk | https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million
+- Cointelegraph | https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe
 
 == EXCHANGES AND LISTINGS ==
---- ITEM ---
-ID: sberbank-russia-crypto-trading-launch
-Time: 2026-12-24 02:13 ET
-Headline: Russia's largest bank Sberbank launches BTC and ETH trading in its app
-Detail: Wu Blockchain and Watcher Guru reported Sberbank officially opened cryptocurrency trading to all clients on December 24. Users can open a crypto wallet via the Android app and web portal, pass a mandatory test, and buy and sell BTC and ETH using rubles. The bank has received over 40,000 applications and plans USDT support plus external wallet deposits and withdrawals in early 2027. Non-qualified investors face a 300,000 ruble annual cap.
-Assets: BTC, ETH
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/WuBlockchain/status/2136022170644123768 | @WuBlockchain | 2026-12-24 03:52 ET | views 14587 | likes 34 | reposts 4 | replies 25
-- https://x.com/WatcherGuru/status/2135997251562389987 | @WatcherGuru | 2026-12-24 02:13 ET | views 259542 | likes 2743 | reposts 296 | replies 223
-Confirming sources:
-- Wu Blockchain | https://x.com/WuBlockchain/status/2136022170644123768
+none
 
 == CHAINS, UPGRADES AND PROJECTS ==
---- ITEM ---
-ID: utexo-tether-bridged-usdt-bitcoin
-Time: 2026-12-24 00:21 ET
-Headline: Tether-backed Utexo launches bridged USDT on Bitcoin mainnet
-Detail: Wu Blockchain reported Tether-backed payments startup Utexo has begun issuing bridged USDT on Bitcoin’s mainnet following testnet trials. The token is issued via the RGB protocol, supports private transfers and is backed 1:1 by USDT0 locked on Arbitrum.
-Assets: BTC, USDT
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/WuBlockchain/status/2135969197742227718 | @WuBlockchain | 2026-12-24 00:21 ET | views 16282 | likes 67 | reposts 10 | replies 54
-Confirming sources:
-- none
+none
 
 == INSTITUTIONS AND TREASURIES ==
 --- ITEM ---
 ID: strategy-holdings-855k-btc-continuing
-Time: 2026-12-24 09:00 ET
-Headline: Strategy holdings remain at 855000 BTC after prior 1500 BTC purchase
-Detail: Reports confirmed Strategy holds 855,000 BTC acquired for $64.42 billion at an average of about $75,340 per bitcoin following its December 14-20 purchase of 1,500 BTC at $45,551. No new purchase was reported in this window. Unrealized loss on the full position remains large relative to current prices near $48k.
+Time: 2026-12-25 09:00 ET
+Headline: Strategy holdings remain at about 855000 BTC with no new purchase reported
+Detail: No new Strategy or MicroStrategy bitcoin purchase was reported in this window. Holdings remain at about 855,000 BTC following the prior December purchase of 1,500 BTC. Posts discussed ongoing preferred stock activity but no change in BTC treasury size.
 Assets: BTC
 Status: CONFIRMED
-Continuing: yes, ongoing corporate treasury accumulation with no new buy this window
+Continuing: yes, ongoing corporate treasury position with no new buy this window
 X posts:
-- https://x.com/WEEX_French/status/2136112074463817852 | @WEEX_French | 2026-12-24 09:49 ET | views 91 | likes 1 | reposts 0 | replies 0
+- https://x.com/OperationHodl/status/2136471467134968291 | @OperationHodl | 2026-12-25 09:37 ET | views 25 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- Bitcoin Magazine | https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551
+- none
 
 == MACRO ==
 none
@@ -95,27 +86,18 @@ none
 none
 
 == NARRATIVES AND X CHATTER ==
---- ITEM ---
-ID: deribit-options-expiry-dec25-10-6b
-Time: 2026-12-24 09:51 ET
-Headline: About 10.6 billion dollars in BTC and ETH options expire on Deribit tomorrow
-Detail: A post noted about $10.6 billion in Bitcoin and Ethereum options expire on Deribit on Christmas Day after BTC fell about 18 percent this month to around $48,400. Most expiring Bitcoin contracts are calls placed at higher strikes that are likely to expire worthless, with puts at lower levels. Holiday thin trading and closed US markets were noted as factors for potential sharper swings.
-Assets: BTC, ETH
-Status: UNVERIFIED
-Continuing: no
-X posts:
-- https://x.com/TradingHouseHQ/status/2136112589226516923 | @TradingHouseHQ | 2026-12-24 09:51 ET | views 3 | likes 0 | reposts 0 | replies 0
-Confirming sources:
-- none
+none
 
 == SCHEDULED NEXT 72 HOURS ==
-- 2026-12-25 00:00 ET | Large BTC and ETH options expiry on Deribit estimated at about $10.6B | https://x.com/TradingHouseHQ/status/2136112589226516923
+- 2026-12-28 08:30 ET | Advance Economic Indicators (Goods Trade, Inventories) for November | https://tradmap.com/calendar/economic/today
+- 2026-12-30 14:00 ET | FOMC Minutes from December 8-9 meeting | https://tradmap.com/calendar/economic/today
+- 2026-12-31 08:30 ET | Initial Jobless Claims weekly | https://tradmap.com/calendar/economic/today
 
 == COLLECTION NOTES ==
-- X Latest keyword searches for market moves, ETF flows, hacks, listings, upgrades, macro, policy and treasuries captured December 23 ETF flows from Farside, the Sberbank launch, Utexo bridged USDT, and the ongoing Strategy holdings.
-- Key accounts FarsideUK, WuBlockchain, WatcherGuru and OldmanScalping provided main items. Many other monitored accounts had limited relevant posts in the window.
-- Price data drawn from CoinGecko showing BTC near $48,392 up 2.9 percent and ETH near $1,570 up 3.3 percent. Fear and Greed confirmed at 13 Extreme Fear via alternative.me. ETF flows updated to December 23 Farside figures.
-- No major new confirmed security incidents or exchange outages located in the window beyond general chatter.
-- Window covered prior evening ETF data through morning ET Sberbank and options notes.
+- X Latest keyword searches for market moves, ETF flows, hacks, listings, upgrades, macro, policy and treasuries captured December 24 ETF flows from Farside, the Christmas bounce, and the Coinbase deposit bug exploit.
+- Key accounts FarsideUK, Lookonchain, WuBlockchain, CoinbaseSupport and JLunglhofer provided main items. Many other monitored accounts had limited relevant posts due to the Christmas holiday.
+- Price data drawn from CoinGecko showing BTC near $49,457 up 2.6 percent and ETH near $1,579 up 1.3 percent. Fear and Greed confirmed at 15 Extreme Fear via alternative.me. ETF flows updated to December 24 Farside figures.
+- Coinbase official statements confirm the bug and small corporate cash impact with no customer funds affected; on-chain amount estimates of $80-86M remain unconfirmed by the company.
+- US markets closed for Christmas Day. Limited new policy or macro releases in the window.
 
-== END OF CRAWL 2026-12-24 ==
+== END OF CRAWL 2026-12-25 ==
