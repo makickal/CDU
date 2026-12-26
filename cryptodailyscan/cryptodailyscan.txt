@@ -1,67 +1,69 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-25
-RUN: scheduled 09:52 ET (Grok Build)
-AS_OF: 2026-12-25 09:52 ET
-WINDOW: 2026-12-24 09:52 ET to 2026-12-25 09:52 ET
+DATE: 2026-12-26
+RUN: scheduled 09:49 ET (Grok Build)
+AS_OF: 2026-12-26 09:49 ET
+WINDOW: 2026-12-25 09:49 ET to 2026-12-26 09:49 ET
 JOB: trading desk watchlist from X
 
 ## 1. PINNED ASSETS
 ASSET: BTC
-X | CrypoEdgeFinder | 2026-12-25 09:51 ET | likes=0 reposts=0 replies=0 views=8 | Bitcoin hit $50,000 on Christmas; two days ago around $47,000; US Bitcoin ETFs took in $281M on Christmas Eve [REPORTED]; shorts liquidated pushing price higher; holiday thin liquidity | https://x.com/CrypoEdgeFinder/status/2136474893046706652
-X | economist | 2026-12-25 08:28 ET | likes=n/a reposts=n/a replies=n/a views=n/a | Bitcoin back above $50,000; 7:00 ET $BTC $50,310 (+4.3%); Spot ETFs Thu: BTC +$282M [REPORTED]; shorts ~81% of $251M BTC liquidations [REPORTED] | https://x.com/economist/status/2136454068889403885
-X | backex_com | 2026-12-25 05:19 ET | likes=1 reposts=0 replies=1 views=n/a | Bitcoin breaks above $50,000 on Christmas Day (+5%); 24h liquidations $375.5M short squeeze, $259.4M shorts [REPORTED] | https://x.com/backex_com/status/2136406497667977557
+X | dontbyshai | 2026-12-26 09:38 ET | likes=1 reposts=0 replies=1 views=21 | $BTC broke back under $49K (~$48,850, -3.2%) with $ETH near $1,561 and $SOL under $60. Fear & Greed is stuck at 15 and OKX funding is negative, yet OKX L/S accounts are still 1.51. Longs haven't really capitulated yet. [REPORTED] | https://x.com/dontbyshai/status/2136833982797082972
+X | AIpredictionss | 2026-12-26 09:49 ET | likes=0 reposts=0 replies=0 views=n/a | Polymarket odds for Bitcoin between $50,000 and $52,000 on December 26 shifted Yes from 10.28% to 3.68%. [REPORTED] | https://x.com/AIpredictionss/status/2136836805907341314
+X | ratioday | 2026-12-26 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Hyperliquid BTC liquidation map: longs at 45,396 (-8.0%) $20.6M; shorts at 50,578 (+2.5%) $20.1M and 52,305 (+6.0%) $16.8M. [REPORTED] | https://x.com/ratioday/status/2136836944915013700
 ASSET: ETH
-X | birdeye_data | 2026-12-25 09:48 ET | likes=0 reposts=0 replies=0 views=9 | 21 wallets put $54M into $ETH in about an hour; price from $1,577 to $1,593 [REPORTED] | https://x.com/birdeye_data/status/2136474202496786527
-X | economist | 2026-12-25 08:28 ET | likes=n/a reposts=n/a replies=n/a views=n/a | $ETH $1,609 (+3.0%) at 7:00 ET; Spot ETFs Thu ETH +$36M [REPORTED] | https://x.com/economist/status/2136454068889403885
+X | dontbyshai | 2026-12-26 09:38 ET | likes=1 reposts=0 replies=1 views=21 | $ETH near $1,561 alongside BTC under $49K and SOL under $60. [REPORTED] | https://x.com/dontbyshai/status/2136833982797082972
+X | CryptoEmircan | 2026-12-26 09:44 ET | likes=8 reposts=0 replies=1 views=35 | Discussion of Tom Lee/BitMine ETH holdings (6.11M ETH) and compensation criticism on CNBC; average purchase around $3,300. [REPORTED] | https://x.com/CryptoEmircan/status/2136835467895001499
 ASSET: SOL
-X | metacaat | 2026-12-25 09:47 ET | likes=0 reposts=0 replies=0 views=4 | $SOL flowing to exchanges but price green on week; TVL -7.2% to $4.13B [REPORTED]; weekly fees -26.8%; Binance OI +13.2%; larger Hyperliquid accounts net short ~$15.6M [REPORTED] | https://x.com/metacaat/status/2136473961412047235
-X | SOLANArooster | 2026-12-25 09:51 ET | likes=0 reposts=0 replies=0 views=1 | Solana holds 49% of xStocks value in tokenized stocks discussion | https://x.com/SOLANArooster/status/2136474987938656545
+X | dontbyshai | 2026-12-26 09:38 ET | likes=1 reposts=0 replies=1 views=21 | $SOL under $60 with BTC ~$48.85K and ETH ~$1,561. [REPORTED] | https://x.com/dontbyshai/status/2136833982797082972
+X | KaytlynFletclCp | 2026-12-26 09:47 ET | likes=1 reposts=0 replies=0 views=2 | Tokenized stocks on Solana seeing new highs over holiday; 2.4 million holders noted vs prior year. [REPORTED] | https://x.com/KaytlynFletclCp/status/2136836352788549951
 ASSET: HYPE
-X | TheRealD0c | 2026-12-25 09:48 ET | likes=0 reposts=0 replies=0 views=143 | $HYPE broke out above range ceiling $69.67 after weeks trapped $58-$69.67; retesting as support; BTC momentum tailwind [REPORTED] | https://x.com/TheRealD0c/status/2136474251511140712
-X | ShardiTeam | 2026-12-25 09:52 ET | likes=0 reposts=0 replies=0 views=147 | OpenAI perps on Hyperliquid near $1.57T implied valuation on $11.4M OI and $3.8M 24h volume [REPORTED] | https://x.com/ShardiTeam/status/2136475066749612346
-X | SOLANArooster | 2026-12-25 09:51 ET | likes=0 reposts=0 replies=0 views=1 | TradeXYZ on Hyperliquid owns 80% of stock perps market ($1.53B 24h volume, $1.98B OI); Anthropic #1 traded stock perp [REPORTED] | https://x.com/SOLANArooster/status/2136474987938656545
+X | LyfherCrypto | 2026-12-26 09:48 ET | likes=0 reposts=0 replies=0 views=6 | Perp DEX tokens Christmas week: $HYPE +6%, $LIT +2%, $ASTER -2%. [REPORTED] | https://x.com/LyfherCrypto/status/2136836654539104536
+X | morty_insane | 2026-12-26 09:47 ET | likes=0 reposts=0 replies=1 views=6 | Large short position on S&P 500 futures on Hyperliquid ($67.9M at 50x); liquidation noted near 7,646. [REPORTED] | https://x.com/morty_insane/status/2136836266490527829
+X | ratioday | 2026-12-26 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Hyperliquid positions used for BTC liq map. | https://x.com/ratioday/status/2136836944915013700
 
 ## 2. LEADING 10 PROJECTS
 RANK: 1
 PROJECT: Hyperliquid | $HYPE
-DISTINCT_ACCOUNTS_24H: 7
-ENGAGEMENT: likes=1 reposts=0 replies=0
-WHY_ON_X: Stock and pre-IPO perps (OpenAI, Anthropic) active on Christmas while traditional markets closed; range breakout on token; high volume on HIP-3 equities
-X | SOLANArooster | 2026-12-25 09:51 ET | likes=0 reposts=0 replies=0 views=1 | TradeXYZ/Hyperliquid 80% of stock perps; Anthropic $499.9M vol [REPORTED] | https://x.com/SOLANArooster/status/2136474987938656545
-X | ShardiTeam | 2026-12-25 09:52 ET | likes=0 reposts=0 replies=0 views=147 | OpenAI perps ~$1.57T implied on low OI [REPORTED] | https://x.com/ShardiTeam/status/2136475066749612346
-X | TheRealD0c | 2026-12-25 09:48 ET | likes=0 reposts=0 replies=0 views=143 | $HYPE range breakout and retest above $69 [REPORTED] | https://x.com/TheRealD0c/status/2136474251511140712
+DISTINCT_ACCOUNTS_24H: 5
+ENGAGEMENT: likes=1 reposts=0 replies=1
+WHY_ON_X: Continued mentions of perps activity, liquidation maps, stock/pre-IPO markets, and token performance vs other perp DEXs over holiday.
+X | ratioday | 2026-12-26 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | BTC liq clusters on Hyperliquid positions. [REPORTED] | https://x.com/ratioday/status/2136836944915013700
+X | LyfherCrypto | 2026-12-26 09:48 ET | likes=0 reposts=0 replies=0 views=6 | $HYPE +6% among perp DEX tokens. [REPORTED] | https://x.com/LyfherCrypto/status/2136836654539104536
+X | morty_insane | 2026-12-26 09:47 ET | likes=0 reposts=0 replies=1 views=6 | Large SPX short on Hyperliquid. [REPORTED] | https://x.com/morty_insane/status/2136836266490527829
 RANK: 2
 PROJECT: Bitcoin | $BTC
-DISTINCT_ACCOUNTS_24H: 6
-ENGAGEMENT: likes=1 reposts=0 replies=1
-WHY_ON_X: Christmas rally above $50k; ETF inflows on prior day; short liquidations and thin holiday liquidity discussed
-X | CrypoEdgeFinder | 2026-12-25 09:51 ET | likes=0 reposts=0 replies=0 views=8 | Hit $50k; ETFs +$281M Christmas Eve [REPORTED] | https://x.com/CrypoEdgeFinder/status/2136474893046706652
-X | backex_com | 2026-12-25 05:19 ET | likes=1 reposts=0 replies=1 views=n/a | Above $50k; $375.5M liquidations short squeeze [REPORTED] | https://x.com/backex_com/status/2136406497667977557
-RANK: 3
-PROJECT: Zcash | $ZEC
 DISTINCT_ACCOUNTS_24H: 4
-ENGAGEMENT: likes=1 reposts=0 replies=0
-WHY_ON_X: Double-digit gains past $820 then easing; short squeeze liquidations; privacy and quantum context from prior days
-X | ReduanHok3 | 2026-12-25 09:47 ET | likes=0 reposts=0 replies=0 views=6 | Led majors with double-digit run past $820 before easing near $800; shorts squeezed [REPORTED] | https://x.com/ReduanHok3/status/2136473859687850143
-X | ACMarketsLive | 2026-12-25 09:41 ET | likes=0 reposts=0 replies=0 views=6 | Trades at $799.20 +3.93%; short squeeze wiped $14.17m shorts [REPORTED] | https://x.com/ACMarketsLive/status/2136472323343384629
-RANK: 4
+ENGAGEMENT: likes=1 reposts=0 replies=1
+WHY_ON_X: Price action under $49K, Fear & Greed at 15 Extreme Fear, funding negative, prediction market odds shifting lower.
+X | dontbyshai | 2026-12-26 09:38 ET | likes=1 reposts=0 replies=1 views=21 | Under $49K with other majors; Fear & Greed 15; OKX funding negative. [REPORTED] | https://x.com/dontbyshai/status/2136833982797082972
+X | AIpredictionss | 2026-12-26 09:49 ET | likes=0 reposts=0 replies=0 views=n/a | Polymarket BTC $50-52k odds drop. [REPORTED] | https://x.com/AIpredictionss/status/2136836805907341314
+RANK: 3
 PROJECT: Ethereum | $ETH
 DISTINCT_ACCOUNTS_24H: 3
-ENGAGEMENT: likes=0 reposts=0 replies=0
-WHY_ON_X: Recovering alongside BTC; specific wallet inflows noted; ETF flows positive prior day
-X | birdeye_data | 2026-12-25 09:48 ET | likes=0 reposts=0 replies=0 views=9 | $54M into ETH by 21 wallets; price $1,577 to $1,593 [REPORTED] | https://x.com/birdeye_data/status/2136474202496786527
-RANK: 5
+ENGAGEMENT: likes=8 reposts=0 replies=1
+WHY_ON_X: Price near $1,561; ongoing discussion of BitMine holdings and Tom Lee compensation amid bear market comments.
+X | dontbyshai | 2026-12-26 09:38 ET | likes=1 reposts=0 replies=1 views=21 | Near $1,561. [REPORTED] | https://x.com/dontbyshai/status/2136833982797082972
+X | CryptoEmircan | 2026-12-26 09:44 ET | likes=8 reposts=0 replies=1 views=35 | BitMine 6.11M ETH holdings discussion. [REPORTED] | https://x.com/CryptoEmircan/status/2136835467895001499
+RANK: 4
 PROJECT: Solana | $SOL
 DISTINCT_ACCOUNTS_24H: 3
-ENGAGEMENT: likes=0 reposts=0 replies=0
-WHY_ON_X: Exchange inflows vs green weekly price; network metrics softer; role in tokenized stocks
-X | metacaat | 2026-12-25 09:47 ET | likes=0 reposts=0 replies=0 views=4 | Flows to exchanges; TVL and fees down [REPORTED] | https://x.com/metacaat/status/2136473961412047235
+ENGAGEMENT: likes=1 reposts=0 replies=0
+WHY_ON_X: Price under $60; tokenized stocks activity and holder growth on Solana noted over holiday.
+X | dontbyshai | 2026-12-26 09:38 ET | likes=1 reposts=0 replies=1 views=21 | Under $60. [REPORTED] | https://x.com/dontbyshai/status/2136833982797082972
+X | KaytlynFletclCp | 2026-12-26 09:47 ET | likes=1 reposts=0 replies=0 views=2 | Tokenized stocks new highs; 2.4M holders. [REPORTED] | https://x.com/KaytlynFletclCp/status/2136836352788549951
+RANK: 5
+PROJECT: Injective | $INJ
+DISTINCT_ACCOUNTS_24H: 2
+ENGAGEMENT: likes=1 reposts=0 replies=0
+WHY_ON_X: Hamilton Lane tokenized fund (HLSCOPE) live on Injective via Securitize; collateral use for RWA-backed lending; prior PQ testnet notes.
+X | Sahil_on_web3 | 2026-12-26 09:48 ET | likes=1 reposts=0 replies=0 views=9 | Hamilton Lane $1.1T private markets SCOPE fund tokenized on Injective. [REPORTED] | https://x.com/Sahil_on_web3/status/2136836499387597307
 RANK: 6
 PROJECT: Variational | no token yet
 DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=1 reposts=0 replies=0
-WHY_ON_X: TGE delayed another 3 weeks; community discussion of points and future products including PRO and Vela with Circle
-X | 0xBaseee | 2026-12-25 09:52 ET | likes=1 reposts=0 replies=0 views=n/a | Variational delayed TGE 3 weeks; native spot confirmed; $VAR sole token across products | https://x.com/0xBaseee/status/2136475187100987684
+ENGAGEMENT: likes=0 reposts=0 replies=0
+WHY_ON_X: Points trading on OTC; referral volume campaigns; prior TGE delay context continuing.
+X | PointsOTC | 2026-12-26 09:50 ET | likes=0 reposts=0 replies=0 views=16 | Buy/sell $VAR points live on POTC Markets. | https://x.com/PointsOTC/status/2136836934408577264
+X | Cllmax93 | 2026-12-26 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Referral for Variational volume/points. | https://x.com/Cllmax93/status/2136837013236043815
 RANK: 7
 PROJECT: NONE FOUND
 DISTINCT_ACCOUNTS_24H: n/a
@@ -88,26 +90,26 @@ WHY_ON_X: n/a
 X | NONE FOUND
 
 ## 3. LEADING NARRATIVES
-NARRATIVE: Stock / Pre-IPO Perps on Hyperliquid (RWA equities)
-DISTINCT_ACCOUNTS_24H: 6
-WHY_HOT_NOW: Traditional markets closed for Christmas yet onchain stock and pre-IPO perps (Anthropic, OpenAI, indices) saw high volume and OI via TradeXYZ on Hyperliquid; 24/7 access highlighted; tokenized stocks discussion ongoing.
-LEADER_1: Hyperliquid | $HYPE | 5 | Dominant venue for stock perps with high volume/OI; OpenAI and Anthropic contracts active
-LEADER_2: tradexyz | no token | 2 | Listing and operating the OpenAI/Anthropic HIP-3 perps
-X | SOLANArooster | 2026-12-25 09:51 ET | likes=0 reposts=0 replies=0 views=1 | $1.92B stock perps vol / $2.25B OI; TradeXYZ 80%; Anthropic top [REPORTED] | https://x.com/SOLANArooster/status/2136474987938656545
-X | ShardiTeam | 2026-12-25 09:52 ET | likes=0 reposts=0 replies=0 views=147 | OpenAI perps near $1.57T on thin OI [REPORTED] | https://x.com/ShardiTeam/status/2136475066749612346
-X | MrBrondorDeFi | 2026-12-25 09:45 ET | likes=0 reposts=0 replies=0 views=120 | Hyperliquid native exchange called Anthropic open within 1%; OpenAI at $1.62T [REPORTED] | https://x.com/MrBrondorDeFi/status/2136473288012665336
+NARRATIVE: Perps DEXs / Hyperliquid activity
+DISTINCT_ACCOUNTS_24H: 5
+WHY_HOT_NOW: Holiday period sees continued discussion of Hyperliquid perps, liquidation clusters, large positions (including non-crypto like SPX), and relative token performance among perp DEX tokens.
+LEADER_1: Hyperliquid | $HYPE | 4 | Venue for BTC liq maps, large shorts, and stock perps activity
+LEADER_2: Lighter | $LIT | 1 | Mentioned positively among perp DEX tokens (+2%)
+X | ratioday | 2026-12-26 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | BTC liq map from Hyperliquid positions. [REPORTED] | https://x.com/ratioday/status/2136836944915013700
+X | LyfherCrypto | 2026-12-26 09:48 ET | likes=0 reposts=0 replies=0 views=6 | Perp DEX tokens: $HYPE +6%, $LIT +2%. [REPORTED] | https://x.com/LyfherCrypto/status/2136836654539104536
+X | morty_insane | 2026-12-26 09:47 ET | likes=0 reposts=0 replies=1 views=6 | $67.9M SPX short on Hyperliquid. [REPORTED] | https://x.com/morty_insane/status/2136836266490527829
 
-NARRATIVE: Privacy / Post-Quantum (ZEC focus)
+NARRATIVE: RWA / Tokenized equities
 DISTINCT_ACCOUNTS_24H: 4
-WHY_HOT_NOW: ZEC leading majors with sharp recovery past $800 on short squeeze after prior quantum/privacy research notes; volatility and privacy coin attention noted in posts.
-LEADER_1: Zcash | $ZEC | 4 | Double-digit moves, short liquidations, price around $800 [REPORTED]
-LEADER_2: NONE FOUND | n/a | n/a | Limited additional distinct projects clearing threshold in retrieved posts
-X | ReduanHok3 | 2026-12-25 09:47 ET | likes=0 reposts=0 replies=0 views=6 | ZEC led with run past $820, shorts squeezed [REPORTED] | https://x.com/ReduanHok3/status/2136473859687850143
-X | ACMarketsLive | 2026-12-25 09:41 ET | likes=0 reposts=0 replies=0 views=6 | ZEC $799.20 +3.93%; $14.17m shorts liquidated [REPORTED] | https://x.com/ACMarketsLive/status/2136472323343384629
-X | Prowlytics | 2026-12-25 09:41 ET | likes=1 reposts=0 replies=0 views=33 | ZEC volatile week: below $610 to above $800 [REPORTED] | https://x.com/Prowlytics/status/2136472281933033681
+WHY_HOT_NOW: Tokenized stocks on Solana and other chains noted for holder growth and activity over holiday; Injective hosting Hamilton Lane tokenized private markets fund for collateral use; SEC rule changes referenced in context of onchain equities.
+LEADER_1: Solana | $SOL | 2 | Tokenized stocks new highs and 2.4M holders discussed
+LEADER_2: Injective | $INJ | 2 | Hamilton Lane SCOPE fund live for RWA collateral
+X | KaytlynFletclCp | 2026-12-26 09:47 ET | likes=1 reposts=0 replies=0 views=2 | Tokenized stocks on Solana hitting highs; 2.4M holders. [REPORTED] | https://x.com/KaytlynFletclCp/status/2136836352788549951
+X | Sahil_on_web3 | 2026-12-26 09:48 ET | likes=1 reposts=0 replies=0 views=9 | Hamilton Lane fund tokenized on Injective. [REPORTED] | https://x.com/Sahil_on_web3/status/2136836499387597307
+X | starbaseacc | 2026-12-26 09:47 ET | likes=0 reposts=0 replies=0 views=5 | CryptoRank recap noting RWA perps growth to ~1/3 of DEX perps volume. [REPORTED] | https://x.com/starbaseacc/status/2136836375278481655
 
 ## 4. CRAWL LOG
-SEARCHES_RUN: 12
-X_POSTS_CAPTURED: 40+
-GAPS: Holiday thin posting volume; many recent posts have low engagement; exact distinct account counts limited to posts retrieved in this session (primarily latest mode); some narrative depth constrained by query noise (e.g., non-crypto matches). No major new projects beyond those listed cleared high distinct thresholds in available data.
+SEARCHES_RUN: 16
+X_POSTS_CAPTURED: 45+
+GAPS: Holiday (Boxing Day) thin volume on X; many searches returned low-engagement or off-topic posts; distinct account counts based solely on posts retrieved in this session (limit 5 per query); no high-attention new projects beyond listed cleared clear thresholds; some narratives like AI agents had scattered non-crypto mentions.
 === END ===
