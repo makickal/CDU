@@ -1,81 +1,99 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-25
+Date: 2026-12-26
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-25 09:51 ET
-Window: 2026-12-24 08:30 ET to 2026-12-25 09:51 ET
-Item count: 4
+As of: 2026-12-26 09:49 ET
+Window: 2026-12-25 08:30 ET to 2026-12-26 09:49 ET
+Item count: 7
 
 == MARKET SNAPSHOT ==
-BTC: $49457 (+2.6% 24h) at 09:51 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1579 (+1.3% 24h) at 09:51 ET | source: https://www.coingecko.com/en/coins/ethereum
+BTC: $49368 (+0.1% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1577 (+0.2% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/ethereum
 Fear & Greed: 15 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
 BTC ETF flow, last published day: 2026-12-24 +$281.7M | source: https://farside.co.uk/btc/
 ETH ETF flow, last published day: 2026-12-24 +$36.4M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-eth-etf-flows-dec24
-Time: 2026-12-24 23:59 ET
-Headline: US spot BTC ETFs see $281.7M inflows and ETH ETFs see $36.4M inflows on Dec 24
-Detail: Farside Investors reported US spot Bitcoin ETFs recorded total net inflows of $281.7 million on December 24, led by FBTC +$140.8M and IBIT +$135.7M with BITB +$5.2M. US spot Ethereum ETFs recorded net inflows of $36.4 million, entirely from Grayscale ETH. This follows December 23 BTC inflows of $19.8M and ETH outflows of $13.7M, pulling the holiday week into net positive for BTC.
-Assets: BTC, ETH
-Status: CONFIRMED
-Continuing: yes, ongoing multi-day ETF flow volatility with strong Christmas Eve inflows after mixed prior days
+ID: btc-christmas-50k-reclaim-consolidation
+Time: 2026-12-26 03:00 ET
+Headline: BTC reclaimed $50k over Christmas then consolidates near $49300
+Detail: Reports noted Bitcoin reclaimed $50,000 over Christmas Day reaching its highest since December 10 before pulling back to consolidate near $49,300 to $49,400. Crypto short liquidations reached about $260 million in 24 hours. U.S. spot Bitcoin ETFs saw $281.7 million net inflows on Christmas Eve.
+Assets: BTC
+Status: REPORTED
+Continuing: yes, continued post-selloff recovery and Extreme Fear environment with holiday thin liquidity
 X posts:
-- https://x.com/FarsideUK/status/2136325859149816142 | @FarsideUK | 2026-12-24 23:59 ET | views 4313 | likes 38 | reposts 4 | replies 5
-- https://x.com/FarsideUK/status/2136325784067575907 | @FarsideUK | 2026-12-24 23:58 ET | views 2454 | likes 9 | reposts 2 | replies 0
+- https://x.com/starbaseacc/status/2136835927033135221 | @starbaseacc | 2026-12-26 09:46 ET | views 10 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- Farside Investors | https://farside.co.uk/btc/
-- Farside Investors | https://farside.co.uk/eth/
+- none
 
 --- ITEM ---
-ID: btc-eth-christmas-bounce-extreme-fear-15
-Time: 2026-12-25 09:00 ET
-Headline: BTC rises near $49500 and ETH near $1580 while Fear stays Extreme at 15
-Detail: BTC traded near $49,457 up about 2.6 percent in 24 hours and ETH near $1,579 up about 1.3 percent. Multiple reports and posts noted the Crypto Fear and Greed Index at 15 Extreme Fear, up from 13 the prior day. Holiday thin liquidity and prior ETF inflows contributed to the bounce as BTC approached $50,000 in some sessions.
-Assets: BTC, ETH
+ID: farside-btc-etf-weekly-summary-dec26
+Time: 2026-12-26 04:00 ET
+Headline: Farside reports BTC ETF weekly net inflow of $7.6M
+Detail: Farside Investors posted the Bitcoin ETF Flow weekly summary with total net flow of $7.6 million. Breakdown included IBIT +$100.7M, FBTC +$41.1M, BITB -$35.5M, TBIT -$62.6M, BTCO -$4.7M, EZBC -$13.3M, MSBT +$7.2M, GBTC -$39.2M and BTC +$13.9M.
+Assets: BTC
 Status: CONFIRMED
-Continuing: yes, continued Extreme Fear after multi-week selloff with further relief bounce on Christmas
+Continuing: yes, ongoing ETF flow tracking after strong Dec 24 inflows
 X posts:
-- https://x.com/lookonchain/status/2136467748725395531 | @lookonchain | 2026-12-25 09:23 ET | views 25704 | likes 35 | reposts 5 | replies 15
+- https://x.com/FarsideUK/status/2136749053169840259 | @FarsideUK | 2026-12-26 04:00 ET | views 3435 | likes 23 | reposts 0 | replies 2
 Confirming sources:
-- CoinGecko | https://www.coingecko.com/en/coins/bitcoin
-- alternative.me | https://alternative.me/crypto/fear-and-greed-index/
+- Farside Investors | https://farside.co.uk/btc/
+
+--- ITEM ---
+ID: lookonchain-whale-1200btc-binance-deposit-loss
+Time: 2026-12-26 00:32 ET
+Headline: Whale deposits 1200 BTC to Binance realizing over $18M loss
+Detail: Lookonchain reported a whale that bought 1,200 BTC for $75.09 million at $62,576 four months ago deposited all 1,200 BTC ($56.46 million) into Binance two days ago, realizing a loss of over $18 million.
+Assets: BTC
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/lookonchain/status/2136696684998750370 | @lookonchain | 2026-12-26 00:32 ET | views 56948 | likes 268 | reposts 18 | replies 98
+Confirming sources:
+- none
 
 == SECURITY INCIDENTS ==
 --- ITEM ---
-ID: coinbase-deposit-bug-exploit-2026-12-25
-Time: 2026-12-25 08:06 ET
-Headline: Coinbase confirms deposit processing bug exploited for small amount of corporate cash
-Detail: Coinbase CSO Jeff Lunglhofer and Coinbase Support stated a deposit processing bug was exploited earlier on December 25 to take a small amount of corporate cash. The bug has been patched, no systems or customer accounts were accessed, and no customer funds were affected. On-chain trackers including Lookonchain and others reported linked wallets withdrawing roughly $80 million to $86 million, mostly USDC and some cbBTC, which were then swapped into ETH and DAI. Coinbase has not confirmed the exact amount or direct link to all tracked withdrawals and is pursuing recovery.
-Assets: USDC, cbBTC, ETH, DAI
-Status: CONFIRMED
-Continuing: no
+ID: coinbase-deposit-bug-exploit-continuing
+Time: 2026-12-26 01:09 ET
+Headline: Bybit freezes about 604000 USDC linked to Coinbase exploit addresses
+Detail: On-chain investigator Darcy reported addresses linked to the Coinbase attacker transferred approximately 604,095 USDC to six Bybit deposit addresses across 17 transactions on Ethereum, Base, Arbitrum and Optimism. Coordination with Bybit led to freezing the funds. Preparations for the attack may have begun more than two months prior. Coinbase previously confirmed a deposit processing bug exploited for a small amount of corporate cash only, with no customer funds affected.
+Assets: USDC
+Status: REPORTED
+Continuing: yes, follow-up on Christmas Day Coinbase deposit bug exploit with recovery actions
 X posts:
-- https://x.com/JLunglhofer/status/2136448524996812950 | @JLunglhofer | 2026-12-25 08:06 ET | views n/a | likes n/a | reposts n/a | replies n/a
-- https://x.com/CoinbaseSupport/status/2136475009266708661 | @CoinbaseSupport | 2026-12-25 09:51 ET | views 2 | likes 0 | reposts 0 | replies 0
-- https://x.com/WuBlockchain/status/2136472431992905815 | @WuBlockchain | 2026-12-25 09:41 ET | views 698 | likes 1 | reposts 0 | replies 0
+- https://x.com/WuBlockchain/status/2136705913700614408 | @WuBlockchain | 2026-12-26 01:09 ET | views 19238 | likes 68 | reposts 8 | replies 37
 Confirming sources:
-- CoinDesk | https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million
-- Cointelegraph | https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe
+- none
 
 == EXCHANGES AND LISTINGS ==
-none
+--- ITEM ---
+ID: binance-bhutan-regulated-entity-shift-2027
+Time: 2026-12-26 03:43 ET
+Headline: Binance to shift notified users to Bhutan-regulated Binance Asia on Jan 1 2027
+Detail: Binance app sent a pop-up notification that it has applied for approval from Bhutan's Gelephu Central Bank. Effective January 1, 2027, notified users will receive services from Binance Asia Pte. Ltd. which will serve as their data controller. User accounts and funds remain unaffected and products continue as usual. Earlier on November 28 Binance received in-principle approval for regulated digital asset activities in Gelephu Mindfulness City.
+Assets: n/a
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/WuBlockchain/status/2136744702301143305 | @WuBlockchain | 2026-12-26 03:43 ET | views 35054 | likes 94 | reposts 12 | replies 35
+Confirming sources:
+- none
 
 == CHAINS, UPGRADES AND PROJECTS ==
 none
 
 == INSTITUTIONS AND TREASURIES ==
 --- ITEM ---
-ID: strategy-holdings-855k-btc-continuing
-Time: 2026-12-25 09:00 ET
-Headline: Strategy holdings remain at about 855000 BTC with no new purchase reported
-Detail: No new Strategy or MicroStrategy bitcoin purchase was reported in this window. Holdings remain at about 855,000 BTC following the prior December purchase of 1,500 BTC. Posts discussed ongoing preferred stock activity but no change in BTC treasury size.
-Assets: BTC
-Status: CONFIRMED
-Continuing: yes, ongoing corporate treasury position with no new buy this window
+ID: lookonchain-whale-btc-to-eth-swaps-staking
+Time: 2026-12-25 21:14 ET
+Headline: Mysterious whale swaps 5105 BTC for 164145 ETH and stakes portion
+Detail: Lookonchain reported a mysterious whale has swapped a total of 5,105 BTC ($255 million now) for 164,145 ETH ($261 million now) since November 24. Of these, 121,892 ETH ($193 million) have already been staked.
+Assets: BTC, ETH
+Status: REPORTED
+Continuing: no
 X posts:
-- https://x.com/OperationHodl/status/2136471467134968291 | @OperationHodl | 2026-12-25 09:37 ET | views 25 | likes 0 | reposts 0 | replies 0
+- https://x.com/lookonchain/status/2136646927022506045 | @lookonchain | 2026-12-25 21:14 ET | views 60879 | likes 435 | reposts 36 | replies 86
 Confirming sources:
 - none
 
@@ -83,21 +101,34 @@ Confirming sources:
 none
 
 == POLICY AND REGULATION ==
-none
+--- ITEM ---
+ID: clarity-act-text-delay-rumors
+Time: 2026-12-26 09:46 ET
+Headline: Reports of CLARITY Act final text delayed until Dec 27 morning
+Detail: Multiple X posts from non-official accounts claimed the final US crypto CLARITY Act text is delayed until tomorrow morning as formatting continues. This follows September's failed 49-50 cloture vote. No official confirmation from congressional sources in the window.
+Assets: n/a
+Status: UNVERIFIED
+Continuing: yes, ongoing market structure bill process
+X posts:
+- https://x.com/CryptiAnalyst/status/2136836053352726620 | @CryptiAnalyst | 2026-12-26 09:46 ET | views 7 | likes 1 | reposts 1 | replies 0
+- https://x.com/XrpArab/status/2136833052445978670 | @XrpArab | 2026-12-26 09:34 ET | views 88 | likes 0 | reposts 0 | replies 0
+Confirming sources:
+- none
 
 == NARRATIVES AND X CHATTER ==
 none
 
 == SCHEDULED NEXT 72 HOURS ==
-- 2026-12-28 08:30 ET | Advance Economic Indicators (Goods Trade, Inventories) for November | https://tradmap.com/calendar/economic/today
-- 2026-12-30 14:00 ET | FOMC Minutes from December 8-9 meeting | https://tradmap.com/calendar/economic/today
-- 2026-12-31 08:30 ET | Initial Jobless Claims weekly | https://tradmap.com/calendar/economic/today
+- 2026-12-27 19:17 ET | Kinetiq (KNTQ) token unlock approximately $2.5-2.6M | https://en.bitcoinsistemi.com/crypto-calendar/
+- 2026-12-28 08:30 ET | Advance Economic Indicators (Goods Trade, Inventories) for November | https://www.census.gov/economic-indicators/
+- 2026-12-30 14:00 ET | FOMC Minutes from December 8-9 meeting | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+- 2026-12-31 08:30 ET | Initial Jobless Claims weekly | https://www.dol.gov/
 
 == COLLECTION NOTES ==
-- X Latest keyword searches for market moves, ETF flows, hacks, listings, upgrades, macro, policy and treasuries captured December 24 ETF flows from Farside, the Christmas bounce, and the Coinbase deposit bug exploit.
-- Key accounts FarsideUK, Lookonchain, WuBlockchain, CoinbaseSupport and JLunglhofer provided main items. Many other monitored accounts had limited relevant posts due to the Christmas holiday.
-- Price data drawn from CoinGecko showing BTC near $49,457 up 2.6 percent and ETH near $1,579 up 1.3 percent. Fear and Greed confirmed at 15 Extreme Fear via alternative.me. ETF flows updated to December 24 Farside figures.
-- Coinbase official statements confirm the bug and small corporate cash impact with no customer funds affected; on-chain amount estimates of $80-86M remain unconfirmed by the company.
-- US markets closed for Christmas Day. Limited new policy or macro releases in the window.
+- X Latest searches for market moves, ETF flows, hacks, exchanges, policy and on-chain activity captured the Christmas $50k reclaim, Farside weekly ETF summary, Lookonchain whale deposits and swaps, Bybit freeze related to Coinbase exploit, Binance Bhutan shift, and unverified CLARITY Act text delay claims.
+- Key accounts WuBlockchain, Lookonchain, FarsideUK and others provided primary items. Holiday period limited volume from many monitored accounts including official agencies.
+- Price data from CoinGecko shows BTC near $49,368 (+0.1%) and ETH near $1,577 (+0.2%). Fear and Greed confirmed at 15 Extreme Fear. Last published ETF flows remain December 24 figures as markets closed for Christmas and no new trading day data yet.
+- Coinbase exploit remains under recovery with Bybit freeze reported; exact amounts and full linkage not fully confirmed by issuers in this window.
+- No new major hacks, listings, upgrades or macro data releases in the window. Token unlocks and FOMC minutes noted for next 72 hours.
 
-== END OF CRAWL 2026-12-25 ==
+== END OF CRAWL 2026-12-26 ==
