@@ -1,134 +1,112 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-26
+Date: 2026-12-27
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-26 09:49 ET
-Window: 2026-12-25 08:30 ET to 2026-12-26 09:49 ET
-Item count: 7
+As of: 2026-12-27 09:49 ET
+Window: 2026-12-26 08:30 ET to 2026-12-27 09:49 ET
+Item count: 6
 
 == MARKET SNAPSHOT ==
-BTC: $49368 (+0.1% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1577 (+0.2% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/ethereum
-Fear & Greed: 15 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC: $49700 (+0.7% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1595 (+1.0% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 16 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
 BTC ETF flow, last published day: 2026-12-24 +$281.7M | source: https://farside.co.uk/btc/
 ETH ETF flow, last published day: 2026-12-24 +$36.4M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-christmas-50k-reclaim-consolidation
-Time: 2026-12-26 03:00 ET
-Headline: BTC reclaimed $50k over Christmas then consolidates near $49300
-Detail: Reports noted Bitcoin reclaimed $50,000 over Christmas Day reaching its highest since December 10 before pulling back to consolidate near $49,300 to $49,400. Crypto short liquidations reached about $260 million in 24 hours. U.S. spot Bitcoin ETFs saw $281.7 million net inflows on Christmas Eve.
+ID: btc-weekend-consolidation-near-49700
+Time: 2026-12-27 09:00 ET
+Headline: BTC consolidates near $49700 in thin weekend trade
+Detail: Bitcoin traded near $49,700 with about +0.7% 24h change amid holiday thin liquidity. Multiple trackers showed prices in the $49,400 to $49,900 range with limited volume. Fear and Greed remained at 16 Extreme Fear.
 Assets: BTC
 Status: REPORTED
-Continuing: yes, continued post-selloff recovery and Extreme Fear environment with holiday thin liquidity
+Continuing: yes, ongoing post-selloff recovery and Extreme Fear environment with holiday thin liquidity
 X posts:
-- https://x.com/starbaseacc/status/2136835927033135221 | @starbaseacc | 2026-12-26 09:46 ET | views 10 | likes 0 | reposts 0 | replies 0
+- https://x.com/Signalsandstock/status/2137198877740597749 | @Signalsandstock | 2026-12-27 09:48 ET | views 1 | likes 0 | reposts 0 | replies 0
+- https://x.com/westjs_/status/2137198392392491224 | @westjs_ | 2026-12-27 09:46 ET | views 14 | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - none
 
 --- ITEM ---
-ID: farside-btc-etf-weekly-summary-dec26
-Time: 2026-12-26 04:00 ET
-Headline: Farside reports BTC ETF weekly net inflow of $7.6M
-Detail: Farside Investors posted the Bitcoin ETF Flow weekly summary with total net flow of $7.6 million. Breakdown included IBIT +$100.7M, FBTC +$41.1M, BITB -$35.5M, TBIT -$62.6M, BTCO -$4.7M, EZBC -$13.3M, MSBT +$7.2M, GBTC -$39.2M and BTC +$13.9M.
-Assets: BTC
-Status: CONFIRMED
-Continuing: yes, ongoing ETF flow tracking after strong Dec 24 inflows
-X posts:
-- https://x.com/FarsideUK/status/2136749053169840259 | @FarsideUK | 2026-12-26 04:00 ET | views 3435 | likes 23 | reposts 0 | replies 2
-Confirming sources:
-- Farside Investors | https://farside.co.uk/btc/
-
---- ITEM ---
-ID: lookonchain-whale-1200btc-binance-deposit-loss
-Time: 2026-12-26 00:32 ET
-Headline: Whale deposits 1200 BTC to Binance realizing over $18M loss
-Detail: Lookonchain reported a whale that bought 1,200 BTC for $75.09 million at $62,576 four months ago deposited all 1,200 BTC ($56.46 million) into Binance two days ago, realizing a loss of over $18 million.
-Assets: BTC
+ID: stablecoin-supply-contraction-notes
+Time: 2026-12-27 09:45 ET
+Headline: Reports of stablecoin supply contraction to about $277.6B
+Detail: One detailed X post estimated total stablecoin supply near $277.6 billion versus a May peak of $322.7 billion, describing the first sustained annual contraction since 2022, with Tether at $169.8B and Circle near $69B. Trackers noted disagreement on exact decline rate.
+Assets: USDT, USDC
 Status: REPORTED
 Continuing: no
 X posts:
-- https://x.com/lookonchain/status/2136696684998750370 | @lookonchain | 2026-12-26 00:32 ET | views 56948 | likes 268 | reposts 18 | replies 98
+- https://x.com/HeyEva/status/2137198065291259972 | @HeyEva | 2026-12-27 09:45 ET | views 37 | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - none
 
 == SECURITY INCIDENTS ==
 --- ITEM ---
 ID: coinbase-deposit-bug-exploit-continuing
-Time: 2026-12-26 01:09 ET
-Headline: Bybit freezes about 604000 USDC linked to Coinbase exploit addresses
-Detail: On-chain investigator Darcy reported addresses linked to the Coinbase attacker transferred approximately 604,095 USDC to six Bybit deposit addresses across 17 transactions on Ethereum, Base, Arbitrum and Optimism. Coordination with Bybit led to freezing the funds. Preparations for the attack may have begun more than two months prior. Coinbase previously confirmed a deposit processing bug exploited for a small amount of corporate cash only, with no customer funds affected.
-Assets: USDC
+Time: 2026-12-27 08:54 ET
+Headline: Onchain analysis estimates Coinbase Christmas exploit at about $86M
+Detail: Wu Blockchain and The Block reported onchain data showing 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during the Christmas Day deposit-bug exploit, for roughly $86 million total. Coinbase previously described it as a small amount of corporate cash with no customer funds affected and the bug patched. Investigator r00k noted possible test withdrawals of about $150,000 on Dec 20 and $400,000 on Dec 23 using a 99% drain pattern. Funds largely swapped to ETH and DAI.
+Assets: USDC, cbBTC, ETH, DAI
 Status: REPORTED
-Continuing: yes, follow-up on Christmas Day Coinbase deposit bug exploit with recovery actions
+Continuing: yes, new onchain loss estimates and possible rehearsal activity for the Dec 25 Coinbase deposit processing bug
 X posts:
-- https://x.com/WuBlockchain/status/2136705913700614408 | @WuBlockchain | 2026-12-26 01:09 ET | views 19238 | likes 68 | reposts 8 | replies 37
+- https://x.com/WuBlockchain/status/2137185206398591130 | @WuBlockchain | 2026-12-27 08:53 ET | views 11546 | likes 42 | reposts 5 | replies 13
+Confirming sources:
+- The Block | https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852
+
+--- ITEM ---
+ID: lookonchain-whale-okx-withdrawals
+Time: 2026-12-27 06:19 ET
+Headline: Whale withdraws another 359 BTC from OKX totaling 8699 BTC over two months
+Detail: Lookonchain reported whale bc1qu9 withdrew another 359.3 BTC ($17.68M) from OKX. Over the past two months this whale has withdrawn a total of 8,698.8 BTC ($544.8M) from OKX at an average price of $62,631 and is now down $112M.
+Assets: BTC
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/lookonchain/status/2137146446415826969 | @lookonchain | 2026-12-27 06:19 ET | views 41862 | likes 168 | reposts 8 | replies 45
 Confirming sources:
 - none
 
 == EXCHANGES AND LISTINGS ==
---- ITEM ---
-ID: binance-bhutan-regulated-entity-shift-2027
-Time: 2026-12-26 03:43 ET
-Headline: Binance to shift notified users to Bhutan-regulated Binance Asia on Jan 1 2027
-Detail: Binance app sent a pop-up notification that it has applied for approval from Bhutan's Gelephu Central Bank. Effective January 1, 2027, notified users will receive services from Binance Asia Pte. Ltd. which will serve as their data controller. User accounts and funds remain unaffected and products continue as usual. Earlier on November 28 Binance received in-principle approval for regulated digital asset activities in Gelephu Mindfulness City.
-Assets: n/a
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/WuBlockchain/status/2136744702301143305 | @WuBlockchain | 2026-12-26 03:43 ET | views 35054 | likes 94 | reposts 12 | replies 35
-Confirming sources:
-- none
+none
 
 == CHAINS, UPGRADES AND PROJECTS ==
 none
 
 == INSTITUTIONS AND TREASURIES ==
---- ITEM ---
-ID: lookonchain-whale-btc-to-eth-swaps-staking
-Time: 2026-12-25 21:14 ET
-Headline: Mysterious whale swaps 5105 BTC for 164145 ETH and stakes portion
-Detail: Lookonchain reported a mysterious whale has swapped a total of 5,105 BTC ($255 million now) for 164,145 ETH ($261 million now) since November 24. Of these, 121,892 ETH ($193 million) have already been staked.
-Assets: BTC, ETH
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/lookonchain/status/2136646927022506045 | @lookonchain | 2026-12-25 21:14 ET | views 60879 | likes 435 | reposts 36 | replies 86
-Confirming sources:
-- none
+none
 
 == MACRO ==
 none
 
 == POLICY AND REGULATION ==
+none
+
+== NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: clarity-act-text-delay-rumors
-Time: 2026-12-26 09:46 ET
-Headline: Reports of CLARITY Act final text delayed until Dec 27 morning
-Detail: Multiple X posts from non-official accounts claimed the final US crypto CLARITY Act text is delayed until tomorrow morning as formatting continues. This follows September's failed 49-50 cloture vote. No official confirmation from congressional sources in the window.
-Assets: n/a
-Status: UNVERIFIED
-Continuing: yes, ongoing market structure bill process
+ID: extreme-fear-weekend-thin-volume-chatter
+Time: 2026-12-27 09:34 ET
+Headline: X chatter on Extreme Fear 16 amid thin weekend volume
+Detail: Multiple posts noted Crypto Fear and Greed at 16 Extreme Fear with BTC near $49,700 to $49,800 and limited weekend volume. Some highlighted breadth with select alts green while majors held small gains, and references to prior Christmas $50k reclaim followed by consolidation.
+Assets: BTC, ETH
+Status: REPORTED
+Continuing: yes, persistent Extreme Fear readings through the holiday period
 X posts:
-- https://x.com/CryptiAnalyst/status/2136836053352726620 | @CryptiAnalyst | 2026-12-26 09:46 ET | views 7 | likes 1 | reposts 1 | replies 0
-- https://x.com/XrpArab/status/2136833052445978670 | @XrpArab | 2026-12-26 09:34 ET | views 88 | likes 0 | reposts 0 | replies 0
+- https://x.com/OldmanScalping/status/2137195351547465845 | @OldmanScalping | 2026-12-27 09:34 ET | views 177 | likes 3 | reposts 0 | replies 3
+- https://x.com/aipredicti0n/status/2137191286918779236 | @aipredicti0n | 2026-12-27 09:18 ET | views 12 | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - none
 
-== NARRATIVES AND X CHATTER ==
-none
-
 == SCHEDULED NEXT 72 HOURS ==
-- 2026-12-27 19:17 ET | Kinetiq (KNTQ) token unlock approximately $2.5-2.6M | https://en.bitcoinsistemi.com/crypto-calendar/
 - 2026-12-28 08:30 ET | Advance Economic Indicators (Goods Trade, Inventories) for November | https://www.census.gov/economic-indicators/
 - 2026-12-30 14:00 ET | FOMC Minutes from December 8-9 meeting | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 - 2026-12-31 08:30 ET | Initial Jobless Claims weekly | https://www.dol.gov/
 
 == COLLECTION NOTES ==
-- X Latest searches for market moves, ETF flows, hacks, exchanges, policy and on-chain activity captured the Christmas $50k reclaim, Farside weekly ETF summary, Lookonchain whale deposits and swaps, Bybit freeze related to Coinbase exploit, Binance Bhutan shift, and unverified CLARITY Act text delay claims.
-- Key accounts WuBlockchain, Lookonchain, FarsideUK and others provided primary items. Holiday period limited volume from many monitored accounts including official agencies.
-- Price data from CoinGecko shows BTC near $49,368 (+0.1%) and ETH near $1,577 (+0.2%). Fear and Greed confirmed at 15 Extreme Fear. Last published ETF flows remain December 24 figures as markets closed for Christmas and no new trading day data yet.
-- Coinbase exploit remains under recovery with Bybit freeze reported; exact amounts and full linkage not fully confirmed by issuers in this window.
-- No new major hacks, listings, upgrades or macro data releases in the window. Token unlocks and FOMC minutes noted for next 72 hours.
+- Weekend window limited new hard news. X Latest searches for market moves, ETF flows, hacks, exchanges, policy and on-chain activity primarily captured continuing Coinbase exploit analysis, Lookonchain whale OKX withdrawals, weekend BTC consolidation near $49,700, stablecoin supply notes, and Extreme Fear chatter.
+- Key accounts WuBlockchain and Lookonchain provided primary items. Many monitored accounts including official agencies, exchanges and ETF trackers showed limited new posts due to the holiday weekend. Markets closed so no new ETF flow data beyond Dec 24.
+- Price data aggregated from multiple trackers consistent with CoinGecko showing BTC near $49,700 (+0.7%) and ETH near $1,595 (+1.0%). Fear and Greed confirmed at 16 Extreme Fear from alternative.me.
+- Coinbase Christmas Day deposit bug remains the main security item with new loss estimates around $86M from onchain analysis; issuer has not confirmed exact figure. No new major hacks, listings, upgrades, treasury buys or macro releases in the window.
+- Searches for many keywords returned mostly noise or older items outside the precise window.
 
-== END OF CRAWL 2026-12-26 ==
+== END OF CRAWL 2026-12-27 ==
