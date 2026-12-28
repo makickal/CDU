@@ -1,67 +1,63 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-27
-RUN: scheduled 09:50 ET (Grok Build)
-AS_OF: 2026-12-27 09:50 ET
-WINDOW: 2026-12-26 09:50 ET to 2026-12-27 09:50 ET
+DATE: 2026-12-28
+RUN: scheduled 10:08 ET (Grok Build)
+AS_OF: 2026-12-28 10:08 ET
+WINDOW: 2026-12-27 10:08 ET to 2026-12-28 10:08 ET
 JOB: trading desk watchlist from X
 
 ## 1. PINNED ASSETS
 ASSET: BTC
-X | MasteringCrypt | 2026-12-27 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Bitcoin planning bigger game; long setup with entry 49,200-49,800, SL 47,500, targets up to 52,600; price around 49,879 with OI elevated ~119K. [REPORTED] | https://x.com/MasteringCrypt/status/2137199365181817240
-X | moonryan177 | 2026-12-27 09:49 ET | likes=0 reposts=0 replies=0 views=1 | BTC up 4.7% this week to ~$49,300; Fear & Greed still 16 Extreme Fear. [REPORTED] | https://x.com/moonryan177/status/2137199294981853532
-X | DragonCRYPTIQ26 | 2026-12-27 07:43 ET | likes=9 reposts=0 replies=0 views=183 | 24h liquidations cooled from $177.7M to $77.9M; shorts $48M of latest; BTC led with $33.3M. [REPORTED] | https://x.com/DragonCRYPTIQ26/status/2137167448868823213
+X | gandreou007 | 2026-12-28 10:07 ET | likes=0 reposts=0 replies=0 views=164 | Bitcoin $48.5K, −2.8% today; 46 days of Extreme Fear; 2026 -44.6%. [REPORTED] | https://x.com/gandreou007/status/2137566027256852764
+X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | BTC dropped 2.7% to ~$48,392; Mt. Gox moved 34,358 BTC; OI down 2.2%; longs 85% of liquidations. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
+X | EkoKripto | 2026-12-28 09:55 ET | likes=8 reposts=0 replies=0 views=923 | Bitcoin failed to hold above 50k, back to 48k levels. [REPORTED] | https://x.com/EkoKripto/status/2137563017206264044
 ASSET: ETH
-X | yun820610 | 2026-12-27 09:49 ET | likes=0 reposts=0 replies=0 views=n/a | ETH weekend fluctuating 1550-1600; overall still bearish; partial shorts at 1600/1620 noting BTC ETF inflows may lift. [REPORTED] | https://x.com/yun820610/status/2137199185485283338
-X | CW8900 | 2026-12-27 02:26 ET | likes=0 reposts=0 replies=0 views=n/a | Past 24h 36,941 traders liquidated, total $70.13M; largest on Binance ETH $1.08M. [REPORTED] | https://x.com/CW8900/status/2137087686620139654
+X | Elizabethtradee | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=n/a | ETH potential falling wedge; buyers defending 1250-1300; reclaim 1650 for upside. | https://x.com/Elizabethtradee/status/2137566325291532327
+X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | ETH -3.6% in 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
 ASSET: SOL
-X | CryptoCowboyDFW | 2026-12-27 09:49 ET | likes=0 reposts=0 replies=0 views=3 | BTC, ETH and SOL a little higher this Sunday; weekend light; BTC funds saw inflows Dec 23-24. [REPORTED] | https://x.com/CryptoCowboyDFW/status/2137199235145593299
-X | ksley11 | 2026-12-27 09:48 ET | likes=0 reposts=0 replies=0 views=n/a | SOL/USDT recovering on 1H from 59.42, testing 60.81 resistance after drop from 61.38. [REPORTED] | https://x.com/ksley11/status/2137198927015256148
+X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | SOL -2.5% in 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
 ASSET: HYPE
-X | HyperliquidNews | 2026-12-27 09:50 ET | likes=0 reposts=0 replies=0 views=376 | HIP-3 volume already beaten best quarter ever: $271.6B Q4 2026 so far vs $262.0B Q3. [REPORTED] | https://x.com/HyperliquidNews/status/2137199396664303983
-X | DataSeerX | 2026-12-27 02:24 ET | likes=0 reposts=0 replies=0 views=1 | Hyperliquid API shows $6.47B OI, $1.31B of it in HYPE; HYPE 24h volume $88M so OI 15x daily volume, funding flat 0.00125%/hr. [REPORTED] | https://x.com/DataSeerX/status/2137011689279373400
-X | DataSeerX | 2026-12-26 14:38 ET | likes=1 reposts=0 replies=1 views=16 | On Hyperliquid, HYPE carries more OI than ETH: $1.32B vs $1.03B; 20.5% of $6.44B perp book. [REPORTED] | https://x.com/DataSeerX/status/2136833922160046101
+X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | HYPE -1.3% in 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
+X | HyperliquidNews | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=392 | $UVXY now available on Hyperliquid with 3x leverage. | https://x.com/HyperliquidNews/status/2137566272254587107
 
 ## 2. LEADING 10 PROJECTS
 RANK: 1
 PROJECT: Hyperliquid | $HYPE
-DISTINCT_ACCOUNTS_24H: 12
-ENGAGEMENT: likes=114 reposts=69 replies=75
-WHY_ON_X: Dominant discussion of OI ~$6.45-6.47B, HIP-3 volume records, buybacks, fee comparisons vs Lighter/Variational, large positions, and relative strength in perps.
-X | HyperliquidNews | 2026-12-27 09:50 ET | likes=0 reposts=0 replies=0 views=376 | HIP-3 volume $271.6B Q4 so far beats Q3. [REPORTED] | https://x.com/HyperliquidNews/status/2137199396664303983
-X | RAFA_AI | 2026-12-27 04:23 ET | likes=114 reposts=69 replies=75 views=2849 | Fresh calls including $HYPE bullish by @RektProof. | https://x.com/RAFA_AI/status/2137117159549477274
-X | DataSeerX | 2026-12-27 02:24 ET | likes=0 reposts=0 replies=0 views=1 | $6.47B OI with $1.31B in HYPE. [REPORTED] | https://x.com/DataSeerX/status/2137011689279373400
+DISTINCT_ACCOUNTS_24H: 5
+ENGAGEMENT: likes=3 reposts=0 replies=0
+WHY_ON_X: Continued mentions of trading bots, AI agent simulations on Hyperliquid, new listings like UVXY, and relative performance.
+X | HyperliquidNews | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=392 | UVXY listed with 3x leverage. | https://x.com/HyperliquidNews/status/2137566272254587107
+X | 0x_Discover | 2026-12-28 10:03 ET | likes=3 reposts=0 replies=0 views=1090 | AI agent simulation of Hyperliquid trading desk with Claude Opus. | https://x.com/0x_Discover/status/2137565180951220380
 RANK: 2
-PROJECT: Bitcoin | $BTC
-DISTINCT_ACCOUNTS_24H: 8
-ENGAGEMENT: likes=9 reposts=0 replies=0
-WHY_ON_X: Price holding ~$49k-$49.8k after reclaiming near $50k earlier; liquidations cooling; Fear & Greed still Extreme Fear; prior ETF inflows noted.
-X | MasteringCrypt | 2026-12-27 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Long setup around 49.8k with OI ~119K. [REPORTED] | https://x.com/MasteringCrypt/status/2137199365181817240
-X | DragonCRYPTIQ26 | 2026-12-27 07:43 ET | likes=9 reposts=0 replies=0 views=183 | Liquidations cooled; BTC $33.3M of $77.9M. [REPORTED] | https://x.com/DragonCRYPTIQ26/status/2137167448868823213
-RANK: 3
-PROJECT: Variational | no token yet
+PROJECT: Variational | $VAR
 DISTINCT_ACCOUNTS_24H: 4
-ENGAGEMENT: likes=29 reposts=0 replies=11
-WHY_ON_X: Airdrop/points discussions, Circle partnership, TGE Jan 20 2027, fee comparisons in perps, prediction market bets on FDV.
-X | polysuccubus | 2026-12-27 08:21 ET | likes=29 reposts=0 replies=11 views=505 | Morning Perp DEX digest mentioning Variational Circle $300M partnership, 32% airdrop to points, TGE Jan 20, volume rankings. [REPORTED] | https://x.com/polysuccubus/status/2137176924619190708
-X | enesonchain | 2026-12-27 09:48 ET | likes=12 reposts=1 replies=2 views=227 | Grateful for Hyperliquid, Lighter and potentially Variational airdrops. | https://x.com/enesonchain/status/2137198850305577211
+ENGAGEMENT: likes=12 reposts=1 replies=3
+WHY_ON_X: Tokenomics details for Jan 20 TGE on Arc; 32% genesis airdrop; prediction market pricing FDV; concerns on equity vs token value.
+X | mfardecrouz | 2026-12-28 10:06 ET | likes=4 reposts=0 replies=1 views=46 | $VAR tokenomics: 32% genesis airdrop unlocked day 1. [REPORTED] | https://x.com/mfardecrouz/status/2137565908164026627
+X | pascaldottrade | 2026-12-28 10:00 ET | likes=7 reposts=1 replies=1 views=159 | Variational $VAR launch Jan 20 on Arc; Pascal prices FDV at $1.04B one day after. [REPORTED] | https://x.com/pascaldottrade/status/2137564306833051854
+RANK: 3
+PROJECT: Bitcoin | $BTC
+DISTINCT_ACCOUNTS_24H: 3
+ENGAGEMENT: likes=8 reposts=0 replies=0
+WHY_ON_X: Price back under 50k to ~48.5k; Extreme Fear streak; liquidations and Mt. Gox moves noted.
+X | gandreou007 | 2026-12-28 10:07 ET | likes=0 reposts=0 replies=0 views=164 | 46 days Extreme Fear, $48.5K. [REPORTED] | https://x.com/gandreou007/status/2137566027256852764
 RANK: 4
-PROJECT: Lighter | no token yet / points
-DISTINCT_ACCOUNTS_24H: 3
-ENGAGEMENT: likes=2 reposts=0 replies=1
-WHY_ON_X: Fee/slippage comparisons showing lower costs than Hyperliquid for large BTC longs; mentioned in volume snapshots and airdrop context.
-X | Degen_calls_sol | 2026-12-27 09:34 ET | likes=2 reposts=0 replies=1 views=71 | Updated comparison: Hyperliquid execution competitive with CEX; staking reduces fees; Lighter zero fees still cheaper in base. [REPORTED] | https://x.com/Degen_calls_sol/status/2137195348472852948
-RANK: 5
 PROJECT: Ethereum | $ETH
-DISTINCT_ACCOUNTS_24H: 3
+DISTINCT_ACCOUNTS_24H: 2
 ENGAGEMENT: likes=0 reposts=0 replies=0
-WHY_ON_X: Price range 1550-1600 over weekend; lower liquidations; some whale closes noted in broader context.
-X | yun820610 | 2026-12-27 09:49 ET | likes=0 reposts=0 replies=0 views=n/a | 1550-1600 range, partial shorts. [REPORTED] | https://x.com/yun820610/status/2137199185485283338
-RANK: 6
+WHY_ON_X: Price action and chart setups discussed alongside majors.
+X | Elizabethtradee | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=n/a | Falling wedge setup. | https://x.com/Elizabethtradee/status/2137566325291532327
+RANK: 5
 PROJECT: Solana | $SOL
-DISTINCT_ACCOUNTS_24H: 3
+DISTINCT_ACCOUNTS_24H: 1
 ENGAGEMENT: likes=0 reposts=0 replies=0
-WHY_ON_X: Mild recovery with majors; chart levels around 59-61; tokenized stocks and stablecoin composition shifts discussed in prior window.
-X | ksley11 | 2026-12-27 09:48 ET | likes=0 reposts=0 replies=0 views=n/a | Recovering, testing 60.81. [REPORTED] | https://x.com/ksley11/status/2137198927015256148
+WHY_ON_X: Mentioned in major coin performance updates.
+X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | -2.5% 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
+RANK: 6
+PROJECT: NONE FOUND
+DISTINCT_ACCOUNTS_24H: n/a
+ENGAGEMENT: n/a
+WHY_ON_X: n/a
+X | NONE FOUND
 RANK: 7
 PROJECT: NONE FOUND
 DISTINCT_ACCOUNTS_24H: n/a
@@ -89,25 +85,24 @@ X | NONE FOUND
 
 ## 3. LEADING NARRATIVES
 NARRATIVE: Perps DEXs
-DISTINCT_ACCOUNTS_24H: 15+
-WHY_HOT_NOW: Ongoing attention on Hyperliquid's OI leadership, HIP-3 volume records, and competitive fee/execution comparisons with Lighter and Variational; points programs and upcoming TGEs keep secondary venues in discussion even on quiet weekend.
-LEADER_1: Hyperliquid | $HYPE | 12 | Highest OI, volume records, buybacks, and execution depth discussions
-LEADER_2: Variational | no token yet | 4 | Circle partnership, points, Jan 20 TGE, and fee rankings vs leaders
-X | HyperliquidNews | 2026-12-27 09:50 ET | likes=0 reposts=0 replies=0 views=376 | HIP-3 volume record. [REPORTED] | https://x.com/HyperliquidNews/status/2137199396664303983
-X | polysuccubus | 2026-12-27 08:21 ET | likes=29 reposts=0 replies=11 views=505 | Perp DEX digest covering Variational, Hyperliquid, Lighter volumes and costs. [REPORTED] | https://x.com/polysuccubus/status/2137176924619190708
-X | DataSeerX | 2026-12-27 02:24 ET | likes=0 reposts=0 replies=0 views=1 | $6.47B OI on Hyperliquid. [REPORTED] | https://x.com/DataSeerX/status/2137011689279373400
-X | Degen_calls_sol | 2026-12-27 09:34 ET | likes=2 reposts=0 replies=1 views=71 | Fee and slippage comparison across HL, Lighter, Variational, CEX. [REPORTED] | https://x.com/Degen_calls_sol/status/2137195348472852948
+DISTINCT_ACCOUNTS_24H: 8
+WHY_HOT_NOW: Focus on Hyperliquid listings and AI-driven trading simulations; Variational TGE details and tokenomics drawing attention ahead of Jan 20 launch.
+LEADER_1: Hyperliquid | $HYPE | 5 | New product listings and agent trading experiments
+LEADER_2: Variational | $VAR | 4 | Confirmed TGE date, airdrop allocation, and FDV speculation
+X | HyperliquidNews | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=392 | UVXY 3x on Hyperliquid. | https://x.com/HyperliquidNews/status/2137566272254587107
+X | pascaldottrade | 2026-12-28 10:00 ET | likes=7 reposts=1 replies=1 views=159 | VAR launch Jan 20, FDV pricing. [REPORTED] | https://x.com/pascaldottrade/status/2137564306833051854
+X | mfardecrouz | 2026-12-28 10:06 ET | likes=4 reposts=0 replies=1 views=46 | Tokenomics breakdown. [REPORTED] | https://x.com/mfardecrouz/status/2137565908164026627
 
-NARRATIVE: AI Agents / Infrastructure
+NARRATIVE: AI Agents
 DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: Scattered posts on AI agent stacks, partnerships for agent economies (e.g. Baidu), and tools enabling agents to pay for research or services; less concentrated than perps but present in crypto-adjacent discussion.
-LEADER_1: NONE FOUND (scattered non-project specific) | n/a | 2 | General agent tooling and memory stacks
-LEADER_2: NONE FOUND | n/a | 1 | Agent payment infrastructure mentions
-X | AnalyzerFinance | 2026-12-27 09:50 ET | likes=0 reposts=0 replies=1 views=n/a | AI agents can buy trading research with USDC on Arc via x402 or Circle Gateway. | https://x.com/AnalyzerFinance/status/2137199371607531812
-X | crypto_duck21 | 2026-12-27 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | B.AI partnership with Baidu AI Cloud for agent economy infrastructure. | https://x.com/crypto_duck21/status/2137199388535713936
+WHY_HOT_NOW: Multiple posts on AI agents for engineering, coding, and trading simulations including Hyperliquid desks; general discussion of agent productivity and tools.
+LEADER_1: Hyperliquid (via agent trading) | $HYPE | 2 | Simulated multi-agent trading desks on the platform
+LEADER_2: NONE FOUND (general AI tooling) | n/a | 3 | Broader agent infrastructure and productivity posts
+X | 0x_Discover | 2026-12-28 10:03 ET | likes=3 reposts=0 replies=0 views=1090 | Claude Opus multi-agent Hyperliquid simulation. | https://x.com/0x_Discover/status/2137565180951220380
+X | maindrovex | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=n/a | Six AI agents designing building engineering systems. | https://x.com/maindrovex/status/2137566377732943888
 
 ## 4. CRAWL LOG
-SEARCHES_RUN: 14
-X_POSTS_CAPTURED: 40+
-GAPS: Weekend (Sunday) thin volume and low engagement; many searches returned off-topic or very recent low-metric posts; distinct account counts limited to unique handles in retrieved results (not exhaustive platform-wide); secondary narratives like RWA had fewer crypto-specific posts in the window; no high-attention new projects cleared clear distinct-account thresholds beyond listed.
+SEARCHES_RUN: 12
+X_POSTS_CAPTURED: 35+
+GAPS: Tool returned limited recent posts with low engagement on a Monday morning; distinct account counts based solely on retrieved results (not exhaustive); many general AI posts not crypto-specific; RWA and other narratives sparse in the sampled window; no high-volume new projects beyond Variational and Hyperliquid clear the attention threshold.
 === END ===
