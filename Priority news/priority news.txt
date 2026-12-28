@@ -1,69 +1,58 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-27
+Date: 2026-12-28
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-27 09:49 ET
-Window: 2026-12-26 08:30 ET to 2026-12-27 09:49 ET
-Item count: 6
+As of: 2026-12-28 10:07 ET
+Window: 2026-12-27 08:30 ET to 2026-12-28 10:07 ET
+Item count: 7
 
 == MARKET SNAPSHOT ==
-BTC: $49700 (+0.7% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1595 (+1.0% 24h) at 09:49 ET | source: https://www.coingecko.com/en/coins/ethereum
-Fear & Greed: 16 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC: $48420 (-3.0% 24h) at 10:07 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1536 (-3.6% 24h) at 10:07 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 13 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
 BTC ETF flow, last published day: 2026-12-24 +$281.7M | source: https://farside.co.uk/btc/
 ETH ETF flow, last published day: 2026-12-24 +$36.4M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-weekend-consolidation-near-49700
-Time: 2026-12-27 09:00 ET
-Headline: BTC consolidates near $49700 in thin weekend trade
-Detail: Bitcoin traded near $49,700 with about +0.7% 24h change amid holiday thin liquidity. Multiple trackers showed prices in the $49,400 to $49,900 range with limited volume. Fear and Greed remained at 16 Extreme Fear.
+ID: mt-gox-34358-btc-move
+Time: 2026-12-27 23:27 ET
+Headline: Mt. Gox wallets move 34358 BTC about $1.66B to new addresses
+Detail: Arkham-labeled Mt. Gox wallets transferred 34,358 BTC in two batches starting late Sunday ET to newly created addresses. Destination remains unidentified with no confirmed exchange deposits or sales as of morning reports. First major move since June. If external, tracked holdings drop to about 29 BTC. Creditor repayment deadline is October 2027.
 Assets: BTC
 Status: REPORTED
-Continuing: yes, ongoing post-selloff recovery and Extreme Fear environment with holiday thin liquidity
+Continuing: yes, ongoing estate liquidation process with new on-chain activity today
 X posts:
-- https://x.com/Signalsandstock/status/2137198877740597749 | @Signalsandstock | 2026-12-27 09:48 ET | views 1 | likes 0 | reposts 0 | replies 0
-- https://x.com/westjs_/status/2137198392392491224 | @westjs_ | 2026-12-27 09:46 ET | views 14 | likes 0 | reposts 0 | replies 0
+- https://x.com/TheDeFiMentor/status/2137565215831281843 | @TheDeFiMentor | 2026-12-28 10:03 ET | views 16 | likes 0 | reposts 0 | replies 0
+- https://x.com/financesplained/status/2137565088307397112 | @financesplained | 2026-12-28 10:03 ET | views 11 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- none
+- The Block | https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896
 
 --- ITEM ---
-ID: stablecoin-supply-contraction-notes
-Time: 2026-12-27 09:45 ET
-Headline: Reports of stablecoin supply contraction to about $277.6B
-Detail: One detailed X post estimated total stablecoin supply near $277.6 billion versus a May peak of $322.7 billion, describing the first sustained annual contraction since 2022, with Tether at $169.8B and Circle near $69B. Trackers noted disagreement on exact decline rate.
-Assets: USDT, USDC
+ID: btc-drop-to-48400-risk-off
+Time: 2026-12-28 06:00 ET
+Headline: BTC falls to about $48400 down 3% amid Mt. Gox and Cuba headlines
+Detail: Bitcoin traded near $48,420 with about -3% 24h change. Multiple trackers showed range from about $47,700 low to $50,300 high. Fear and Greed dropped to 13 Extreme Fear. Reports linked the move to Mt. Gox transfers and US strikes on Cuba adding risk-off pressure.
+Assets: BTC
 Status: REPORTED
-Continuing: no
+Continuing: yes, continuing selloff and Extreme Fear environment after Christmas reclaim attempt
 X posts:
-- https://x.com/HeyEva/status/2137198065291259972 | @HeyEva | 2026-12-27 09:45 ET | views 37 | likes 0 | reposts 0 | replies 0
+- https://x.com/m_en_crypto/status/2137564240403988935 | @m_en_crypto | 2026-12-28 10:00 ET | views 19 | likes 0 | reposts 0 | replies 1
+- https://x.com/petertradee1/status/2137559555575873600 | @petertradee1 | 2026-12-28 09:41 ET | views 25 | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - none
 
 == SECURITY INCIDENTS ==
 --- ITEM ---
 ID: coinbase-deposit-bug-exploit-continuing
-Time: 2026-12-27 08:54 ET
-Headline: Onchain analysis estimates Coinbase Christmas exploit at about $86M
-Detail: Wu Blockchain and The Block reported onchain data showing 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during the Christmas Day deposit-bug exploit, for roughly $86 million total. Coinbase previously described it as a small amount of corporate cash with no customer funds affected and the bug patched. Investigator r00k noted possible test withdrawals of about $150,000 on Dec 20 and $400,000 on Dec 23 using a 99% drain pattern. Funds largely swapped to ETH and DAI.
-Assets: USDC, cbBTC, ETH, DAI
+Time: 2026-12-28 09:00 ET
+Headline: Coinbase Christmas deposit bug exploit still circulating with about $86M estimates
+Detail: Reports continued referencing onchain analysis of the Dec 25 Coinbase deposit processing bug, with estimates around $80-86 million in corporate cash withdrawn across chains. Coinbase has stated no customer funds affected and bug patched. Barron's and others noted it rekindling security concerns.
+Assets: USDC, cbBTC, ETH
 Status: REPORTED
-Continuing: yes, new onchain loss estimates and possible rehearsal activity for the Dec 25 Coinbase deposit processing bug
+Continuing: yes, ongoing discussion of Dec 25 exploit with no new official loss confirmation
 X posts:
-- https://x.com/WuBlockchain/status/2137185206398591130 | @WuBlockchain | 2026-12-27 08:53 ET | views 11546 | likes 42 | reposts 5 | replies 13
-Confirming sources:
-- The Block | https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852
-
---- ITEM ---
-ID: lookonchain-whale-okx-withdrawals
-Time: 2026-12-27 06:19 ET
-Headline: Whale withdraws another 359 BTC from OKX totaling 8699 BTC over two months
-Detail: Lookonchain reported whale bc1qu9 withdrew another 359.3 BTC ($17.68M) from OKX. Over the past two months this whale has withdrawn a total of 8,698.8 BTC ($544.8M) from OKX at an average price of $62,631 and is now down $112M.
-Assets: BTC
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/lookonchain/status/2137146446415826969 | @lookonchain | 2026-12-27 06:19 ET | views 41862 | likes 168 | reposts 8 | replies 45
+- https://x.com/barronsonline/status/2137566112313209000 | @barronsonline | 2026-12-28 10:07 ET | views 313 | likes 0 | reposts 0 | replies 0
+- https://x.com/cdntradegrljenn/status/2137564910058160510 | @cdntradegrljenn | 2026-12-28 10:02 ET | views 269 | likes 1 | reposts 0 | replies 0
 Confirming sources:
 - none
 
@@ -74,39 +63,74 @@ none
 none
 
 == INSTITUTIONS AND TREASURIES ==
-none
+--- ITEM ---
+ID: strategy-pauses-btc-buys-strc-buyback
+Time: 2026-12-28 08:00 ET
+Headline: Strategy pauses Bitcoin purchases spends $242.6M on STRC buybacks
+Detail: Form 8-K filed Dec 28 shows no BTC purchases or sales from Dec 21-27, ending eight-week buying streak. Company sold about 4.87 million MSTR shares for $300 million net, used $242.6 million to repurchase 2.48 million STRC preferred shares, and added $57.4 million to USD Cash. Holdings remain 855,000 BTC at average $75,340. Saylor posted the update.
+Assets: BTC, MSTR, STRC
+Status: CONFIRMED
+Continuing: yes, ongoing corporate treasury and preferred stock management with pause in BTC accumulation new today
+X posts:
+- https://x.com/WuBlockchain/status/2137535577297940905 | @WuBlockchain | 2026-12-28 08:06 ET | views 12324 | likes 38 | reposts 6 | replies 13
+Confirming sources:
+- Unchained | https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/
+- SEC 8-K | https://www.sec.gov/ix?doc=/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm
+
+--- ITEM ---
+ID: bitmine-reaches-5-percent-eth-supply
+Time: 2026-12-28 08:33 ET
+Headline: BitMine holdings reach 5% of Ethereum supply at 6.117 million ETH
+Detail: BitMine announced ETH holdings of 6.117 million tokens as of Dec 27, equaling 5% of total supply and hitting its accumulation target. Company repurchased about 2 million common shares for $27 million and small preferred amount. About 5.227 million ETH staked generating estimated $211 million annualized. Total crypto cash and investments $10.1 billion. Tom Lee previously indicated no more ETH buys after target.
+Assets: ETH, BMNR
+Status: CONFIRMED
+Continuing: yes, ongoing ETH treasury accumulation program with target reached and share buybacks new today
+X posts:
+- https://x.com/WuBlockchain/status/2137542568095408455 | @WuBlockchain | 2026-12-28 08:33 ET | views 11687 | likes 30 | reposts 5 | replies 19
+Confirming sources:
+- PR Newswire via WuBlockchain | https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html
 
 == MACRO ==
-none
+--- ITEM ---
+ID: us-cuba-strikes-risk-off
+Time: 2026-12-28 09:00 ET
+Headline: US strikes on Cuba add to risk-off mood affecting crypto
+Detail: Reports of US strikes on military and shipyard targets in Havana contributed to broader risk-off sentiment. US stock market futures or open noted declines. Crypto posts linked the headlines alongside Mt. Gox moves to BTC pressure. Exact damage and confirmation varied across sources.
+Assets: BTC
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/WatcherGuru/status/2137565952690524502 | @WatcherGuru | 2026-12-28 10:06 ET | views 47743 | likes 103 | reposts 19 | replies 30
+Confirming sources:
+- none
 
 == POLICY AND REGULATION ==
 none
 
 == NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: extreme-fear-weekend-thin-volume-chatter
-Time: 2026-12-27 09:34 ET
-Headline: X chatter on Extreme Fear 16 amid thin weekend volume
-Detail: Multiple posts noted Crypto Fear and Greed at 16 Extreme Fear with BTC near $49,700 to $49,800 and limited weekend volume. Some highlighted breadth with select alts green while majors held small gains, and references to prior Christmas $50k reclaim followed by consolidation.
+ID: extreme-fear-drops-to-13
+Time: 2026-12-28 09:30 ET
+Headline: Fear and Greed falls to 13 Extreme Fear with BTC near 48400
+Detail: Index reading dropped from 16 to 13 Extreme Fear on Dec 28. Posts noted only a few top coins green, BTC around $48,340-48,400 down about 2.9-3%, ETH down 3.6%. Chatter on whether bottom forming or more downside amid thin holiday volume.
 Assets: BTC, ETH
 Status: REPORTED
-Continuing: yes, persistent Extreme Fear readings through the holiday period
+Continuing: yes, persistent Extreme Fear readings through the holiday period with further drop today
 X posts:
-- https://x.com/OldmanScalping/status/2137195351547465845 | @OldmanScalping | 2026-12-27 09:34 ET | views 177 | likes 3 | reposts 0 | replies 3
-- https://x.com/aipredicti0n/status/2137191286918779236 | @aipredicti0n | 2026-12-27 09:18 ET | views 12 | likes 0 | reposts 0 | replies 0
+- https://x.com/petertradee1/status/2137559555575873600 | @petertradee1 | 2026-12-28 09:41 ET | views 25 | likes 0 | reposts 0 | replies 0
+- https://x.com/m_en_crypto/status/2137564240403988935 | @m_en_crypto | 2026-12-28 10:00 ET | views 19 | likes 0 | reposts 0 | replies 1
 Confirming sources:
-- none
+- alternative.me | https://alternative.me/crypto/fear-and-greed-index/
 
 == SCHEDULED NEXT 72 HOURS ==
-- 2026-12-28 08:30 ET | Advance Economic Indicators (Goods Trade, Inventories) for November | https://www.census.gov/economic-indicators/
 - 2026-12-30 14:00 ET | FOMC Minutes from December 8-9 meeting | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 - 2026-12-31 08:30 ET | Initial Jobless Claims weekly | https://www.dol.gov/
+- 2027-01-01 00:00 ET | US markets closed for New Year's Day | https://www.nyse.com/
 
 == COLLECTION NOTES ==
-- Weekend window limited new hard news. X Latest searches for market moves, ETF flows, hacks, exchanges, policy and on-chain activity primarily captured continuing Coinbase exploit analysis, Lookonchain whale OKX withdrawals, weekend BTC consolidation near $49,700, stablecoin supply notes, and Extreme Fear chatter.
-- Key accounts WuBlockchain and Lookonchain provided primary items. Many monitored accounts including official agencies, exchanges and ETF trackers showed limited new posts due to the holiday weekend. Markets closed so no new ETF flow data beyond Dec 24.
-- Price data aggregated from multiple trackers consistent with CoinGecko showing BTC near $49,700 (+0.7%) and ETH near $1,595 (+1.0%). Fear and Greed confirmed at 16 Extreme Fear from alternative.me.
-- Coinbase Christmas Day deposit bug remains the main security item with new loss estimates around $86M from onchain analysis; issuer has not confirmed exact figure. No new major hacks, listings, upgrades, treasury buys or macro releases in the window.
-- Searches for many keywords returned mostly noise or older items outside the precise window.
+- Window covered holiday period with thin volume. Primary items from Mt. Gox on-chain move (Arkham/The Block), Strategy 8-K pause in BTC buys with STRC repurchase, BitMine reaching 5% ETH supply target, continuing Coinbase Christmas exploit discussion, and US Cuba strikes risk-off.
+- Key accounts WatcherGuru, WuBlockchain, Lookonchain provided relevant posts. Many official agencies and exchanges had limited new activity.
+- Price data consistent across CoinGecko, alternative.me and others around BTC $48,420 (-3%), ETH $1,536 (-3.6%). Fear and Greed confirmed at 13 Extreme Fear.
+- ETF flows remain last published Dec 24 as markets were closed Dec 25-26 and Dec 28 data not yet out. No new major hacks, listings or upgrades in window. Searches for many keywords returned mostly noise or older items.
 
-== END OF CRAWL 2026-12-27 ==
+== END OF CRAWL 2026-12-28 ==
