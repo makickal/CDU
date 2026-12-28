@@ -1,154 +1,138 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-27
-run_time_et: 2026-12-27 09:45 ET
-window_et: 2026-12-26 09:00 ET to 2026-12-27 09:45 ET
-projects_count: 6
-posts_count: 8
+date_et: 2026-12-28
+run_time_et: 2026-12-28 10:03 ET
+window_et: 2026-12-27 09:00 ET to 2026-12-28 10:03 ET
+projects_count: 5
+posts_count: 7
 
 === PROJECTS ===
 --- PROJECT ---
-name: Blink
-handle: @blinktrade
-chain: Solana
-category: exchange for spot, perps and prediction markets (ZK-rollup style settling on Solana)
-stage: testnet
+name: 3F
+handle: @3f_xyz
+chain: Base, Ethereum
+category: RWA leverage infrastructure
+stage: private beta / mainnet live
 cap_band: no token
 token_status: no token
-popularity_signal: public testnet open to everyone with 15-minute up/down markets live, community posts and guides circulating
-newness_evidence: https://x.com/blinktrade/status/2136502062355452175 public testnet announcement Dec 25, account created Feb 2026
-discovered_via: keyword search public testnet and official account
-mentioned_by: @blinktrade, @Dracula__ETH, @TrickBDHQ, @MasumOnchain
-stated_figures: none
-official_links: https://app.blink.trade/
-dated_events: 2026-12-25: public testnet open; 2026-12-26: 15-minute markets live on testnet
+popularity_signal: went live on Base enabling tokenized credit funds as collateral, mentioned in weekly Web3 rundowns, TVL growth noted on Morpho
+newness_evidence: account created 2025-08-06, site https://3f.xyz/ no token, Base post Dec 22 https://x.com/base/status/2135473601474400671
+discovered_via: weekly rundown posts and Base announcement
+mentioned_by: @3f_xyz, @base, @Marspective, @elder_xbt, @0xPhoenix77
+stated_figures: $69.85M collateral backing $56.45M USDC debt on Morpho; TVL up 50% in 7 days (from post)
+official_links: https://3f.xyz/
+dated_events: 2026-12-22: live on Base with FalconX credit and mGLO
 POST:
-  post_url: https://x.com/blinktrade/status/2136849729484910919
-  handle: @blinktrade
-  time_et: 2026-12-26 10:40 ET
-  engagement: likes=71 reposts=4 replies=13 views=1902
-  text: 15-minute markets are live on testnet
+  post_url: https://x.com/Marspective/status/2137449038337454185
+  handle: @Marspective
+  time_et: 2026-12-28 02:22 ET
+  engagement: likes=50 reposts=4 replies=26 views=3859
+  text: weekly rundown including 3f_xyz live on Base with FalconX credit and mGLO
   figures: none
 POST:
-  post_url: https://x.com/Dracula__ETH/status/2137188249470734824
-  handle: @Dracula__ETH
-  time_et: 2026-12-27 09:06 ET
-  engagement: likes=0 reposts=0 replies=0 views=12
-  text: Blink public testnet is live, explore spot perps and vaults
+  post_url: https://x.com/0xPhoenix77/status/2137492686009503925
+  handle: @0xPhoenix77
+  time_et: 2026-12-28 05:15 ET
+  engagement: likes=48 reposts=3 replies=25 views=1508
+  text: 3F has $69.85M collateral on Morpho, TVL up 50% in 7 days driven by Base
+  figures: $69.85M collateral, $56.45M debt, TVL +50% 7d
+--- END PROJECT ---
+--- PROJECT ---
+name: Brale Nx
+handle: @brale_xyz
+chain: multi (30 blockchains) + US banks
+category: post-quantum stablecoin clearing and settlement protocol
+stage: live (API)
+cap_band: no token
+token_status: no token
+popularity_signal: Nx launched for post-quantum stablecoin settlement, live in API Dec 23 for all customers no extra charge, covered in weekly updates
+newness_evidence: https://defiprime.com/brale-nx-stablecoin-clearing live Dec 23, no token mentioned
+discovered_via: weekly rundown and DefiPrime
+mentioned_by: @brale_xyz, @Marspective, @elder_xbt, @YipKane
+stated_figures: none
+official_links: https://brale.xyz/ n/a exact
+dated_events: 2026-12-23: Nx live in Brale API
+POST:
+  post_url: https://x.com/Marspective/status/2137449038337454185
+  handle: @Marspective
+  time_et: 2026-12-28 02:22 ET
+  engagement: likes=50 reposts=4 replies=26 views=3859
+  text: weekly rundown noting brale_xyz launched Nx post-quantum stablecoin clearing
+  figures: none
+POST:
+  post_url: https://x.com/YipKane/status/2137454783892279746
+  handle: @YipKane
+  time_et: 2026-12-28 02:45 ET
+  engagement: likes=0 reposts=0 replies=0 views=20
+  text: Brale launches Nx, live in API Dec 23, transfers finalize on validator, settle to 30 chains or US banks
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: Coldseal
-handle: @coldseal_xyz
-chain: Solana
-category: sealed-order perpetual DEX with post-quantum design
-stage: devnet
+name: Equator
+handle: @equatormarkets
+chain: Elysium, Hyperliquid
+category: credit layer and trading terminal for Hyperliquid perps and private market perps
+stage: beta
 cap_band: low cap
-token_status: token live since 2026-12-23
-popularity_signal: devnet live with end-to-end sealed order fills logged Dec 26, mentioned in early project lists
-newness_evidence: https://coldseal.xyz/ site confirms $CSEAL CA and devnet only, account created 2026-12-23
-discovered_via: early projects list from @PrincipiaRes and keyword
-mentioned_by: @coldseal_xyz, @PrincipiaRes
-stated_figures: none
-official_links: https://coldseal.xyz/
-dated_events: 2026-12-26: devnet batch fills active; post-quantum keys planned not shipped
+token_status: token live (EQTR)
+popularity_signal: terminal live with private market perps (OpenAI, Stripe etc.), Gravity Games, perp-backed lending upcoming, listed in waitlist compilations
+newness_evidence: account active, $EQTR traded on Elysium, press release Dec 24 on BusinessInsider about token distribution
+discovered_via: waitlist lists and official posts
+mentioned_by: @equatormarkets, @atoms_res, @ElysiumDaily
+stated_figures: none exact in window
+official_links: https://app.equatormarkets.xyz/
+dated_events: none specific in window
 POST:
-  post_url: https://x.com/coldseal_xyz/status/2136748869665149140
-  handle: @coldseal_xyz
-  time_et: 2026-12-26 04:00 ET
-  engagement: likes=12 reposts=2 replies=3 views=238
-  text: why every Coldseal order carries a random salt for sealed privacy
+  post_url: https://x.com/equatormarkets/status/2137247246555189668
+  handle: @equatormarkets
+  time_et: 2026-12-27 13:00 ET
+  engagement: likes=37 reposts=3 replies=4 views=1335
+  text: private market perps on OpenAI, Stripe, Kraken, Kalshi, Polymarket, Ramp live on Equator terminal
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: IKNO
-handle: @IKNOxyz
-chain: multi (Hyperliquid, trade.xyz, Lighter, GMX)
-category: cross-protocol perpetual DEX terminal
-stage: private beta
+name: Stratos
+handle: @stratos_cash
+chain: Robinhood Chain
+category: power perpetuals DEX
+stage: closed beta
 cap_band: no token
 token_status: no token
-popularity_signal: private beta opens Dec 28 02:00 UTC, listed in early alpha projects by multiple accounts
-newness_evidence: https://x.com/PrincipiaRes/status/2136799689106235746 private beta opening announcement
-discovered_via: @PrincipiaRes early projects post
-mentioned_by: @PrincipiaRes, @9Xvenom
-stated_figures: none
-official_links: n/a
-dated_events: 2026-12-28: private beta opens at 02:00 UTC
+popularity_signal: power perps (ETH2, BTC2, HYPE2) with zero trading fees up to 100x, waitlist open, listed in multiple early waitlist posts
+newness_evidence: account joined 2026-11-30, site and docs closed beta no token, DefiLlama small TVL
+discovered_via: waitlist compilation posts
+mentioned_by: @stratos_cash, @atoms_res, @MasumOnchain
+stated_figures: TVL about $9896, fees 30d $602.92 (DefiLlama)
+official_links: https://stratos.cash/ https://docs.stratos.cash/
+dated_events: closed beta ongoing
 POST:
-  post_url: https://x.com/PrincipiaRes/status/2136799689106235746
-  handle: @PrincipiaRes
-  time_et: 2026-12-26 07:22 ET
-  engagement: likes=37 reposts=2 replies=4 views=1578
-  text: daily early projects list including IKNO private beta opening Dec 28
+  post_url: https://x.com/atoms_res/status/2136758649208918359
+  handle: @atoms_res
+  time_et: 2026-12-26 04:38 ET
+  engagement: likes=72 reposts=5 replies=14 views=6263
+  text: 8 new waitlists including Stratos power perps on Robinhood Chain zero fees 100x
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: Thaler Finance
-handle: @ThalerFinance
-chain: Solana
-category: market-neutral SOL yield vaults
-stage: private beta
+name: Xato
+handle: @xatodotcom
+chain: n/a
+category: prop trading platform
+stage: waitlist
 cap_band: no token
 token_status: no token
-popularity_signal: private beta users generating SOL yield regardless of price direction, public launch planned Q1 2027, posts in window
-newness_evidence: bio and posts state no token, live in private beta, https://thaler.finance
-discovered_via: @PrincipiaRes list and official posts
-mentioned_by: @ThalerFinance, @PrincipiaRes
-stated_figures: +13.8070 SOL generated from 29.9 SOL deposit over 45 days
-official_links: https://thaler.finance
-dated_events: public launch planned Q1 2027
-POST:
-  post_url: https://x.com/ThalerFinance/status/2137186851123564867
-  handle: @ThalerFinance
-  time_et: 2026-12-27 09:00 ET
-  engagement: likes=8 reposts=1 replies=1 views=187
-  text: one Thaler Safe Vault generated +13.8070 SOL from 29.9 SOL deposit in 45 days, no token pure SOL
-  figures: +13.8070 SOL from 29.9 SOL
---- END PROJECT ---
---- PROJECT ---
-name: TickReef
-handle: @TickReef
-chain: Hyperliquid
-category: automated market-making bot for prediction markets (HIP-4)
-stage: private beta
-cap_band: no token
-token_status: no token
-popularity_signal: private beta whitelist opened Dec 25 for early HIP-4 liquidity providers, listed in early projects
-newness_evidence: https://x.com/PrincipiaRes/status/2136799689106235746 whitelist opened Dec 25
-discovered_via: @PrincipiaRes early projects post
-mentioned_by: @PrincipiaRes, @TickReef
+popularity_signal: prop trading with stocks crypto commodities indices, waitlist open until Jan 4, listed in multiple early project waitlist posts
+newness_evidence: bio waitlist open, account recent, no token mentioned
+discovered_via: waitlist lists
+mentioned_by: @xatodotcom, @atoms_res, @MasumOnchain
 stated_figures: none
-official_links: n/a
-dated_events: 2026-12-25: private beta whitelist opened
+official_links: https://xato.com/
+dated_events: waitlist open to 2027-01-04
 POST:
-  post_url: https://x.com/PrincipiaRes/status/2136799689106235746
-  handle: @PrincipiaRes
-  time_et: 2026-12-26 07:22 ET
-  engagement: likes=37 reposts=2 replies=4 views=1578
-  text: daily early projects including TickReef private beta whitelist for HIP-4
-  figures: none
---- END PROJECT ---
---- PROJECT ---
-name: VPERP
-handle: @vperp_io
-chain: own L1
-category: native post-quantum L1 perpetual DEX with onchain order book matching and settlement
-stage: testnet
-cap_band: no token
-token_status: no token
-popularity_signal: Christmas Mystery Box Challenge ongoing Dec 24-31, mainnet waitlist active, $15M funding reported, testnet volume noted in coverage
-newness_evidence: https://vperp.io/waitlist no token announced, public testnet since Dec 18, mainnet closed alpha Jan 2027
-discovered_via: keyword search and official account
-mentioned_by: @vperp_io, @PrincipiaRes, @atoms_res
-stated_figures: $15M funding; testnet surpassed $160M simulated volume in first 4 days (reported)
-official_links: https://vperp.io/
-dated_events: 2026-12-18: public testnet live; 2026-12-24 to 2026-12-31: Christmas challenge; mainnet closed alpha January 2027
-POST:
-  post_url: https://x.com/vperp_io/status/2136813969381990416
-  handle: @vperp_io
-  time_et: 2026-12-26 08:18 ET
-  engagement: likes=54 reposts=10 replies=21 views=3185
-  text: more winners paid for Christmas Mystery Box Challenge, join mainnet waitlist
+  post_url: https://x.com/atoms_res/status/2136758649208918359
+  handle: @atoms_res
+  time_et: 2026-12-26 04:38 ET
+  engagement: likes=72 reposts=5 replies=14 views=6263
+  text: 8 new waitlists including Xato multi-asset prop trading waitlist to Jan 4
   figures: none
 --- END PROJECT ---
 
@@ -167,18 +151,17 @@ POST:
 @zhusu: no in-scope posts
 
 === SEARCH LOG ===
-just launched / we're live / mainnet is live / testnet is live / public beta / join the waitlist / early access: Blink public testnet, VPERP testnet activity, Thaler private beta, Coldseal devnet
-building on Solana / built on Robinhood Chain / live on Robinhood Chain / pre-seed / seed round / new perps: limited in-scope, VPERP funding noted
-mid cap OR low cap protocol OR app OR mainnet: early lists including Coldseal, IKNO, TickReef, Thaler
+just launched / we're live / mainnet is live / testnet is live / public beta / join the waitlist / early access: limited direct hits, waitlist lists for Stratos Xato Equator
+building on Solana / built on Robinhood Chain / live on Robinhood Chain / pre-seed / seed round / new perps: Stratos on RH Chain, FairHatch noted but excluded
+mid cap OR low cap protocol OR app OR mainnet: weekly rundowns covering 3F Brale
 from key investor and DeFi accounts: no in-scope project mentions in window
 
 === CRAWL NOTES ===
 excluded_uncertain:
-Nylum_xyz - NFT/AI agents collection on Robinhood Chain, excluded category (NFTs)
-Metric - points program and farming focused, excluded
-Atlas V2 - public testnet coming soon but limited details and confirmation in window
-Yieldy_io - listed but insufficient recent activity confirmation for inclusion
-KaspaDollar - crowdfunding but stablecoin, uncertain popularity signal beyond list
+FairHatch - launchpad on Robinhood Chain focused on meme coin launches, excluded under memecoins
+VPERP - previously covered, continuing testnet/waitlist but not new rising signal in this window
+UnitedStables - post-quantum testnet mentioned but insufficient details and popularity confirmation
+metricxyz - live on Base but points/farming adjacent, limited in-scope confirmation
 access_issues:
-some engagement views low or n/a; times converted from UTC to ET (UTC-5)
+some engagement on secondary posts low; times converted from UTC to ET (UTC-5)
 === END ===
