@@ -1,26 +1,26 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-28
-as_of: 2026-12-28 10:04 ET
-window_start: 2026-12-27 09:30 ET
-window_end: 2026-12-28 10:04 ET
-x_searches_run: 22
-accounts_checked: 18
-items_total: 7
+run_date: 2026-12-29
+as_of: 2026-12-29 09:48 ET
+window_start: 2026-12-28 09:30 ET
+window_end: 2026-12-29 09:48 ET
+x_searches_run: 18
+accounts_checked: 16
+items_total: 5
 
 === HEADLINES ===
-- Q20261228-001 BNB Chain announces Hooke mainnet upgrade will support opt-in post-quantum signatures (ML-DSA-65 and SLH-DSA) while existing wallets continue unchanged.
-- Q20261228-002 Injective governance proposal IIP-729 for Frontier public post-quantum testnet passed; official quantum site launched and public testnet release next.
-- Q20261228-003 South Korea FSC unveils PQC transition plan for financial sector including crypto exchanges, with listing reviews incorporating quantum risk from H2 2027 and VASP systems starting Q4 2027.
-- Q20261228-004 Solana weekly update reports Arcium post-quantum upgrade on devnet (mainnet Jan 11), UmbraPrivacy Nimbus PQ upgrade on mainnet, and Solana Quantum Readiness Challenges.
-- Q20261228-005 Bitcoin developer Jeremy Rubin releases RegScript alpha for expressing new (including PQ) signature checks without per-scheme soft forks; discussions continue on Waystone/SHRINCS and BIP-360.
+- Q20261229-001 Sean Bowe and Zakura announce Hinoki, a post-quantum SNARK for Zcash Ironwood pool, targeting all zk-SNARKs post-quantum within weeks; not a new pool, funds remain spendable.
+- Q20261229-002 Starknet official post details plans to move L2 settlement to its own post-quantum L1 (hash-based signatures, no smart contracts) with mainnet target Q1 2027, offering native settlement to other L2s.
+- Q20261229-003 BNB Chain reiterates four-phase post-quantum roadmap with native signature verification live on BSC Testnet and mainnet targeted for January 2027.
+- Q20261229-004 Fireblocks CEO Michael Shaulov comments that post-quantum algorithms could affect throughput and block sizes across blockchains; company roadmap targets full migration by end of 2027.
+- Q20261229-005 Algorand announces post-quantum enterprise wallets for custodians and exchanges, with sandbox access; builds on existing Falcon-1024 native accounts.
 
 === CORE CHAIN COVERAGE ===
-BTC: 1 items | Q20261228-005
+BTC: 0 items | no post-quantum items found in window
 ETH: 0 items | no post-quantum items found in window
-BNB: 1 items | Q20261228-001
-SOL: 1 items | Q20261228-004
+BNB: 1 items | Q20261229-003
+SOL: 0 items | no post-quantum items found in window
 TRX: 0 items | no post-quantum items found in window
-ZEC: 0 items | no post-quantum items found in window
+ZEC: 1 items | Q20261229-001
 HYPE: 0 items | no post-quantum items found in window
 XMR: 0 items | no post-quantum items found in window
 NEAR: 0 items | no post-quantum items found in window
@@ -30,306 +30,142 @@ BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261228-001 ---
+--- ITEM Q20261229-001 ---
+chains: ZEC
+category: RESEARCH
+source_type: x
+source_kind: core_dev
+handle: @ebfull
+author: Sean Bowe
+posted_et: 2026-12-29 09:33 ET
+url: https://x.com/ebfull/status/2137919938283422123
+likes: 66
+reposts: 19
+replies: 4
+quotes: 2
+views: 3254
+in_reply_to_or_quoting: https://x.com/ZakuraZcash/status/2137919477241217114
+linked_urls: https://zakura.com/pq/hinoki/
+late_catch: no
+summary: Sean Bowe announces Hinoki, a post-quantum SNARK for Zcash. Team is making all of Zcash's zk-SNARKs post-quantum within the next few weeks. Follow-up posts clarify it is not a new shielded pool; Ironwood remains fully functional with funds spendable without migration. Designed for hardware wallets. Documentation at zakura.com/pq/hinoki/. Collaborators include Tachyon, Valar Group, Shielded Labs, ZODL; multiple audits started, formally verified in Lean. Secondary sources note ~68 KiB proofs, 529ms proving on iPhone 16e.
+text: <<<
+Introducing Hinoki, a post-quantum SNARK for Zcash.
+
+We are making all of Zcash's zk-SNARKs post-quantum within the next few weeks.
+>>>
+--- END ITEM ---
+--- ITEM Q20261229-002 ---
+chains: OTHER:Starknet
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @Starknet
+author: Starknet
+posted_et: 2026-12-29 08:06 ET
+url: https://x.com/Starknet/status/2137898072655180110
+likes: 236
+reposts: 51
+replies: 26
+quotes: 19
+views: 19156
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Starknet official long-form post explains plans to take control of security by moving L2 settlement from Ethereum to its own post-quantum L1. L1 is a lean base layer for STRK and other assets with no smart contracts, hash-based signatures only, delayed transactions, and optional watchtowers. L2 mainnet target Q1 2027; settlement move a few months after launch. Designed as open post-quantum settlement layer for other L2s. Superior safety and agility over depending on Ethereum's timeline.
+text: <<<
+How Starknet plans to take control of its own security and extend those protections to other L2s.
+TL;DR
+Starknet L1 is a new base layer for STRK and other assets. Its goal is to keep money safe for the next hundred years in a post-quantum, AI-driven world.
+Starknet L2 will move its settlement from Ethereum to Starknet L1 for two reasons: Safety and Agility.
+The new L1 design with its four principles – simplicity (no smart contracts), vigilance, deliberation and agility, alongside its sole reliance on hash-based cryptography, leads to safety that is superior to that of Ethereum’s planned upgrade.
+Agility calls for removing dependencies on external ecosystems for safety, to allow quick response to new AI and quantum threats.
+The security mechanisms described in our previous posts extend beyond individual accounts to entire networks. Protocol-enforced delays and optional watchtowers give L2s settling on Starknet L1 time to respond to security threats.
+Starknet L1 is a post-quantum settlement layer open to all L2s, as well as an open source blueprint for other networks to adopt. Starknet L2 will be the first network to benefit, but the ambition extends to the wider blockchain ecosystem.
+>>>
+--- END ITEM ---
+--- ITEM Q20261229-003 ---
 chains: BNB
 category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @BNBCHAIN
 author: BNB Chain
-posted_et: 2026-12-27 13:00 ET
-url: https://x.com/BNBCHAIN/status/2137247180691853487
-likes: 145
-reposts: 22
-replies: 45
-quotes: 15
-views: 33919
-in_reply_to_or_quoting: none
+posted_et: 2026-12-28 23:00 ET
+url: https://x.com/BNBCHAIN/status/2137760544350457957
+likes: 10
+reposts: 0
+replies: 5
+quotes: 0
+views: 1865
+in_reply_to_or_quoting: https://x.com/BNBCHAIN/status/2136069654460379503
 linked_urls: none
 late_catch: no
-summary: BNB Chain official post states that with the Hooke mainnet upgrade, BSC will support opt-in post-quantum signatures while existing wallets and transactions continue to work as usual. Secondary sources confirm Hooke implements BEP-736 with precompiles for ML-DSA-65 and SLH-DSA-SHA2-128s; testnet activated Dec 21, mainnet timing pending/targeted January 2027; protection is opt-in for smart accounts.
+summary: BNB Chain official post states they accelerated transition to post-quantum security with a four-phase roadmap and native post-quantum signature verification live on BSC Testnet. Mainnet targeted for January 2027. Quotes prior post on Phase 0 live and Phase 1 underway.
 text: <<<
-Preparing for the quantum era shouldn’t come at the expense of the user experience.
+We accelerated our transition to post-quantum security with a four-phase roadmap and native post-quantum signature verification live on BSC Testnet.
 
-With the Hooke mainnet upgrade, BSC will support opt-in post-quantum signatures while existing wallets and transactions continue to work as usual.
-
-Read about how we’re approaching a gradual migration to post-quantum security 👇
+Mainnet targeted for January 2027.
 >>>
 --- END ITEM ---
---- ITEM Q20261228-002 ---
-chains: OTHER:Injective
-category: GOVERNANCE
-source_type: x
-source_kind: official
-handle: @injective
-author: Injective
-posted_et: 2026-12-27 11:49 ET
-url: https://x.com/injective/status/2137229300999069881
-likes: 464
-reposts: 71
-replies: 38
-quotes: 35
-views: 38425
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Injective official post states the governance proposal to launch Injective Frontier has passed the community vote. Next is the official release of the first public post-quantum testnet for quantum-resistant RWAs, perps, onchain privacy and agentic finance. Later post announces new quantum site live at injective.com/quantum-security. Secondary sources report IIP-729 passed ~99.35%, public launch scheduled Dec 28, testing ML-DSA-65 for accounts, transfers, limit orders, validator signatures and RWA workflows.
-text: <<<
-The governance proposal to launch Injective Frontier, has officially passed the community vote.
-
-Next up: the official release of Injective’s first public post-quantum testnet, laying the foundation for quantum-resistant RWAs, perps, onchain privacy and agentic finance.
->>>
---- END ITEM ---
---- ITEM Q20261228-003 ---
-chains: OTHER:SouthKoreaFSC
-category: STANDARDS
+--- ITEM Q20261229-004 ---
+chains: OTHER:Fireblocks
+category: COMMENTARY
 source_type: web
-source_kind: official
+source_kind: media
 handle: n/a
-author: Financial Services Commission / The Block
-posted_et: 2026-12-28 04:50 ET
-url: https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910
+author: CryptoBriefing / Michael Shaulov
+posted_et: 2026-12-29 06:05 ET
+url: https://cryptobriefing.com/fireblocks-ceo-post-quantum-shift-throughput/
 likes: unknown
 reposts: unknown
 replies: unknown
 quotes: unknown
 views: unknown
 in_reply_to_or_quoting: none
-linked_urls: https://www.fsc.go.kr/eng/pr010101/88477
+linked_urls: none
 late_catch: no
-summary: South Korea's FSC held a meeting and unveiled plans for PQC transition across the financial sector including digital assets. Plans include forming a public-private body in January 2027, requiring exchanges to factor PQC risks into listing reviews from H2 2027, minimizing public key exposure in VASP wallets, and VASPs starting transition of user-asset protection systems in Q4 2027 with completion targeted by 2030. Official FSC press release details the phased approach aligned with national NIS guidelines.
+summary: Fireblocks CEO Michael Shaulov states post-quantum shift has few downsides but new algorithms could affect throughput and block sizes across all blockchains. Bitcoin migration described as mainly a coordination problem. Fireblocks own roadmap: early upgrades Q1 2027 for API keys, full platform migration by end of 2027. Related open-source Post-Quantum Bitcoin research aims to reduce quantum-resistant tx cost.
 text: <<<
-South Korea's Financial Services Commission has unveiled plans for a transition to post-quantum cryptography (PQC) across the financial sector, including banking, insurance, and digital assets.
+Fireblocks CEO Michael Shaulov sees few downsides in crypto’s move to post-quantum cryptography. One of them, though, could affect every blockchain.
 
-In a press release published Monday, the regulator said it held a meeting to discuss the measures, citing rising security threats posed by advances in AI and quantum computing.
-
-"The PQC transition is not simply a technical task of introducing new cryptographic technology," said FSC Vice Chairman Shin Jin-chang in a published remark.
-
-For virtual asset service providers, we will develop additional measures tailored to the characteristics of virtual assets, including minimizing the exposure of public keys in wallets operated by virtual asset service providers.
-
-The regulator plans to form a public-private consultative body on the transition in January 2027 and begin work on an industry-wide roadmap and guidelines.
-
-The regulator also outlined additional safeguards tailored to the crypto industry. It plans to require crypto exchanges to factor PQC risks into listing reviews starting in the second half of 2027.
-
-Specifically, the FSC plans to tighten wallet security standards to minimize public-key exposure for virtual asset service providers. The regulator also said it will conduct a comprehensive review of the cryptographic systems currently used by the service providers, and the providers are expected to start transitioning to post-quantum cryptography in the fourth quarter of 2027, beginning with areas directly related to the protection of user assets.
+In comments reported by Cointelegraph, Shaulov said post-quantum algorithms could affect throughput and block sizes across all blockchains.
 >>>
 --- END ITEM ---
---- ITEM Q20261228-004 ---
-chains: SOL
+--- ITEM Q20261229-005 ---
+chains: OTHER:Algorand
 category: ECOSYSTEM
 source_type: x
 source_kind: official
-handle: @solana
-author: Solana
-posted_et: 2026-12-27 11:09 ET
-url: https://x.com/solana/status/2137219216835326169
-likes: 871
-reposts: 161
-replies: 238
-quotes: 61
-views: 95356
+handle: @Algorand
+author: Algorand
+posted_et: 2026-12-28 13:15 ET
+url: https://x.com/Algorand/status/2137613338603561322
+likes: unknown
+reposts: unknown
+replies: unknown
+quotes: unknown
+views: unknown
 in_reply_to_or_quoting: none
-linked_urls: none
+linked_urls: https://algorand.co/pq-enterprise-wallet
 late_catch: no
-summary: Solana official weekly update includes ecosystem items: Arcium rolled out its post-quantum upgrade on devnet with mainnet activation expected Jan 11; UmbraPrivacy rolled out a post-quantum upgrade to its Nimbus privacy protocol on Solana mainnet; solana_devs introduced Solana Quantum Readiness Challenges with 10 hands-on exercises for developers.
+summary: Algorand official post states every custodian and every exchange will need post-quantum wallets, and Algorand is here to help. Promotes post-quantum enterprise wallets with sandbox access. Builds on existing native Falcon-1024 post-quantum accounts live on mainnet since August 2026 and State Proofs since 2022. Secondary sources note 6 million post-quantum transactions and roadmap for ML-DSA and broader resilience by end of 2027.
 text: <<<
-Last Christmas, 98K wallets held tokenized stocks on Solana. This Christmas, 2.4M do. US healthcare real estate went live onchain, and a decentralized VPN network with 2.2M+ users voted to migrate to Solana.
+Every custodian and every exchange will need post-quantum wallets, and Algorand is here to help them get there.
 
-For the final time in 2026, here's what happened:
-
-📰 Headline News
-
-- @GetStake launched its first tokenized offering on Solana, giving eligible investors exposure to four US healthcare properties from $500
-
-- @SentinelP2P, a decentralized VPN network with 2.2M+ users, approved its January 2027 migration to Solana with ~96% support
-
-- @xStocksFi named @Virgo_Global and @AbraGlobal as its first two xPO issuers on Solana, with offerings starting in January
-
-- South Korean telecom platform Stage Five signed an MoU with Solana Foundation covering stablecoin payments, onchain rewards and Solana validator operations
-
-- Solana processed a record 46.72B non-vote transactions so far in 2026, up 40.5% from all of 2025
-
-📰 Launches
-
-- Sovico Group, the Vietnamese conglomerate behind Vietjet and HDBank, announced plans to explore RWA tokenization on Solana
-
-- @MoonPay unveiled MoonPay Cards for businesses to launch their own stablecoin-powered Visa cards with Solana support
-
-- @Ondo announced instant USDY minting and redemption on Solana for eligible investors outside the US
-
-- @formation_so unveiled plans for fJX, designed to be backed 1:1 by JX, issued by @DigiFTTech and managed by @SBI_AM
-
-- @JoinHarmonia published @particula_io’s ratings for 11 tokenized funds in its first cohort
-
-- @reflectmoney launched three Tranches V2 markets featuring @HastraFi’s $AUTO, @onrefinance’s $ONyc and @humafinance’s $PST, with pricing powered by Pyth Network
-
-- @MeteoraAG enabled partial withdrawals on DLMM Pro, letting LPs withdraw liquidity from specific portions of their price range
-
-- @birdeye_so launched limit orders on Birdeye Terminal with price and market cap triggers, powered by @jupiter_trade
-
-- @Arcium rolled out its post-quantum upgrade on devnet, with mainnet activation expected Jan 11
-
-- @HeliusPrivacy activated signed proofs on Solana Privacy Rings, adding an independent verification layer for private transactions
-
-- @UmbraPrivacy rolled out a post-quantum upgrade to its Nimbus privacy protocol on Solana mainnet
-
-- @solana_devs introduced Solana Quantum Readiness Challenges with 10 hands-on exercises for developers
-
-- @ImperialPerps rolled out native Depth of Market (DOM) trading on desktop and mobile
-
-- @ordrtrade went live on @Titan_Exchange
-
-- @SolarisAI_fun launched v4 with automated trading agents, AI-powered app creation and x402-powered paid APIs
-
-- @DecryptMedia launched The Trenches with @phantom for tracking memecoin prices, launches and launchpad activity
-
-- @cacao_cash expanded to Colombia and Bolivia, bringing its Solana-powered payments app to five LATAM countries
-
-- @Sempoxyz announced an MoU with a logistics company to power cross-border payments to employees and partners
-
-- @flipdotmoney unveiled early access to its platform for creating real-money games with a single prompt
-
-- @dailyfun introduced prediction market packs on Solana
-
-- @r8rate opened its alpha for predicting changes in the ratings of people and products
-
-- @PledgyLive unveiled livestream prediction markets, offering creators a share of market fees and royalties on position resales
-
-- @slikaime introduced a tokenized AI-powered photo booth rental business on Solana
-
-- @BlockRips introduced Energy Mode with bonus pack openings based on Energy card pulls
-
-- @SP3NDdotshop kicked off Solana Secret Santa, offering wishlist gifts
-
-- @SuperteamBlack shared a four-part security series covering quantum readiness, incident response, smart contract security and treasury management
-
-- @colosseum selected nine startups from its World’s Fair hackathon and Eternal sprint for its sixth accelerator cohort
-
-- @coingecko_api and @superteam announced 25 Long Tail Hackathon winners across five tracks following 4,000+ submissions
-
-- @solana_devs reopened applications for the Solana University Ambassador Program for next semester
-
-📰 Milestones
-
-- Solana reached 2.4M tokenized stock holders, up 24x from last Christmas
-
-- Tokenized equity supply on Solana reached ~$670M, 3.5x its value at the start of the year
-
-- @xStocksFi’s $NVDAx became the first tokenized stock on Solana to hit 250K holders
-
-- Solana captured 40% of tokenized $ANT trading volume across all chains since Anthropic’s IPO
-
-- @Backpack reached 200 live tokenized US stocks on Solana
-
-- @sunrise and Backpack Securities led tokenized equity issuers on Solana by spot DEX volume for the 11th consecutive week
-
-- Solana recorded 86 days with 100M+ successful non-vote transactions in 2026, up from zero in 2025
-
-- Card spending settled on Solana reached $1.03B, 9.9x the total for 2025
-
-- @kamino surpassed $100M in fixed-rate loan originations and $220M in Auto Rollover volume
-
-- @altitude reached $2B in annualized payment volume across 900+ businesses in 80 countries
-
-- @magicblock’s Solana Blitz v11 drew a record 171 submissions in one week, up 68% from last month’s edition
-
-This week’s cover art by @foursixsix
->>>
---- END ITEM ---
---- ITEM Q20261228-005 ---
-chains: BTC
-category: PROPOSAL
-source_type: x
-source_kind: core_dev
-handle: @JeremyRubin
-author: Jeremy Rubin
-posted_et: 2026-12-28 09:55 ET
-url: https://x.com/JeremyRubin/status/2137563122848145474
-likes: 3
-reposts: 0
-replies: 1
-quotes: 0
-views: 21
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Bitcoin developer Jeremy Rubin discusses concerns with temporary migration to stateless SHRINCS without aggregation, noting it would create a large backlog. Related community posts describe RegScript alpha as a register-based redesign allowing new PQ signature schemes as programs without per-scheme soft forks (depends on P2MR); discussions continue on Waystone (Tripwire removed Dec 17), Hashstone, BIP-360 P2MR inputs in PSBTs, and Greg Maxwell commentary on curve choices (secp256k1 + P-521 hybrid preferred over scaled secp). Exposed public keys estimated ~5.45M BTC.
-text: <<<
-problem is that there is no temporary.
-
-Eg if everyone migrates their utxos now and then we don't have something like built in aggregation then there's a massive bolus of shrincs to chew through whenever the non temporary solution is deployed.
-
-partly why I'm opposed to both.
->>>
---- END ITEM ---
---- ITEM Q20261228-006 ---
-chains: OTHER:IOSCO
-category: STANDARDS
-source_type: x
-source_kind: community
-handle: @QuanTessla
-author: QuanTessla
-posted_et: 2026-12-28 09:17 ET
-url: https://x.com/QuanTessla/status/2137553429413220657
-likes: 0
-reposts: 0
-replies: 0
-quotes: 0
-views: 39
-in_reply_to_or_quoting: none
-linked_urls: unknown
-late_catch: no
-summary: Community post reports IOSCO Board called on market participants to accelerate timely, risk-based transition to post-quantum cryptography, warning of residual risks from staggered migration, impacts on central infrastructure, digital signatures, and extra difficulty for blockchain-based assets. Follows prior IOSCO report finding no jurisdiction with operational quantum deployment.
-text: <<<
-Global securities regulators tell financial markets to speed up their move to post-quantum cryptography
-
-The IOSCO Board called on market participants to accelerate a timely, risk-based transition, warning that delay could expose sensitive information, raise migration cost and put critical market systems at risk. It singled out residual risk where firms migrate at different speeds, the role of central clearing, settlement and trading infrastructure, dependence on digital signatures, and extra difficulty for blockchain-based assets. It follows IOSCO's 19 November report, which found no jurisdiction reporting operational quantum deployment.
-
-Source: https://t.co/HEeNb5tjxy
-https://t.co/PBHKpYsAXZ
-https://t.co/bwaBOJfeNl
-
-#GlobalQuantumNews #PQC #PostQuantumCryptography #IOSCO #FinancialMarkets #CryptoAgility
->>>
---- END ITEM ---
---- ITEM Q20261228-007 ---
-chains: OTHER:Injective
-category: OFFICIAL_PLAN
-source_type: x
-source_kind: official
-handle: @injective
-author: Injective
-posted_et: 2026-12-28 08:19 ET
-url: https://x.com/injective/status/2137538996788183355
-likes: 205
-reposts: 50
-replies: 26
-quotes: 4
-views: 7759
-in_reply_to_or_quoting: none
-linked_urls: https://injective.com/quantum-security
-late_catch: no
-summary: Injective official post announces brand new quantum site is now live, focused on engineering the post-quantum transition for finance across tokenized RWAs, perpetuals, payments and institutional settlement.
-text: <<<
-Brand new quantum site for Injective. Now live.
-
-Together, we are engineering the post-quantum transition for finance across tokenized RWAs, perpetuals, payments and institutional settlement.
-
-https://injective.com/quantum-security
+Our CEO @FinTechWilliam on how we plan to bring our PQ technology to as many people as possible, as quickly as possible
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- BNB Chain Hooke hardfork / BEP-736 | Q20261228-001 | Opt-in ML-DSA-65 and SLH-DSA precompiles on testnet since Dec 21; mainnet activation timing pending, targeted mid-to-late January 2027; existing accounts unchanged.
-- Injective Frontier / IIP-729 | Q20261228-002, Q20261228-007 | Governance passed Dec 27; public post-quantum testnet (ML-DSA-65 for accounts, trading, validators, RWAs) public release scheduled Dec 28; quantum site live; mainnet changes require separate proposals.
-- South Korea FSC PQC roadmap | Q20261228-003 | Public-private body Jan 2027; crypto listing quantum risk assessments H2 2027; VASP user-asset systems transition start Q4 2027, complete by 2030; wallet public-key exposure minimization.
-- Solana ecosystem PQ upgrades | Q20261228-004 | Arcium PQ on devnet, mainnet target Jan 11; UmbraPrivacy Nimbus PQ live on mainnet; Solana Quantum Readiness Challenges released; secondary notes on experimental dual PQ signature transactions.
-- Bitcoin PQ migration proposals (RegScript, Waystone, SHRINCS/BIP-363, BIP-360 P2MR, curve hybrids) | Q20261228-005 | Ongoing Delving Bitcoin discussions; RegScript alpha published; Waystone Tripwire removed Dec 17; Core devs draft BIP target noted as Jan 31 in secondary commentary; no mainnet activation.
-- IOSCO PQC acceleration call | Q20261228-006 | Board urging risk-based timely transition; highlights staggered migration risks and blockchain-specific challenges; prior report Nov 19 found no operational quantum deployments.
+- Zcash Hinoki / Ironwood post-quantum SNARKs | Q20261229-001 | Announced for NU9; integration within next few weeks; not a new pool, existing funds spendable; audits ongoing; formal verification in Lean.
+- Starknet L1 post-quantum settlement layer | Q20261229-002 | Mainnet target Q1 2027; L2 settlement move a few months after launch; open to other L2s; hash-based only, no smart contracts on L1.
+- BNB Chain Hooke / four-phase PQ roadmap | Q20261229-003 | Native PQ signature verification live on BSC Testnet; mainnet targeted January 2027; existing wallets unchanged.
+- Fireblocks post-quantum migration | Q20261229-004 | API keys and internal systems Q1 2027; full platform by end of 2027; notes potential throughput and block size impacts across chains.
+- Algorand post-quantum enterprise wallets and roadmap | Q20261229-005 | Enterprise wallets sandbox open for custodians/exchanges; Falcon-1024 accounts live opt-in; additional schemes and full protocol resilience targeted end of 2027.
 
 === CRAWL NOTES ===
-- Ran all required keyword searches (post-quantum variants, quantum resistant/safe/secure, PQC + crypto/blockchain, ML-DSA/Dilithium/SLH-DSA/SPHINCS/Kyber/Falcon, hash-based/XMSS/SHRINCS, Q-Day/CRQC/harvest now, chain-specific quantum, BIP-360/P2QRH, exposed keys, lean/Hegota/Izar/NU8) plus account checks for listed official accounts. High volume of low-engagement promotional posts (InterLink, others) filtered; focused on official, core-dev, and standards items with engagement or secondary confirmation.
-- No new posts from @ethereumfndn, @VitalikButerin, @adam3us, @TheBlueMatt, @jlopp, @zcash, @trondao, @HyperliquidX, @monero, @NEARProtocol, @SuiNetwork, @arbitrum, @base, @Optimism, @GoogleQuantumAI, @IBMQuantum, @NIST in the window with PQ content.
-- Secondary web sources confirm BNB Hooke details (BEP-736, precompiles 0x71/0x72, gas costs, opt-in), Injective IIP-729 vote results and Frontier scope, South Korea FSC official press release timelines, and Solana ecosystem PQ items.
-- No significant quantum hardware (qubit counts, logical qubits, CRQC resource estimates) with direct crypto relevance found in window. Engagement numbers are crawl-time snapshots.
+- Ran required keyword searches including post-quantum variants, ML-DSA/SLH-DSA/Kyber, chain-specific quantum, BIP-related, and account checks for listed official accounts. Focused on official, core-dev, and standards items with secondary confirmation. High volume of low-engagement promotional posts filtered.
+- No new posts from @ethereumfndn, @VitalikButerin, @adam3us, @TheBlueMatt, @jlopp, @solana, @trondao, @HyperliquidX, @monero, @NEARProtocol, @SuiNetwork, @arbitrum, @base, @Optimism, @GoogleQuantumAI, @IBMQuantum, @NIST in the window with significant PQ content.
+- Secondary web sources confirm Zcash Hinoki technical details (proof sizes, performance, BitZ/BEEP), Starknet L1 design and timelines, BNB testnet status, Fireblocks comments, and Algorand enterprise wallet plans plus prior Falcon milestones.
+- No significant quantum hardware (qubit counts, logical qubits, CRQC resource estimates) with direct crypto relevance found in window. Engagement numbers are crawl-time snapshots; some web items have unknown engagement.
 END_OF_CRAWL
