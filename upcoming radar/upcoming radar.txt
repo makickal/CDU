@@ -1,144 +1,130 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-28
-run_time_et: 2026-12-28 10:03 ET
-window_et: 2026-12-27 09:00 ET to 2026-12-28 10:03 ET
+date_et: 2026-12-29
+run_time_et: 2026-12-29 09:47 ET
+window_et: 2026-12-28 09:00 ET to 2026-12-29 09:47 ET
 projects_count: 5
-posts_count: 7
+posts_count: 6
 
 === PROJECTS ===
 --- PROJECT ---
-name: 3F
-handle: @3f_xyz
-chain: Base, Ethereum
-category: RWA leverage infrastructure
-stage: private beta / mainnet live
+name: Amadeus Protocol
+handle: @ama_protocol
+chain: multi / confidential L1
+category: AI agents infra / confidential trading
+stage: pre-TGE / live Hub
 cap_band: no token
-token_status: no token
-popularity_signal: went live on Base enabling tokenized credit funds as collateral, mentioned in weekly Web3 rundowns, TVL growth noted on Morpho
-newness_evidence: account created 2025-08-06, site https://3f.xyz/ no token, Base post Dec 22 https://x.com/base/status/2135473601474400671
-discovered_via: weekly rundown posts and Base announcement
-mentioned_by: @3f_xyz, @base, @Marspective, @elder_xbt, @0xPhoenix77
-stated_figures: $69.85M collateral backing $56.45M USDC debt on Morpho; TVL up 50% in 7 days (from post)
-official_links: https://3f.xyz/
-dated_events: 2026-12-22: live on Base with FalconX credit and mGLO
+token_status: no token (pre-TGE)
+popularity_signal: year-end numbers post with high engagement before TGE, $8M raised, agentic volume claims
+newness_evidence: official post states all figures before TGE https://x.com/ama_protocol/status/2137625445054976375
+discovered_via: search and quote posts
+mentioned_by: @ama_protocol, @0xMohii, @s4_eed
+stated_figures: $8M raised; $167M+ agentic volume; 6.7M+ agents created; 670K+ daily active users; 393M+ transactions (from official post)
+official_links: n/a
+dated_events: 2026-12-28: year-end numbers shared
 POST:
-  post_url: https://x.com/Marspective/status/2137449038337454185
-  handle: @Marspective
-  time_et: 2026-12-28 02:22 ET
-  engagement: likes=50 reposts=4 replies=26 views=3859
-  text: weekly rundown including 3f_xyz live on Base with FalconX credit and mGLO
-  figures: none
-POST:
-  post_url: https://x.com/0xPhoenix77/status/2137492686009503925
-  handle: @0xPhoenix77
-  time_et: 2026-12-28 05:15 ET
-  engagement: likes=48 reposts=3 replies=25 views=1508
-  text: 3F has $69.85M collateral on Morpho, TVL up 50% in 7 days driven by Base
-  figures: $69.85M collateral, $56.45M debt, TVL +50% 7d
+  post_url: https://x.com/ama_protocol/status/2137625445054976375
+  handle: @ama_protocol
+  time_et: 2026-12-28 14:03 ET
+  engagement: likes=595 reposts=275 replies=318 views=49953
+  text: 2026 by the numbers all before TGE: $8M raised, $167M+ agentic volume, 6.7M+ agents, 670K+ DAU, 393M+ transactions
+  figures: $8M raised, $167M+ volume, 6.7M+ agents, 670K+ DAU, 393M+ txs
 --- END PROJECT ---
 --- PROJECT ---
-name: Brale Nx
-handle: @brale_xyz
-chain: multi (30 blockchains) + US banks
-category: post-quantum stablecoin clearing and settlement protocol
-stage: live (API)
-cap_band: no token
-token_status: no token
-popularity_signal: Nx launched for post-quantum stablecoin settlement, live in API Dec 23 for all customers no extra charge, covered in weekly updates
-newness_evidence: https://defiprime.com/brale-nx-stablecoin-clearing live Dec 23, no token mentioned
-discovered_via: weekly rundown and DefiPrime
-mentioned_by: @brale_xyz, @Marspective, @elder_xbt, @YipKane
-stated_figures: none
-official_links: https://brale.xyz/ n/a exact
-dated_events: 2026-12-23: Nx live in Brale API
-POST:
-  post_url: https://x.com/Marspective/status/2137449038337454185
-  handle: @Marspective
-  time_et: 2026-12-28 02:22 ET
-  engagement: likes=50 reposts=4 replies=26 views=3859
-  text: weekly rundown noting brale_xyz launched Nx post-quantum stablecoin clearing
-  figures: none
-POST:
-  post_url: https://x.com/YipKane/status/2137454783892279746
-  handle: @YipKane
-  time_et: 2026-12-28 02:45 ET
-  engagement: likes=0 reposts=0 replies=0 views=20
-  text: Brale launches Nx, live in API Dec 23, transfers finalize on validator, settle to 30 chains or US banks
-  figures: none
---- END PROJECT ---
---- PROJECT ---
-name: Equator
-handle: @equatormarkets
-chain: Elysium, Hyperliquid
-category: credit layer and trading terminal for Hyperliquid perps and private market perps
-stage: beta
-cap_band: low cap
-token_status: token live (EQTR)
-popularity_signal: terminal live with private market perps (OpenAI, Stripe etc.), Gravity Games, perp-backed lending upcoming, listed in waitlist compilations
-newness_evidence: account active, $EQTR traded on Elysium, press release Dec 24 on BusinessInsider about token distribution
-discovered_via: waitlist lists and official posts
-mentioned_by: @equatormarkets, @atoms_res, @ElysiumDaily
-stated_figures: none exact in window
-official_links: https://app.equatormarkets.xyz/
-dated_events: none specific in window
-POST:
-  post_url: https://x.com/equatormarkets/status/2137247246555189668
-  handle: @equatormarkets
-  time_et: 2026-12-27 13:00 ET
-  engagement: likes=37 reposts=3 replies=4 views=1335
-  text: private market perps on OpenAI, Stripe, Kraken, Kalshi, Polymarket, Ramp live on Equator terminal
-  figures: none
---- END PROJECT ---
---- PROJECT ---
-name: Stratos
-handle: @stratos_cash
-chain: Robinhood Chain
-category: power perpetuals DEX
-stage: closed beta
-cap_band: no token
-token_status: no token
-popularity_signal: power perps (ETH2, BTC2, HYPE2) with zero trading fees up to 100x, waitlist open, listed in multiple early waitlist posts
-newness_evidence: account joined 2026-11-30, site and docs closed beta no token, DefiLlama small TVL
-discovered_via: waitlist compilation posts
-mentioned_by: @stratos_cash, @atoms_res, @MasumOnchain
-stated_figures: TVL about $9896, fees 30d $602.92 (DefiLlama)
-official_links: https://stratos.cash/ https://docs.stratos.cash/
-dated_events: closed beta ongoing
-POST:
-  post_url: https://x.com/atoms_res/status/2136758649208918359
-  handle: @atoms_res
-  time_et: 2026-12-26 04:38 ET
-  engagement: likes=72 reposts=5 replies=14 views=6263
-  text: 8 new waitlists including Stratos power perps on Robinhood Chain zero fees 100x
-  figures: none
---- END PROJECT ---
---- PROJECT ---
-name: Xato
-handle: @xatodotcom
+name: Perp.com
+handle: @perpdotcom
 chain: n/a
-category: prop trading platform
-stage: waitlist
+category: perps on prediction market probabilities
+stage: waitlist / preparing closed beta
 cap_band: no token
 token_status: no token
-popularity_signal: prop trading with stocks crypto commodities indices, waitlist open until Jan 4, listed in multiple early project waitlist posts
-newness_evidence: bio waitlist open, account recent, no token mentioned
-discovered_via: waitlist lists
-mentioned_by: @xatodotcom, @atoms_res, @MasumOnchain
-stated_figures: none
-official_links: https://xato.com/
-dated_events: waitlist open to 2027-01-04
+popularity_signal: official announcement of perps on event probabilities with 18k waitlist, closed beta prep, team of 9 no VC
+newness_evidence: official bio and posts no token mentioned, waitlist open https://x.com/perpdotcom/status/2137923029938344191
+discovered_via: search for waitlist perps
+mentioned_by: @perpdotcom, @0xDragonHash
+stated_figures: Over 18,000 people on the waitlist; team of nine with no VC funding; closed beta traders start with $250 no deposit
+official_links: https://Perp.com
+dated_events: 2026-12-29: preparing first wave of closed beta
 POST:
-  post_url: https://x.com/atoms_res/status/2136758649208918359
-  handle: @atoms_res
-  time_et: 2026-12-26 04:38 ET
-  engagement: likes=72 reposts=5 replies=14 views=6263
-  text: 8 new waitlists including Xato multi-asset prop trading waitlist to Jan 4
+  post_url: https://x.com/perpdotcom/status/2137923029938344191
+  handle: @perpdotcom
+  time_et: 2026-12-29 09:45 ET
+  engagement: likes=5 reposts=0 replies=5 views=172
+  text: opening access to perps on probabilities up to 5x no expiry, 18k on waitlist, preparing closed beta, team of nine no VC
+  figures: 18,000 on waitlist
+--- END PROJECT ---
+--- PROJECT ---
+name: Pyrra
+handle: @pyrrashop
+chain: Robinhood Chain
+category: peer-to-peer AI model marketplace
+stage: pre-launch / demo
+cap_band: no token
+token_status: no token
+popularity_signal: detailed posts on building public market for AI answers, sellers can connect now, buying soon, no token
+newness_evidence: official posts explicitly no Pyrra token https://x.com/pyrrashop/status/2137918779422130540
+discovered_via: search for public beta / early access
+mentioned_by: @pyrrashop
+stated_figures: 1% fee from sellers; models listed including Claude GPT Gemini etc
+official_links: n/a
+dated_events: none specific
+POST:
+  post_url: https://x.com/pyrrashop/status/2137918779422130540
+  handle: @pyrrashop
+  time_et: 2026-12-29 09:28 ET
+  engagement: likes=0 reposts=0 replies=0 views=25
+  text: almost done, market for AI calls on Robinhood Chain, sellers can connect and test now, buying opens later, no token
+  figures: 1% from sellers
+--- END PROJECT ---
+--- PROJECT ---
+name: SmartX
+handle: @SmartXTerminal
+chain: multi (BNB, ETH, Solana, Base, Robinhood Chain)
+category: social onchain trading app
+stage: public beta
+cap_band: no token
+token_status: no token announced
+popularity_signal: public beta live on iOS Android, social trading with verified onchain positions, backed by YZi Labs, fiat onramp
+newness_evidence: official bio public beta, user posts state no token or airdrop announced yet
+discovered_via: search for public beta
+mentioned_by: @SmartXTerminal, @Ox_Zoza
+stated_figures: trading fees 40% off, standard 0.5%, majors 0.05%, min $0.10; referral 30% commission
+official_links: n/a
+dated_events: public beta live
+POST:
+  post_url: https://x.com/Ox_Zoza/status/2137922313186124123
+  handle: @Ox_Zoza
+  time_et: 2026-12-29 09:42 ET
+  engagement: likes=0 reposts=0 replies=0 views=11
+  text: SmartX public beta live, social trading app backed by YZi Labs, no token announced, copy trades from verified onchain positions
+  figures: fees 0.5%/0.05%, 40% off
+--- END PROJECT ---
+--- PROJECT ---
+name: Stash Labs
+handle: @rgbstashlabs
+chain: Bitcoin RGB + Lightning
+category: DEX / liquidity for RGB
+stage: public beta
+cap_band: no token
+token_status: no token
+popularity_signal: public beta live no invite, first true DEX on RGB + Lightning, issue tokens swap BTC to RGB atomically
+newness_evidence: official post public beta live https://x.com/rgbstashlabs/status/2137844246887686418
+discovered_via: search for public beta
+mentioned_by: @rgbstashlabs, @supergodlens
+stated_figures: none
+official_links: n/a
+dated_events: 2026-12-29: public beta live
+POST:
+  post_url: https://x.com/rgbstashlabs/status/2137844246887686418
+  handle: @rgbstashlabs
+  time_et: 2026-12-29 04:32 ET
+  engagement: likes=21 reposts=6 replies=6 views=3721
+  text: public beta is LIVE no invite needed, issue tokens join launches provide liquidity swap BTC to RGB atomically on Lightning, first true DEX on RGB + Lightning
   figures: none
 --- END PROJECT ---
 
 === ACCOUNT LOG ===
 @0xQuit: no in-scope posts
-@blknoiz06: no in-scope posts
+@blknoiz06: no in-scope posts (discussed $PUMP)
 @cobie: no in-scope posts
 @CryptoHayes: no in-scope posts
 @dcfgod: no in-scope posts
@@ -151,17 +137,19 @@ POST:
 @zhusu: no in-scope posts
 
 === SEARCH LOG ===
-just launched / we're live / mainnet is live / testnet is live / public beta / join the waitlist / early access: limited direct hits, waitlist lists for Stratos Xato Equator
-building on Solana / built on Robinhood Chain / live on Robinhood Chain / pre-seed / seed round / new perps: Stratos on RH Chain, FairHatch noted but excluded
-mid cap OR low cap protocol OR app OR mainnet: weekly rundowns covering 3F Brale
+just launched / we're live / mainnet is live / testnet is live / public beta / join the waitlist / early access: SmartX public beta, Pyrra, Perp.com waitlist, Stash Labs public beta, Redoubt Wallet
+building on Solana / built on Robinhood Chain / live on Robinhood Chain / pre-seed / seed round / new perps: Heddle token live excluded, Perp.com
+mid cap OR low cap protocol OR app OR mainnet: limited, mostly memes excluded
 from key investor and DeFi accounts: no in-scope project mentions in window
 
 === CRAWL NOTES ===
 excluded_uncertain:
-FairHatch - launchpad on Robinhood Chain focused on meme coin launches, excluded under memecoins
-VPERP - previously covered, continuing testnet/waitlist but not new rising signal in this window
-UnitedStables - post-quantum testnet mentioned but insufficient details and popularity confirmation
-metricxyz - live on Base but points/farming adjacent, limited in-scope confirmation
+Heddle - $HEDL token live on Robinhood Chain, launchpad possibly meme-focused, token age unconfirmed under 365 days but borderline
+Dusqfi - private lending waitlist on Ink, low mention volume in window
+Redoubt Wallet - closed beta waitlist, limited popularity signal beyond official
+Sui Agent Payments - live on mainnet but product of established Sui chain
+2027 Verse and other low cap tokens - memecoins excluded
+Jadebound - GameFi / RPG excluded
 access_issues:
-some engagement on secondary posts low; times converted from UTC to ET (UTC-5)
+some secondary posts have very low engagement; times converted from GMT to ET (GMT-5)
 === END ===
