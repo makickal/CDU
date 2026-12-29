@@ -1,69 +1,72 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-28
-RUN: scheduled 10:08 ET (Grok Build)
-AS_OF: 2026-12-28 10:08 ET
-WINDOW: 2026-12-27 10:08 ET to 2026-12-28 10:08 ET
+DATE: 2026-12-29
+RUN: scheduled 09:51 ET (Grok Build)
+AS_OF: 2026-12-29 09:51 ET
+WINDOW: 2026-12-28 09:51 ET to 2026-12-29 09:51 ET
 JOB: trading desk watchlist from X
 
 ## 1. PINNED ASSETS
 ASSET: BTC
-X | gandreou007 | 2026-12-28 10:07 ET | likes=0 reposts=0 replies=0 views=164 | Bitcoin $48.5K, −2.8% today; 46 days of Extreme Fear; 2026 -44.6%. [REPORTED] | https://x.com/gandreou007/status/2137566027256852764
-X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | BTC dropped 2.7% to ~$48,392; Mt. Gox moved 34,358 BTC; OI down 2.2%; longs 85% of liquidations. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
-X | EkoKripto | 2026-12-28 09:55 ET | likes=8 reposts=0 replies=0 views=923 | Bitcoin failed to hold above 50k, back to 48k levels. [REPORTED] | https://x.com/EkoKripto/status/2137563017206264044
+X | 0xMoBai | 2026-12-29 09:51 ET | likes=0 reposts=0 replies=0 views=1 | BTC ETF net inflows $147.8M on Dec 28 (IBIT +$78.1M, FBTC +$67.6M); 3rd consecutive day of inflows. [REPORTED] | https://x.com/0xMoBai/status/2137924485466718418
+X | Drayzor223571 | 2026-12-29 09:49 ET | likes=0 reposts=0 replies=0 views=n/a | 63.5% of Binance accounts long BTC with 119,467 BTC in OI; funding +0.0041%. [REPORTED] | https://x.com/Drayzor223571/status/2137923900159807613
 ASSET: ETH
-X | Elizabethtradee | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=n/a | ETH potential falling wedge; buyers defending 1250-1300; reclaim 1650 for upside. | https://x.com/Elizabethtradee/status/2137566325291532327
-X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | ETH -3.6% in 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
+X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | Whale short $6.24M ETH at $2,480, now $1,557; open profit noted. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
 ASSET: SOL
-X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | SOL -2.5% in 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
+X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | Whale short $13.2M SOL at $96.19, now $59.90. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
+X | Chartsenseai | 2026-12-29 09:51 ET | likes=1 reposts=0 replies=0 views=7 | $SOL 4h at 60.56 resistance; bearish scan with crowded long funding. [REPORTED] | https://x.com/Chartsenseai/status/2137924389857272246
 ASSET: HYPE
-X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | HYPE -1.3% in 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
-X | HyperliquidNews | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=392 | $UVXY now available on Hyperliquid with 3x leverage. | https://x.com/HyperliquidNews/status/2137566272254587107
+X | dxttools | 2026-12-29 08:05 ET | likes=7 reposts=3 replies=3 views=809 | $HYPE trading at $68; levels $60-62 downside liquidity, $73-75 upside. [REPORTED] | https://x.com/dxttools/status/2137897813165953365
+X | Drallio | 2026-12-29 09:36 ET | likes=2 reposts=0 replies=2 views=878 | Hyperliquid made $84.51M revenue last 30 days, mostly to buybacks and burns of $HYPE. [REPORTED] | https://x.com/Drallio/status/2137920574597070945
+X | HyperWireHQ | 2026-12-29 09:40 ET | likes=0 reposts=0 replies=0 views=5 | Assistance Fund bought 18.0K HYPE (~$1.23M); HERMES volume fell 92.6%. [REPORTED] | https://x.com/HyperWireHQ/status/2137921590763421920
 
 ## 2. LEADING 10 PROJECTS
 RANK: 1
 PROJECT: Hyperliquid | $HYPE
-DISTINCT_ACCOUNTS_24H: 5
-ENGAGEMENT: likes=3 reposts=0 replies=0
-WHY_ON_X: Continued mentions of trading bots, AI agent simulations on Hyperliquid, new listings like UVXY, and relative performance.
-X | HyperliquidNews | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=392 | UVXY listed with 3x leverage. | https://x.com/HyperliquidNews/status/2137566272254587107
-X | 0x_Discover | 2026-12-28 10:03 ET | likes=3 reposts=0 replies=0 views=1090 | AI agent simulation of Hyperliquid trading desk with Claude Opus. | https://x.com/0x_Discover/status/2137565180951220380
+DISTINCT_ACCOUNTS_24H: 8
+ENGAGEMENT: likes=50+ reposts=10+ replies=15+
+WHY_ON_X: Price around $68, strong 30d revenue $84.51M funding burns, new listings and agent trading, funding flipped negative in spots.
+X | Drallio | 2026-12-29 09:36 ET | likes=2 reposts=0 replies=2 views=878 | $84.51M 30d revenue to burns. [REPORTED] | https://x.com/Drallio/status/2137920574597070945
+X | trader1sz | 2026-12-29 09:19 ET | likes=42 reposts=6 replies=4 views=9665 | Longs played well, now rotation lower expected. | https://x.com/trader1sz/status/2137916428464579035
+X | dxttools | 2026-12-29 08:05 ET | likes=7 reposts=3 replies=3 views=809 | Liquidity levels noted. [REPORTED] | https://x.com/dxttools/status/2137897813165953365
 RANK: 2
 PROJECT: Variational | $VAR
-DISTINCT_ACCOUNTS_24H: 4
-ENGAGEMENT: likes=12 reposts=1 replies=3
-WHY_ON_X: Tokenomics details for Jan 20 TGE on Arc; 32% genesis airdrop; prediction market pricing FDV; concerns on equity vs token value.
-X | mfardecrouz | 2026-12-28 10:06 ET | likes=4 reposts=0 replies=1 views=46 | $VAR tokenomics: 32% genesis airdrop unlocked day 1. [REPORTED] | https://x.com/mfardecrouz/status/2137565908164026627
-X | pascaldottrade | 2026-12-28 10:00 ET | likes=7 reposts=1 replies=1 views=159 | Variational $VAR launch Jan 20 on Arc; Pascal prices FDV at $1.04B one day after. [REPORTED] | https://x.com/pascaldottrade/status/2137564306833051854
+DISTINCT_ACCOUNTS_24H: 6
+ENGAGEMENT: likes=15 reposts=0 replies=5
+WHY_ON_X: TGE Jan 20 2027 on Arc; points snapshot Jan 15; community posts on generational potential and points farming.
+X | givenoxbt | 2026-12-29 09:41 ET | likes=10 reposts=0 replies=3 views=262 | Variational will be generational. | https://x.com/givenoxbt/status/2137922082935812189
+X | PixelRey_x | 2026-12-29 09:42 ET | likes=0 reposts=0 replies=0 views=10 | Final points snapshot Jan 15 00:00 UTC; TGE Jan 20. | https://x.com/PixelRey_x/status/2137922214821494851
+X | tokyouxbt | 2026-12-29 09:45 ET | likes=2 reposts=0 replies=0 views=81 | $VAR TGE delayed note in year-end wrap. | https://x.com/tokyouxbt/status/2137922839244362228
 RANK: 3
 PROJECT: Bitcoin | $BTC
-DISTINCT_ACCOUNTS_24H: 3
-ENGAGEMENT: likes=8 reposts=0 replies=0
-WHY_ON_X: Price back under 50k to ~48.5k; Extreme Fear streak; liquidations and Mt. Gox moves noted.
-X | gandreou007 | 2026-12-28 10:07 ET | likes=0 reposts=0 replies=0 views=164 | 46 days Extreme Fear, $48.5K. [REPORTED] | https://x.com/gandreou007/status/2137566027256852764
+DISTINCT_ACCOUNTS_24H: 4
+ENGAGEMENT: likes=0 reposts=0 replies=1
+WHY_ON_X: ETF inflows continuing on Dec 28; long positioning on Binance; year-end level watching.
+X | 0xMoBai | 2026-12-29 09:51 ET | likes=0 reposts=0 replies=0 views=1 | $147.8M ETF inflows Dec 28. [REPORTED] | https://x.com/0xMoBai/status/2137924485466718418
 RANK: 4
+PROJECT: RWA / Tokenized Assets | mixed
+DISTINCT_ACCOUNTS_24H: 3
+ENGAGEMENT: likes=4 reposts=0 replies=1
+WHY_ON_X: $42.9B tokenized RWAs (bonds, credit, equities) nearly doubled YoY; Aave leading DeFi venues for tokenized funds/stocks.
+X | cryptowithchinu | 2026-12-29 09:48 ET | likes=1 reposts=0 replies=0 views=18 | $42.9B RWAs, ~89% growth YoY; only ~10% in DeFi. [REPORTED] | https://x.com/cryptowithchinu/status/2137923669322354844
+X | RWAFoundation_ | 2026-12-29 09:47 ET | likes=3 reposts=0 replies=0 views=397 | Tokenized funds $3.8B led by Aave; stocks $257.4M. [REPORTED] | https://x.com/RWAFoundation_/status/2137923445077823586
+RANK: 5
 PROJECT: Ethereum | $ETH
 DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=0 reposts=0 replies=0
-WHY_ON_X: Price action and chart setups discussed alongside majors.
-X | Elizabethtradee | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=n/a | Falling wedge setup. | https://x.com/Elizabethtradee/status/2137566325291532327
-RANK: 5
-PROJECT: Solana | $SOL
-DISTINCT_ACCOUNTS_24H: 1
-ENGAGEMENT: likes=0 reposts=0 replies=0
-WHY_ON_X: Mentioned in major coin performance updates.
-X | TheDeFiMentor | 2026-12-28 10:03 ET | likes=0 reposts=0 replies=0 views=17 | -2.5% 24h. [REPORTED] | https://x.com/TheDeFiMentor/status/2137565215831281843
+ENGAGEMENT: likes=11 reposts=3 replies=2
+WHY_ON_X: Whale short positions highlighted alongside SOL.
+X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | ETH short details. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
 RANK: 6
-PROJECT: NONE FOUND
-DISTINCT_ACCOUNTS_24H: n/a
-ENGAGEMENT: n/a
-WHY_ON_X: n/a
-X | NONE FOUND
+PROJECT: Solana | $SOL
+DISTINCT_ACCOUNTS_24H: 2
+ENGAGEMENT: likes=12 reposts=3 replies=2
+WHY_ON_X: Whale short and chart resistance notes; ecosystem activity continues.
+X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | SOL short. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
 RANK: 7
-PROJECT: NONE FOUND
-DISTINCT_ACCOUNTS_24H: n/a
-ENGAGEMENT: n/a
-WHY_ON_X: n/a
-X | NONE FOUND
+PROJECT: QuantPerp | $QUANT (no major token)
+DISTINCT_ACCOUNTS_24H: 1
+ENGAGEMENT: likes=3 reposts=0 replies=1
+WHY_ON_X: New Solana project “Trade the Traders” with Toly interaction; perps/memecoin/portfolio markets on Percolator.
+X | stitchdegen | 2026-12-29 09:50 ET | likes=3 reposts=0 replies=1 views=674 | Detailed analysis of QuantPerp launch and on-chain. | https://x.com/stitchdegen/status/2137924245795786806
 RANK: 8
 PROJECT: NONE FOUND
 DISTINCT_ACCOUNTS_24H: n/a
@@ -85,24 +88,25 @@ X | NONE FOUND
 
 ## 3. LEADING NARRATIVES
 NARRATIVE: Perps DEXs
-DISTINCT_ACCOUNTS_24H: 8
-WHY_HOT_NOW: Focus on Hyperliquid listings and AI-driven trading simulations; Variational TGE details and tokenomics drawing attention ahead of Jan 20 launch.
-LEADER_1: Hyperliquid | $HYPE | 5 | New product listings and agent trading experiments
-LEADER_2: Variational | $VAR | 4 | Confirmed TGE date, airdrop allocation, and FDV speculation
-X | HyperliquidNews | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=392 | UVXY 3x on Hyperliquid. | https://x.com/HyperliquidNews/status/2137566272254587107
-X | pascaldottrade | 2026-12-28 10:00 ET | likes=7 reposts=1 replies=1 views=159 | VAR launch Jan 20, FDV pricing. [REPORTED] | https://x.com/pascaldottrade/status/2137564306833051854
-X | mfardecrouz | 2026-12-28 10:06 ET | likes=4 reposts=0 replies=1 views=46 | Tokenomics breakdown. [REPORTED] | https://x.com/mfardecrouz/status/2137565908164026627
+DISTINCT_ACCOUNTS_24H: 12
+WHY_HOT_NOW: Hyperliquid dominates with revenue/burn metrics and price levels; Variational TGE and points deadlines drawing sustained attention; new products like QuantPerp emerging.
+LEADER_1: Hyperliquid | $HYPE | 8 | Revenue burns, liquidity levels, and continued trading activity
+LEADER_2: Variational | $VAR | 6 | Jan 20 TGE on Arc with points snapshot Jan 15
+X | Drallio | 2026-12-29 09:36 ET | likes=2 reposts=0 replies=2 views=878 | 30d revenue $84.51M. [REPORTED] | https://x.com/Drallio/status/2137920574597070945
+X | givenoxbt | 2026-12-29 09:41 ET | likes=10 reposts=0 replies=3 views=262 | Generational potential. | https://x.com/givenoxbt/status/2137922082935812189
+X | PixelRey_x | 2026-12-29 09:42 ET | likes=0 reposts=0 replies=0 views=10 | Snapshot and TGE dates. | https://x.com/PixelRey_x/status/2137922214821494851
 
-NARRATIVE: AI Agents
+NARRATIVE: RWA / Tokenized Assets
 DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: Multiple posts on AI agents for engineering, coding, and trading simulations including Hyperliquid desks; general discussion of agent productivity and tools.
-LEADER_1: Hyperliquid (via agent trading) | $HYPE | 2 | Simulated multi-agent trading desks on the platform
-LEADER_2: NONE FOUND (general AI tooling) | n/a | 3 | Broader agent infrastructure and productivity posts
-X | 0x_Discover | 2026-12-28 10:03 ET | likes=3 reposts=0 replies=0 views=1090 | Claude Opus multi-agent Hyperliquid simulation. | https://x.com/0x_Discover/status/2137565180951220380
-X | maindrovex | 2026-12-28 10:08 ET | likes=0 reposts=0 replies=0 views=n/a | Six AI agents designing building engineering systems. | https://x.com/maindrovex/status/2137566377732943888
+WHY_HOT_NOW: Reports of $42.9B tokenized RWA market nearly doubling; Aave leading DeFi integration of tokenized funds and stocks; SEC commissioner comments on tokenized-stock rules.
+LEADER_1: Aave | $AAVE | 2 | Leading venues for tokenized funds and commodities in DeFi
+LEADER_2: Tokenized stocks / general RWA | mixed | 3 | Growth stats and regulatory discussion
+X | cryptowithchinu | 2026-12-29 09:48 ET | likes=1 reposts=0 replies=0 views=18 | $42.9B RWAs, 89% YoY growth. [REPORTED] | https://x.com/cryptowithchinu/status/2137923669322354844
+X | RWAFoundation_ | 2026-12-29 09:47 ET | likes=3 reposts=0 replies=0 views=397 | Aave leads multiple tokenized categories. [REPORTED] | https://x.com/RWAFoundation_/status/2137923445077823586
+X | BullsCryptolife | 2026-12-29 09:47 ET | likes=0 reposts=0 replies=1 views=8 | SEC commissioners on tokenized-stock rulemaking. | https://x.com/BullsCryptolife/status/2137923436810756380
 
 ## 4. CRAWL LOG
-SEARCHES_RUN: 12
-X_POSTS_CAPTURED: 35+
-GAPS: Tool returned limited recent posts with low engagement on a Monday morning; distinct account counts based solely on retrieved results (not exhaustive); many general AI posts not crypto-specific; RWA and other narratives sparse in the sampled window; no high-volume new projects beyond Variational and Hyperliquid clear the attention threshold.
+SEARCHES_RUN: 15
+X_POSTS_CAPTURED: 40+
+GAPS: Limited high-engagement recent posts in the exact 24h window; distinct account counts derived only from retrieved results (not exhaustive platform-wide); many narrative searches returned non-crypto or low-relevance posts; no additional projects cleared higher attention thresholds beyond those listed.
 === END ===
