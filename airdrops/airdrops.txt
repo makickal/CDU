@@ -1,7 +1,7 @@
 AIRDROP CRAWL
-RUN_DATE: 2026-12-29
-AS_OF: 2026-12-29 09:50 ET (EST)
-WINDOW: last 24h, from 2026-12-28 09:50 ET to 2026-12-29 09:50 ET
+RUN_DATE: 2026-12-30
+AS_OF: 2026-12-30 09:49 ET (EST)
+WINDOW: last 24h, from 2026-12-29 09:49 ET to 2026-12-30 09:49 ET
 PROJECT_COUNT: 5
 
 === PROJECTS ===
@@ -16,15 +16,14 @@ OFFICIAL_SITE: https://variational.io
 STAGE: points program | TGE announced
 TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/variational_io/status/2136226676518363566
 STEPS: (one line each, as stated by the source)
-  - New accounts on Omni testnet created on Arc | SOURCE: https://x.com/variational_io/status/2137617589673377983 | official
+  - On-Chain Trader Rewards program ended; final points and USDC distribution on December 30 | SOURCE: https://x.com/variational_io/status/2138087334772166900 | official
   - Final points distribution on January 15 2027 at 0:00 UTC | SOURCE: https://docs.variational.io/omni/rewards/points | official
   - Register and sign Airdrop Terms for genesis distribution | SOURCE: https://x.com/variational_io/status/2136226676518363566 | official
-COST: trading activity for Omni points | SOURCE: https://x.com/variational_io/status/2137593724343660560
+COST: trading activity for Omni points | SOURCE: https://x.com/variational_io/status/2138087334772166900
 DEADLINES: (one line each)
-  - 2027-01-07 00:00 UTC | first registration cutoff for Jan 20 distribution | unofficial | SOURCE: https://perpsmania.com/blog/variational-tge-date-what-to-expect/
+  - 2026-12-30 | final distribution of On-Chain Trader Rewards points and USDC | official | SOURCE: https://x.com/variational_io/status/2138087334772166900
   - 2027-01-15 00:00 UTC | final points distribution | official | SOURCE: https://docs.variational.io/omni/rewards/points
   - 2027-01-20 | TGE on Arc | unofficial | SOURCE: https://x.com/variational_io/status/2136226676518363566
-  - 2027-02-27 00:00 UTC | final registration deadline | unofficial | SOURCE: https://perpsmania.com/blog/variational-tge-date-what-to-expect/
 SNAPSHOT_NEWS: none | SOURCE: https://docs.variational.io/omni/rewards/points
 TGE_NEWS: VAR distributed on Arc January 20 2027 with 32% Genesis Distribution unlocked at TGE as stated in project post | SOURCE: https://x.com/variational_io/status/2136226676518363566
 ELIGIBILITY_RULES: (one line each)
@@ -32,80 +31,107 @@ ELIGIBILITY_RULES: (one line each)
 SYBIL_RULES: (one line each)
   - Points may be slashed for self-referring, sybil activity or inorganic behavior after final distribution | official | SOURCE: https://docs.variational.io/omni/rewards/points
 GEO_EXCLUSIONS: not stated in recent posts | SOURCE: https://docs.variational.io/omni/rewards/points
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/variational_io/status/2137593724343660560
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/variational_io/status/2138087334772166900
 DOCS_CONFIRMATION: confirmed | Docs state final points January 15 2027 0:00 UTC; project post details tokenomics and TGE | SOURCE: https://docs.variational.io/omni/rewards/points
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/variational_io/status/2137617589673377983
+  POST_URL: https://x.com/variational_io/status/2138087334772166900
   HANDLE: @variational_io
   OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-28 13:32 ET
-  LIKES: 504 | REPOSTS: 63 | REPLIES: 52 | VIEWS: 38004
-  QUOTE: "New accounts made on the Omni testnet are now created on @arc."
+  POSTED_ET: 2026-12-29 20:38 ET
+  LIKES: 488 | REPOSTS: 41 | REPLIES: 67 | VIEWS: 37993
+  QUOTE: "As of today, the On-Chain Trader Rewards program has come to an end. The final distribution of points and USDC for the program will occur tomorrow, on December 30th."
   NOTES: none
-  POST_URL: https://x.com/variational_io/status/2137593724343660560
-  HANDLE: @variational_io
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-28 11:57 ET
-  LIKES: 373 | REPOSTS: 38 | REPLIES: 40 | VIEWS: 22111
-  QUOTE: "Welcome back to the Variational biweekly update! The metrics included in this update are from 12/25/26."
-  NOTES: none
-  POST_URL: https://x.com/variational_io/status/2136256022213964030
-  HANDLE: @variational_io
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-24 19:21 ET
-  LIKES: 334 | REPOSTS: 19 | REPLIES: 51 | VIEWS: 28192
-  QUOTE: "For week 54 of the Omni points program, 150,000 points were distributed across 24,872 accounts."
+  POST_URL: https://x.com/me_cool_off/status/2138280846150844673
+  HANDLE: @me_cool_off
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-30 09:27 ET
+  LIKES: 14 | REPOSTS: 0 | REPLIES: 6 | VIEWS: 245
+  QUOTE: "Overnight, buybacks returned to the @variational_io docs."
   NOTES: none
 FIRST_SEEN_TODAY: no
 --- END PROJECT ---
 
 --- PROJECT ---
-NAME: GenLayer
-TICKER: GEN
-CHAIN: not stated
-CATEGORY: infra
-OFFICIAL_X: @GenLayer
-OFFICIAL_SITE: https://portal.genlayer.foundation
-STAGE: points program | testnet
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/GenLayer/status/2132807954478817672
+NAME: RISEx
+TICKER: not stated
+CHAIN: RISE Chain
+CATEGORY: perps
+OFFICIAL_X: @risextrade
+OFFICIAL_SITE: https://rise.trade
+STAGE: points program
+TOKEN_STATUS: not stated | SOURCE: https://x.com/risextrade/status/2137919194125766794
 STEPS: (one line each, as stated by the source)
-  - Stake $GEN on Portal to collect Staking Points every day until mainnet | SOURCE: https://x.com/GenLayer/status/2135720887504818502 | official
-  - Unclaimed airdrop counts as staked automatically | SOURCE: https://x.com/hooeem/status/2137916774066590184 | unofficial
-COST: staking $GEN | SOURCE: https://x.com/GenLayer/status/2135720887504818502
+  - Trade perps and spot on RISE Chain to earn weekly RISE Points | SOURCE: https://x.com/risextrade/status/2137919194125766794 | official
+  - Check points at join.rise.trade/Points | SOURCE: https://x.com/risextrade/status/2137919194125766794 | official
+COST: trading volume | SOURCE: https://x.com/0xBaseee/status/2138250963697688698
 DEADLINES: (one line each)
-  - not stated | mainnet snapshot around launch | unofficial | SOURCE: https://x.com/hooeem/status/2137916774066590184
-SNAPSHOT_NEWS: Snapshot around mainnet launch determines seat share based on staking points | SOURCE: https://x.com/hooeem/status/2137916774066590184
-TGE_NEWS: none recent | SOURCE: https://x.com/GenLayer/status/2137856854290055414
+  - 2027-06-30 | Season 1 expected to end no later than Q2 2027 | unofficial | SOURCE: https://x.com/0xBaseee/status/2138250963697688698
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/risextrade/status/2137919194125766794
+TGE_NEWS: none | SOURCE: https://x.com/risextrade/status/2137919194125766794
 ELIGIBILITY_RULES: (one line each)
-  - Stake any amount of $GEN for points; 42,000 $GEN for full seat | unofficial | SOURCE: https://x.com/hooeem/status/2137916774066590184
+  - Invite-gated access for some features | unofficial | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
 SYBIL_RULES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/hooeem/status/2137916774066590184
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/GenLayer/status/2135720887504818502
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/GenLayer/status/2135720887504818502
-DOCS_CONFIRMATION: unconfirmed | Official posts confirm staking and Chamber tiers; community details on mechanics | SOURCE: https://x.com/GenLayer/status/2135720887504818502
+  - not stated | official | SOURCE: https://x.com/risextrade/status/2137919194125766794
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/risextrade/status/2137919194125766794
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/risextrade/status/2137919194125766794
+DOCS_CONFIRMATION: unconfirmed | Official post confirms weekly points drop; season end from community | SOURCE: https://x.com/risextrade/status/2137919194125766794
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/hooeem/status/2137916774066590184
-  HANDLE: @hooeem
+  POST_URL: https://x.com/risextrade/status/2137919194125766794
+  HANDLE: @risextrade
+  OFFICIAL_ACCOUNT: yes
+  POSTED_ET: 2026-12-29 09:30 ET
+  LIKES: 110 | REPOSTS: 11 | REPLIES: 16 | VIEWS: 10345
+  QUOTE: "Week 23 Point drop is here 200,000 RISE Points have been distributed across 4,767 accounts."
+  NOTES: none
+  POST_URL: https://x.com/9Xvenom/status/2138268870578417743
+  HANDLE: @9Xvenom
   OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-29 09:20 ET
-  LIKES: 10 | REPOSTS: 1 | REPLIES: 3 | VIEWS: 2296
-  QUOTE: "finally, pre-mainnet staking on @GenLayer is live, here’s exactly how it works whilst we wait for mainnet"
+  POSTED_ET: 2026-12-30 08:40 ET
+  LIKES: 6 | REPOSTS: 1 | REPLIES: 3 | VIEWS: 621
+  QUOTE: "RISEx vs Arcus – Comparison Two active Perp DEX points programs right now"
   NOTES: none
-  POST_URL: https://x.com/GenLayer/status/2137856854290055414
-  HANDLE: @GenLayer
+FIRST_SEEN_TODAY: yes
+--- END PROJECT ---
+
+--- PROJECT ---
+NAME: Arcus
+TICKER: not stated
+CHAIN: not stated
+CATEGORY: perps
+OFFICIAL_X: @arcus_xyz
+OFFICIAL_SITE: https://arcus.xyz
+STAGE: points program
+TOKEN_STATUS: not stated | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+STEPS: (one line each, as stated by the source)
+  - Trade spot stock tokens and perps for weekly points | SOURCE: https://x.com/9Xvenom/status/2138268870578417743 | unofficial
+COST: trading activity | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+DEADLINES: (one line each)
+  - 2027-06-30 | Season 1 ends by H1 2027 | unofficial | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+TGE_NEWS: none | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+ELIGIBILITY_RULES: (one line each)
+  - Perps are invite-gated | unofficial | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+SYBIL_RULES: (one line each)
+  - not stated | unofficial | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+GEO_EXCLUSIONS: Check region rules first | unofficial | SOURCE: https://x.com/sushi_wife/status/2138272850800673140
+SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/9Xvenom/status/2138268870578417743
+DOCS_CONFIRMATION: unconfirmed | Community comparison posts; official borrow post | SOURCE: https://x.com/arcus_xyz/status/2137805825356001470
+X_POSTS: (one block per post, newest first)
+  POST_URL: https://x.com/9Xvenom/status/2138268870578417743
+  HANDLE: @9Xvenom
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-30 08:40 ET
+  LIKES: 6 | REPOSTS: 1 | REPLIES: 3 | VIEWS: 621
+  QUOTE: "@arcus_xyz (Arcus) → Built by dYdX team + Robinhood → 250,000 points every week (Wednesdays)"
+  NOTES: none
+  POST_URL: https://x.com/arcus_xyz/status/2137805825356001470
+  HANDLE: @arcus_xyz
   OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-29 05:22 ET
-  LIKES: 54 | REPOSTS: 11 | REPLIES: 16 | VIEWS: 1292
-  QUOTE: "AI trading agents join the GenLayer ecosystem."
+  POSTED_ET: 2026-12-29 02:00 ET
+  LIKES: 74 | REPOSTS: 3 | REPLIES: 14 | VIEWS: 8911
+  QUOTE: "need liquidity without selling your stock tokens? borrow USDG against them on arcus"
   NOTES: none
-  POST_URL: https://x.com/GenLayer/status/2135720887504818502
-  HANDLE: @GenLayer
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-23 07:55 ET
-  LIKES: 126 | REPOSTS: 9 | REPLIES: 19 | VIEWS: 8626
-  QUOTE: "Season 2 is on, and The Chamber now has tiers. Stake $GEN on Portal and your stake works twice"
-  NOTES: none
-FIRST_SEEN_TODAY: no
+FIRST_SEEN_TODAY: yes
 --- END PROJECT ---
 
 --- PROJECT ---
@@ -118,7 +144,7 @@ OFFICIAL_SITE: not found
 STAGE: claim live
 TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/CashmereLabs/status/2137227713224265728
 STEPS: (one line each, as stated by the source)
-  - Claims ongoing with mountain update on buybacks and new drops | SOURCE: https://x.com/CashmereLabs/status/2137227713224265728 | official
+  - Claims ongoing | SOURCE: https://x.com/CashmereLabs/status/2137227713224265728 | official
 COST: not stated | SOURCE: https://x.com/CashmereLabs/status/2137227713224265728
 DEADLINES: (one line each)
   - 2027-01-20 | claims close as previously reported | unofficial | SOURCE: https://x.com/airdrops_io/status/2137131375144628460
@@ -143,78 +169,52 @@ FIRST_SEEN_TODAY: no
 --- END PROJECT ---
 
 --- PROJECT ---
-NAME: Ondo Perps
-TICKER: not stated
-CHAIN: not stated
-CATEGORY: perps
-OFFICIAL_X: @OndoPerps
+NAME: Agriverse-X
+TICKER: AVX
+CHAIN: BSC
+CATEGORY: other
+OFFICIAL_X: not found
 OFFICIAL_SITE: not found
-STAGE: claim closed | rewards drop scheduled
-TOKEN_STATUS: not stated | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
+STAGE: airdrop
+TOKEN_STATUS: rumored | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
 STEPS: (one line each, as stated by the source)
-  - Claims window for Season 1 closed | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628 | official
-  - Rewards drop January 7 | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628 | official
-COST: not stated | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
+  - Start airdrop bot on Telegram and complete tasks | SOURCE: https://x.com/AirdropDet/status/2137987813593207194 | unofficial
+  - Submit BSC wallet address | SOURCE: https://x.com/airdropinspect/status/2138194010673967223 | unofficial
+COST: not stated | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
 DEADLINES: (one line each)
-  - 2027-01-07 | rewards drop | official | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
-SNAPSHOT_NEWS: Points earned since November 30 snapshot count toward Season 2 | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
-TGE_NEWS: none | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
+  - 2026-12-31 12:00 UTC+8 | airdrop ends | unofficial | SOURCE: https://x.com/airdropinspect/status/2138194010673967223
+  - 2027-01-04 00:00 UTC+8 | rewards claiming opens | unofficial | SOURCE: https://x.com/airdropinspect/status/2138194010673967223
+SNAPSHOT_NEWS: none | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
+TGE_NEWS: none | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
 ELIGIBILITY_RULES: (one line each)
-  - Points give no right to any token or payment | official | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
+  - Complete social tasks for up to 200 AVX + 150 AVX per referral | unofficial | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
 SYBIL_RULES: (one line each)
-  - not stated | official | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
-GEO_EXCLUSIONS: Not for US, Canada or Panama | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
-DOCS_CONFIRMATION: confirmed | Official posts confirm closed claims and rewards date | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
+  - not stated | unofficial | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
+GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
+SOCIAL_QUESTS: Telegram bot and group/channel joins | unofficial | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
+DOCS_CONFIRMATION: unconfirmed | No official project confirmation found | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
 X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/OndoPerps/status/2137542194567479658
-  HANDLE: @OndoPerps
-  OFFICIAL_ACCOUNT: yes
-  POSTED_ET: 2026-12-28 08:32 ET
-  LIKES: 56 | REPOSTS: 7 | REPLIES: 9 | VIEWS: 2336
-  QUOTE: "The claims window for Ondo Perps Points Season 1 is now closed. Rewards will drop on January 7, 2027"
-  NOTES: none
-FIRST_SEEN_TODAY: no
---- END PROJECT ---
-
---- PROJECT ---
-NAME: Lighter
-TICKER: LIT
-CHAIN: Robinhood Chain
-CATEGORY: perps
-OFFICIAL_X: @Lighter_xyz
-OFFICIAL_SITE: not found
-STAGE: points program
-TOKEN_STATUS: confirmed by project | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-STEPS: (one line each, as stated by the source)
-  - Trade perps on Robinhood Chain for points that convert to $LIT | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377 | unofficial
-  - Live points stopped accruing Dec 25; weekly drops continue | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377 | unofficial
-COST: trading volume | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-DEADLINES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-SNAPSHOT_NEWS: none | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-TGE_NEWS: none recent | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-ELIGIBILITY_RULES: (one line each)
-  - Robinhood users via points conversion to $LIT | unofficial | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-SYBIL_RULES: (one line each)
-  - not stated | unofficial | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-GEO_EXCLUSIONS: not stated | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-SOCIAL_QUESTS: none mentioned | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-DOCS_CONFIRMATION: unconfirmed | Community list of 2027 farms mentioning ongoing points | SOURCE: https://x.com/0xCh1ld/status/2137910389895516377
-X_POSTS: (one block per post, newest first)
-  POST_URL: https://x.com/0xCh1ld/status/2137910389895516377
-  HANDLE: @0xCh1ld
+  POST_URL: https://x.com/airdropinspect/status/2138194010673967223
+  HANDLE: @airdropinspect
   OFFICIAL_ACCOUNT: no
-  POSTED_ET: 2026-12-29 08:55 ET
-  LIKES: 0 | REPOSTS: 0 | REPLIES: 1 | VIEWS: 97
-  QUOTE: "Lighter — @Lighter_xyz perps on Robinhood Chain... live points stopped accruing Dec 25"
+  POSTED_ET: 2026-12-30 03:42 ET
+  LIKES: 9 | REPOSTS: 1 | REPLIES: 0 | VIEWS: 6635
+  QUOTE: "New airdrop: Agriverse-x Reward: 200 AVX and 150 AVX/refer"
   NOTES: none
-FIRST_SEEN_TODAY: no
+  POST_URL: https://x.com/AirdropDet/status/2137987813593207194
+  HANDLE: @AirdropDet
+  OFFICIAL_ACCOUNT: no
+  POSTED_ET: 2026-12-29 14:03 ET
+  LIKES: 48 | REPOSTS: 37 | REPLIES: 12 | VIEWS: 13029
+  QUOTE: "Agriverse-X #Airdrop Airdrop Pool: 120 Billion AVX Rewards: Up to 200 AVX for all participants + 150 AVX per referral"
+  NOTES: promo-prone account
+FIRST_SEEN_TODAY: yes
 --- END PROJECT ---
 
 === DEADLINES NEXT 30 DAYS ===
-2027-01-07 | Ondo Perps | rewards drop | official | SOURCE: https://x.com/OndoFoundation/status/2137541634128560628
-2027-01-07 00:00 UTC | Variational | first registration cutoff | unofficial | SOURCE: https://perpsmania.com/blog/variational-tge-date-what-to-expect/
+2026-12-30 | Variational | final On-Chain Trader Rewards distribution | official | SOURCE: https://x.com/variational_io/status/2138087334772166900
+2026-12-31 12:00 UTC+8 | Agriverse-X | airdrop ends | unofficial | SOURCE: https://x.com/airdropinspect/status/2138194010673967223
+2027-01-04 00:00 UTC+8 | Agriverse-X | rewards claiming opens | unofficial | SOURCE: https://x.com/airdropinspect/status/2138194010673967223
 2027-01-15 00:00 UTC | Variational | final points distribution | official | SOURCE: https://docs.variational.io/omni/rewards/points
 2027-01-20 | Variational | TGE on Arc | unofficial | SOURCE: https://x.com/variational_io/status/2136226676518363566
 2027-01-20 | Cashmere Labs | claims close | unofficial | SOURCE: https://x.com/airdrops_io/status/2137131375144628460
@@ -223,15 +223,15 @@ FIRST_SEEN_TODAY: no
 Cashmere Labs | closes: 2027-01-20 | OFFICIAL_CLAIM_URL: not stated
 
 === SUSPECTED SCAMS AND IMPERSONATORS ===
-Unofficial Cashmere claim links posted as airdrop.mountainisland.lol and similar | @fluxneterc20 @Fox_Looper @MallG2x0 | lookalike or unofficial domains for claim | SOURCE: https://x.com/fluxneterc20/status/2137913827488326030
-Victim reports regarding Cashmere Labs claims and fees | @CashmereVictims | community claims of misleading information | SOURCE: https://x.com/CashmereVictims/status/2137178466739163418
+Unofficial Cashmere claim links posted as airdrop.mountainisland.lol and similar | @fluxneterc20 | lookalike or unofficial domains for claim | SOURCE: https://x.com/fluxneterc20/status/2138262446272065867
+Agriverse-X airdrop promoted via Telegram bots without official confirmation | @AirdropDet @airdropinspect | promotional accounts with no project verification | SOURCE: https://x.com/AirdropDet/status/2137987813593207194
 
 === CRAWL LOG ===
 ACCOUNTS_CHECKED: @DefiIgnas, @TheDeFinvestor, @Route2FI, @DeFi_Dad, @Overdose_AI, @CryptoWizardd, @AirdropDet
-KEYWORD_SEARCHES_RUN: airdrop, claim live, points program, TGE, snapshot, Variational, GenLayer, Cashmere, Lighter, Ondo Perps
+KEYWORD_SEARCHES_RUN: airdrop, points program, TGE, claim live, Variational, RISEx, Arcus, Cashmere, Agriverse
 CHAIN_SEARCHES_RUN: Solana airdrop, Base airdrop, Robinhood Chain airdrop, Hyperliquid points, perp DEX points
-DOCS_CHECKED: https://docs.variational.io/omni/rewards/points, https://x.com/variational_io/status/2136226676518363566, https://x.com/OndoFoundation/status/2137541634128560628, https://x.com/CashmereLabs/status/2137227713224265728, https://x.com/GenLayer/status/2135720887504818502
-ERRORS: AirdropDet returned no results; listed accounts had limited airdrop-specific posts in the window; high noise in general keyword searches
-WRITTEN: 2026-12-29 09:50 ET
+DOCS_CHECKED: https://docs.variational.io/omni/rewards/points, https://x.com/variational_io/status/2136226676518363566, https://x.com/risextrade/status/2137919194125766794, https://x.com/arcus_xyz/status/2137805825356001470
+ERRORS: High noise in broad keyword searches; limited airdrop-specific posts from listed accounts; AirdropDet posts noted as promo-prone
+WRITTEN: 2026-12-30 09:49 ET
 
 END OF CRAWL
