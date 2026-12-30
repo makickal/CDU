@@ -1,59 +1,59 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-29
+Date: 2026-12-30
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-29 09:51 ET
-Window: 2026-12-28 08:30 ET to 2026-12-29 09:51 ET
-Item count: 8
+As of: 2026-12-30 09:50 ET
+Window: 2026-12-29 08:30 ET to 2026-12-30 09:50 ET
+Item count: 7
 
 == MARKET SNAPSHOT ==
-BTC: $48343 (+0.45% 24h) at 07:59 ET | source: https://www.coindesk.com/price/bitcoin
-ETH: $1548 (+0.90% 24h) at 08:54 ET | source: https://www.coindesk.com/price/ethereum
-Fear & Greed: 12 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
-BTC ETF flow, last published day: 2026-12-28 +$147.8M | source: https://farside.co.uk/btc/
-ETH ETF flow, last published day: 2026-12-28 -$9.7M | source: https://farside.co.uk/eth/
+BTC: $48600 (+0.6% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/bitcoin
+ETH: $1585 (+2.1% 24h) at 09:50 ET | source: https://www.coingecko.com/en/coins/ethereum
+Fear & Greed: 10 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
+BTC ETF flow, last published day: 2026-12-29 -$12.7M | source: https://farside.co.uk/btc/
+ETH ETF flow, last published day: 2026-12-29 -$20.0M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-etf-inflow-dec28
-Time: 2026-12-28 20:00 ET
-Headline: US spot Bitcoin ETFs post $147.8M net inflow on Dec 28
-Detail: Farside Investors data shows net inflow of $147.8 million for Dec 28. IBIT led with +$78.1M, FBTC +$67.6M, and Grayscale Mini BTC +$2.1M. Other funds flat. Follows Dec 24 +$281.7M after holiday.
+ID: btc-etf-outflow-dec29
+Time: 2026-12-29 20:00 ET
+Headline: US spot Bitcoin ETFs post $12.7M net outflow on Dec 29
+Detail: Farside Investors data shows net outflow of $12.7 million for Dec 29. IBIT led outflows at -$14.1M, ARKB -$12.1M, offset by FBTC +$13.5M. Other funds flat. Follows Dec 28 +$147.8M.
 Assets: BTC
 Status: CONFIRMED
-Continuing: yes, ongoing ETF flow tracking with first post-holiday print positive
+Continuing: yes, ongoing ETF flow tracking with thin post-holiday activity turning slightly negative
 X posts:
-- https://x.com/FarsideUK/status/2137775995356684633 | @FarsideUK | 2026-12-29 00:01 ET | views n/a | likes 7 | reposts 1 | replies 0
+- https://x.com/FarsideUK/status/2138137921345450265 | @FarsideUK | 2026-12-30 00:00 ET | views 3975 | likes 26 | reposts 1 | replies 2
 Confirming sources:
 - Farside Investors | https://farside.co.uk/btc/
-- DefiLlama | https://defillama.com/etfs
 
 --- ITEM ---
-ID: eth-etf-outflow-dec28
-Time: 2026-12-28 20:00 ET
-Headline: US spot Ethereum ETFs post $9.7M net outflow on Dec 28
-Detail: Entire outflow from Grayscale ETHE at -$9.7M. All other funds including ETHA, FETH, and Mini reported zero. First ETHE redemption since Dec 16. Cumulative ETHE flows remain deeply negative.
+ID: eth-etf-outflow-dec29
+Time: 2026-12-29 20:00 ET
+Headline: US spot Ethereum ETFs post $20.0M net outflow on Dec 29
+Detail: Farside Investors data shows net outflow of $20.0 million for Dec 29. ETHA led at -$24.9M, FETH -$2.3M, offset by ETH Mini +$6.7M and TETH +$0.5M. Second straight outflow day after Dec 28 -$9.7M.
 Assets: ETH
 Status: CONFIRMED
-Continuing: yes, ongoing ETF flow tracking with thin holiday activity
+Continuing: yes, ongoing ETF flow tracking with continued modest outflows
 X posts:
-- https://x.com/FarsideUK/status/2137775995356684633 | @FarsideUK | 2026-12-29 00:01 ET | views n/a | likes 7 | reposts 1 | replies 0
+- https://x.com/FarsideUK/status/2138137858519265330 | @FarsideUK | 2026-12-30 00:00 ET | views 2463 | likes 11 | reposts 0 | replies 0
 Confirming sources:
 - Farside Investors | https://farside.co.uk/eth/
-- Live Bitcoin News | https://www.livebitcoinnews.com/us-spot-ether-etfs-9-7m-outflow-grayscale-ethe/
 
 == SECURITY INCIDENTS ==
 --- ITEM ---
-ID: brasil-bitcoin-suspected-theft
-Time: 2026-12-29 05:00 ET
-Headline: Brasil Bitcoin hot wallets see suspected $4-6.7M outflows across chains
-Detail: Scam Sniffer and WuBlockchain reported suspicious outflows from Brasil Bitcoin-labeled wallets totaling about $4M initially, later updated to about $6.7M across 15 blockchains including Tron, Bitcoin, Ethereum, XRP, Solana. SlowMist noted about $1.83M confirmed suspicious. Exchange has not confirmed. Funds held in ETH and BTC.
-Assets: BTC, ETH, USDT, SOL, XRP
-Status: UNVERIFIED
+ID: bittensor-tao-exploit-chain-halt
+Time: 2026-12-30 01:22 ET
+Headline: Bittensor chain halted after about 230000 TAO moved in exploit
+Detail: Attacker used flaw in RISC Zero library (versions <=3.1.0) during post-quantum key migration to take over large wallets and move about 230000 TAO (roughly $36-39M). About 91000 TAO recovered, 159000 exited via bridges. Co-founder Const (Jacob Steeves) pledged TAO compensation. Chain stopped producing blocks around 01:22 ET. TAO down about 10%, WTAO crashed sharply. Coinbase halted TAO trading.
+Assets: TAO
+Status: REPORTED
 Continuing: no
 X posts:
-- https://x.com/WuBlockchain/status/2137851054620594198 | @WuBlockchain | 2026-12-29 04:59 ET | views 15457 | likes 53 | reposts 6 | replies 22
+- https://x.com/lookonchain/status/2138166523101618538 | @lookonchain | 2026-12-30 01:53 ET | views 150360 | likes 476 | reposts 64 | replies 79
+- https://x.com/cryptoamanclub/status/2138286519680979011 | @cryptoamanclub | 2026-12-30 09:50 ET | views 848 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- none
+- Unchained | https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/
+- CoinDesk | https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack
 
 == EXCHANGES AND LISTINGS ==
 none
@@ -63,59 +63,60 @@ none
 
 == INSTITUTIONS AND TREASURIES ==
 --- ITEM ---
-ID: strategy-pauses-btc-buys-strc-buyback
-Time: 2026-12-28 08:00 ET
-Headline: Strategy pauses Bitcoin purchases spends $242.6M on STRC buybacks
-Detail: Form 8-K shows no BTC purchases or sales from Dec 21-27, ending eight-week buying streak. Sold about 4.87 million MSTR shares for $300 million net, used $242.6 million to repurchase STRC preferred shares, added $57.4 million to USD Cash. Holdings remain 855,000 BTC at average $75,340.
-Assets: BTC, MSTR, STRC
-Status: CONFIRMED
-Continuing: yes, ongoing corporate treasury management with continued pause in BTC accumulation
-X posts:
-none
-Confirming sources:
-- SEC 8-K | https://www.sec.gov/ix?doc=/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm
-- Unchained | https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/
-
-== MACRO ==
---- ITEM ---
-ID: us-cuba-strikes-risk-off
-Time: 2026-12-28 02:08 ET
-Headline: US precision strikes on Havana facilities send BTC briefly below $48k
-Detail: President Trump announced precision strike against Cuba drone and missile program targeting Havana naval shipyard. BTC fell to lows around $47,646-$47,751 before recovering to near $48,500. Risk-off alongside broader market. Strike described as successful with no further planned.
+ID: abraxas-capital-btc-withdrawal
+Time: 2026-12-30 06:00 ET
+Headline: Abraxas Capital withdraws 2919.8 BTC worth $142M from Binance and Kraken
+Detail: On-chain data shows Abraxas Capital (Heka Funds) withdrew 2919.8 BTC totaling about $142 million. Approximately 2000 BTC from Kraken ($97M) and 919.8 BTC from Binance ($45M). Fund had deposited larger amounts to Kraken earlier. No indication of sales.
 Assets: BTC
 Status: REPORTED
-Continuing: yes, continuing discussion of geopolitical risk-off impact on crypto after Monday's move
+Continuing: yes, continuing pattern of large exchange withdrawals by the fund
 X posts:
-- https://x.com/WatcherGuru/status/2137902410660253968 | @WatcherGuru | 2026-12-29 08:23 ET | views 178057 | likes 1571 | reposts 196 | replies 136
+- https://x.com/lookonchain/status/2138272397786861836 | @lookonchain | 2026-12-30 08:54 ET | views 27218 | likes 76 | reposts 3 | replies 19
 Confirming sources:
-- Bitcoin Magazine | https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike
-- Decrypt | https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below
+- Odaily | https://www.odaily.news/en/newsflash/552484
+
+== MACRO ==
+none
 
 == POLICY AND REGULATION ==
 --- ITEM ---
-ID: south-korea-crypto-market-making
-Time: 2026-12-29 08:41 ET
-Headline: South Korea plans crypto market-making framework under Digital Asset Act
-Detail: Fair Trade Commission said government plans to allow professional institutions to provide liquidity via continuous quotes for newly listed tokens. Aims to reduce volatility and liquidity gaps. Previously restricted due to lack of clear rules.
+ID: judge-stays-single-stock-perps
+Time: 2026-12-29 12:00 ET
+Headline: Federal judge stays CFTC approval of single-stock perpetual futures
+Detail: US District Judge Lorna Schofield stayed CFTC approval of never-expiring single-stock contracts on Kalshi, Coinbase and Bitnomial. Court found likely success on merits that contracts are security-based swaps under SEC, not futures under CFTC, citing lack of delivery obligation and prior treatment. Agency given seven days to comply. Stay pending full merits ruling.
 Assets: n/a
 Status: REPORTED
 Continuing: no
 X posts:
-- https://x.com/WuBlockchain/status/2137906878508359843 | @WuBlockchain | 2026-12-29 08:41 ET | views 10613 | likes 25 | reposts 3 | replies 18
+- https://x.com/BullsCryptolife/status/2138285634276000139 | @BullsCryptolife | 2026-12-30 09:46 ET | views 13 | likes 0 | reposts 0 | replies 1
 Confirming sources:
-- Yonhap via WuBlockchain | https://www.yna.co.kr/view/AKR20261229080600002
+- Decrypt | https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase
+- The Block | https://www.theblock.co/
+
+--- ITEM ---
+ID: south-korea-blocks-naver-upbit-takeover
+Time: 2026-12-30 09:00 ET
+Headline: South Korea antitrust regulator blocks Naver $11B bid for Upbit owner
+Detail: South Korea's Fair Trade Commission blocked Naver Financial's roughly $11 billion takeover of Dunamu, operator of Upbit, the country's largest crypto exchange. Flagged competition risks across multiple markets. Both sides plan to renegotiate.
+Assets: n/a
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/PresidentNoble_/status/2138285415605977377 | @PresidentNoble_ | 2026-12-30 09:45 ET | views 5 | likes 1 | reposts 0 | replies 1
+Confirming sources:
+- none
 
 == NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: extreme-fear-stays-at-12
-Time: 2026-12-29 09:00 ET
-Headline: Fear and Greed holds at 12 Extreme Fear as BTC consolidates near $48300
-Detail: Index at 12 Extreme Fear, down from 13. BTC near $48,300 flat to slightly up. Posts note 47 consecutive days in Extreme Fear zone. Chatter on rotation into lowcaps while majors quiet, liquidations still occurring.
+ID: extreme-fear-stays-at-10
+Time: 2026-12-30 09:00 ET
+Headline: Fear and Greed holds at 10 Extreme Fear with mixed green breadth
+Detail: Index at 10 Extreme Fear, down from 12. BTC near $48600 slightly up. Some posts note majority of top coins green while sentiment remains extreme fear. Chatter on thin holiday volume and upcoming Fed minutes.
 Assets: BTC, ETH
 Status: REPORTED
 Continuing: yes, persistent Extreme Fear readings through year-end with slight further dip today
 X posts:
-- https://x.com/OldmanScalping/status/2137921290157834712 | @OldmanScalping | 2026-12-29 09:38 ET | views 2370 | likes 2 | reposts 1 | replies 1
+- https://x.com/OldmanScalping/status/2138281782533616066 | @OldmanScalping | 2026-12-30 09:31 ET | views 2665 | likes 5 | reposts 1 | replies 2
 Confirming sources:
 - alternative.me | https://alternative.me/crypto/fear-and-greed-index/
 
@@ -125,9 +126,9 @@ Confirming sources:
 - 2027-01-01 00:00 ET | US markets closed for New Year's Day | https://www.nyse.com/
 
 == COLLECTION NOTES ==
-- Fresh data: Dec 28 ETF flows published (BTC +$147.8M, ETH -$9.7M). Mt. Gox 34,358 BTC move from prior window still referenced but no new activity today. Strategy pause continuing. New: suspected Brasil Bitcoin outflows, South Korea market-making plans, Cuba strikes continuing discussion.
-- Key accounts: WuBlockchain, WatcherGuru, Lookonchain, FarsideUK active. Many official accounts quiet over holiday.
-- Prices from CoinDesk around BTC $48,343 (+0.45%), ETH $1,548 (+0.90%). Fear and Greed 12 Extreme Fear confirmed across multiple aggregators.
-- No major new hacks confirmed, listings, or upgrades in window. Thin holiday volume. Searches for many keywords returned mostly noise or older items.
+- Fresh data: Dec 29 ETF flows published (BTC -$12.7M, ETH -$20.0M). Major: Bittensor TAO exploit and chain halt early Dec 30, Abraxas large BTC withdrawal, judge stay on single-stock perps, South Korea antitrust block on Upbit deal. Strategy pause continuing from prior. Extreme Fear at 10.
+- Key accounts: Lookonchain, FarsideUK, WuBlockchain active. Many official accounts quiet over holiday. Searches for many keywords returned mostly noise or older items.
+- Prices from CoinGecko and aggregators around BTC $48600 (+0.6%), ETH $1585 (+2.1%). Fear and Greed 10 Extreme Fear confirmed across multiple sources.
+- No major new listings or chain upgrades in window. Thin holiday volume. Fed minutes later today the main scheduled macro event.
 
-== END OF CRAWL 2026-12-29 ==
+== END OF CRAWL 2026-12-30 ==
