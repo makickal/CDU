@@ -1,155 +1,180 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-29
-run_time_et: 2026-12-29 09:47 ET
-window_et: 2026-12-28 09:00 ET to 2026-12-29 09:47 ET
-projects_count: 5
-posts_count: 6
+date_et: 2026-12-30
+run_time_et: 2026-12-30 09:45 ET
+window_et: 2026-12-29 09:00 ET to 2026-12-30 09:45 ET
+projects_count: 6
+posts_count: 7
 
 === PROJECTS ===
 --- PROJECT ---
-name: Amadeus Protocol
-handle: @ama_protocol
-chain: multi / confidential L1
-category: AI agents infra / confidential trading
-stage: pre-TGE / live Hub
-cap_band: no token
-token_status: no token (pre-TGE)
-popularity_signal: year-end numbers post with high engagement before TGE, $8M raised, agentic volume claims
-newness_evidence: official post states all figures before TGE https://x.com/ama_protocol/status/2137625445054976375
-discovered_via: search and quote posts
-mentioned_by: @ama_protocol, @0xMohii, @s4_eed
-stated_figures: $8M raised; $167M+ agentic volume; 6.7M+ agents created; 670K+ daily active users; 393M+ transactions (from official post)
-official_links: n/a
-dated_events: 2026-12-28: year-end numbers shared
-POST:
-  post_url: https://x.com/ama_protocol/status/2137625445054976375
-  handle: @ama_protocol
-  time_et: 2026-12-28 14:03 ET
-  engagement: likes=595 reposts=275 replies=318 views=49953
-  text: 2026 by the numbers all before TGE: $8M raised, $167M+ agentic volume, 6.7M+ agents, 670K+ DAU, 393M+ transactions
-  figures: $8M raised, $167M+ volume, 6.7M+ agents, 670K+ DAU, 393M+ txs
---- END PROJECT ---
---- PROJECT ---
-name: Perp.com
-handle: @perpdotcom
-chain: n/a
-category: perps on prediction market probabilities
-stage: waitlist / preparing closed beta
+name: Alloco
+handle: @alloco_fi
+chain: BNB Chain
+category: onchain ETF / tokenized strategies
+stage: mainnet
 cap_band: no token
 token_status: no token
-popularity_signal: official announcement of perps on event probabilities with 18k waitlist, closed beta prep, team of 9 no VC
-newness_evidence: official bio and posts no token mentioned, waitlist open https://x.com/perpdotcom/status/2137923029938344191
-discovered_via: search for waitlist perps
-mentioned_by: @perpdotcom, @0xDragonHash
-stated_figures: Over 18,000 people on the waitlist; team of nine with no VC funding; closed beta traders start with $250 no deposit
-official_links: https://Perp.com
-dated_events: 2026-12-29: preparing first wave of closed beta
+popularity_signal: official launch on BNB Chain with thematic ETFT tokens, backed by YZi Labs, multiple accounts discussing the live minting
+newness_evidence: official post announcing live on BNB Chain with no protocol token mentioned https://x.com/alloco_fi/status/2138115358695268595
+discovered_via: search and Principia Research mention
+mentioned_by: @alloco_fi, @PrincipiaRes
+stated_figures: none
+official_links: https://app.allocofi.com
+dated_events: 2026-12-29: officially live on BNB Chain
 POST:
-  post_url: https://x.com/perpdotcom/status/2137923029938344191
-  handle: @perpdotcom
-  time_et: 2026-12-29 09:45 ET
-  engagement: likes=5 reposts=0 replies=5 views=172
-  text: opening access to perps on probabilities up to 5x no expiry, 18k on waitlist, preparing closed beta, team of nine no VC
-  figures: 18,000 on waitlist
+  post_url: https://x.com/alloco_fi/status/2138115358695268595
+  handle: @alloco_fi
+  time_et: 2026-12-29 22:30 ET
+  engagement: likes=36 reposts=5 replies=19 views=7800
+  text: Alloco is officially live on BNB Chain. Own a full basket of thematic or strategy-driven equities in a single token (ETFT). One idea one token, full transparency on holdings weights live iNAV, mint directly into wallet. Backed by YZi Labs.
+  figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: Pyrra
-handle: @pyrrashop
+name: BELL
+handle: @BELLdexFi
 chain: Robinhood Chain
-category: peer-to-peer AI model marketplace
-stage: pre-launch / demo
+category: perps DEX / GPU rental perps
+stage: mainnet
 cap_band: no token
 token_status: no token
-popularity_signal: detailed posts on building public market for AI answers, sellers can connect now, buying soon, no token
-newness_evidence: official posts explicitly no Pyrra token https://x.com/pyrrashop/status/2137918779422130540
-discovered_via: search for public beta / early access
-mentioned_by: @pyrrashop
-stated_figures: 1% fee from sellers; models listed including Claude GPT Gemini etc
+popularity_signal: BELL Perps live on Robinhood Chain mainnet with GPU hour markets (H100 B200 RTX 4090) using real USDG, first trade receipt shared
+newness_evidence: official announcement of live markets and first trade https://x.com/BELLdexFi/status/2138261068447428890
+discovered_via: search for live on Robinhood Chain
+mentioned_by: @BELLdexFi
+stated_figures: vault holds about 6 USDG; position up to 2x up to 4 USDG
 official_links: n/a
-dated_events: none specific
+dated_events: 2026-12-30: BELL Perps live on Robinhood Chain mainnet
 POST:
-  post_url: https://x.com/pyrrashop/status/2137918779422130540
-  handle: @pyrrashop
-  time_et: 2026-12-29 09:28 ET
-  engagement: likes=0 reposts=0 replies=0 views=25
-  text: almost done, market for AI calls on Robinhood Chain, sellers can connect and test now, buying opens later, no token
-  figures: 1% from sellers
+  post_url: https://x.com/BELLdexFi/status/2138261068447428890
+  handle: @BELLdexFi
+  time_et: 2026-12-30 08:09 ET
+  engagement: likes=7 reposts=1 replies=1 views=138
+  text: BELL Perps is live on Robinhood Chain mainnet. Long or short the price of renting a GPU with real USDG. Three markets H100 B200 RTX 4090. First trade with own money: 6 USDG vault then 2x long on H100.
+  figures: 6 USDG vault, 1 USDG margin, fill at $4.207458 per GPU hour
 --- END PROJECT ---
 --- PROJECT ---
-name: SmartX
-handle: @SmartXTerminal
-chain: multi (BNB, ETH, Solana, Base, Robinhood Chain)
-category: social onchain trading app
-stage: public beta
-cap_band: no token
-token_status: no token announced
-popularity_signal: public beta live on iOS Android, social trading with verified onchain positions, backed by YZi Labs, fiat onramp
-newness_evidence: official bio public beta, user posts state no token or airdrop announced yet
-discovered_via: search for public beta
-mentioned_by: @SmartXTerminal, @Ox_Zoza
-stated_figures: trading fees 40% off, standard 0.5%, majors 0.05%, min $0.10; referral 30% commission
-official_links: n/a
-dated_events: public beta live
-POST:
-  post_url: https://x.com/Ox_Zoza/status/2137922313186124123
-  handle: @Ox_Zoza
-  time_et: 2026-12-29 09:42 ET
-  engagement: likes=0 reposts=0 replies=0 views=11
-  text: SmartX public beta live, social trading app backed by YZi Labs, no token announced, copy trades from verified onchain positions
-  figures: fees 0.5%/0.05%, 40% off
---- END PROJECT ---
---- PROJECT ---
-name: Stash Labs
-handle: @rgbstashlabs
-chain: Bitcoin RGB + Lightning
-category: DEX / liquidity for RGB
-stage: public beta
+name: Equator
+handle: @equatormarkets
+chain: Hyperliquid / Elysium
+category: lending / perp-backed credit
+stage: private beta
 cap_band: no token
 token_status: no token
-popularity_signal: public beta live no invite, first true DEX on RGB + Lightning, issue tokens swap BTC to RGB atomically
-newness_evidence: official post public beta live https://x.com/rgbstashlabs/status/2137844246887686418
-discovered_via: search for public beta
-mentioned_by: @rgbstashlabs, @supergodlens
+popularity_signal: private beta for borrowing USDC against open Hyperliquid perp positions without closing the trade
+newness_evidence: official post stating already in private beta https://x.com/equatormarkets/status/2138284402971209783
+discovered_via: search
+mentioned_by: @equatormarkets
 stated_figures: none
 official_links: n/a
-dated_events: 2026-12-29: public beta live
+dated_events: none
 POST:
-  post_url: https://x.com/rgbstashlabs/status/2137844246887686418
-  handle: @rgbstashlabs
-  time_et: 2026-12-29 04:32 ET
-  engagement: likes=21 reposts=6 replies=6 views=3721
-  text: public beta is LIVE no invite needed, issue tokens join launches provide liquidity swap BTC to RGB atomically on Lightning, first true DEX on RGB + Lightning
+  post_url: https://x.com/equatormarkets/status/2138284402971209783
+  handle: @equatormarkets
+  time_et: 2026-12-30 09:41 ET
+  engagement: likes=3 reposts=0 replies=0 views=104
+  text: Your BTC long is a six-month trade. You need USDC for six days. This is exactly why we built perp-backed lending. Borrow USDC against your open Hyperliquid positions without closing the trade. Already in private beta.
+  figures: none
+--- END PROJECT ---
+--- PROJECT ---
+name: Okean Perps
+handle: @okeanperps
+chain: Robinhood Chain / Elysium
+category: perps DEX
+stage: testnet
+cap_band: no token
+token_status: no token
+popularity_signal: permissionless perps on any token stablecoin pool, quantum-resistant demo markets, shipped updates
+newness_evidence: official posts on testnet live with no admin keys https://x.com/okeanperps/status/2138046365926346954
+discovered_via: Principia Research and search
+mentioned_by: @okeanperps, @PrincipiaRes
+stated_figures: none
+official_links: n/a
+dated_events: 2026-12-29: discussed $5B volume context and building long tail perps
+POST:
+  post_url: https://x.com/okeanperps/status/2138046365926346954
+  handle: @okeanperps
+  time_et: 2026-12-29 17:55 ET
+  engagement: likes=2 reposts=0 replies=2 views=57
+  text: People who find coins on a launchpad want leverage on them. The gap is the long tail. Perps still only exist for coins that already got listed. Anyone can open a perp market on a token with a real onchain pool. Live on testnet on Robinhood Chain and Elysium now.
+  figures: none
+--- END PROJECT ---
+--- PROJECT ---
+name: Qubit Protocol
+handle: @Qubit_protocol
+chain: n/a (own L1)
+category: infra / post-quantum L1
+stage: testnet
+cap_band: no token
+token_status: no token
+popularity_signal: public testnet with web wallet and automated faucet now live, post-quantum signatures from genesis
+newness_evidence: official post on wallet and faucet live https://x.com/Qubit_protocol/status/2138071596040327322
+discovered_via: Principia Research
+mentioned_by: @Qubit_protocol, @PrincipiaRes
+stated_figures: claim 1,000 testnet QBT every 24 hours
+official_links: https://qubitprotocol.org/wallet/
+dated_events: 2026-12-30: web wallet and automated faucet live
+POST:
+  post_url: https://x.com/Qubit_protocol/status/2138071596040327322
+  handle: @Qubit_protocol
+  time_et: 2026-12-29 19:36 ET
+  engagement: likes=0 reposts=0 replies=0 views=18
+  text: The Qubit web wallet and automated faucet are now live. Create a post-quantum wallet directly in your browser and claim 1,000 testnet QBT every 24 hours. No installation no registration. Your keys stay with you. Testnet only.
+  figures: 1,000 testnet QBT every 24 hours
+--- END PROJECT ---
+--- PROJECT ---
+name: Shard Prime
+handle: @shardprime
+chain: Polygon
+category: RWA / real estate tokenization
+stage: waitlist
+cap_band: no token
+token_status: no token
+popularity_signal: join the waitlist for fractional real estate ownership on-chain
+newness_evidence: official waitlist post https://x.com/shardprime/status/2138273458010062979
+discovered_via: search for join the waitlist
+mentioned_by: @shardprime
+stated_figures: none
+official_links: n/a
+dated_events: none
+POST:
+  post_url: https://x.com/shardprime/status/2138273458010062979
+  handle: @shardprime
+  time_et: 2026-12-30 08:58 ET
+  engagement: likes=1 reposts=0 replies=1 views=24
+  text: Real estate has been around for centuries, but the way we own it doesn’t have to stay the same. At Shard Prime, we’re bringing real-world assets on-chain and reimagining what it means to own a piece of real estate. Be part of what’s next. Join the waitlist.
   figures: none
 --- END PROJECT ---
 
 === ACCOUNT LOG ===
 @0xQuit: no in-scope posts
-@blknoiz06: no in-scope posts (discussed $PUMP)
+@blknoiz06: no in-scope posts
 @cobie: no in-scope posts
 @CryptoHayes: no in-scope posts
 @dcfgod: no in-scope posts
 @DefiIgnas: no in-scope posts
+@DeFi_Dad: no in-scope posts
 @gainzy222: no in-scope posts
+@hasufl: no in-scope posts
 @HsakaTrades: no in-scope posts
 @milesdeutscher: no in-scope posts
 @punk6529: no in-scope posts
+@Route2FI: no in-scope posts
 @SantiagoAuFund: no in-scope posts
+@TheDeFinvestor: no in-scope posts
 @zhusu: no in-scope posts
 
 === SEARCH LOG ===
-just launched / we're live / mainnet is live / testnet is live / public beta / join the waitlist / early access: SmartX public beta, Pyrra, Perp.com waitlist, Stash Labs public beta, Redoubt Wallet
-building on Solana / built on Robinhood Chain / live on Robinhood Chain / pre-seed / seed round / new perps: Heddle token live excluded, Perp.com
-mid cap OR low cap protocol OR app OR mainnet: limited, mostly memes excluded
+just launched / we're live / mainnet is live / testnet is live / public beta / join the waitlist / early access: Alloco live, BELL live, Equator beta, Okean testnet, Qubit faucet, Shard Prime waitlist
+building on Solana / built on Robinhood Chain / live on Robinhood Chain / pre-seed / seed round / new perps: BELL on Robinhood Chain, Okean on Robinhood Chain
+mid cap OR low cap protocol OR app OR mainnet: limited results, focused on early stages
 from key investor and DeFi accounts: no in-scope project mentions in window
 
 === CRAWL NOTES ===
 excluded_uncertain:
-Heddle - $HEDL token live on Robinhood Chain, launchpad possibly meme-focused, token age unconfirmed under 365 days but borderline
-Dusqfi - private lending waitlist on Ink, low mention volume in window
-Redoubt Wallet - closed beta waitlist, limited popularity signal beyond official
-Sui Agent Payments - live on mainnet but product of established Sui chain
-2027 Verse and other low cap tokens - memecoins excluded
-Jadebound - GameFi / RPG excluded
+Pharos Network - $PROS token active with staking and DeFi, likely established or token age unconfirmed under 365 days; treated as chain/L1 subject
+Real Finance - $ASSET token and testnet rewards, airdrop/farming focus excluded
+Injective Frontier - product of established chain excluded
+Renn Finance - private beta mentioned but limited dedicated posts in window
 access_issues:
-some secondary posts have very low engagement; times converted from GMT to ET (GMT-5)
+some engagement numbers low or N/A on secondary posts; times converted GMT to ET (UTC-5)
 === END ===
