@@ -1,26 +1,27 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-29
-as_of: 2026-12-29 09:48 ET
-window_start: 2026-12-28 09:30 ET
-window_end: 2026-12-29 09:48 ET
-x_searches_run: 18
-accounts_checked: 16
-items_total: 5
+run_date: 2026-12-30
+as_of: 2026-12-30 09:47 ET
+window_start: 2026-12-29 09:30 ET
+window_end: 2026-12-30 09:47 ET
+x_searches_run: 16
+accounts_checked: 18
+items_total: 6
 
 === HEADLINES ===
-- Q20261229-001 Sean Bowe and Zakura announce Hinoki, a post-quantum SNARK for Zcash Ironwood pool, targeting all zk-SNARKs post-quantum within weeks; not a new pool, funds remain spendable.
-- Q20261229-002 Starknet official post details plans to move L2 settlement to its own post-quantum L1 (hash-based signatures, no smart contracts) with mainnet target Q1 2027, offering native settlement to other L2s.
-- Q20261229-003 BNB Chain reiterates four-phase post-quantum roadmap with native signature verification live on BSC Testnet and mainnet targeted for January 2027.
-- Q20261229-004 Fireblocks CEO Michael Shaulov comments that post-quantum algorithms could affect throughput and block sizes across blockchains; company roadmap targets full migration by end of 2027.
-- Q20261229-005 Algorand announces post-quantum enterprise wallets for custodians and exchanges, with sandbox access; builds on existing Falcon-1024 native accounts.
+- Q20261230-001 France PM Sébastien Lecornu warns of AI-powered cyberattacks and states France is accelerating its transition to post-quantum encryption.
+- Q20261230-002 BNB Chain publishes 2027 tech roadmap advancing asset protection and post-quantum security in phases for BSC and New L1.
+- Q20261230-003 Injective confirms ML-DSA-65 accounts and dual classical/post-quantum validator signatures live on Frontier public testnet; 100% of active validators using dual signatures.
+- Q20261230-004 Reports link Bittensor post-quantum key migration feature to suspected wallet drains of ~195k-229k TAO; network paused production; subsequent runtime updates suspend proof-based migrations and revoke invalid bindings.
+- Q20261230-005 TRON DAO Research Lead discusses post-quantum security testing as part of advancing payment infrastructure in NOWPayments 2026 report.
+- Q20261230-006 Solana states post-quantum transactions live on testnet with roadmap to mainnet security by February 2027.
 
 === CORE CHAIN COVERAGE ===
 BTC: 0 items | no post-quantum items found in window
 ETH: 0 items | no post-quantum items found in window
-BNB: 1 items | Q20261229-003
-SOL: 0 items | no post-quantum items found in window
-TRX: 0 items | no post-quantum items found in window
-ZEC: 1 items | Q20261229-001
+BNB: 1 items | Q20261230-002
+SOL: 1 items | Q20261230-006
+TRX: 1 items | Q20261230-005
+ZEC: 0 items | no post-quantum items found in window
 HYPE: 0 items | no post-quantum items found in window
 XMR: 0 items | no post-quantum items found in window
 NEAR: 0 items | no post-quantum items found in window
@@ -30,92 +31,100 @@ BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261229-001 ---
-chains: ZEC
-category: RESEARCH
+--- ITEM Q20261230-001 ---
+chains: OTHER:France
+category: STANDARDS
 source_type: x
-source_kind: core_dev
-handle: @ebfull
-author: Sean Bowe
-posted_et: 2026-12-29 09:33 ET
-url: https://x.com/ebfull/status/2137919938283422123
-likes: 66
-reposts: 19
+source_kind: media
+handle: @DeItaone
+author: *Walter Bloomberg
+posted_et: 2026-12-30 09:46 ET
+url: https://x.com/DeItaone/status/2138285698633388226
+likes: 21
+reposts: 7
 replies: 4
-quotes: 2
-views: 3254
-in_reply_to_or_quoting: https://x.com/ZakuraZcash/status/2137919477241217114
-linked_urls: https://zakura.com/pq/hinoki/
-late_catch: no
-summary: Sean Bowe announces Hinoki, a post-quantum SNARK for Zcash. Team is making all of Zcash's zk-SNARKs post-quantum within the next few weeks. Follow-up posts clarify it is not a new shielded pool; Ironwood remains fully functional with funds spendable without migration. Designed for hardware wallets. Documentation at zakura.com/pq/hinoki/. Collaborators include Tachyon, Valar Group, Shielded Labs, ZODL; multiple audits started, formally verified in Lean. Secondary sources note ~68 KiB proofs, 529ms proving on iPhone 16e.
-text: <<<
-Introducing Hinoki, a post-quantum SNARK for Zcash.
-
-We are making all of Zcash's zk-SNARKs post-quantum within the next few weeks.
->>>
---- END ITEM ---
---- ITEM Q20261229-002 ---
-chains: OTHER:Starknet
-category: OFFICIAL_PLAN
-source_type: x
-source_kind: official
-handle: @Starknet
-author: Starknet
-posted_et: 2026-12-29 08:06 ET
-url: https://x.com/Starknet/status/2137898072655180110
-likes: 236
-reposts: 51
-replies: 26
-quotes: 19
-views: 19156
+quotes: 1
+views: 22709
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Starknet official long-form post explains plans to take control of security by moving L2 settlement from Ethereum to its own post-quantum L1. L1 is a lean base layer for STRK and other assets with no smart contracts, hash-based signatures only, delayed transactions, and optional watchtowers. L2 mainnet target Q1 2027; settlement move a few months after launch. Designed as open post-quantum settlement layer for other L2s. Superior safety and agility over depending on Ethereum's timeline.
+summary: Report of French Prime Minister Sébastien Lecornu warning of unprecedented AI-enabled cyberattacks on government, tax and telecom systems. States France is strengthening cyberdefenses, accelerating transition to post-quantum encryption, and working with Mistral AI on sovereign AI security capabilities. Authorities may temporarily block digital services to contain attacks.
 text: <<<
-How Starknet plans to take control of its own security and extend those protections to other L2s.
-TL;DR
-Starknet L1 is a new base layer for STRK and other assets. Its goal is to keep money safe for the next hundred years in a post-quantum, AI-driven world.
-Starknet L2 will move its settlement from Ethereum to Starknet L1 for two reasons: Safety and Agility.
-The new L1 design with its four principles – simplicity (no smart contracts), vigilance, deliberation and agility, alongside its sole reliance on hash-based cryptography, leads to safety that is superior to that of Ethereum’s planned upgrade.
-Agility calls for removing dependencies on external ecosystems for safety, to allow quick response to new AI and quantum threats.
-The security mechanisms described in our previous posts extend beyond individual accounts to entire networks. Protocol-enforced delays and optional watchtowers give L2s settling on Starknet L1 time to respond to security threats.
-Starknet L1 is a post-quantum settlement layer open to all L2s, as well as an open source blueprint for other networks to adopt. Starknet L2 will be the first network to benefit, but the ambition extends to the wider blockchain ecosystem.
+FRANCE WARNS OF UNPRECEDENTED AI-POWERED CYBERATTACKS
+
+French Prime Minister Sébastien Lecornu warns France is facing cyberattacks of unprecedented scale and intensity, increasingly enabled by artificial intelligence.
+
+Authorities may temporarily block access to certain digital services to contain attacks on critical systems.
+
+Recent targets include government ministries, tax infrastructure and telecommunications systems.
+
+France is strengthening national cyberdefenses, accelerating its transition to post-quantum encryption, and working with Mistral AI to develop sovereign AI-powered security capabilities.
 >>>
 --- END ITEM ---
---- ITEM Q20261229-003 ---
+--- ITEM Q20261230-002 ---
 chains: BNB
 category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @BNBCHAIN
 author: BNB Chain
-posted_et: 2026-12-28 23:00 ET
-url: https://x.com/BNBCHAIN/status/2137760544350457957
-likes: 10
-reposts: 0
-replies: 5
-quotes: 0
-views: 1865
-in_reply_to_or_quoting: https://x.com/BNBCHAIN/status/2136069654460379503
-linked_urls: none
+posted_et: 2026-12-30 07:01 ET
+url: https://x.com/BNBCHAIN/status/2138243966592294988
+likes: 78
+reposts: 12
+replies: 37
+quotes: 9
+views: 23578
+in_reply_to_or_quoting: none
+linked_urls: https://www.bnbchain.org/en/blog/bnb-chain-tech-roadmap-2027
 late_catch: no
-summary: BNB Chain official post states they accelerated transition to post-quantum security with a four-phase roadmap and native post-quantum signature verification live on BSC Testnet. Mainnet targeted for January 2027. Quotes prior post on Phase 0 live and Phase 1 underway.
+summary: BNB Chain official announcement of 2027 tech roadmap. Plans include more BSC capacity, opening New L1 to builders, and advancing asset protection and post-quantum security. Blog details four-phase PQC rollout for BSC starting with wallet signatures (Phase 0 smart accounts with ML-DSA/SLH-DSA), plus emergency-rollout rehearsal on testnet; New L1 public testnet Q1 2027.
 text: <<<
-We accelerated our transition to post-quantum security with a four-phase roadmap and native post-quantum signature verification live on BSC Testnet.
+BNB Chain’s 2027 tech roadmap is here.
 
-Mainnet targeted for January 2027.
+Building on a year of BSC performance gains, we’re planning more capacity, opening the New L1 to more builders, and advancing asset protection and post-quantum security.
+
+See what’s ahead 👇
+https://www.bnbchain.org/en/blog/bnb-chain-tech-roadmap-2027
 >>>
 --- END ITEM ---
---- ITEM Q20261229-004 ---
-chains: OTHER:Fireblocks
-category: COMMENTARY
+--- ITEM Q20261230-003 ---
+chains: OTHER:Injective
+category: TESTNET
+source_type: x
+source_kind: official
+handle: @injective
+author: Injective
+posted_et: 2026-12-30 04:47 ET
+url: https://x.com/injective/status/2138210237681385855
+likes: 206
+reposts: 36
+replies: 17
+quotes: 5
+views: 9444
+in_reply_to_or_quoting: https://x.com/bangjelkoski/status/2137966977834520844
+linked_urls: none
+late_catch: no
+summary: Official Injective post confirms users can generate ML-DSA-65 (NIST FIPS 204) accounts, sign transactions, and verify execution on Frontier public post-quantum testnet. Same scheme usable for RWA issuance, transfers, spot and derivatives orders on native orderbook. Existing accounts can migrate to PQ keys without address or position changes. 100% of active validators using dual classical and post-quantum signatures. Follows Dec 29 launch after IIP-729 governance.
+text: <<<
+You can now generate an ML-DSA-65 account, sign transactions using NIST standardized post-quantum cryptography and verify their execution on Injective Frontier.
+
+Since Injective embeds asset issuance, trading and settlement directly into the network, the same signature scheme can be used to issue RWAs, transfer assets and execute spot and derivatives orders on a fully onchain orderbook.
+
+Existing $INJ accounts can also migrate to post-quantum keys without changing their addresses, moving collateral or closing open positions.
+
+With 100% of active validators already utilizing dual classical and post-quantum signatures, users, builders and institutions can begin accessing and building quantum-resistant financial applications on Injective today.
+>>>
+--- END ITEM ---
+--- ITEM Q20261230-004 ---
+chains: OTHER:Bittensor
+category: ECOSYSTEM
 source_type: web
 source_kind: media
 handle: n/a
-author: CryptoBriefing / Michael Shaulov
-posted_et: 2026-12-29 06:05 ET
-url: https://cryptobriefing.com/fireblocks-ceo-post-quantum-shift-throughput/
+author: TechFlow / BSC News / The Defiant
+posted_et: 2026-12-30 07:22 ET
+url: https://www.techflowpost.com/en-US/newsletter/151754/bittensor-pauses-post-quantum-key-migration-revokes-6-invalid-bindings
 likes: unknown
 reposts: unknown
 replies: unknown
@@ -124,48 +133,75 @@ views: unknown
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Fireblocks CEO Michael Shaulov states post-quantum shift has few downsides but new algorithms could affect throughput and block sizes across all blockchains. Bitcoin migration described as mainly a coordination problem. Fireblocks own roadmap: early upgrades Q1 2027 for API keys, full platform migration by end of 2027. Related open-source Post-Quantum Bitcoin research aims to reduce quantum-resistant tx cost.
+summary: Multiple reports on Dec 30 describe suspected exploitation of Bittensor post-quantum key migration (migrate_with_commitment / proofs) resulting in drains from five wallets of approximately 195,014 to 229,000 TAO. Network halted block production. Subsequent code changes in Runtime 606/607 suspend proof-based migrations, revoke six invalid bindings, and have been deployed to mainnet/testnet/devnet. Prior Dec 18 announcement had moved block production to PQ signatures. Foundation response status unknown in sources reviewed.
 text: <<<
-Fireblocks CEO Michael Shaulov sees few downsides in crypto’s move to post-quantum cryptography. One of them, though, could affect every blockchain.
+According to merged code changes in the GitHub repository RaoFoundation/subtensor, Bittensor has released Runtime 606 and 607, adjusting its existing post-quantum key migration mechanism. Runtime 606 suspends migration to post-quantum keys by submitting proofs, but does not affect keys bound through signatures, accounts that have already completed binding, or the governance recovery mechanism.
 
-In comments reported by Cointelegraph, Shaulov said post-quantum algorithms could affect throughput and block sizes across all blockchains.
+Runtime 607 further removes six invalid proof-based bindings created between blocks 9,832,964 and 9,833,874, allowing the affected accounts to resume using their original signing methods. Code records show that Runtime 607 has been deployed to the mainnet, testnet, and devnet.
+
+Previously, former NEAR core developer Vadim said that the theft of approximately $37 million in Bittensor assets may have been related to the post-quantum key migration feature. The attacker is suspected of submitting migration proofs to replace the keys of high-value wallets and transfer assets.
 >>>
 --- END ITEM ---
---- ITEM Q20261229-005 ---
-chains: OTHER:Algorand
-category: ECOSYSTEM
+--- ITEM Q20261230-005 ---
+chains: TRX
+category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
-handle: @Algorand
-author: Algorand
-posted_et: 2026-12-28 13:15 ET
-url: https://x.com/Algorand/status/2137613338603561322
-likes: unknown
-reposts: unknown
-replies: unknown
-quotes: unknown
-views: unknown
+handle: @trondao
+author: TRON DAO
+posted_et: 2026-12-29 19:47 ET
+url: https://x.com/trondao/status/2138074353602556325
+likes: 61
+reposts: 9
+replies: 18
+quotes: 23
+views: 12873
 in_reply_to_or_quoting: none
-linked_urls: https://algorand.co/pq-enterprise-wallet
+linked_urls: https://report.nowpayments.io/partners/tron/
 late_catch: no
-summary: Algorand official post states every custodian and every exchange will need post-quantum wallets, and Algorand is here to help. Promotes post-quantum enterprise wallets with sandbox access. Builds on existing native Falcon-1024 post-quantum accounts live on mainnet since August 2026 and State Proofs since 2022. Secondary sources note 6 million post-quantum transactions and roadmap for ML-DSA and broader resilience by end of 2027.
+summary: TRON DAO post highlighting comments from Research Lead @thesamreynolds in NOWPayments 2026 Crypto Industry Report. Discusses passkeys, post-quantum security testing, and emerging token standards advancing payment infrastructure on TRON.
 text: <<<
-Every custodian and every exchange will need post-quantum wallets, and Algorand is here to help them get there.
+In @NOWPayments_io’s 2026 Crypto Industry Report, @thesamreynolds, Research Lead at TRON DAO, explores how passkeys, post-quantum security testing, and emerging token standards are advancing payment infrastructure on TRON.
 
-Our CEO @FinTechWilliam on how we plan to bring our PQ technology to as many people as possible, as quickly as possible
+Read the full perspective 👇 
+https://report.nowpayments.io/partners/tron/
+>>>
+--- END ITEM ---
+--- ITEM Q20261230-006 ---
+chains: SOL
+category: OFFICIAL_PLAN
+source_type: x
+source_kind: official
+handle: @solana
+author: Solana
+posted_et: 2026-12-29 13:20 ET
+url: https://x.com/solana/status/2137977124237492612
+likes: 684
+reposts: 102
+replies: 134
+quotes: 16
+views: 80217
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Official Solana post states post-quantum transactions are already live on testnet. References @jacobvcreech explaining the roadmap to post-quantum security on mainnet by February 2027. Links performance work as a security advantage.
+text: <<<
+Solana’s relentless pursuit of performance has become one of its greatest security advantages.
+
+With post-quantum transactions already live on testnet, @jacobvcreech explains the roadmap to post-quantum security on mainnet by February 2027.
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- Zcash Hinoki / Ironwood post-quantum SNARKs | Q20261229-001 | Announced for NU9; integration within next few weeks; not a new pool, existing funds spendable; audits ongoing; formal verification in Lean.
-- Starknet L1 post-quantum settlement layer | Q20261229-002 | Mainnet target Q1 2027; L2 settlement move a few months after launch; open to other L2s; hash-based only, no smart contracts on L1.
-- BNB Chain Hooke / four-phase PQ roadmap | Q20261229-003 | Native PQ signature verification live on BSC Testnet; mainnet targeted January 2027; existing wallets unchanged.
-- Fireblocks post-quantum migration | Q20261229-004 | API keys and internal systems Q1 2027; full platform by end of 2027; notes potential throughput and block size impacts across chains.
-- Algorand post-quantum enterprise wallets and roadmap | Q20261229-005 | Enterprise wallets sandbox open for custodians/exchanges; Falcon-1024 accounts live opt-in; additional schemes and full protocol resilience targeted end of 2027.
+- BNB Chain four-phase PQC roadmap and emergency rehearsal | Q20261230-002 | Phased rollout for BSC starting with smart-account signatures; New L1 public testnet Q1 2027; mainnet PQ target previously noted for January 2027; emergency-rollout rehearsal planned on testnet.
+- Injective Frontier public PQ testnet | Q20261230-003 | Live with ML-DSA-65 and dual signatures for all active validators; rekeying without address change; no published mainnet migration date; follows Q1 2027 readiness target.
+- Bittensor post-quantum key migration incident | Q20261230-004 | Suspected drains via proof-based migration; Runtime 606/607 pauses feature and revokes invalid bindings; deployed; foundation response and full root-cause details pending in public sources.
+- Solana post-quantum mainnet timeline | Q20261230-006 | Testnet transactions live; official messaging points to February 2027 for mainnet asset protection / signatures.
+- Zcash Hinoki post-quantum SNARKs (prior window) | none this window | Targeting mid-January integration into NU9; audits started Dec 28; not a new pool.
 
 === CRAWL NOTES ===
-- Ran required keyword searches including post-quantum variants, ML-DSA/SLH-DSA/Kyber, chain-specific quantum, BIP-related, and account checks for listed official accounts. Focused on official, core-dev, and standards items with secondary confirmation. High volume of low-engagement promotional posts filtered.
-- No new posts from @ethereumfndn, @VitalikButerin, @adam3us, @TheBlueMatt, @jlopp, @solana, @trondao, @HyperliquidX, @monero, @NEARProtocol, @SuiNetwork, @arbitrum, @base, @Optimism, @GoogleQuantumAI, @IBMQuantum, @NIST in the window with significant PQ content.
-- Secondary web sources confirm Zcash Hinoki technical details (proof sizes, performance, BitZ/BEEP), Starknet L1 design and timelines, BNB testnet status, Fireblocks comments, and Algorand enterprise wallet plans plus prior Falcon milestones.
-- No significant quantum hardware (qubit counts, logical qubits, CRQC resource estimates) with direct crypto relevance found in window. Engagement numbers are crawl-time snapshots; some web items have unknown engagement.
+- Ran required keyword searches (post-quantum variants, ML-DSA/SLH-DSA/Kyber, chain-specific quantum, BIP-related) and account checks for listed official accounts. Focused on official, core-dev, standards and high-signal ecosystem items with secondary web confirmation. High volume of low-engagement promotional and price-related posts filtered.
+- No new significant PQ posts in window from @ethereumfndn, @VitalikButerin, @adam3us, @TheBlueMatt, @jlopp, @HyperliquidX, @monero, @NEARProtocol, @SuiNetwork, @arbitrum, @base, @Optimism, @GoogleQuantumAI, @IBMQuantum, @NIST.
+- Secondary sources confirm BNB 2027 roadmap phases and prior Hooke testnet status, Injective Frontier details (ML-DSA-65 sizes ~3309-byte signatures, dual signing, IIP-729), Solana Feb 2027 target, TRON testing mention, and Bittensor migration-related incident reports plus subsequent runtime changes.
+- No significant quantum hardware (qubit counts, logical qubits, CRQC resource estimates) with direct crypto relevance found in window. Engagement numbers are crawl-time snapshots; web items have unknown engagement.
 END_OF_CRAWL
