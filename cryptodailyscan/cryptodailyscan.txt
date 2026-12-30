@@ -1,72 +1,68 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-29
-RUN: scheduled 09:51 ET (Grok Build)
-AS_OF: 2026-12-29 09:51 ET
-WINDOW: 2026-12-28 09:51 ET to 2026-12-29 09:51 ET
+DATE: 2026-12-30
+RUN: scheduled 09:50 ET (Grok Build)
+AS_OF: 2026-12-30 09:50 ET
+WINDOW: 2026-12-29 09:50 ET to 2026-12-30 09:50 ET
 JOB: trading desk watchlist from X
 
 ## 1. PINNED ASSETS
 ASSET: BTC
-X | 0xMoBai | 2026-12-29 09:51 ET | likes=0 reposts=0 replies=0 views=1 | BTC ETF net inflows $147.8M on Dec 28 (IBIT +$78.1M, FBTC +$67.6M); 3rd consecutive day of inflows. [REPORTED] | https://x.com/0xMoBai/status/2137924485466718418
-X | Drayzor223571 | 2026-12-29 09:49 ET | likes=0 reposts=0 replies=0 views=n/a | 63.5% of Binance accounts long BTC with 119,467 BTC in OI; funding +0.0041%. [REPORTED] | https://x.com/Drayzor223571/status/2137923900159807613
+X | thepfund | 2026-12-30 09:48 ET | likes=1 reposts=0 replies=0 views=296 | 12/29 Bitcoin ETF Total Net Flow: $-12.63m; Month-to-date –$1.56B; 2026 YTD –$7.35B. IBIT -$14.10m, FBTC +$13.53m. [REPORTED] | https://x.com/thepfund/status/2138286039647363295
+X | Judgment11111 | 2026-12-30 09:47 ET | likes=0 reposts=0 replies=0 views=8 | $BTC ending 2026 down about 44% after 6.34% drop in 2025; US spot ETFs lost about $7.5B this year. [REPORTED] | https://x.com/Judgment11111/status/2138285865738915885
 ASSET: ETH
-X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | Whale short $6.24M ETH at $2,480, now $1,557; open profit noted. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
+X | MarketVerdictAI | 2026-12-30 09:49 ET | likes=0 reposts=0 replies=0 views=3 | Aave Clears $83.72 Million in Bad Debt Following rsETH Exploit. [REPORTED] | https://x.com/MarketVerdictAI/status/2138286444246364228
 ASSET: SOL
-X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | Whale short $13.2M SOL at $96.19, now $59.90. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
-X | Chartsenseai | 2026-12-29 09:51 ET | likes=1 reposts=0 replies=0 views=7 | $SOL 4h at 60.56 resistance; bearish scan with crowded long funding. [REPORTED] | https://x.com/Chartsenseai/status/2137924389857272246
+NONE FOUND (no high-relevance price/funding posts retrieved in window)
 ASSET: HYPE
-X | dxttools | 2026-12-29 08:05 ET | likes=7 reposts=3 replies=3 views=809 | $HYPE trading at $68; levels $60-62 downside liquidity, $73-75 upside. [REPORTED] | https://x.com/dxttools/status/2137897813165953365
-X | Drallio | 2026-12-29 09:36 ET | likes=2 reposts=0 replies=2 views=878 | Hyperliquid made $84.51M revenue last 30 days, mostly to buybacks and burns of $HYPE. [REPORTED] | https://x.com/Drallio/status/2137920574597070945
-X | HyperWireHQ | 2026-12-29 09:40 ET | likes=0 reposts=0 replies=0 views=5 | Assistance Fund bought 18.0K HYPE (~$1.23M); HERMES volume fell 92.6%. [REPORTED] | https://x.com/HyperWireHQ/status/2137921590763421920
+X | coldcoldcat | 2026-12-30 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Grayscale: Buybacks tokens more than doubled, led by $HYPE; relative to BTC ~+160%. [REPORTED] | https://x.com/coldcoldcat/status/2138286502698443115
+X | thesogle_ | 2026-12-29 05:39 ET | likes=16 reposts=2 replies=6 views=448 | $68.25 HYPE; $1.72B all-time revenue; 41.8% of perp OI from HIP-3; $2.05B traded today. [REPORTED] | https://x.com/thesogle_/status/2137861059977331013
 
 ## 2. LEADING 10 PROJECTS
 RANK: 1
 PROJECT: Hyperliquid | $HYPE
-DISTINCT_ACCOUNTS_24H: 8
-ENGAGEMENT: likes=50+ reposts=10+ replies=15+
-WHY_ON_X: Price around $68, strong 30d revenue $84.51M funding burns, new listings and agent trading, funding flipped negative in spots.
-X | Drallio | 2026-12-29 09:36 ET | likes=2 reposts=0 replies=2 views=878 | $84.51M 30d revenue to burns. [REPORTED] | https://x.com/Drallio/status/2137920574597070945
-X | trader1sz | 2026-12-29 09:19 ET | likes=42 reposts=6 replies=4 views=9665 | Longs played well, now rotation lower expected. | https://x.com/trader1sz/status/2137916428464579035
-X | dxttools | 2026-12-29 08:05 ET | likes=7 reposts=3 replies=3 views=809 | Liquidity levels noted. [REPORTED] | https://x.com/dxttools/status/2137897813165953365
+DISTINCT_ACCOUNTS_24H: 5
+ENGAGEMENT: likes=20+ reposts=4+ replies=10+
+WHY_ON_X: Grayscale highlights buybacks leading performance; daily metrics on burns, volume, HIP-3 OI share.
+X | coldcoldcat | 2026-12-30 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Grayscale buybacks led by $HYPE. | https://x.com/coldcoldcat/status/2138286502698443115
+X | thesogle_ | 2026-12-29 05:39 ET | likes=16 reposts=2 replies=6 views=448 | Price $68.25, volume and revenue metrics. [REPORTED] | https://x.com/thesogle_/status/2137861059977331013
 RANK: 2
 PROJECT: Variational | $VAR
-DISTINCT_ACCOUNTS_24H: 6
-ENGAGEMENT: likes=15 reposts=0 replies=5
-WHY_ON_X: TGE Jan 20 2027 on Arc; points snapshot Jan 15; community posts on generational potential and points farming.
-X | givenoxbt | 2026-12-29 09:41 ET | likes=10 reposts=0 replies=3 views=262 | Variational will be generational. | https://x.com/givenoxbt/status/2137922082935812189
-X | PixelRey_x | 2026-12-29 09:42 ET | likes=0 reposts=0 replies=0 views=10 | Final points snapshot Jan 15 00:00 UTC; TGE Jan 20. | https://x.com/PixelRey_x/status/2137922214821494851
-X | tokyouxbt | 2026-12-29 09:45 ET | likes=2 reposts=0 replies=0 views=81 | $VAR TGE delayed note in year-end wrap. | https://x.com/tokyouxbt/status/2137922839244362228
-RANK: 3
-PROJECT: Bitcoin | $BTC
 DISTINCT_ACCOUNTS_24H: 4
-ENGAGEMENT: likes=0 reposts=0 replies=1
-WHY_ON_X: ETF inflows continuing on Dec 28; long positioning on Binance; year-end level watching.
-X | 0xMoBai | 2026-12-29 09:51 ET | likes=0 reposts=0 replies=0 views=1 | $147.8M ETF inflows Dec 28. [REPORTED] | https://x.com/0xMoBai/status/2137924485466718418
-RANK: 4
-PROJECT: RWA / Tokenized Assets | mixed
+ENGAGEMENT: likes=3 reposts=0 replies=0
+WHY_ON_X: Points program ending notes, buybacks on docs, community staying for features, TGE timeline.
+X | givenoxbt | 2026-12-30 09:47 ET | likes=2 reposts=0 replies=0 views=140 | Buybacks back on Variational docs. | https://x.com/givenoxbt/status/2138285766266777695
+X | PerpAlpha | 2026-12-30 09:37 ET | likes=0 reposts=0 replies=0 views=2 | Staying on Variational post Jan 15 points. | https://x.com/PerpAlpha/status/2138283352167698509
+RANK: 3
+PROJECT: Zcash | $ZEC
 DISTINCT_ACCOUNTS_24H: 3
-ENGAGEMENT: likes=4 reposts=0 replies=1
-WHY_ON_X: $42.9B tokenized RWAs (bonds, credit, equities) nearly doubled YoY; Aave leading DeFi venues for tokenized funds/stocks.
-X | cryptowithchinu | 2026-12-29 09:48 ET | likes=1 reposts=0 replies=0 views=18 | $42.9B RWAs, ~89% growth YoY; only ~10% in DeFi. [REPORTED] | https://x.com/cryptowithchinu/status/2137923669322354844
-X | RWAFoundation_ | 2026-12-29 09:47 ET | likes=3 reposts=0 replies=0 views=397 | Tokenized funds $3.8B led by Aave; stocks $257.4M. [REPORTED] | https://x.com/RWAFoundation_/status/2137923445077823586
+ENGAGEMENT: likes=3 reposts=1 replies=4
+WHY_ON_X: Privacy and quantum resistance upgrades (Hinoki); price action discussion; CEO debate on old pools.
+X | BSCNews | 2026-12-30 09:48 ET | likes=2 reposts=1 replies=4 views=4026 | StarkWare CEO on Zcash old privacy pools vs Hinoki PQ upgrade. | https://x.com/BSCNews/status/2138285983132946757
+X | crypto_epoch | 2026-12-30 09:47 ET | likes=0 reposts=0 replies=0 views=178 | $ZEC price rise post-PQ update, ~15% in 24h. [REPORTED] | https://x.com/crypto_epoch/status/2138285780380307859
+RANK: 4
+PROJECT: Bitcoin | $BTC
+DISTINCT_ACCOUNTS_24H: 3
+ENGAGEMENT: likes=3 reposts=1 replies=1
+WHY_ON_X: ETF outflows on Dec 29; year-end performance notes; options and exchange balances.
+X | thepfund | 2026-12-30 09:48 ET | likes=1 reposts=0 replies=0 views=296 | Dec 29 ETF net outflow -$12.63m. [REPORTED] | https://x.com/thepfund/status/2138286039647363295
 RANK: 5
 PROJECT: Ethereum | $ETH
 DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=11 reposts=3 replies=2
-WHY_ON_X: Whale short positions highlighted alongside SOL.
-X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | ETH short details. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
+ENGAGEMENT: likes=1 reposts=0 replies=0
+WHY_ON_X: Mentions in Aave exploit resolution and quantum research incentives.
+X | MarketVerdictAI | 2026-12-30 09:49 ET | likes=0 reposts=0 replies=0 views=3 | Aave bad debt clearance after rsETH. [REPORTED] | https://x.com/MarketVerdictAI/status/2138286444246364228
 RANK: 6
-PROJECT: Solana | $SOL
-DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=12 reposts=3 replies=2
-WHY_ON_X: Whale short and chart resistance notes; ecosystem activity continues.
-X | Rei00zk | 2026-12-29 09:46 ET | likes=11 reposts=3 replies=2 views=196 | SOL short. [REPORTED] | https://x.com/Rei00zk/status/2137923221664022606
+PROJECT: NONE FOUND
+DISTINCT_ACCOUNTS_24H: n/a
+ENGAGEMENT: n/a
+WHY_ON_X: n/a
+X | NONE FOUND
 RANK: 7
-PROJECT: QuantPerp | $QUANT (no major token)
-DISTINCT_ACCOUNTS_24H: 1
-ENGAGEMENT: likes=3 reposts=0 replies=1
-WHY_ON_X: New Solana project “Trade the Traders” with Toly interaction; perps/memecoin/portfolio markets on Percolator.
-X | stitchdegen | 2026-12-29 09:50 ET | likes=3 reposts=0 replies=1 views=674 | Detailed analysis of QuantPerp launch and on-chain. | https://x.com/stitchdegen/status/2137924245795786806
+PROJECT: NONE FOUND
+DISTINCT_ACCOUNTS_24H: n/a
+ENGAGEMENT: n/a
+WHY_ON_X: n/a
+X | NONE FOUND
 RANK: 8
 PROJECT: NONE FOUND
 DISTINCT_ACCOUNTS_24H: n/a
@@ -87,26 +83,24 @@ WHY_ON_X: n/a
 X | NONE FOUND
 
 ## 3. LEADING NARRATIVES
-NARRATIVE: Perps DEXs
-DISTINCT_ACCOUNTS_24H: 12
-WHY_HOT_NOW: Hyperliquid dominates with revenue/burn metrics and price levels; Variational TGE and points deadlines drawing sustained attention; new products like QuantPerp emerging.
-LEADER_1: Hyperliquid | $HYPE | 8 | Revenue burns, liquidity levels, and continued trading activity
-LEADER_2: Variational | $VAR | 6 | Jan 20 TGE on Arc with points snapshot Jan 15
-X | Drallio | 2026-12-29 09:36 ET | likes=2 reposts=0 replies=2 views=878 | 30d revenue $84.51M. [REPORTED] | https://x.com/Drallio/status/2137920574597070945
-X | givenoxbt | 2026-12-29 09:41 ET | likes=10 reposts=0 replies=3 views=262 | Generational potential. | https://x.com/givenoxbt/status/2137922082935812189
-X | PixelRey_x | 2026-12-29 09:42 ET | likes=0 reposts=0 replies=0 views=10 | Snapshot and TGE dates. | https://x.com/PixelRey_x/status/2137922214821494851
+NARRATIVE: Perps DEXs / Buybacks
+DISTINCT_ACCOUNTS_24H: 7
+WHY_HOT_NOW: Grayscale report highlighting buyback tokens (led by HYPE) outperforming; ongoing discussion of Hyperliquid metrics and Variational points/TGE.
+LEADER_1: Hyperliquid | $HYPE | 5 | Buybacks and daily volume/revenue stats
+LEADER_2: Variational | $VAR | 4 | Points program wind-down and feature retention
+X | coldcoldcat | 2026-12-30 09:50 ET | likes=0 reposts=0 replies=0 views=n/a | Grayscale on HYPE buybacks. | https://x.com/coldcoldcat/status/2138286502698443115
+X | givenoxbt | 2026-12-30 09:47 ET | likes=2 reposts=0 replies=0 views=140 | Variational buybacks note. | https://x.com/givenoxbt/status/2138285766266777695
 
-NARRATIVE: RWA / Tokenized Assets
+NARRATIVE: Privacy / Post-Quantum
 DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: Reports of $42.9B tokenized RWA market nearly doubling; Aave leading DeFi integration of tokenized funds and stocks; SEC commissioner comments on tokenized-stock rules.
-LEADER_1: Aave | $AAVE | 2 | Leading venues for tokenized funds and commodities in DeFi
-LEADER_2: Tokenized stocks / general RWA | mixed | 3 | Growth stats and regulatory discussion
-X | cryptowithchinu | 2026-12-29 09:48 ET | likes=1 reposts=0 replies=0 views=18 | $42.9B RWAs, 89% YoY growth. [REPORTED] | https://x.com/cryptowithchinu/status/2137923669322354844
-X | RWAFoundation_ | 2026-12-29 09:47 ET | likes=3 reposts=0 replies=0 views=397 | Aave leads multiple tokenized categories. [REPORTED] | https://x.com/RWAFoundation_/status/2137923445077823586
-X | BullsCryptolife | 2026-12-29 09:47 ET | likes=0 reposts=0 replies=1 views=8 | SEC commissioners on tokenized-stock rulemaking. | https://x.com/BullsCryptolife/status/2137923436810756380
+WHY_HOT_NOW: Zcash Hinoki PQ upgrade discussions, price moves, and debates on legacy pool security; broader quantum narrative in crypto.
+LEADER_1: Zcash | $ZEC | 3 | Hinoki upgrade and price reaction
+LEADER_2: Bittensor / TAO | $TAO | 1 | Quantum key drain speculation (limited)
+X | BSCNews | 2026-12-30 09:48 ET | likes=2 reposts=1 replies=4 views=4026 | Zcash pools vs Hinoki debate. | https://x.com/BSCNews/status/2138285983132946757
+X | crypto_epoch | 2026-12-30 09:47 ET | likes=0 reposts=0 replies=0 views=178 | ZEC price surge post-update. [REPORTED] | https://x.com/crypto_epoch/status/2138285780380307859
 
 ## 4. CRAWL LOG
-SEARCHES_RUN: 15
-X_POSTS_CAPTURED: 40+
-GAPS: Limited high-engagement recent posts in the exact 24h window; distinct account counts derived only from retrieved results (not exhaustive platform-wide); many narrative searches returned non-crypto or low-relevance posts; no additional projects cleared higher attention thresholds beyond those listed.
+SEARCHES_RUN: 12
+X_POSTS_CAPTURED: 55+
+GAPS: Many keyword searches returned low-relevance or non-crypto posts; distinct account counts limited to actually retrieved posts in window; no exhaustive platform ranking possible; SOL pinned had no relevant retrieved posts; additional projects did not clear attention threshold in retrieved results.
 === END ===
