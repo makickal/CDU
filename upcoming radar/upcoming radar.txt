@@ -1,148 +1,125 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-30
-run_time_et: 2026-12-30 09:45 ET
-window_et: 2026-12-29 09:00 ET to 2026-12-30 09:45 ET
-projects_count: 6
-posts_count: 7
+date_et: 2026-12-31
+run_time_et: 2026-12-31 09:48 ET
+window_et: 2026-12-30 09:00 ET to 2026-12-31 09:48 ET
+projects_count: 5
+posts_count: 6
 
 === PROJECTS ===
+--- PROJECT ---
+name: REAL Finance
+handle: @RealFinOfficial
+chain: Avalanche L1
+category: RWA / institutional tokenization L1
+stage: testnet
+cap_band: no token
+token_status: no token (testnet $ASSET)
+popularity_signal: public testnet live with 7,000+ transactions in first 24 hours, multiple accounts posting about Season 0 quests and $200k reward pool, mainnet targeted Q1 2027, $29M reported funding
+newness_evidence: official post on public testnet open https://x.com/RealFinOfficial/status/2138326756893573299
+discovered_via: search for testnet is live
+mentioned_by: @RealFinOfficial, @amig0x, @dhnhatdng
+stated_figures: $29M reported funding (Nimbus Capital $25M), $1.4B institutional asset commitments, $3.5B asset pipeline, 7,000+ testnet tx in 24h, up to $200k reward pool
+official_links: https://real.finance
+dated_events: 2026-12-30: public testnet open; mainnet Q1 2027
+POST:
+  post_url: https://x.com/RealFinOfficial/status/2138326756893573299
+  handle: @RealFinOfficial
+  time_et: 2026-12-30 12:30 ET
+  engagement: likes=207 reposts=95 replies=100 views=6253
+  text: 7,000+ transactions on REAL testnet in first 24 hours. Testnet is now open to the public, stress-testing ahead of mainnet. Explorer link provided.
+  figures: 7,000+ transactions
+--- END PROJECT ---
 --- PROJECT ---
 name: Alloco
 handle: @alloco_fi
 chain: BNB Chain
-category: onchain ETF / tokenized strategies
+category: onchain ETF / ETFT
 stage: mainnet
 cap_band: no token
 token_status: no token
-popularity_signal: official launch on BNB Chain with thematic ETFT tokens, backed by YZi Labs, multiple accounts discussing the live minting
-newness_evidence: official post announcing live on BNB Chain with no protocol token mentioned https://x.com/alloco_fi/status/2138115358695268595
-discovered_via: search and Principia Research mention
-mentioned_by: @alloco_fi, @PrincipiaRes
+popularity_signal: continued activity with new thematic tokens like AICB for AI security stocks, official posts on live minting and holdings transparency, backed by YZi Labs
+newness_evidence: prior live announcement and ongoing official posts with no protocol token
+discovered_via: search and previous mentions
+mentioned_by: @alloco_fi
 stated_figures: none
 official_links: https://app.allocofi.com
-dated_events: 2026-12-29: officially live on BNB Chain
+dated_events: none new in window
 POST:
-  post_url: https://x.com/alloco_fi/status/2138115358695268595
+  post_url: https://x.com/alloco_fi/status/2138639650998894874
   handle: @alloco_fi
-  time_et: 2026-12-29 22:30 ET
-  engagement: likes=36 reposts=5 replies=19 views=7800
-  text: Alloco is officially live on BNB Chain. Own a full basket of thematic or strategy-driven equities in a single token (ETFT). One idea one token, full transparency on holdings weights live iNAV, mint directly into wallet. Backed by YZi Labs.
+  time_et: 2026-12-31 09:13 ET
+  engagement: likes=5 reposts=1 replies=2 views=181
+  text: JUST IN: Alloco's AICB gives exposure to AI security leaders (PANW, CRWD, OKTA, FTNT, ZS). One token, holdings visible onchain. Explore AICB.
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: BELL
-handle: @BELLdexFi
-chain: Robinhood Chain
-category: perps DEX / GPU rental perps
-stage: mainnet
-cap_band: no token
-token_status: no token
-popularity_signal: BELL Perps live on Robinhood Chain mainnet with GPU hour markets (H100 B200 RTX 4090) using real USDG, first trade receipt shared
-newness_evidence: official announcement of live markets and first trade https://x.com/BELLdexFi/status/2138261068447428890
-discovered_via: search for live on Robinhood Chain
-mentioned_by: @BELLdexFi
-stated_figures: vault holds about 6 USDG; position up to 2x up to 4 USDG
-official_links: n/a
-dated_events: 2026-12-30: BELL Perps live on Robinhood Chain mainnet
-POST:
-  post_url: https://x.com/BELLdexFi/status/2138261068447428890
-  handle: @BELLdexFi
-  time_et: 2026-12-30 08:09 ET
-  engagement: likes=7 reposts=1 replies=1 views=138
-  text: BELL Perps is live on Robinhood Chain mainnet. Long or short the price of renting a GPU with real USDG. Three markets H100 B200 RTX 4090. First trade with own money: 6 USDG vault then 2x long on H100.
-  figures: 6 USDG vault, 1 USDG margin, fill at $4.207458 per GPU hour
---- END PROJECT ---
---- PROJECT ---
-name: Equator
-handle: @equatormarkets
-chain: Hyperliquid / Elysium
-category: lending / perp-backed credit
-stage: private beta
-cap_band: no token
-token_status: no token
-popularity_signal: private beta for borrowing USDC against open Hyperliquid perp positions without closing the trade
-newness_evidence: official post stating already in private beta https://x.com/equatormarkets/status/2138284402971209783
-discovered_via: search
-mentioned_by: @equatormarkets
-stated_figures: none
-official_links: n/a
-dated_events: none
-POST:
-  post_url: https://x.com/equatormarkets/status/2138284402971209783
-  handle: @equatormarkets
-  time_et: 2026-12-30 09:41 ET
-  engagement: likes=3 reposts=0 replies=0 views=104
-  text: Your BTC long is a six-month trade. You need USDC for six days. This is exactly why we built perp-backed lending. Borrow USDC against your open Hyperliquid positions without closing the trade. Already in private beta.
-  figures: none
---- END PROJECT ---
---- PROJECT ---
-name: Okean Perps
-handle: @okeanperps
-chain: Robinhood Chain / Elysium
-category: perps DEX
-stage: testnet
-cap_band: no token
-token_status: no token
-popularity_signal: permissionless perps on any token stablecoin pool, quantum-resistant demo markets, shipped updates
-newness_evidence: official posts on testnet live with no admin keys https://x.com/okeanperps/status/2138046365926346954
-discovered_via: Principia Research and search
-mentioned_by: @okeanperps, @PrincipiaRes
-stated_figures: none
-official_links: n/a
-dated_events: 2026-12-29: discussed $5B volume context and building long tail perps
-POST:
-  post_url: https://x.com/okeanperps/status/2138046365926346954
-  handle: @okeanperps
-  time_et: 2026-12-29 17:55 ET
-  engagement: likes=2 reposts=0 replies=2 views=57
-  text: People who find coins on a launchpad want leverage on them. The gap is the long tail. Perps still only exist for coins that already got listed. Anyone can open a perp market on a token with a real onchain pool. Live on testnet on Robinhood Chain and Elysium now.
-  figures: none
---- END PROJECT ---
---- PROJECT ---
-name: Qubit Protocol
-handle: @Qubit_protocol
-chain: n/a (own L1)
-category: infra / post-quantum L1
-stage: testnet
-cap_band: no token
-token_status: no token
-popularity_signal: public testnet with web wallet and automated faucet now live, post-quantum signatures from genesis
-newness_evidence: official post on wallet and faucet live https://x.com/Qubit_protocol/status/2138071596040327322
-discovered_via: Principia Research
-mentioned_by: @Qubit_protocol, @PrincipiaRes
-stated_figures: claim 1,000 testnet QBT every 24 hours
-official_links: https://qubitprotocol.org/wallet/
-dated_events: 2026-12-30: web wallet and automated faucet live
-POST:
-  post_url: https://x.com/Qubit_protocol/status/2138071596040327322
-  handle: @Qubit_protocol
-  time_et: 2026-12-29 19:36 ET
-  engagement: likes=0 reposts=0 replies=0 views=18
-  text: The Qubit web wallet and automated faucet are now live. Create a post-quantum wallet directly in your browser and claim 1,000 testnet QBT every 24 hours. No installation no registration. Your keys stay with you. Testnet only.
-  figures: 1,000 testnet QBT every 24 hours
---- END PROJECT ---
---- PROJECT ---
-name: Shard Prime
-handle: @shardprime
-chain: Polygon
-category: RWA / real estate tokenization
+name: Spout Finance
+handle: @SpoutFi
+chain: Solana
+category: lending / RWA credit
 stage: waitlist
 cap_band: no token
 token_status: no token
-popularity_signal: join the waitlist for fractional real estate ownership on-chain
-newness_evidence: official waitlist post https://x.com/shardprime/status/2138273458010062979
-discovered_via: search for join the waitlist
-mentioned_by: @shardprime
+popularity_signal: posts on tokenizing stocks for borrowing at 0% APR, waitlist signup, backed by Solana Labs, Ondo, Anchorage; community discussing custody and access
+newness_evidence: official bio and posts on waitlist for borrow against equities https://x.com/SpoutFi/status/2138594767311151603
+discovered_via: search and list post
+mentioned_by: @SpoutFi, @steinRWA
 stated_figures: none
-official_links: n/a
+official_links: waitlist link in bio
 dated_events: none
 POST:
-  post_url: https://x.com/shardprime/status/2138273458010062979
-  handle: @shardprime
-  time_et: 2026-12-30 08:58 ET
-  engagement: likes=1 reposts=0 replies=1 views=24
-  text: Real estate has been around for centuries, but the way we own it doesn’t have to stay the same. At Shard Prime, we’re bringing real-world assets on-chain and reimagining what it means to own a piece of real estate. Be part of what’s next. Join the waitlist.
+  post_url: https://x.com/SpoutFi/status/2138594767311151603
+  handle: @SpoutFi
+  time_et: 2026-12-31 06:15 ET
+  engagement: likes=19 reposts=3 replies=2 views=492
+  text: 2027 will be the year of real financial utility onchain.
   figures: none
+--- END PROJECT ---
+--- PROJECT ---
+name: FloFi
+handle: @FloFi_xyz
+chain: multichain
+category: infra / AI DeFi interface
+stage: public beta
+cap_band: no token
+token_status: no token
+popularity_signal: official recap of moving from waitlist to public beta in 2026, turning sentences into multichain DeFi workflows
+newness_evidence: official post on public beta https://x.com/FloFi_xyz/status/2138607110728417731
+discovered_via: search for public beta
+mentioned_by: @FloFi_xyz
+stated_figures: none
+official_links: n/a
+dated_events: 2026: from waitlist to public beta
+POST:
+  post_url: https://x.com/FloFi_xyz/status/2138607110728417731
+  handle: @FloFi_xyz
+  time_et: 2026-12-31 07:04 ET
+  engagement: likes=3 reposts=3 replies=0 views=90
+  text: In 2026, we went from a waitlist to a public beta, turning simple sentences into complex, multichain workflows. Thank you for building FloFi with us.
+  figures: none
+--- END PROJECT ---
+--- PROJECT ---
+name: SoDEX
+handle: @sodex_official
+chain: ValueChain / L1 by SoSoValue
+category: perps DEX / trading app
+stage: public beta
+cap_band: no token
+token_status: no token
+popularity_signal: iOS public beta launched with 10,000 TestFlight spots, new features for price alerts, chart orders, P&L calendar; community sharing and rewards discussion
+newness_evidence: official announcement of iOS Public Beta https://x.com/sodex_official/status/2138580197775675440
+discovered_via: search for public beta
+mentioned_by: @sodex_official, @Traypoundcrypto
+stated_figures: 10,000 TestFlight spots, $500 app volume for Blind Box reward
+official_links: https://sodex.com
+dated_events: 2026-12-31: iOS Public Beta open
+POST:
+  post_url: https://x.com/sodex_official/status/2138580197775675440
+  handle: @sodex_official
+  time_et: 2026-12-31 05:17 ET
+  engagement: likes=46 reposts=8 replies=18 views=2558
+  text: SoDEX iOS Public Beta is here! Opening 10,000 Early Access spots through Apple TestFlight. New features: price alerts, orders from chart, fiat to USDC, P&L calendar. Early tester rewards for $500 volume.
+  figures: 10,000 spots, $500 volume for reward
 --- END PROJECT ---
 
 === ACCOUNT LOG ===
@@ -164,17 +141,17 @@ POST:
 @zhusu: no in-scope posts
 
 === SEARCH LOG ===
-just launched / we're live / mainnet is live / testnet is live / public beta / join the waitlist / early access: Alloco live, BELL live, Equator beta, Okean testnet, Qubit faucet, Shard Prime waitlist
-building on Solana / built on Robinhood Chain / live on Robinhood Chain / pre-seed / seed round / new perps: BELL on Robinhood Chain, Okean on Robinhood Chain
-mid cap OR low cap protocol OR app OR mainnet: limited results, focused on early stages
-from key investor and DeFi accounts: no in-scope project mentions in window
+just launched / we're live / mainnet is live / testnet is live / public beta: REAL Finance testnet, FloFi beta, SoDEX iOS beta
+join the waitlist / early access / building on Solana / live on Robinhood Chain: Spout waitlist, limited RH Chain hits in window
+new perps / prediction market / tokenized stocks / RWA: REAL Finance RWA, Spout RWA lending, Alloco ETFT
+from key accounts: no new in-scope project names in window
 
 === CRAWL NOTES ===
 excluded_uncertain:
-Pharos Network - $PROS token active with staking and DeFi, likely established or token age unconfirmed under 365 days; treated as chain/L1 subject
-Real Finance - $ASSET token and testnet rewards, airdrop/farming focus excluded
-Injective Frontier - product of established chain excluded
-Renn Finance - private beta mentioned but limited dedicated posts in window
+Ocelot - leveraged tokens on Solana mentioned in lists but limited dedicated official posts confirming stage and token age in window
+Qubit Protocol - testnet active previously but no fresh confirmation of new activity or token status in this window
+BELL / Okean / Equator - prior activity but no new posts confirming continued rising popularity in exact window for this run
+Perceptron Marketplace - beta launch mentioned but token $PCT details and age unconfirmed as under 1 year without more evidence
 access_issues:
-some engagement numbers low or N/A on secondary posts; times converted GMT to ET (UTC-5)
+some secondary posts had low views or missing exact engagement; times converted from GMT (UTC-5 for ET)
 === END ===
