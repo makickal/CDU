@@ -1,26 +1,26 @@
 QRISK_PQ_CRAWL v2
-run_date: 2026-12-30
-as_of: 2026-12-30 09:47 ET
-window_start: 2026-12-29 09:30 ET
-window_end: 2026-12-30 09:47 ET
-x_searches_run: 16
-accounts_checked: 18
+run_date: 2026-12-31
+as_of: 2026-12-31 09:51 ET
+window_start: 2026-12-30 09:30 ET
+window_end: 2026-12-31 09:51 ET
+x_searches_run: 18
+accounts_checked: 16
 items_total: 6
 
 === HEADLINES ===
-- Q20261230-001 France PM Sébastien Lecornu warns of AI-powered cyberattacks and states France is accelerating its transition to post-quantum encryption.
-- Q20261230-002 BNB Chain publishes 2027 tech roadmap advancing asset protection and post-quantum security in phases for BSC and New L1.
-- Q20261230-003 Injective confirms ML-DSA-65 accounts and dual classical/post-quantum validator signatures live on Frontier public testnet; 100% of active validators using dual signatures.
-- Q20261230-004 Reports link Bittensor post-quantum key migration feature to suspected wallet drains of ~195k-229k TAO; network paused production; subsequent runtime updates suspend proof-based migrations and revoke invalid bindings.
-- Q20261230-005 TRON DAO Research Lead discusses post-quantum security testing as part of advancing payment infrastructure in NOWPayments 2026 report.
-- Q20261230-006 Solana states post-quantum transactions live on testnet with roadmap to mainnet security by February 2027.
+- Q20261231-001 US agencies (NSA, CISA, NIST, ONCD, ODNI) issue follow-up joint statement urging accelerated PQC migration for DSA, deprecated DH groups, pairing-based crypto, and prime-field EC curves other than P-384/P-521 including P-256 and Ed25519, citing mathematical discoveries by US frontier SI labs.
+- Q20261231-002 Bitcoin developers (including Antoine Poinsot, Matt Corallo) update Waystone proposal to allow standalone secp256k1 in P2MR outputs, publish three draft BIPs on GitHub, and state no freezing of coins; closer alignment with Hashstone.
+- Q20261231-003 Matt Corallo notes material technical differences remain between Waystone and Hashstone while thanking contributors for progress toward consensus.
+- Q20261231-004 Adam Back comments on Waystone compromise, SHRINCS as robust defense, and preference for 521r1 + SHRINCS over continued 256k1 reliance amid algorithmic concerns.
+- Q20261231-005 BNB Chain year-in-review highlights bringing post-quantum signatures to BSC Testnet and plans for Q1 asset protection framework with accelerated phased PQ transition.
+- Q20261231-006 Solana account retweets claim that Solana consensus is going post-quantum in 2026 rather than 2027.
 
 === CORE CHAIN COVERAGE ===
-BTC: 0 items | no post-quantum items found in window
+BTC: 3 items | Q20261231-002, Q20261231-003, Q20261231-004
 ETH: 0 items | no post-quantum items found in window
-BNB: 1 items | Q20261230-002
-SOL: 1 items | Q20261230-006
-TRX: 1 items | Q20261230-005
+BNB: 1 items | Q20261231-005
+SOL: 1 items | Q20261231-006
+TRX: 0 items | no post-quantum items found in window
 ZEC: 0 items | no post-quantum items found in window
 HYPE: 0 items | no post-quantum items found in window
 XMR: 0 items | no post-quantum items found in window
@@ -31,177 +31,178 @@ BASE: 0 items | no post-quantum items found in window
 OP: 0 items | no post-quantum items found in window
 
 === ITEMS ===
---- ITEM Q20261230-001 ---
-chains: OTHER:France
+--- ITEM Q20261231-001 ---
+chains: OTHER:USG, OTHER:NIST, OTHER:NSA, OTHER:CISA
 category: STANDARDS
-source_type: x
-source_kind: media
-handle: @DeItaone
-author: *Walter Bloomberg
-posted_et: 2026-12-30 09:46 ET
-url: https://x.com/DeItaone/status/2138285698633388226
-likes: 21
-reposts: 7
-replies: 4
-quotes: 1
-views: 22709
-in_reply_to_or_quoting: none
-linked_urls: none
-late_catch: no
-summary: Report of French Prime Minister Sébastien Lecornu warning of unprecedented AI-enabled cyberattacks on government, tax and telecom systems. States France is strengthening cyberdefenses, accelerating transition to post-quantum encryption, and working with Mistral AI on sovereign AI security capabilities. Authorities may temporarily block digital services to contain attacks.
-text: <<<
-FRANCE WARNS OF UNPRECEDENTED AI-POWERED CYBERATTACKS
-
-French Prime Minister Sébastien Lecornu warns France is facing cyberattacks of unprecedented scale and intensity, increasingly enabled by artificial intelligence.
-
-Authorities may temporarily block access to certain digital services to contain attacks on critical systems.
-
-Recent targets include government ministries, tax infrastructure and telecommunications systems.
-
-France is strengthening national cyberdefenses, accelerating its transition to post-quantum encryption, and working with Mistral AI to develop sovereign AI-powered security capabilities.
->>>
---- END ITEM ---
---- ITEM Q20261230-002 ---
-chains: BNB
-category: OFFICIAL_PLAN
-source_type: x
-source_kind: official
-handle: @BNBCHAIN
-author: BNB Chain
-posted_et: 2026-12-30 07:01 ET
-url: https://x.com/BNBCHAIN/status/2138243966592294988
-likes: 78
-reposts: 12
-replies: 37
-quotes: 9
-views: 23578
-in_reply_to_or_quoting: none
-linked_urls: https://www.bnbchain.org/en/blog/bnb-chain-tech-roadmap-2027
-late_catch: no
-summary: BNB Chain official announcement of 2027 tech roadmap. Plans include more BSC capacity, opening New L1 to builders, and advancing asset protection and post-quantum security. Blog details four-phase PQC rollout for BSC starting with wallet signatures (Phase 0 smart accounts with ML-DSA/SLH-DSA), plus emergency-rollout rehearsal on testnet; New L1 public testnet Q1 2027.
-text: <<<
-BNB Chain’s 2027 tech roadmap is here.
-
-Building on a year of BSC performance gains, we’re planning more capacity, opening the New L1 to more builders, and advancing asset protection and post-quantum security.
-
-See what’s ahead 👇
-https://www.bnbchain.org/en/blog/bnb-chain-tech-roadmap-2027
->>>
---- END ITEM ---
---- ITEM Q20261230-003 ---
-chains: OTHER:Injective
-category: TESTNET
-source_type: x
-source_kind: official
-handle: @injective
-author: Injective
-posted_et: 2026-12-30 04:47 ET
-url: https://x.com/injective/status/2138210237681385855
-likes: 206
-reposts: 36
-replies: 17
-quotes: 5
-views: 9444
-in_reply_to_or_quoting: https://x.com/bangjelkoski/status/2137966977834520844
-linked_urls: none
-late_catch: no
-summary: Official Injective post confirms users can generate ML-DSA-65 (NIST FIPS 204) accounts, sign transactions, and verify execution on Frontier public post-quantum testnet. Same scheme usable for RWA issuance, transfers, spot and derivatives orders on native orderbook. Existing accounts can migrate to PQ keys without address or position changes. 100% of active validators using dual classical and post-quantum signatures. Follows Dec 29 launch after IIP-729 governance.
-text: <<<
-You can now generate an ML-DSA-65 account, sign transactions using NIST standardized post-quantum cryptography and verify their execution on Injective Frontier.
-
-Since Injective embeds asset issuance, trading and settlement directly into the network, the same signature scheme can be used to issue RWAs, transfer assets and execute spot and derivatives orders on a fully onchain orderbook.
-
-Existing $INJ accounts can also migrate to post-quantum keys without changing their addresses, moving collateral or closing open positions.
-
-With 100% of active validators already utilizing dual classical and post-quantum signatures, users, builders and institutions can begin accessing and building quantum-resistant financial applications on Injective today.
->>>
---- END ITEM ---
---- ITEM Q20261230-004 ---
-chains: OTHER:Bittensor
-category: ECOSYSTEM
 source_type: web
-source_kind: media
+source_kind: official
 handle: n/a
-author: TechFlow / BSC News / The Defiant
-posted_et: 2026-12-30 07:22 ET
-url: https://www.techflowpost.com/en-US/newsletter/151754/bittensor-pauses-post-quantum-key-migration-revokes-6-invalid-bindings
+author: ODNI, ONCD, NSA, CISA, NIST
+posted_et: 2026-12-30 unknown
+url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/
 likes: unknown
 reposts: unknown
 replies: unknown
 quotes: unknown
 views: unknown
 in_reply_to_or_quoting: none
-linked_urls: none
+linked_urls: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/, https://csrc.nist.gov/projects/crypto-transitions, https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
 late_catch: no
-summary: Multiple reports on Dec 30 describe suspected exploitation of Bittensor post-quantum key migration (migrate_with_commitment / proofs) resulting in drains from five wallets of approximately 195,014 to 229,000 TAO. Network halted block production. Subsequent code changes in Runtime 606/607 suspend proof-based migrations, revoke six invalid bindings, and have been deployed to mainnet/testnet/devnet. Prior Dec 18 announcement had moved block production to PQ signatures. Foundation response status unknown in sources reviewed.
+summary: Five US government agencies issued a follow-up joint statement to the December 2, 2026 warning. It states that mathematical discoveries by US frontier SI labs pose a risk to some traditional public-key cryptography and calls for accelerated migration to NIST PQC standards. It prioritizes immediate mitigation for DSA, deprecated Diffie-Hellman groups, and elliptic-curve pairing-based cryptography, and accelerated transition for prime-field elliptic curves other than P-384 or P-521 (including P-256 and Ed25519). National security systems should move to CNSA 2.0.
 text: <<<
-According to merged code changes in the GitHub repository RaoFoundation/subtensor, Bittensor has released Runtime 606 and 607, adjusting its existing post-quantum key migration mechanism. Runtime 606 suspends migration to post-quantum keys by submitting proofs, but does not affect keys bound through signatures, accounts that have already completed binding, or the governance recovery mechanism.
+As noted in our recent Joint Statement, the US Government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed, and this call for accelerated Post-Quantum Cryptographic (PQC) migration should be treated with an increased sense of urgency and prioritization.
 
-Runtime 607 further removes six invalid proof-based bindings created between blocks 9,832,964 and 9,833,874, allowing the affected accounts to resume using their original signing methods. Code records show that Runtime 607 has been deployed to the mainnet, testnet, and devnet.
+As a follow up to that December 2, 2026 Joint Statement, the US Government is providing the private sector with additional detailed guidance on the specific cryptographic algorithms used for securing sensitive information that should be prioritized for PQC migration in light of recent advancements by frontier SI labs.
 
-Previously, former NEAR core developer Vadim said that the theft of approximately $37 million in Bittensor assets may have been related to the post-quantum key migration feature. The attacker is suspected of submitting migration proofs to replace the keys of high-value wallets and transfer assets.
+We are advising that the following cryptographic algorithms should be migrated to PQC on an accelerated timeline to ensure the security of sensitive information:
+
+- DSA (Digital Signature Algorithm)
+- Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24)
+- Elliptic Curve Pairing-based cryptography
+- Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)
+
+Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately...
 >>>
 --- END ITEM ---
---- ITEM Q20261230-005 ---
-chains: TRX
+--- ITEM Q20261231-002 ---
+chains: BTC
+category: PROPOSAL
+source_type: x
+source_kind: core_dev
+handle: @darosior
+author: Antoine Poinsot
+posted_et: 2026-12-30 15:41 ET
+url: https://x.com/darosior/status/2138375056006754806
+likes: 716
+reposts: 121
+replies: 90
+quotes: 61
+views: 121347
+in_reply_to_or_quoting: none
+linked_urls: https://delvingbitcoin.org/t/waystone-updates/4108, https://github.com/BitcoinWaystone/bips
+late_catch: no
+summary: Antoine Poinsot cross-posted the Waystone update from Delving Bitcoin. The proposal now adds the option for standalone secp256k1 in the new P2MR output type while publishing BIPs describing the consensus changes. It retains strong recommendation for more conservative cryptography (SHRINCS, P-521) without freezing coins or disallowing transactions. Notes recent claims of subexponential ECDLP algorithms and rising uncertainty about secp256k1.
+text: <<<
+Update, cross posting our writeup from Delving.
+
+We are adding the option to use standalone secp256k1 in Waystone and publishing BIPs which describe the full set of consensus changes required for it.
+
+We previously proposed a new output type that both avoided relying on standalone secp256k1 while introducing more conservative cryptographic schemes. While there appears to be broad agreement about the latter, there remains disagreement over whether the current uncertainty about secp256k1 warrants avoiding it entirely.
+
+A consensus change needs broad agreement, and an output type that requires a stronger scheme in every leaf would not have it. We would rather build on the existing agreement to make stronger cryptography available, strongly recommending its use in every leaf.
+
+We believe it is time for Bitcoin to adopt more conservative cryptography due to rising uncertainty about the security of secp256k1. Not by freezing coins or disallowing transactions, which would fundamentally undermine Bitcoin's value proposition, but by using stronger cryptography exclusively in the infrastructure we build going forward.
+>>>
+--- END ITEM ---
+--- ITEM Q20261231-003 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @TheBlueMatt
+author: Matt Corallo
+posted_et: 2026-12-31 00:53 ET
+url: https://x.com/TheBlueMatt/status/2138438379121541479
+likes: 106
+reposts: 1
+replies: 6
+quotes: 0
+views: 2455
+in_reply_to_or_quoting: https://x.com/jamesob/status/2138389281139794230
+linked_urls: none
+late_catch: no
+summary: Matt Corallo responds to discussion of the Waystone update, noting material technical differences that the team believes are worth retaining relative to Hashstone, and thanks contributors from both proposals for progress.
+text: <<<
+There are material technical differences which we think are worth having. Thanks to everyone who worked hard over the holidays, including both the Hashstone and Waystone contributors, and for the vigorous arguments that got us all to one place.
+>>>
+--- END ITEM ---
+--- ITEM Q20261231-004 ---
+chains: BTC
+category: COMMENTARY
+source_type: x
+source_kind: core_dev
+handle: @adam3us
+author: Adam Back
+posted_et: 2026-12-31 14:25 ET
+url: https://x.com/adam3us/status/2138642708155559991
+likes: 4
+reposts: 0
+replies: 2
+quotes: 0
+views: 249
+in_reply_to_or_quoting: none
+linked_urls: none
+late_catch: no
+summary: Adam Back states that SHRINCS provides a robust defense against quantum computers and algorithmic cryptanalysis of public-key algorithms, references historical security margins for larger RSA and DL parameters, and recommends paying the size cost for 521r1 + SHRINCS.
+text: <<<
+It doesnt really matter if and until there are cryptographically relevant quantum computers, and even then SHRINCS is a robust defense against QC and human or AI algorithmic cryptanalysis of public key algorithms. Recall 3072bit RSA and prime field DL remains 128bit secure today, 25 years after the 1999 logjam result. Shows that key sizes can last a test of time. So pay the 17vb and store on 521r1 + SHRINCS
+>>>
+--- END ITEM ---
+--- ITEM Q20261231-005 ---
+chains: BNB
 category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
-handle: @trondao
-author: TRON DAO
-posted_et: 2026-12-29 19:47 ET
-url: https://x.com/trondao/status/2138074353602556325
-likes: 61
-reposts: 9
-replies: 18
-quotes: 23
-views: 12873
+handle: @BNBCHAIN
+author: BNB Chain
+posted_et: 2026-12-30 15:00 ET
+url: https://x.com/BNBCHAIN/status/2138364541662625850
+likes: 98
+reposts: 17
+replies: 31
+quotes: 5
+views: 23503
 in_reply_to_or_quoting: none
-linked_urls: https://report.nowpayments.io/partners/tron/
+linked_urls: none
 late_catch: no
-summary: TRON DAO post highlighting comments from Research Lead @thesamreynolds in NOWPayments 2026 Crypto Industry Report. Discusses passkeys, post-quantum security testing, and emerging token standards advancing payment infrastructure on TRON.
+summary: BNB Chain year-in-review post lists achievements including bringing post-quantum signatures to BSC Testnet and taking New L1 from litepaper to Devnet-3. Separate earlier post in window referenced proposing a new asset protection framework in Q1 while accelerating the phased transition to post-quantum security.
 text: <<<
-In @NOWPayments_io’s 2026 Crypto Industry Report, @thesamreynolds, Research Lead at TRON DAO, explores how passkeys, post-quantum security testing, and emerging token standards are advancing payment infrastructure on TRON.
+How much can change in 365 days?
 
-Read the full perspective 👇 
-https://report.nowpayments.io/partners/tron/
+For BNB Chain, that was enough time to:
+
+→ Cut BSC block times by 40%
+→ Reach $6.72B in distributed RWA value
+→ Bring together 1,866 hackathon participants
+→ Introduce dedicated capacity for payments
+→ Bring post-quantum signatures to BSC Testnet
+→ Take our New L1 from litepaper to Devnet-3
+
+Read the full year in review 👇
 >>>
 --- END ITEM ---
---- ITEM Q20261230-006 ---
+--- ITEM Q20261231-006 ---
 chains: SOL
 category: OFFICIAL_PLAN
 source_type: x
 source_kind: official
 handle: @solana
 author: Solana
-posted_et: 2026-12-29 13:20 ET
-url: https://x.com/solana/status/2137977124237492612
-likes: 684
-reposts: 102
-replies: 134
-quotes: 16
-views: 80217
+posted_et: 2026-12-31 09:20 ET
+url: https://x.com/solana/status/2138641572417917436
+likes: 0
+reposts: 53
+replies: 0
+quotes: 0
+views: 23419
 in_reply_to_or_quoting: none
 linked_urls: none
 late_catch: no
-summary: Official Solana post states post-quantum transactions are already live on testnet. References @jacobvcreech explaining the roadmap to post-quantum security on mainnet by February 2027. Links performance work as a security advantage.
+summary: Solana official account retweeted a post claiming Solana consensus is going post-quantum in 2026 rather than waiting until 2027.
 text: <<<
-Solana’s relentless pursuit of performance has become one of its greatest security advantages.
-
-With post-quantum transactions already live on testnet, @jacobvcreech explains the roadmap to post-quantum security on mainnet by February 2027.
+RT @deanmlittle: Solana consensus is going post-quantum in 2̶0̶2̶7̶ 2026! You didn’t think we were really going to wait until next year did…
 >>>
 --- END ITEM ---
 
 === OPEN THREADS ===
-- BNB Chain four-phase PQC roadmap and emergency rehearsal | Q20261230-002 | Phased rollout for BSC starting with smart-account signatures; New L1 public testnet Q1 2027; mainnet PQ target previously noted for January 2027; emergency-rollout rehearsal planned on testnet.
-- Injective Frontier public PQ testnet | Q20261230-003 | Live with ML-DSA-65 and dual signatures for all active validators; rekeying without address change; no published mainnet migration date; follows Q1 2027 readiness target.
-- Bittensor post-quantum key migration incident | Q20261230-004 | Suspected drains via proof-based migration; Runtime 606/607 pauses feature and revokes invalid bindings; deployed; foundation response and full root-cause details pending in public sources.
-- Solana post-quantum mainnet timeline | Q20261230-006 | Testnet transactions live; official messaging points to February 2027 for mainnet asset protection / signatures.
-- Zcash Hinoki post-quantum SNARKs (prior window) | none this window | Targeting mid-January integration into NU9; audits started Dec 28; not a new pool.
+- Bitcoin Waystone / Hashstone consensus and draft BIPs | Q20261231-002, Q20261231-003, Q20261231-004 | Three draft BIPs published covering P2MR output, Wayscript, and P-521 Schnorr; standalone secp256k1 now optional; no activation date; review and further consensus pending; earlier end-of-January 2027 drafting target noted as met early.
+- USG accelerated PQC migration guidance | Q20261231-001 | Immediate mitigation for DSA/deprecated DH/pairing; quick transition for P-256/Ed25519 etc. to NIST PQC or CNSA 2.0; follows Dec 2 statement on SI lab discoveries; no specific blockchain timelines.
+- BNB Chain phased PQ and Hooke | Q20261231-005 | PQ signatures on BSC Testnet (Hooke/BEP-736 ML-DSA-65 and SLH-DSA); Q1 asset protection framework; mainnet target previously noted mid-to-late January 2027; ordinary accounts unchanged.
+- Solana post-quantum timeline | Q20261231-006 | Official RT of claim for consensus PQ in 2026; prior messaging referenced February 2027 for mainnet asset protection.
 
 === CRAWL NOTES ===
-- Ran required keyword searches (post-quantum variants, ML-DSA/SLH-DSA/Kyber, chain-specific quantum, BIP-related) and account checks for listed official accounts. Focused on official, core-dev, standards and high-signal ecosystem items with secondary web confirmation. High volume of low-engagement promotional and price-related posts filtered.
-- No new significant PQ posts in window from @ethereumfndn, @VitalikButerin, @adam3us, @TheBlueMatt, @jlopp, @HyperliquidX, @monero, @NEARProtocol, @SuiNetwork, @arbitrum, @base, @Optimism, @GoogleQuantumAI, @IBMQuantum, @NIST.
-- Secondary sources confirm BNB 2027 roadmap phases and prior Hooke testnet status, Injective Frontier details (ML-DSA-65 sizes ~3309-byte signatures, dual signing, IIP-729), Solana Feb 2027 target, TRON testing mention, and Bittensor migration-related incident reports plus subsequent runtime changes.
-- No significant quantum hardware (qubit counts, logical qubits, CRQC resource estimates) with direct crypto relevance found in window. Engagement numbers are crawl-time snapshots; web items have unknown engagement.
+- Ran required keyword searches on X (post-quantum variants, ML-DSA/SLH-DSA/Kyber, Waystone/Hashstone/BIP, chain-specific quantum, accounts for listed official and core developers) plus secondary web checks of Delving Bitcoin, NSA/CISA, BNB Chain docs/blog, and media. Focused on official/core-dev/standards items in the window. High volume of low-signal promotional posts filtered.
+- No new significant PQ items in window from @ethereumfndn, @VitalikButerin, @HyperliquidX, @monero, @NEARProtocol, @SuiNetwork, @arbitrum, @base, @Optimism, @GoogleQuantumAI, @IBMQuantum, @NIST (beyond the joint statement), @zcash, @trondao.
+- Engagement numbers are crawl-time snapshots from X tool results. Web items have unknown engagement. Times converted from UTC where available.
+- Bittensor PQ migration incident and Injective Frontier details remain from prior window; no new major updates captured in this window.
 END_OF_CRAWL
