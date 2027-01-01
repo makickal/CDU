@@ -1,131 +1,125 @@
 MAK PRIORITY NEWS: DAILY CRAWL
-Date: 2026-12-31
+Date: 2027-01-01
 Run: scheduled daily 9:30 AM ET
-As of: 2026-12-31 09:52 ET
-Window: 2026-12-30 08:30 ET to 2026-12-31 09:52 ET
-Item count: 6
+As of: 2027-01-01 09:54 ET
+Window: 2026-12-31 08:30 ET to 2027-01-01 09:54 ET
+Item count: 7
 
 == MARKET SNAPSHOT ==
-BTC: $50900 (+4.1% 24h) at 09:52 ET | source: https://www.coingecko.com/en/coins/bitcoin
-ETH: $1640 (+3.8% 24h) at 09:52 ET | source: https://www.coingecko.com/en/coins/ethereum
+BTC: $49153 (-3.45% 24h) at 09:30 ET | source: https://www.coindesk.com/price/bitcoin
+ETH: $1618 (-1.31% 24h) at 09:23 ET | source: https://www.coindesk.com/price/ethereum
 Fear & Greed: 19 (Extreme Fear) | source: https://alternative.me/crypto/fear-and-greed-index/
-BTC ETF flow, last published day: 2026-12-30 +$53.2M | source: https://farside.co.uk/btc/
-ETH ETF flow, last published day: 2026-12-30 +$21.9M | source: https://farside.co.uk/eth/
+BTC ETF flow, last published day: 2026-12-31 -$32.4M | source: https://farside.co.uk/btc/
+ETH ETF flow, last published day: 2026-12-31 -$19.4M | source: https://farside.co.uk/eth/
 
 == CRYPTO MARKETS AND FLOWS ==
 --- ITEM ---
-ID: btc-etf-inflow-dec30
-Time: 2026-12-30 20:00 ET
-Headline: US spot Bitcoin ETFs post $53.2M net inflow on Dec 30
-Detail: Farside Investors data shows net inflow of $53.2 million for Dec 30. FBTC led at +$56.7M, BTC Mini +$3M, MSBT +$2.2M, offset by IBIT -$8.7M. Other funds flat. Follows Dec 29 -$12.7M.
+ID: btc-etf-outflow-dec31
+Time: 2026-12-31 20:00 ET
+Headline: US spot Bitcoin ETFs post provisional $32.4M net outflow on Dec 31
+Detail: Farside Investors data shows net outflow of $32.4 million for Dec 31. FBTC led outflows at -$25.7M, IBIT -$6.7M. BRRR not yet reported. Follows Dec 30 +$53.2M fully reported. US markets closed Jan 1.
 Assets: BTC
 Status: CONFIRMED
-Continuing: yes, ongoing ETF flow tracking turning positive on thin holiday volume
+Continuing: yes, ongoing ETF flow tracking on thin year-end volume turning negative
 X posts:
-- https://x.com/FarsideUK/status/2138501028010201469 | @FarsideUK | 2026-12-31 00:02 ET | views 4014 | likes 27 | reposts 1 | replies 1
+- https://x.com/FarsideUK/status/2138970073347854440 | @FarsideUK | 2027-01-01 07:06 ET | views 2367 | likes 7 | reposts 1 | replies 1
 Confirming sources:
 - Farside Investors | https://farside.co.uk/btc/
 
 --- ITEM ---
-ID: eth-etf-inflow-dec30
-Time: 2026-12-30 20:00 ET
-Headline: US spot Ethereum ETFs post $21.9M net inflow on Dec 30
-Detail: Farside Investors data shows net inflow of $21.9 million for Dec 30. ETHA led at +$56.4M, ETH Mini +$4.5M, ETHV +$2.8M, offset by ETHB -$41.8M. Follows Dec 29 -$20.0M.
+ID: eth-etf-outflow-dec31
+Time: 2026-12-31 20:00 ET
+Headline: US spot Ethereum ETFs post $19.4M net outflow on Dec 31
+Detail: Farside Investors data shows net outflow of $19.4 million for Dec 31. ETH Mini led at -$15.1M, ETHA -$4.3M. Other funds flat. Follows Dec 30 +$21.9M.
 Assets: ETH
 Status: CONFIRMED
-Continuing: yes, ongoing ETF flow tracking with modest rebound
+Continuing: yes, ongoing ETF flow tracking with modest reversal
 X posts:
-- https://x.com/FarsideUK/status/2138500942802674122 | @FarsideUK | 2026-12-31 00:02 ET | views 2959 | likes 9 | reposts 1 | replies 0
+- https://x.com/FarsideUK/status/2138970007661158568 | @FarsideUK | 2027-01-01 07:06 ET | views 1819 | likes 1 | reposts 0 | replies 0
 Confirming sources:
 - Farside Investors | https://farside.co.uk/eth/
 
 --- ITEM ---
-ID: btc-short-liquidations-dec31
-Time: 2026-12-31 00:00 ET
-Headline: About $140M to $320M BTC shorts liquidated in 24h on bounce
-Detail: Multiple trackers show roughly $141M to $295M in BTC futures liquidations over 24h, with 87-93% shorts. Price reached about $51657. CoinGlass and others note concentrated short covering on thin year-end liquidity.
+ID: btc-price-pullback-jan1
+Time: 2027-01-01 09:30 ET
+Headline: Bitcoin pulls back under $49.2k after touching above $51k
+Detail: BTC trading near $49153 down 3.45% over 24h after rejection from about $51692. Thin New Year holiday liquidity noted. Extreme Fear persists at 19.
 Assets: BTC
-Status: REPORTED
-Continuing: yes, part of year-end bounce from sub-$48k levels
+Status: CONFIRMED
+Continuing: yes, consolidation after year-end bounce from sub-$48k
 X posts:
-- https://x.com/Hillsbykyle/status/2138643410038702487 | @Hillsbykyle | 2026-12-31 09:28 ET | views 17 | likes 0 | reposts 0 | replies 0
+- https://x.com/spacemnchad/status/2139012244444700690 | @spacemnchad | 2027-01-01 09:53 ET | views 2 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- liquidation.lol | https://liquidation.lol/coin/btc
+- CoinDesk | https://www.coindesk.com/price/bitcoin
 
 == SECURITY INCIDENTS ==
 --- ITEM ---
-ID: bittensor-tao-exploit-chain-halt
-Time: 2026-12-30 01:22 ET
-Headline: Bittensor chain restarted after 229k TAO exploit; partial repayments ongoing
-Detail: Attacker exploited RISC Zero flaw (unapplied fix from Dec 15) in post-quantum migration, draining about 229157 TAO (roughly $38M). About 70k-91k recovered on-chain; co-founder Const pledged full TAO compensation. Chain halted at 06:22 UTC Dec 30, resumed by 17:32 UTC. Ongoing restitution noted Dec 31.
+ID: relay-protocol-suspected-exploit
+Time: 2027-01-01 05:00 ET
+Headline: Relay Protocol pauses all chains after suspected $10.9M EVM exploit
+Detail: On-chain investigator ZachXBT flagged suspected exploit of about $10.9M across EVM chains. Relay paused services on all supported chains, stated no user funds at risk, no confirmed loss figure or timeline for restore. PeckShield reports stolen funds swapped to 6662.8 ETH ($10.77M). Binance Wallet advised revoking approvals.
+Assets: n/a
+Status: REPORTED
+Continuing: no
+X posts:
+- https://x.com/lookonchain/status/2138920698903200077 | @lookonchain | 2027-01-01 03:50 ET | views 62172 | likes 201 | reposts 25 | replies 66
+- https://x.com/WuBlockchain/status/2138938496698175724 | @WuBlockchain | 2027-01-01 05:00 ET | views 18446 | likes 47 | reposts 6 | replies 25
+- https://x.com/PeckShieldAlert/status/2138963410155176274 | @PeckShieldAlert | 2027-01-01 06:39 ET | views 12681 | likes 61 | reposts 8 | replies 12
+Confirming sources:
+- CryptoGazette | https://cryptogazette.com/relay-protocol-pauses-all-chains-suspected-10-9m-exploit-january-1/
+- TokenPost | https://www.tokenpost.com/news/technology/85084
+
+--- ITEM ---
+ID: bittensor-tao-exploit-continuing
+Time: 2027-01-01 09:00 ET
+Headline: Bittensor TAO exploit recovery continues; Coinbase restores trading
+Detail: Prior Dec 30 exploit of about 229k TAO via RISC Zero flaw in PQ migration. Chain restarted. Coinbase restored TAO trading and transfers. Bithumb listing under review for Jan 25-29. Community discussion of irony with quantum-resistant feature.
 Assets: TAO
 Status: CONFIRMED
-Continuing: yes, recovery and compensation updates today after Dec 30 halt
+Continuing: yes, exchange access restored and recovery updates today
 X posts:
-- https://x.com/lookonchain/status/2138581362127053273 | @lookonchain | 2026-12-31 05:21 ET | views 52165 | likes 123 | reposts 7 | replies 36
+- https://x.com/tomniy_bes/status/2139011944589763067 | @tomniy_bes | 2027-01-01 09:52 ET | views 3 | likes 0 | reposts 0 | replies 0
 Confirming sources:
-- The Block | https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084
-- Opentensor Foundation statements via X and Discord
+- none
 
 == EXCHANGES AND LISTINGS ==
 none
 
 == CHAINS, UPGRADES AND PROJECTS ==
---- ITEM ---
-ID: bitcoin-pq-bip-odds-rise
-Time: 2026-12-31 08:20 ET
-Headline: Polymarket odds of quantum-resistant Bitcoin upgrade by mid-2027 rise to 35%
-Detail: VanEck's Matthew Sigel noted three draft BIPs for post-quantum upgrades published ahead of schedule. Polymarket odds for quantum-resistant Bitcoin upgrade by June 2027 rose from 19% last week to 35%, with about two-thirds by year-end 2027. Waystone proposal makes stronger crypto optional.
-Assets: BTC
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/WuBlockchain/status/2138626432884703651 | @WuBlockchain | 2026-12-31 08:20 ET | views 11438 | likes 18 | reposts 1 | replies 23
-Confirming sources:
-- none
+none
 
 == INSTITUTIONS AND TREASURIES ==
 none
 
 == MACRO ==
---- ITEM ---
-ID: us-jobless-claims-188k
-Time: 2026-12-31 08:30 ET
-Headline: US initial jobless claims at 188000 near historic lows
-Detail: Weekly initial claims rose 6000 to 188000. Continuing claims near 1.64 million. Some posts note cyberattacks on state systems may distort data; Bloomberg Economics cautions against overinterpreting strength.
-Assets: n/a
-Status: REPORTED
-Continuing: no
-X posts:
-- https://x.com/CHARTISKING/status/2138649571517690239 | @CHARTISKING | 2026-12-31 09:52 ET | views n/a | likes 0 | reposts 0 | replies 0
-Confirming sources:
-- none
+none
 
 == POLICY AND REGULATION ==
 none
 
 == NARRATIVES AND X CHATTER ==
 --- ITEM ---
-ID: extreme-fear-rises-to-19
-Time: 2026-12-31 09:00 ET
-Headline: Fear and Greed rises to 19 Extreme Fear on year-end bounce
-Detail: Index at 19 Extreme Fear, up from 10. BTC near $50900 up about 4%, ETH near $1640. Multiple posts note price recovery into year-end while sentiment remains Extreme Fear after 49 consecutive days in the zone. Thin liquidity noted.
+ID: extreme-fear-persists-19
+Time: 2027-01-01 09:00 ET
+Headline: Fear and Greed holds at 19 Extreme Fear into New Year
+Detail: Index remains at 19 Extreme Fear, unchanged from Dec 31. BTC near $49.2k after pullback from $51k. Multiple posts note thin holiday liquidity and wait for ETF flows on Monday reopen.
 Assets: BTC, ETH
 Status: REPORTED
-Continuing: yes, Extreme Fear persists but reading improves with bounce
+Continuing: yes, Extreme Fear continues after 50+ days in zone
 X posts:
-- https://x.com/OldmanScalping/status/2138649424968753435 | @OldmanScalping | 2026-12-31 09:52 ET | views 1343 | likes 0 | reposts 0 | replies 0
+- https://x.com/mortgagehulk/status/2139006771708514754 | @mortgagehulk | 2027-01-01 09:32 ET | views 15 | likes 0 | reposts 0 | replies 0
 Confirming sources:
 - alternative.me | https://alternative.me/crypto/fear-and-greed-index/
 
 == SCHEDULED NEXT 72 HOURS ==
 - 2027-01-01 00:00 ET | US markets closed for New Year's Day | https://www.nyse.com/
 - 2027-01-02 08:30 ET | Initial Jobless Claims weekly | https://www.dol.gov/
+- 2027-01-05 10:00 ET | JOLTS job openings November 2026 | https://www.bls.gov/
 
 == COLLECTION NOTES ==
-- Fresh data: Dec 30 ETF flows published (BTC +$53.2M, ETH +$21.9M). Major continuing: Bittensor TAO exploit with chain restart and restitution updates. BTC bounce to about $51k with significant short liquidations. Fear and Greed up to 19. PQ BIP discussion and odds rise. Jobless claims 188k.
-- Key accounts: FarsideUK, Lookonchain, WuBlockchain active. Many official accounts quiet over holiday. Searches for many keywords returned mostly noise or older items.
-- Prices from CoinGecko and aggregators around BTC $50900 (+4%), ETH $1640 (+4%). Fear and Greed 19 Extreme Fear confirmed across multiple sources.
+- Fresh data: Dec 31 ETF flows provisional (BTC -$32.4M, ETH -$19.4M). Major new: Relay Protocol suspected $10.9M exploit with full service pause. Bittensor recovery continuing with Coinbase restore. BTC pullback under $49.2k. Fear and Greed steady at 19.
+- Key accounts: FarsideUK, Lookonchain, WuBlockchain, PeckShieldAlert active on Relay. Many official accounts quiet over holiday. Searches for many keywords returned mostly noise or older items.
+- Prices from CoinDesk around BTC $49153 (-3.45%), ETH $1618 (-1.31%). Fear and Greed 19 Extreme Fear confirmed on alternative.me.
 - No major new listings, treasury buys, or policy events in window. Thin holiday volume. Markets closed Jan 1.
 
-== END OF CRAWL 2026-12-31 ==
+== END OF CRAWL 2027-01-01 ==
