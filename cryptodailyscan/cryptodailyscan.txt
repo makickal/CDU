@@ -1,74 +1,83 @@
 === MAK CRYPTO DAILY SCAN CRAWL ===
-DATE: 2026-12-31
-RUN: scheduled 09:53 ET (Grok Build)
-AS_OF: 2026-12-31 09:53 ET
-WINDOW: 2026-12-30 09:53 ET to 2026-12-31 09:53 ET
+DATE: 2027-01-01
+RUN: scheduled 09:54 ET (Grok Build)
+AS_OF: 2027-01-01 09:54 ET
+WINDOW: 2026-12-31 09:54 ET to 2027-01-01 09:54 ET
 JOB: trading desk watchlist from X
 
 ## 1. PINNED ASSETS
 ASSET: BTC
-X | whale_alert | 2026-12-31 09:52 ET | likes=32 reposts=4 replies=10 views=33772 | 1,015 $BTC (51,635,613 USD) transferred from unknown wallet to #Binance. [REPORTED] | https://x.com/whale_alert/status/2138634487697121388
-X | XrpUdate | 2026-12-31 09:33 ET | likes=12 reposts=1 replies=0 views=890 | U.S. spot crypto ETF flows, Dec 30: $BTC $53.15M inflows. [REPORTED] | https://x.com/XrpUdate/status/2138644601691128095
+X | spacemnchad | 2027-01-01 09:53 ET | likes=0 reposts=0 replies=0 views=5 | Bitcoin is still leaking lower on New Year's Day, now just under $49K. Thin holiday liquidity exaggerates every move, so the real read on demand probably comes when ETF flows restart Monday. Until then, extreme fear is doing the talking. | https://x.com/spacemnchad/status/2139012244444700690
+X | cryptojack | 2027-01-01 09:30 ET | likes=49 reposts=7 replies=14 views=2622 | BREAKING: Someone just opened a $65,500,000 $BTC long with 40x leverage. Liquidation Price: $44,600. [REPORTED] | https://x.com/cryptojack/status/2139006295101337828
+X | Cointelegraph | 2027-01-01 07:03 ET | likes=183 reposts=20 replies=67 views=35243 | US spot ETF net flows in 2026: BTC: -$7.36B. [REPORTED] | https://x.com/Cointelegraph/status/2138969326770131046
+X | MstrTranquility | 2027-01-01 07:00 ET | likes=54 reposts=7 replies=20 views=6088 | Look at the liquidation map. $283.2M in potential long liquidations below the current price. [REPORTED] | https://x.com/MstrTranquility/status/2138968704998318274
 ASSET: ETH
-X | XrpUdate | 2026-12-31 09:33 ET | likes=12 reposts=1 replies=0 views=890 | U.S. spot crypto ETF flows, Dec 30: $ETH $21.99M inflows. [REPORTED] | https://x.com/XrpUdate/status/2138644601691128095
+X | bluestats_one | 2027-01-01 09:54 ET | likes=0 reposts=0 replies=0 views=4 | Breaking: #Bitcoin Core falls below $1 T market capitalization and #Ethereum falls below $200 B market capitalization. [REPORTED] | https://x.com/bluestats_one/status/2139012469838528732
 ASSET: SOL
-X | princexsol | 2026-12-31 09:45 ET | likes=10 reposts=9 replies=3 views=1019 | SOL is recovering, watching $62.50 area, resistance $63–65. | https://x.com/princexsol/status/2138647826657608146
+X | adil_xbt | 2027-01-01 09:54 ET | likes=0 reposts=0 replies=1 views=N/A | Cupsey reveals the brutal reality check hitting SOL trench traders right now. You make 100 $SOL and you're like, 'Oh shit, that's only $7K?' | https://x.com/adil_xbt/status/2139012483524268093
 ASSET: HYPE
-X | XrpUdate | 2026-12-31 09:33 ET | likes=12 reposts=1 replies=0 views=890 | U.S. spot crypto ETF flows, Dec 30: $HYPE $1.37M inflows. [REPORTED] | https://x.com/XrpUdate/status/2138644601691128095
-X | stoicfleet | 2026-12-31 09:14 ET | likes=10 reposts=3 replies=4 views=90 | hype / doge is sailing. long hype / short bnb. | https://x.com/stoicfleet/status/2138639990573641788
+X | HYPERDailyTK | 2027-01-01 01:51 ET | likes=80 reposts=10 replies=9 views=3204 | Top Perpetual DEXs by Open Interest: HyperliquidX - $5.6B. [REPORTED] | https://x.com/HYPERDailyTK/status/2138890719301685629
+X | WhaleFinance | 2027-01-01 06:51 ET | likes=168 reposts=10 replies=13 views=13477 | JUST IN: Hyperliquid $HYPE spot ETFs have recorded cumulative net inflows of $288.13 million since their initial launch. [REPORTED] | https://x.com/WhaleFinance/status/2138966436361949563
+X | Im_SHIVya | 2027-01-01 09:49 ET | likes=1 reposts=0 replies=0 views=21 | hyperliquid $267b volume, $5.63b open interest. [REPORTED] | https://x.com/Im_SHIVya/status/2139011200382046434
+X | HyperliquidNews | 2027-01-01 08:28 ET | likes=54 reposts=4 replies=1 views=2358 | HYPERLIQUID REVENUE HAS JUST HAD ITS BEST QUARTER SINCE Q3 2025. $248.5M in Q4 2026. [REPORTED] | https://x.com/HyperliquidNews/status/2138990696514126003
 
 ## 2. LEADING 10 PROJECTS
 RANK: 1
-PROJECT: Starknet | $STRK
-DISTINCT_ACCOUNTS_24H: 4
-ENGAGEMENT: likes=300+ reposts=100+ replies=30+
-WHY_ON_X: Quantum resistance narrative; Starknet L1 post-quantum design, price pump on last day of 2026, NSA list mentions.
-X | StarkWareLtd | 2026-12-31 04:38 ET | likes=169 reposts=48 replies=9 views=6284 | Pairing-based cryptography on USG mitigate immediately list. Starknet L1 designed for this, hash-based, Q1 2027. | https://x.com/StarkWareLtd/status/2138570537932931183
-X | Coinmatik1 | 2026-12-31 09:19 ET | likes=77 reposts=51 replies=13 views=5177 | $STRK added at $0.027, now $0.085, 3.5x in a month while market down. Quantum focus. | https://x.com/Coinmatik1/status/2138641213897277923
-X | GeoOnchain | 2026-12-31 09:26 ET | likes=45 reposts=4 replies=5 views=936 | Quantum resistant projects will be the meta in 2027. STRK similar to Zcash past. | https://x.com/GeoOnchain/status/2138643055951462548
-RANK: 2
 PROJECT: Hyperliquid | $HYPE
-DISTINCT_ACCOUNTS_24H: 3
-ENGAGEMENT: likes=30+ reposts=5+ replies=10+
-WHY_ON_X: ETF inflows reported, unified account for crypto/equity perps/outcomes, options discussion for 2027.
-X | PDmytriiev | 2026-12-31 08:39 ET | likes=14 reposts=6 replies=3 views=330 | Prediction: onchain options >$100B notional 2027. Expect Hyperliquid to follow with options on HIP-4. | https://x.com/PDmytriiev/status/2138631131679342909
-X | Vexter | 2026-12-31 09:01 ET | likes=10 reposts=0 replies=5 views=151 | Unified Account on Hyperliquid covers crypto, HIP-3 equity perps, HIP-4 outcomes. AI agents routing. | https://x.com/Vexter/status/2138636693766889682
+DISTINCT_ACCOUNTS_24H: 8
+ENGAGEMENT: likes=500+ reposts=50+ replies=100+
+WHY_ON_X: Leading perps DEX by OI and volume, high revenue/buybacks, HYPE spot ETF inflows, price action around $72, RWA perps expansion, AI agents trading on it.
+X | WhaleFinance | 2027-01-01 06:51 ET | likes=168 reposts=10 replies=13 views=13477 | Hyperliquid $HYPE spot ETFs cumulative net inflows of $288.13 million. [REPORTED] | https://x.com/WhaleFinance/status/2138966436361949563
+X | 0xMadaba | 2027-01-01 04:30 ET | likes=110 reposts=54 replies=12 views=6792 | Today Hyperliquid leads with $84M in 30 days. [REPORTED] | https://x.com/0xMadaba/status/2138930737973727529
+X | HyperliquidNews | 2027-01-01 08:28 ET | likes=54 reposts=4 replies=1 views=2358 | $248.5M in Q4 2026 revenue. [REPORTED] | https://x.com/HyperliquidNews/status/2138990696514126003
+X | 0xRexnftcrypto | 2027-01-01 08:00 ET | likes=40 reposts=0 replies=30 views=6084 | $HYPE enters 2027 with strong momentum. Users grew from 1.4M to 3.7M. Peak OI $18B. [REPORTED] | https://x.com/0xRexnftcrypto/status/2138983744983748944
+RANK: 2
+PROJECT: Variational | $VAR
+DISTINCT_ACCOUNTS_24H: 5
+ENGAGEMENT: likes=10+ reposts=1+ replies=5+
+WHY_ON_X: TGE approaching Jan 20, points farming ongoing, foundation live, registration deadlines, OI and volume comparisons to other perps.
+X | Hey_nahid | 2027-01-01 09:51 ET | likes=5 reposts=0 replies=3 views=46 | $VAR foundation is now live. jan 20 tge is getting closer. 2 weeks left to collect pts. | https://x.com/Hey_nahid/status/2139011626812805422
+X | DefiVanta | 2027-01-01 09:45 ET | likes=1 reposts=1 replies=0 views=6 | Variational ($VAR) registration for the genesis distribution closes 00:00 UTC on January 7. 32% of supply. TGE January 20. | https://x.com/DefiVanta/status/2139010250481021118
+X | Im_SHIVya | 2027-01-01 09:49 ET | likes=1 reposts=0 replies=0 views=21 | variational $66b volume, $0.62b open interest. [REPORTED] | https://x.com/Im_SHIVya/status/2139011200382046434
 RANK: 3
 PROJECT: Polymarket | no token
-DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=20+ reposts=5+ replies=5+
-WHY_ON_X: Bot strategies printing money, prediction markets volume, spreads vs other venues.
-X | goatyishere | 2026-12-31 08:53 ET | likes=18 reposts=0 replies=3 views=464 | Bot on Polymarket up $721k buying both sides of markets. | https://x.com/goatyishere/status/2138634663497265573
+DISTINCT_ACCOUNTS_24H: 4
+ENGAGEMENT: likes=100+ reposts=30+ replies=20+
+WHY_ON_X: Prediction markets volume growth, LP strategies, copy trading tools, deposit issues, baskets and AI models for markets.
+X | austiinxbt | 2026-12-31 08:59 ET | likes=118 reposts=28 replies=18 views=3759 | Polymarket LP Guide 2.0. I earned $429+ in LP rewards in 1 day. | https://x.com/austiinxbt/status/2138636115674292591
+X | pfwafun | 2027-01-01 09:54 ET | likes=1 reposts=0 replies=1 views=5 | people traded $208 billion on prediction markets in 2026, up from $22.6 billion in 2025. [REPORTED] | https://x.com/pfwafun/status/2139012442164174887
+X | Polymarketog | 2027-01-01 08:56 ET | likes=6 reposts=0 replies=1 views=176 | Happy New Year, Polymarket fam! Let's dominate the prediction markets! | https://x.com/Polymarketog/status/2138997704131051944
 RANK: 4
-PROJECT: Bittensor | $TAO
-DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=20+ reposts=5+ replies=5+
-WHY_ON_X: Funds recovered for hack refunds, AI agent related, large wallet for restitution.
-X | JesusMartinez | 2026-12-31 09:40 ET | likes=22 reposts=5 replies=5 views=1061 | $17M in $TAO for hack refunds, recovered from hack and staking. | https://x.com/JesusMartinez/status/2138646508975116767
-RANK: 5
 PROJECT: Bitcoin | $BTC
-DISTINCT_ACCOUNTS_24H: 3
-ENGAGEMENT: likes=50+ reposts=10+ replies=15+
-WHY_ON_X: Whale transfers to Binance, ETF inflows Dec 30, year-end recovery above cost basis.
-X | whale_alert | 2026-12-31 08:52 ET | likes=32 reposts=4 replies=10 views=33772 | 1,015 BTC to Binance. | https://x.com/whale_alert/status/2138634487697121388
-RANK: 6
+DISTINCT_ACCOUNTS_24H: 6
+ENGAGEMENT: likes=300+ reposts=40+ replies=100+
+WHY_ON_X: Price under $49K on New Year's, thin liquidity, extreme fear, 2026 ETF outflows, liquidation maps, second red year in a row.
+X | Cointelegraph | 2027-01-01 07:03 ET | likes=183 reposts=20 replies=67 views=35243 | BTC: -$7.36B ETF flows 2026. [REPORTED] | https://x.com/Cointelegraph/status/2138969326770131046
+X | glassnode | 2027-01-01 07:19 ET | likes=231 reposts=15 replies=42 views=24489 | bitcoin just closed its second red year in a row. It enters 2027 near the same price as five years ago. | https://x.com/glassnode/status/2138973469874458931
+RANK: 5
 PROJECT: Ethereum | $ETH
 DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=15+ reposts=2+ replies=5+
-WHY_ON_X: ETF inflows, long/short mentions.
-X | XrpUdate | 2026-12-31 09:33 ET | likes=12 reposts=1 replies=0 views=890 | ETF $ETH $21.99M inflows Dec 30. | https://x.com/XrpUdate/status/2138644601691128095
-RANK: 7
+ENGAGEMENT: likes=5+ reposts=0 replies=0
+WHY_ON_X: Market cap reported below $200B, some price action mentions.
+X | bluestats_one | 2027-01-01 09:54 ET | likes=0 reposts=0 replies=0 views=4 | #Ethereum falls below $200 B market capitalization. [REPORTED] | https://x.com/bluestats_one/status/2139012469838528732
+RANK: 6
 PROJECT: Solana | $SOL
 DISTINCT_ACCOUNTS_24H: 2
-ENGAGEMENT: likes=15+ reposts=10+ replies=5+
-WHY_ON_X: Recovery watching, giveaways, memes.
-X | princexsol | 2026-12-31 09:45 ET | likes=10 reposts=9 replies=3 views=1019 | SOL recovering around $62.50. | https://x.com/princexsol/status/2138647826657608146
+ENGAGEMENT: likes=0 reposts=0 replies=1
+WHY_ON_X: Trench trader comments on lower SOL value, some meme activity.
+X | adil_xbt | 2027-01-01 09:54 ET | likes=0 reposts=0 replies=1 views=N/A | SOL trench traders reality check: 100 $SOL is $7K. | https://x.com/adil_xbt/status/2139012483524268093
+RANK: 7
+PROJECT: Lighter | no token
+DISTINCT_ACCOUNTS_24H: 2
+ENGAGEMENT: likes=1+ reposts=0 replies=0
+WHY_ON_X: Perps volume and OI comparisons, points history mentioned in context of Variational.
+X | Im_SHIVya | 2027-01-01 09:49 ET | likes=1 reposts=0 replies=0 views=21 | lighter $72b volume, open interest only $0.50b. [REPORTED] | https://x.com/Im_SHIVya/status/2139011200382046434
 RANK: 8
-PROJECT: NONE FOUND
-DISTINCT_ACCOUNTS_24H: n/a
-ENGAGEMENT: n/a
-WHY_ON_X: n/a
-X | NONE FOUND
+PROJECT: Injective | $INJ
+DISTINCT_ACCOUNTS_24H: 1
+ENGAGEMENT: likes=1 reposts=0 replies=0
+WHY_ON_X: 2026 recap of RWA onchain, ETF, institutional adoption.
+X | VicBoss_2 | 2027-01-01 09:54 ET | likes=1 reposts=0 replies=0 views=N/A | 2026 was a defining year for Injective. From launching the $INJ ETF ... to bringing over $2B in real-world assets onchain. [REPORTED] | https://x.com/VicBoss_2/status/2139012469498532293
 RANK: 9
 PROJECT: NONE FOUND
 DISTINCT_ACCOUNTS_24H: n/a
@@ -83,24 +92,26 @@ WHY_ON_X: n/a
 X | NONE FOUND
 
 ## 3. LEADING NARRATIVES
-NARRATIVE: Post-Quantum / Quantum Resistance
-DISTINCT_ACCOUNTS_24H: 5
-WHY_HOT_NOW: USG joint statement on pairing-based crypto, Starknet highlighting hash-based design for L1 Q1 2027, market pumping STRK on narrative for 2027 meta.
-LEADER_1: Starknet | $STRK | 4 | L1 post-quantum secure, price action, official posts
-LEADER_2: Zcash | $ZEC | 1 | Past similarity mentioned in context of narrative
-X | StarkWareLtd | 2026-12-31 04:38 ET | likes=169 reposts=48 replies=9 views=6284 | Pairing crypto on mitigate list. Starknet L1 hash-based coming Q1 2027. | https://x.com/StarkWareLtd/status/2138570537932931183
-X | Coinmatik1 | 2026-12-31 09:19 ET | likes=77 reposts=51 replies=13 views=5177 | STRK 3.5x on quantum narrative. | https://x.com/Coinmatik1/status/2138641213897277923
+NARRATIVE: Perps DEXs
+DISTINCT_ACCOUNTS_24H: 10
+WHY_HOT_NOW: Volume and OI rankings circulating, Hyperliquid dominating with $5.6B OI and high revenue, Variational points farming ahead of TGE, comparisons of volume vs staying OI, RWA perps and AI agents executing on platforms.
+LEADER_1: Hyperliquid | $HYPE | 8 | OI leader, revenue $248.5M Q4, ETF inflows, buybacks, expansion to RWAs
+LEADER_2: Variational | $VAR | 5 | TGE Jan 20 approaching, points easy, foundation live, volume $66B
+X | HYPERDailyTK | 2027-01-01 01:51 ET | likes=80 reposts=10 replies=9 views=3204 | Top Perpetual DEXs by Open Interest: Hyperliquid $5.6B, Variational $583.8M. [REPORTED] | https://x.com/HYPERDailyTK/status/2138890719301685629
+X | Im_SHIVya | 2027-01-01 09:49 ET | likes=1 reposts=0 replies=0 views=21 | Top 10 perp dex volume/OI checks: hyperliquid $267b / $5.63b, variational $66b / $0.62b. [REPORTED] | https://x.com/Im_SHIVya/status/2139011200382046434
+X | Hey_nahid | 2027-01-01 09:51 ET | likes=5 reposts=0 replies=3 views=46 | $VAR foundation live, jan 20 tge closer. | https://x.com/Hey_nahid/status/2139011626812805422
 
-NARRATIVE: Perps DEXs / Prediction Markets
-DISTINCT_ACCOUNTS_24H: 6
-WHY_HOT_NOW: Discussions of onchain options growth, Hyperliquid unified accounts, Polymarket bot strategies and volume, prediction markets $207B year volume.
-LEADER_1: Hyperliquid | $HYPE | 3 | Options coming, unified trading across asset classes
-LEADER_2: Polymarket | no token | 2 | Bot arbitrage, spreads comparison
-X | PDmytriiev | 2026-12-31 08:39 ET | likes=14 reposts=6 replies=3 views=330 | Onchain options prediction for 2027, Hyperliquid expected. | https://x.com/PDmytriiev/status/2138631131679342909
-X | goatyishere | 2026-12-31 08:53 ET | likes=18 reposts=0 replies=3 views=464 | Polymarket bot up $721k. | https://x.com/goatyishere/status/2138634663497265573
+NARRATIVE: Prediction Markets
+DISTINCT_ACCOUNTS_24H: 5
+WHY_HOT_NOW: 2026 volume reported at $208B (9x prior year), LP guides showing daily rewards, copy trading and AI models for sports/crypto markets, tools for baskets and wallets.
+LEADER_1: Polymarket | no token | 4 | LP strategies, volume, deposit provider issues, New Year dominance posts
+LEADER_2: Outcome | no token | 1 | Leading prediction market on Hyperliquid mentioned
+X | pfwafun | 2027-01-01 09:54 ET | likes=1 reposts=0 replies=1 views=5 | people traded $208 billion on prediction markets in 2026, up from $22.6 billion in 2025. [REPORTED] | https://x.com/pfwafun/status/2139012442164174887
+X | austiinxbt | 2026-12-31 08:59 ET | likes=118 reposts=28 replies=18 views=3759 | Polymarket LP Guide 2.0 earned $429+ in LP rewards in 1 day. | https://x.com/austiinxbt/status/2138636115674292591
+X | ThisIsNewWave_ | 2027-01-01 09:53 ET | likes=1 reposts=0 replies=0 views=4 | Outcome is the leading prediction market built on Hyperliquid. | https://x.com/ThisIsNewWave_/status/2139012103172444542
 
 ## 4. CRAWL LOG
-SEARCHES_RUN: 15
-X_POSTS_CAPTURED: 40+
-GAPS: Searches returned many low-relevance or off-topic posts; distinct account counts based solely on actually retrieved posts in window; full platform ranking not possible; several ranks NONE FOUND due to insufficient distinct mentions retrieved; SOL/HYPE pinned limited to available posts.
+SEARCHES_RUN: 16
+X_POSTS_CAPTURED: 50+
+GAPS: Holiday New Year's Day volume low; many searches returned off-topic or low-engagement posts; distinct account counts limited to actually retrieved posts within window; full platform-wide ranking not feasible with tool limits; ranks 9-10 NONE FOUND due to insufficient distinct mentions retrieved beyond listed; some views N/A in tool results.
 === END ===
