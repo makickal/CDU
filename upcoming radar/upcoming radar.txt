@@ -1,125 +1,125 @@
 === EARLY PROJECT X CRAWL ===
-date_et: 2026-12-31
-run_time_et: 2026-12-31 09:48 ET
-window_et: 2026-12-30 09:00 ET to 2026-12-31 09:48 ET
+date_et: 2027-01-01
+run_time_et: 2027-01-01 09:49 ET
+window_et: 2026-12-31 09:00 ET to 2027-01-01 09:49 ET
 projects_count: 5
-posts_count: 6
+posts_count: 8
 
 === PROJECTS ===
 --- PROJECT ---
-name: REAL Finance
-handle: @RealFinOfficial
-chain: Avalanche L1
-category: RWA / institutional tokenization L1
-stage: testnet
+name: Amadeus Protocol
+handle: @ama_protocol
+chain: confidential L1
+category: infra / AI agents L1
+stage: mainnet features live
 cap_band: no token
-token_status: no token (testnet $ASSET)
-popularity_signal: public testnet live with 7,000+ transactions in first 24 hours, multiple accounts posting about Season 0 quests and $200k reward pool, mainnet targeted Q1 2027, $29M reported funding
-newness_evidence: official post on public testnet open https://x.com/RealFinOfficial/status/2138326756893573299
-discovered_via: search for testnet is live
-mentioned_by: @RealFinOfficial, @amig0x, @dhnhatdng
-stated_figures: $29M reported funding (Nimbus Capital $25M), $1.4B institutional asset commitments, $3.5B asset pipeline, 7,000+ testnet tx in 24h, up to $200k reward pool
-official_links: https://real.finance
-dated_events: 2026-12-30: public testnet open; mainnet Q1 2027
+token_status: no token (TGE planned)
+popularity_signal: $8M raise reported, AMA Hub live with Wolfie agent, TEEs, cross-chain swaps, multiple accounts discussing product and 2027 roadmap
+newness_evidence: official posts on product milestones and raise https://x.com/ama_protocol/status/2138711959893651885
+discovered_via: search and funding mentions
+mentioned_by: @ama_protocol, @Stew_SoFresh, @AvaEx_Em
+stated_figures: $8M raise
+official_links: n/a
+dated_events: 2026 Q4: $8M raise, Wolfie and perps features
 POST:
-  post_url: https://x.com/RealFinOfficial/status/2138326756893573299
-  handle: @RealFinOfficial
-  time_et: 2026-12-30 12:30 ET
-  engagement: likes=207 reposts=95 replies=100 views=6253
-  text: 7,000+ transactions on REAL testnet in first 24 hours. Testnet is now open to the public, stress-testing ahead of mainnet. Explorer link provided.
-  figures: 7,000+ transactions
+  post_url: https://x.com/ama_protocol/status/2138711959893651885
+  handle: @ama_protocol
+  time_et: 2026-12-31 14:00 ET
+  engagement: likes=617 reposts=243 replies=274 views=34399
+  text: If 2026 was a movie, this is the trailer. Q1: acquired Bitte. Q2: Vault with TEEs. Q3: AMA Hub opened. Q4: Wolfie, perpetuals, one-tap trading and an $8M raise.
+  figures: $8M raise
 --- END PROJECT ---
 --- PROJECT ---
-name: Alloco
-handle: @alloco_fi
-chain: BNB Chain
-category: onchain ETF / ETFT
-stage: mainnet
+name: Flint Trade
+handle: @flinttrade
+chain: Solana
+category: perps DEX
+stage: closed mainnet alpha / waitlist
 cap_band: no token
 token_status: no token
-popularity_signal: continued activity with new thematic tokens like AICB for AI security stocks, official posts on live minting and holdings transparency, backed by YZi Labs
-newness_evidence: prior live announcement and ongoing official posts with no protocol token
-discovered_via: search and previous mentions
-mentioned_by: @alloco_fi
-stated_figures: none
-official_links: https://app.allocofi.com
-dated_events: none new in window
+popularity_signal: official waitlist posts, recap of 2026 building with 8376 traders on devnet, closed mainnet alpha, community discussing perps on Solana
+newness_evidence: official waitlist post https://x.com/flinttrade/status/2138862786449154204
+discovered_via: search for join the waitlist
+mentioned_by: @flinttrade, @TTT_News_
+stated_figures: 8376 traders on devnet
+official_links: https://flint.trade/waitlist
+dated_events: 2026 Oct: Perps launch, Nov: devnet testing, Dec: closed alpha
 POST:
-  post_url: https://x.com/alloco_fi/status/2138639650998894874
-  handle: @alloco_fi
-  time_et: 2026-12-31 09:13 ET
-  engagement: likes=5 reposts=1 replies=2 views=181
-  text: JUST IN: Alloco's AICB gives exposure to AI security leaders (PANW, CRWD, OKTA, FTNT, ZS). One token, holdings visible onchain. Explore AICB.
+  post_url: https://x.com/flinttrade/status/2138862786449154204
+  handle: @flinttrade
+  time_et: 2027-01-01 00:00 ET
+  engagement: likes=0 reposts=0 replies=0 views=79
+  text: Join the waitlist to get early access to Flint Perps.
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: Spout Finance
-handle: @SpoutFi
-chain: Solana
-category: lending / RWA credit
+name: REAL Finance
+handle: @RealFinOfficial
+chain: Avalanche L1 / EVM L1
+category: RWA
+stage: testnet
+cap_band: no token
+token_status: no token (testnet ASSET)
+popularity_signal: Season 0 testnet quests live with up to $200k reward pool, $29M funding reported, multiple accounts posting guides and progress, mainnet Q1 2027 target
+newness_evidence: continued testnet activity posts in window
+discovered_via: search for testnet is live
+mentioned_by: @RealFinOfficial, @Coco_Airdrop, @STsweet007
+stated_figures: $29M funding, up to $200k reward pool, 8000+ testers reported
+official_links: https://real.finance
+dated_events: 2026-12-30: public testnet open; Season 0 ongoing
+POST:
+  post_url: https://x.com/Coco_Airdrop/status/2139001993108787574
+  handle: @Coco_Airdrop
+  time_et: 2027-01-01 09:13 ET
+  engagement: likes=9 reposts=2 replies=1 views=1132
+  text: INCENTIVIZED: Only 12 Weeks To Farm. Potential Reward $50-$500, Funding $29M, Cost FREE. Deadline March 23. Season 0 live with up to $200,000 reward pool.
+  figures: $29M funding, $200k reward pool
+--- END PROJECT ---
+--- PROJECT ---
+name: Shard Prime
+handle: @shardprime
+chain: Polygon
+category: RWA / real estate tokenization
 stage: waitlist
 cap_band: no token
 token_status: no token
-popularity_signal: posts on tokenizing stocks for borrowing at 0% APR, waitlist signup, backed by Solana Labs, Ondo, Anchorage; community discussing custody and access
-newness_evidence: official bio and posts on waitlist for borrow against equities https://x.com/SpoutFi/status/2138594767311151603
-discovered_via: search and list post
-mentioned_by: @SpoutFi, @steinRWA
+popularity_signal: official posts on waitlist for fractional real estate ownership, addressing entry cost barriers in Nigeria, building on Polygon ecosystem
+newness_evidence: official waitlist posts https://x.com/shardprime/status/2138667783080526273
+discovered_via: search for join the waitlist
+mentioned_by: @shardprime
 stated_figures: none
-official_links: waitlist link in bio
-dated_events: none
+official_links: https://www.shardprime.com
+dated_events: 2026-12-31: waitlist open
 POST:
-  post_url: https://x.com/SpoutFi/status/2138594767311151603
-  handle: @SpoutFi
-  time_et: 2026-12-31 06:15 ET
-  engagement: likes=19 reposts=3 replies=2 views=492
-  text: 2027 will be the year of real financial utility onchain.
+  post_url: https://x.com/shardprime/status/2138667783080526273
+  handle: @shardprime
+  time_et: 2026-12-31 11:05 ET
+  engagement: likes=3 reposts=1 replies=2 views=45
+  text: The future of real estate ownership is already taking shape on-chain, and Shard Prime is building towards it. Join the waitlist.
   figures: none
 --- END PROJECT ---
 --- PROJECT ---
-name: FloFi
-handle: @FloFi_xyz
-chain: multichain
-category: infra / AI DeFi interface
-stage: public beta
+name: 3F
+handle: @3f_xyz
+chain: Base
+category: RWA / tokenized credit
+stage: mainnet
 cap_band: no token
 token_status: no token
-popularity_signal: official recap of moving from waitlist to public beta in 2026, turning sentences into multichain DeFi workflows
-newness_evidence: official post on public beta https://x.com/FloFi_xyz/status/2138607110728417731
-discovered_via: search for public beta
-mentioned_by: @FloFi_xyz
-stated_figures: none
-official_links: n/a
-dated_events: 2026: from waitlist to public beta
+popularity_signal: live on Base enabling tokenized credit funds as loan collateral, mentioned in Base December launches list, volume growth noted with adapters
+newness_evidence: Base official list post confirming live on Base https://x.com/base/status/2138579970033098919
+discovered_via: Base launches list
+mentioned_by: @base, @3f_xyz
+stated_figures: none specific new
+official_links: https://app.3f.xyz
+dated_events: 2026-12: live on Base
 POST:
-  post_url: https://x.com/FloFi_xyz/status/2138607110728417731
-  handle: @FloFi_xyz
-  time_et: 2026-12-31 07:04 ET
-  engagement: likes=3 reposts=3 replies=0 views=90
-  text: In 2026, we went from a waitlist to a public beta, turning simple sentences into complex, multichain workflows. Thank you for building FloFi with us.
+  post_url: https://x.com/base/status/2138579970033098919
+  handle: @base
+  time_et: 2026-12-31 05:16 ET
+  engagement: likes=595 reposts=126 replies=189 views=78079
+  text: 7) @3f_xyz is live on Base, enabling tokenized credit funds as loan collateral
   figures: none
---- END PROJECT ---
---- PROJECT ---
-name: SoDEX
-handle: @sodex_official
-chain: ValueChain / L1 by SoSoValue
-category: perps DEX / trading app
-stage: public beta
-cap_band: no token
-token_status: no token
-popularity_signal: iOS public beta launched with 10,000 TestFlight spots, new features for price alerts, chart orders, P&L calendar; community sharing and rewards discussion
-newness_evidence: official announcement of iOS Public Beta https://x.com/sodex_official/status/2138580197775675440
-discovered_via: search for public beta
-mentioned_by: @sodex_official, @Traypoundcrypto
-stated_figures: 10,000 TestFlight spots, $500 app volume for Blind Box reward
-official_links: https://sodex.com
-dated_events: 2026-12-31: iOS Public Beta open
-POST:
-  post_url: https://x.com/sodex_official/status/2138580197775675440
-  handle: @sodex_official
-  time_et: 2026-12-31 05:17 ET
-  engagement: likes=46 reposts=8 replies=18 views=2558
-  text: SoDEX iOS Public Beta is here! Opening 10,000 Early Access spots through Apple TestFlight. New features: price alerts, orders from chart, fiat to USDC, P&L calendar. Early tester rewards for $500 volume.
-  figures: 10,000 spots, $500 volume for reward
 --- END PROJECT ---
 
 === ACCOUNT LOG ===
@@ -141,17 +141,16 @@ POST:
 @zhusu: no in-scope posts
 
 === SEARCH LOG ===
-just launched / we're live / mainnet is live / testnet is live / public beta: REAL Finance testnet, FloFi beta, SoDEX iOS beta
-join the waitlist / early access / building on Solana / live on Robinhood Chain: Spout waitlist, limited RH Chain hits in window
-new perps / prediction market / tokenized stocks / RWA: REAL Finance RWA, Spout RWA lending, Alloco ETFT
+just launched / we're live / mainnet is live / testnet is live / public beta: Amadeus features, REAL Finance testnet, Flint waitlist
+join the waitlist / early access / building on Solana / live on Robinhood Chain: Flint, Shard Prime
+new perps / prediction market / tokenized stocks / RWA: REAL Finance, Shard Prime, 3F, Flint perps
 from key accounts: no new in-scope project names in window
 
 === CRAWL NOTES ===
 excluded_uncertain:
-Ocelot - leveraged tokens on Solana mentioned in lists but limited dedicated official posts confirming stage and token age in window
-Qubit Protocol - testnet active previously but no fresh confirmation of new activity or token status in this window
-BELL / Okean / Equator - prior activity but no new posts confirming continued rising popularity in exact window for this run
-Perceptron Marketplace - beta launch mentioned but token $PCT details and age unconfirmed as under 1 year without more evidence
+AIVON Network - testnet live and TGE Q4 2027 claimed but limited official confirmation and popularity from multiple independent accounts in window
+Fermah / Ultramint - Kernel and prediction markets activity noted but limited fresh rising posts in exact window confirming under-1-year status as new project
+TownSquare - Private Credit on Base mentioned but limited dedicated new posts in window beyond lists
 access_issues:
-some secondary posts had low views or missing exact engagement; times converted from GMT (UTC-5 for ET)
+some engagement numbers approximate from tool results; times converted from GMT (UTC-5 for ET); limited results from key investor accounts
 === END ===
